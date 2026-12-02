@@ -136,41 +136,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261202170000 +0000" stop="20261202171000 +0000">
-    <title lang="en">Dan &amp; Gran</title>
-    <desc lang="en">20/52. Cove beach is covered in a swarm of starfish! But everything is not as it seems! Tha Tràigh an t-Òib còmhdaicht' le crosgagan! Ach tha barrachd ris a seo na shaoileas tu!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/db1153b7-acb0-4c0f-a613-621cb624b03b/cover"/>
-    <episode-num system="xmltv_ns">0.19.0</episode-num>
-    <episode-num system="onscreen">S1E20</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261202171000 +0000" stop="20261202172000 +0000">
-    <title lang="en">Losgannan/Froglets</title>
-    <desc lang="en">1/26. After a garden barbecue, Ziff, Pipp and Button turn straws and snacks into agility games.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cc48c23a-54bb-4722-b191-e1a45832caaf/cover"/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261202172000 +0000" stop="20261202173000 +0000">
-    <title lang="en">Na Clangairean</title>
-    <desc lang="en">27/52. Everyone is shivering with the cold on the Planet - so cold that even the Iron Chicken has had to go to the cave to get warm.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/15c3c394-09fa-3a79-9af8-86e64db4c85e/cover"/>
-    <episode-num system="xmltv_ns">0.26.0</episode-num>
-    <episode-num system="onscreen">S1E27</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261202173000 +0000" stop="20261202174500 +0000">
-    <title lang="en">Na Clangairean</title>
-    <desc lang="en">28/52. Tha rudeigin a' tighinn - abair iongnadh! Something is coming, what a surprise!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7e66f225-900a-3052-87ad-34cfc668ac20/cover"/>
-    <episode-num system="xmltv_ns">0.27.0</episode-num>
-    <episode-num system="onscreen">S1E28</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261202174500 +0000" stop="20261202175000 +0000">
-    <title lang="en">Peicein/Petit</title>
-    <desc lang="en">17/26. Children's Day is approaching, so Petit and his friends decide to give their parents clues on what gifts they want.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f6a5f34b-e05b-31d8-bbf5-cc270645beb4/cover"/>
-    <episode-num system="xmltv_ns">0.16.0</episode-num>
-    <episode-num system="onscreen">S1E17</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261202175000 +0000" stop="20261202180000 +0000">
     <title lang="en">Stòiridh</title>
     <desc lang="en">40/80. Mòrag Anna NicNèill a' leughadh An Oidhche Mhìorbhaileach aig Bèibidh Broc. Morag Ann MacNeil reads An Oidhche Mhìorbhaileach aig Bèibidh Broc.</desc>
@@ -1169,9 +1134,6 @@
     <episode-num system="xmltv_ns">0.12.0</episode-num>
     <episode-num system="onscreen">S1E13</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261202113000 +0000" stop="20261202173000 +0000">
-    <title lang="en">..programmes start at 7.00pm</title>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261202173000 +0000" stop="20261202185800 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -1658,11 +1620,6 @@
     <title lang="en">The Dead Room: A Ghost Story for Christmas</title>
     <desc lang="en">A Christmas ghost story about a long-running radio horror series. Contains some scenes which some viewers may find upsetting.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4077c9ec-99d7-4b33-b8f7-12ae353f46b1/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261202170000 +0000" stop="20261202173000 +0000">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/af942e57-f04b-43f4-bfa5-fc5ee5095f22/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261202173000 +0000" stop="20261202180000 +0000">
     <title lang="en">BBC News</title>
@@ -3174,13 +3131,6 @@
     <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/36b4e791-1d3f-4f6f-801d-d6b1d2ae1f1a/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261202163000 +0000" stop="20261202171500 +0000">
-    <title lang="en">The Finish Line</title>
-    <desc lang="en">3/30. Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6b0cc2aa-2e70-4d33-ac83-501ce866739b/cover"/>
-    <episode-num system="xmltv_ns">2.2.0</episode-num>
-    <episode-num system="onscreen">S3E3</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261202171500 +0000" stop="20261202180000 +0000">
     <title lang="en">Pointless</title>
     <desc lang="en">7/48. Alexander Armstrong is joined by co-host Hugh Dennis for the quiz where contestants try to score as few points as possible by coming up with the answers no-one else could think of.</desc>
@@ -4134,13 +4084,6 @@
     <desc lang="en">After a dream wedding turns into a nightmare, five friends face a fight for their lives. Contains very strong language and graphic violent scenes. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/86930bea-9300-34a6-87c9-8297b3fc5c79/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261202163000 +0000" stop="20261202171500 +0000">
-    <title lang="en">The Finish Line</title>
-    <desc lang="en">3/30. Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6b0cc2aa-2e70-4d33-ac83-501ce866739b/cover"/>
-    <episode-num system="xmltv_ns">2.2.0</episode-num>
-    <episode-num system="onscreen">S3E3</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261202171500 +0000" stop="20261202180000 +0000">
     <title lang="en">Pointless</title>
     <desc lang="en">7/48. Alexander Armstrong is joined by co-host Hugh Dennis for the quiz where contestants try to score as few points as possible by coming up with the answers no-one else could think of.</desc>
@@ -5093,13 +5036,6 @@
     <title lang="en">Something in the Water</title>
     <desc lang="en">After a dream wedding turns into a nightmare, five friends face a fight for their lives. Contains very strong language and graphic violent scenes. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/86930bea-9300-34a6-87c9-8297b3fc5c79/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261202163000 +0000" stop="20261202171500 +0000">
-    <title lang="en">The Finish Line</title>
-    <desc lang="en">3/30. Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6b0cc2aa-2e70-4d33-ac83-501ce866739b/cover"/>
-    <episode-num system="xmltv_ns">2.2.0</episode-num>
-    <episode-num system="onscreen">S3E3</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261202171500 +0000" stop="20261202180000 +0000">
     <title lang="en">Pointless</title>
@@ -6063,13 +5999,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/7db3ba0d-f414-4d68-87b4-56b96cecf3ff/cover"/>
     <episode-num system="xmltv_ns">0.5.0</episode-num>
     <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261202163000 +0000" stop="20261202171500 +0000">
-    <title lang="en">The Finish Line</title>
-    <desc lang="en">3/30. Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6b0cc2aa-2e70-4d33-ac83-501ce866739b/cover"/>
-    <episode-num system="xmltv_ns">2.2.0</episode-num>
-    <episode-num system="onscreen">S3E3</episode-num>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261202171500 +0000" stop="20261202180000 +0000">
     <title lang="en">Pointless</title>
@@ -7972,9 +7901,6 @@
     <episode-num system="xmltv_ns">1.2.0</episode-num>
     <episode-num system="onscreen">S2E3</episode-num>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261202113000 +0000" stop="20261202173000 +0000">
-    <title lang="en">..programmes start at 7.00pm</title>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261202173000 +0000" stop="20261202185800 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -8671,11 +8597,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/0911411e-b18a-488a-b8b0-2d65f839a244/cover"/>
     <episode-num system="xmltv_ns">0.5.0</episode-num>
     <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261202130000 +0000" stop="20261202171500 +0000">
-    <title lang="en">Snooker: UK Championship 2026</title>
-    <desc lang="en">Live coverage from day 5 of the 2026 UK Snooker Championship.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/acd9a1c5-b7bc-4e85-a134-c4e6e8fcd599/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261202171500 +0000" stop="20261202180000 +0000">
     <title lang="en">Flog It!</title>
@@ -9555,11 +9476,6 @@
     <title lang="en">A Thousand and One</title>
     <desc lang="en">A woman struggles to bring up a child in 1990s New York. Contains strong language. [2023]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dd5f9737-4e70-350f-b993-aa6895b88be4/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261202130000 +0000" stop="20261202171500 +0000">
-    <title lang="en">Snooker: UK Championship 2026</title>
-    <desc lang="en">Live coverage from day 5 of the 2026 UK Snooker Championship.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/acd9a1c5-b7bc-4e85-a134-c4e6e8fcd599/cover"/>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261202171500 +0000" stop="20261202180000 +0000">
     <title lang="en">Flog It!</title>
@@ -12645,27 +12561,6 @@
     <desc lang="en">Live from Tokyo and Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bbbaf541-373c-486c-b5de-09adb3c4d238/cover"/>
   </programme>
-<programme channel="CBBC.uk" start="20261202165000 +0000" stop="20261202171000 +0000">
-    <title lang="en">Scooby-Doo and Guess Who?</title>
-    <desc lang="en">Attack of the Weird Al-losaurus! The gang save Weird Al Yankovic from a dinosaur.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0d74ff7f-568e-46ca-8fff-d3f1992a747d/cover"/>
-    <episode-num system="xmltv_ns">0.9.0</episode-num>
-    <episode-num system="onscreen">S1E10</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261202171000 +0000" stop="20261202173500 +0000">
-    <title lang="en">Miraculous: Tales of Ladybug &amp; Cat Noir</title>
-    <desc lang="en">Werepapas. Ladybug faces the Werepapas.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/580e4218-5e81-4bd4-9016-a6d877975533/cover"/>
-    <episode-num system="xmltv_ns">5.3.0</episode-num>
-    <episode-num system="onscreen">S6E4</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261202173500 +0000" stop="20261202174500 +0000">
-    <title lang="en">Total Dramarama</title>
-    <desc lang="en">Say Hello to My Little Friends. Chef accidently locks himself in the school over the long weekend.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7b5dcb43-32f3-4183-98ed-f14d9a7517e4/cover"/>
-    <episode-num system="xmltv_ns">2.11.0</episode-num>
-    <episode-num system="onscreen">S3E12</episode-num>
-  </programme>
 <programme channel="CBBC.uk" start="20261202174500 +0000" stop="20261202180500 +0000">
     <title lang="en">Bro's in Control</title>
     <desc lang="en">Winner Winner, Time for Dinner! Joe and Adam battle it out at a star-studded dinner party.</desc>
@@ -14579,39 +14474,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261208185800 +0000" stop="20261209005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261202170000 +0000" stop="20261202171500 +0000">
-    <title lang="en">Balamory</title>
-    <desc lang="en">Rest Quest. It's a sunny day, and Penny hopes for a relaxing time in her garden - but she ends up helping her friends in Balamory with all their busy tasks instead.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cfc695b3-7da2-431e-9f6c-0ffe1dd02ee3/cover"/>
-    <episode-num system="xmltv_ns">1.7.0</episode-num>
-    <episode-num system="onscreen">S2E8</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261202171500 +0000" stop="20261202172000 +0000">
-    <title lang="en">Hey Duggee: Top of the Pups</title>
-    <desc lang="en">Have a Duggee Duggee Christmas. Have a Duggee Duggee Christmas! Come and join the cheer with Mrs Weaver.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a9c7069f-31cc-4d23-9a04-826f5bca8ace/cover"/>
-  </programme>
-<programme channel="CBeebies.uk" start="20261202172000 +0000" stop="20261202173000 +0000">
-    <title lang="en">Musical Storyland</title>
-    <desc lang="en">The Little Fir Tree. The Little Fir Tree wonders what life will be like when she is a big, tall tree.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d11e928d-3165-375d-ac77-cc2774f305ff/cover"/>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261202173000 +0000" stop="20261202174000 +0000">
-    <title lang="en">Rafi the Wishing Wizard</title>
-    <desc lang="en">The Escalator Wish. Rafi wishes for an escalator to reach the top of a mini-mountain but soon realises she's missing all the fun along the way.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2ae5dcb4-333b-427b-b25f-422ccd8c02cb/cover"/>
-    <episode-num system="xmltv_ns">0.37.0</episode-num>
-    <episode-num system="onscreen">S1E38</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261202174000 +0000" stop="20261202175000 +0000">
-    <title lang="en">JoJo &amp; Gran Gran</title>
-    <desc lang="en">It's Time to Paint. JoJo and Gran Gran head to the library in search of the new Captain Chloe book, but the children's section is closed for redecoration.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f4d71176-0fa3-460a-b77b-3e3ae6da597a/cover"/>
-    <episode-num system="xmltv_ns">0.35.0</episode-num>
-    <episode-num system="onscreen">S1E36</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261202175000 +0000" stop="20261202180000 +0000">
     <title lang="en">Sarah &amp; Duck</title>
@@ -17681,16 +17543,6 @@
 <programme channel="CBeebies.uk" start="20261208185800 +0000" stop="20261209005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261202170156 +0000" stop="20261202172803 +0000">
-    <title>Camp Lakebottom</title>
-    <desc>McGee, Gretchen and Buttsquat must beat Haggis MacJockstrap in a round of golf. Then, McGee convinces Sawyer to spruce up his 'Creepbook' account.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_900055547_1_20250519T152747616Z_109_imageprocessorclient-tvplus-linear-6fb5b47f79-hws2j.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261202172803 +0000" stop="20261202175403 +0000">
-    <title>Camp Lakebottom</title>
-    <desc>McGee summons the Moon Dervish who will bring the Apocalypse unless a sasquatch dances for him. Then, McGee and Squirt have a falling out.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_900055940_0_20250519T152747197Z_65_imageprocessorclient-tvplus-linear-6fb5b47f79-pxwkl.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261202175403 +0000" stop="20261202180650 +0000">
     <title>Total Dramarama</title>
     <desc>Duncan breaks back into school to get his pacifier.</desc>
@@ -17886,6 +17738,36 @@
     <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489870600_13_20240401T084317596Z_105.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261203042014 +0000" stop="20261203043315 +0000">
+    <title>Bakugan</title>
+    <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489912406_2_20240402T165028506Z_78.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261203043315 +0000" stop="20261203044638 +0000">
+    <title>Bakugan</title>
+    <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489910210_10_20240402T165028478Z_24.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261203044638 +0000" stop="20261203050000 +0000">
+    <title>Bakugan</title>
+    <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489912686_10_20240402T165028478Z_58.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261203050000 +0000" stop="20261203050904 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261203050904 +0000" stop="20261203051813 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261203051813 +0000" stop="20261203052722 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261202163951 +0000" stop="20261202181702 +0000">
     <title>The Wrong Daughter</title>
     <desc>A couple's long lost daughter reappears into a couple's life only to discover that she in an imposter. Starring Sydney Sweeney (2018)</desc>
@@ -17929,11 +17811,6 @@
     <desc>A western about the notorious bank robbers, Frank and Jesse James</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261202154630 +0000" stop="20261202172012 +0000">
-    <title>Christmas at the Amish Bakery</title>
-    <desc>(2023) Flavourful romance with Alexandra Harris. In dire need of a new cookbook to save her job, will a New York editor find more than just culinary inspiration when she reconnects with her roots?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2348701779_0_20261105T021802054Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-669wl.jpeg"/>
-  </programme>
 <programme channel="GBBC900008L9" start="20261202172012 +0000" stop="20261202184740 +0000">
     <title>Christmas A La Carte</title>
     <desc>Carly is given the chance to make her own TV Christmas special, following renowned chef Grant Quinn as he opens his new eatery. But will they both open their hearts to the prospect of love? (2021)</desc>
@@ -17968,6 +17845,11 @@
     <title>Christmas in the Air</title>
     <desc>Robert, a widower and father of two children, enlists Lydia to help him juggle his chaotic work-life balance at Christmastime. Will their close relationship lead to love? Stars Catherine Bell. (2017)</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
+  </programme>
+<programme channel="GBBC900008L9" start="20261203041949 +0000" stop="20261203055019 +0000">
+    <title>Our Christmas Love Song</title>
+    <desc>(2019) Christmas drama starring Alicia Witt. A country singer heads home to defend her biggest holiday hit - but ends up facing more than just a legal battle in her festive hometown.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2327902241_1_20261029T082121734Z_44_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261202150000 +0000" stop="20261202180000 +0000">
     <title lang="en">Martin Daubney</title>
@@ -20196,16 +20078,6 @@
 <programme channel="JewelleryMaker.uk" start="20261208230000 +0000" stop="20261209000000 +0000">
     <title lang="en">JewelleryMaker Replay</title>
     <desc lang="en">A replay of today's highlights.</desc>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261202170000 +0000" stop="20261202173000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f3a7fa1e-fa32-49ab-9eee-cf1419e22cea/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261202173000 +0000" stop="20261202174500 +0000">
-    <title lang="en">Direct Talk</title>
-    <desc lang="en">Direct and in-depth. Interviews exploring the minds and motivations of the leaders, visionaries, artists and entrepreneurs who are changing our world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eb312a29-7f1e-49c8-9dfc-76239e4ae1f7/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261202174500 +0000" stop="20261202180000 +0000">
     <title lang="en">Japan's Top Inventions</title>
@@ -24589,19 +24461,6 @@
     <title lang="en">Best of QVC Style</title>
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
   </programme>
-<programme channel="S4C.uk" start="20261202170000 +0000" stop="20261202172000 +0000">
-    <title lang="en">New: Mystery Lane</title>
-    <desc lang="en">Mae cath o'r enw Jelibîn yn dod i gael cyngor gan Clyfar: mae ei meistr, fiolinydd gwych, wedi drysu'n lân a thorri ei ffidil mewn tymer. A cat called Jellybean seeks Clyfar's assistance.</desc>
-    <premiere/>
-  </programme>
-<programme channel="S4C.uk" start="20261202172000 +0000" stop="20261202174500 +0000">
-    <title lang="en">New: Y Ras Arian</title>
-    <desc lang="en">Mae'r timau heddiw - o ysgolion Bro Morgannwg a Chwm Rhondda - yn cychwyn ail ran y ras yn Nolygaer. 2 teams get 2 days to race 100 miles across Wales with £100.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f61bf369-99d6-4e60-b0b5-f94af7899205/cover"/>
-    <premiere/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
-  </programme>
 <programme channel="S4C.uk" start="20261202174500 +0000" stop="20261202180000 +0000">
     <title lang="en">New: Newyddion Ni</title>
     <desc lang="en">Rhaglen newyddion i bobl ifanc.  A news programme for youngsters.</desc>
@@ -27349,11 +27208,6 @@
     <desc lang="en">World-leading forensic scientist Angela Gallop and her team reveal how clues in blood traces helped solve two terrible crimes, including the high-profile killing of 10-year-old Damilola Taylor, which shocked the nation when he was stabbed to death in November 2000</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/41ba3850-3b1d-59cd-9b27-e7745f43c195.jpg"/>
   </programme>
-<programme channel="SkyNews.uk" start="20261202170000 +0000" stop="20261202173000 +0000">
-    <title lang="en">The News Hour With Mark Austin</title>
-    <desc lang="en">A comprehensive round-up of the day's biggest news stories, including analysis and insight from Sky News correspondents.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/74c0242c-5b84-4356-bed4-3917f3e6454f/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261202173000 +0000" stop="20261202180000 +0000">
     <title lang="en">The News Hour With Mark Austin</title>
     <desc lang="en">A comprehensive round-up of the day's biggest news stories, including analysis and insight from Sky News correspondents.</desc>
@@ -28606,10 +28460,6 @@
     <title lang="en">The Wrap With Anna Botting</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/362cd8cb-4eb3-42d6-838a-8fc4a715530a/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261202170000 +0000" stop="20261202173000 +0000">
-    <title lang="en">TBN UK Music</title>
-    <desc lang="en">Enjoy Praise and Worship songs from around the world.</desc>
   </programme>
 <programme channel="TBN.uk" start="20261202173000 +0000" stop="20261202180000 +0000">
     <title lang="en">Phaneroo Ministries International</title>
@@ -30250,20 +30100,6 @@
 <programme channel="TJC.uk" start="20261208230000 +0000" stop="20261209000000 +0000">
     <title lang="en">TJC Trust, Joy &amp; Community</title>
     <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261202164500 +0000" stop="20261202171000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A woman claims that her next door neighbours tore her fence down in the middle of the night; police are called when their feud gets physical. S22, Ep200</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5d788ff4-ea7b-3657-ac5e-ebcc4cdf8dff/cover"/>
-    <episode-num system="xmltv_ns">21.199.0</episode-num>
-    <episode-num system="onscreen">S22E200</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261202171000 +0000" stop="20261202173500 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">Judge Judy dresses down a young man accused of selling his ex-roommate's property without her permission. S17, Ep177</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/06872ec5-b448-4733-8e98-7e41862481d1/cover"/>
-    <episode-num system="xmltv_ns">16.170.0</episode-num>
-    <episode-num system="onscreen">S17E171</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261202173500 +0000" stop="20261202180000 +0000">
     <title lang="en">Judge Judy</title>
