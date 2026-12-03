@@ -1177,11 +1177,6 @@
     <episode-num system="xmltv_ns">0.5.0</episode-num>
     <episode-num system="onscreen">S1E6</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261203021500 +0000" stop="20261203031500 +0000">
-    <title lang="en">Armando's Tale of Charles Dickens</title>
-    <desc lang="en">Armando Iannucci looks beyond the stature of Dickens as a national institution and instead explores the qualities of his work that make him one of the best British writers.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7e0803d3-3028-4519-8c6c-5fcdccf88ec0/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261203031500 +0000" stop="20261203053000 +0000">
     <title lang="en">This is BBC Four</title>
     <desc lang="en">Programmes start at 7.00pm.</desc>
@@ -1683,21 +1678,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/12935307-9f47-4a00-bc22-2ec290b116b8/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
     <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
-<programme channel="BBCNews.uk" start="20261203030000 +0000" stop="20261203033000 +0000">
-    <title lang="en">Newsday</title>
-    <desc lang="en">Live from Singapore, the latest international news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a805d0ee-645d-4eb3-8f87-5034791fa240/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261203033000 +0000" stop="20261203034500 +0000">
-    <title lang="en">Business Today</title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from Singapore and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/91b266ea-bbf7-41bc-acc5-1bdbbaf60b30/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261203034500 +0000" stop="20261203040000 +0000">
-    <title lang="en">BBC Sport</title>
-    <desc lang="en">A round-up of the day's sporting action, plus talking points, analysis and original journalism.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/efcdd107-2d22-4bbd-8b4a-0fe83f0dedb3/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261203040000 +0000" stop="20261203043000 +0000">
     <title lang="en">Newsday</title>
@@ -7490,11 +7470,6 @@
     <desc lang="en">Highlights from the sixth round of matches in the UEFA Champions League group stage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ecd3e4f-aec4-4ea3-906b-6ba0bcb31d52/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261203015000 +0000" stop="20261203034500 +0000">
-    <title lang="en">House of Lords - Northern...</title>
-    <desc lang="en">...Ireland Troubles Bill, Part 2. Coverage of the debate in the House of Lords on the second reading of the Northern Ireland Troubles Bill, on Wednesday 2 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/384b3466-bf0a-4657-80a2-aca6f9fcea2a/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261203034500 +0000" stop="20261203052500 +0000">
     <title lang="en">House of Lords - Northern...</title>
     <desc lang="en">...Ireland Troubles Bill, Part 3. Coverage of the debate in the House of Lords on the second reading of the Northern Ireland Troubles Bill, on Wednesday 2 December.</desc>
@@ -8493,20 +8468,6 @@
     <episode-num system="xmltv_ns">0.5.0</episode-num>
     <episode-num system="onscreen">S1E6</episode-num>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261203022500 +0000" stop="20261203032500 +0000">
-    <title lang="en">Top Gear</title>
-    <desc lang="en">1/6. Motoring show. Jeremy Clarkson subjects the Skoda Yeti to a remarkably thorough road test, while James May makes a rare visit to the test track in the insane Aerial Atom V8.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ca8480b3-52d8-45c7-bde2-d2686de3958f/cover"/>
-    <episode-num system="xmltv_ns">15.0.0</episode-num>
-    <episode-num system="onscreen">S16E1</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261203032500 +0000" stop="20261203035000 +0000">
-    <title lang="en">Juice</title>
-    <desc lang="en">6/6. With the Megacentre's fate under threat, will Jamma step up or revert to his child self? Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a6d80848-57ce-31db-b461-c362af549ef5/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261203035000 +0000" stop="20261203053000 +0000">
     <title lang="en">This is BBC Three</title>
     <desc lang="en">Programmes start at 7.00pm.</desc>
@@ -9212,13 +9173,6 @@
     <title lang="en">Top Gear: Polar Challenge</title>
     <desc lang="en">7/8. The Top Gear team attempt to race from Northern Canada to the North Pole, 450 miles away. Contains language which some may find offensive.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8b3c9f99-470f-4abb-a4b2-80b7051ce6ab/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="en">The Witch Farm</title>
-    <desc lang="en">4/4. Paranormal investigator Eddie Burks arrives at Heol Fanog to rid the house of its evil. Contains some strong language and some upsetting scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/19e56232-f357-49b2-b9af-6745f2007b40/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261203040000 +0000" stop="20261203042500 +0000">
     <title lang="en">Cunk on Cinema</title>
@@ -10175,13 +10129,6 @@
     <title lang="en">Brooklyn</title>
     <desc lang="en">Drama set in the 1950s about an Irish immigrant who lands in Brooklyn and finds romance. Contains some strong language and some scenes of a sexual nature. [2015]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e042d076-6a59-4457-8c37-9fd1d93f8285/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="en">The Witch Farm</title>
-    <desc lang="en">4/4. Paranormal investigator Eddie Burks arrives at Heol Fanog to rid the house of its evil. Contains some strong language and some upsetting scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/19e56232-f357-49b2-b9af-6745f2007b40/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261203040000 +0000" stop="20261203042500 +0000">
     <title lang="en">Cunk on Cinema</title>
@@ -11177,20 +11124,6 @@
     <title lang="en">Brooklyn</title>
     <desc lang="en">Drama set in the 1950s about an Irish immigrant who lands in Brooklyn and finds romance. Contains some strong language and some scenes of a sexual nature. [2015]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e042d076-6a59-4457-8c37-9fd1d93f8285/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261203030000 +0000" stop="20261203032500 +0000">
-    <title lang="en">Storage Wars Texas</title>
-    <desc lang="en">For The Benefit Of Mr. Charles: Jenny attempts a bold new strategy at Longview auctions that prove full of surprises. Mary shows up with a mystery friend. (S6, ep 15)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6bb2fe5b-35c0-4884-8e5e-e0d48363920a/cover"/>
-    <episode-num system="xmltv_ns">2.26.0</episode-num>
-    <episode-num system="onscreen">S3E27</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261203032500 +0000" stop="20261203034500 +0000">
-    <title lang="en">Storage Wars Texas</title>
-    <desc lang="en">Moe's Def: The auction season ends with a record-breaking sale in Fort Worth. Limited to one locker a year by his wife, hoarder Moe shows up to make his annual purchase. (S6, ep 16)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/68636523-723c-4f0e-9878-d404d9742f0e/cover"/>
-    <episode-num system="xmltv_ns">2.27.0</episode-num>
-    <episode-num system="onscreen">S3E28</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261203034500 +0000" stop="20261203041000 +0000">
     <title lang="en">Hardcore Pawn</title>
@@ -19279,26 +19212,6 @@
 <programme channel="CBeebies.uk" start="20261209185800 +0000" stop="20261210005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261203030020 +0000" stop="20261203031341 +0000">
-    <title>Bakugan</title>
-    <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489873261_4_20240401T084317132Z_32.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261203031341 +0000" stop="20261203032704 +0000">
-    <title>Bakugan</title>
-    <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489874248_11_20240401T084317565Z_37.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261203032704 +0000" stop="20261203034013 +0000">
-    <title>Bakugan</title>
-    <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489869958_7_20240401T084318911Z_77.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261203034013 +0000" stop="20261203035343 +0000">
-    <title>Bakugan</title>
-    <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489873802_2_20240401T084317093Z_62.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261203035343 +0000" stop="20261203040645 +0000">
     <title>Bakugan</title>
     <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
@@ -19619,10 +19532,20 @@
     <desc>Gretchen, McGee and Squirt get trapped by witch who forces the campers into pizza slave labour. Then, Suzi gives Buttsquat a rare action figure that was sent in a care package meant for McGee.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_900055566_0_20250519T152747195Z_126_imageprocessorclient-tvplus-linear-6fb5b47f79-pxwkl.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261203021330 +0000" stop="20261203034438 +0000">
-    <title>Jet Stream</title>
-    <desc>A TV weatherman tries to find a way to stop devastating winds from ravaging the Earth. Starring David Chokachi, Ruth Kearney and Steven Hartley (2013).</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_505298236_0_20240916T153937786Z_20_imageprocessorclient-tvplus-linear-7cd5d896cc-bwxh8.jpeg"/>
+<programme channel="GBBC430000128" start="20261203142742 +0000" stop="20261203145349 +0000">
+    <title>Camp Lakebottom</title>
+    <desc>McGee vows to protect Lakebottom's supernatural secrets from the prying host. Then, the campers befriend Poe, an elderly, former Lakebottom camper.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_900055605_0_20250519T152750460Z_104_imageprocessorclient-tvplus-linear-6fb5b47f79-pxwkl.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261203145349 +0000" stop="20261203151957 +0000">
+    <title>Camp Lakebottom</title>
+    <desc>The campers summon Armand's old rival, Doofus the Clown, who vows to destroy the campers. Then, McGee prepares the 'best prank ever'.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_900055495_0_20250519T152753462Z_86_imageprocessorclient-tvplus-linear-6fb5b47f79-pxwkl.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261203151957 +0000" stop="20261203154551 +0000">
+    <title>Camp Lakebottom</title>
+    <desc>Eager to take the 'Scare and Freak Champ' title from Gretchen, McGee accidentally summons Percy, a ghost with a very 'fiery' personality. Then, the Bottomdwellers film Armand's horror masterpiece.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_900055682_0_20250519T152747195Z_92_imageprocessorclient-tvplus-linear-6fb5b47f79-pxwkl.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261203034438 +0000" stop="20261203053400 +0000">
     <title>Last Days Of Frank and Jesse James, The</title>
@@ -19663,6 +19586,11 @@
     <title>Ex-Wife Killer</title>
     <desc>A woman vouches for her ex-husband after he seemingly kills his new wife in self-defence but after he is let off the hook, she discovers his elaborate ploy. Starring Marguerite Moreau (2017)</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_488933938_2_20240228T122247618Z_85.jpeg"/>
+  </programme>
+<programme channel="GBBC900007Q5" start="20261203150618 +0000" stop="20261203164423 +0000">
+    <title>Her Son's Secret</title>
+    <desc>(2018) Thriller starring Olivia d'Abo. Years after he mysteriously disappeared, Sarah's son suddenly shows up at her door. However, as suspicions mount, is he really who he says he is?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_902690865_0_20250520T131909209Z_99_imageprocessorclient-tvplus-linear-6fb5b47f79-jdf69.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261203024628 +0000" stop="20261203041949 +0000">
     <title>Christmas in the Air</title>
@@ -20113,10 +20041,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fb489de9-6568-404d-ab62-bd0ee3b9bdd6/cover"/>
-  </programme>
-<programme channel="GemsTV.uk" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="en">Luxury Launches</title>
-    <desc lang="en">Join the team for their pick of boutique inspired, luxury launches at affordable prices.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261203040000 +0000" stop="20261203050000 +0000">
     <title lang="en">Gemporia Jewellery</title>
@@ -20773,11 +20697,6 @@
 <programme channel="GemsTV.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
     <title lang="en">Great Value Jewellery</title>
     <desc lang="en">Shop and save with live falling jewellery auctions from Gemporia your family jeweller.</desc>
-  </programme>
-<programme channel="HobbyMaker.uk" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="en">Honey Doo Crafts</title>
-    <desc lang="en">Join Amanda as she showcases her latest collection, sharing expert demonstrations and creative inspiration with the A5 &amp; A6 Stamp Sets, Dies, Stencils and more.</desc>
-    <icon src="http://img.freeviewplay.net/eb8a1260406d5e4509607e97bab8eff2e?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261203040000 +0000" stop="20261203050000 +0000">
     <title lang="en">Diamond Press</title>
@@ -21529,10 +21448,6 @@
     <desc lang="en">Tune in for an hour dedicated to live jewellery auctions, with a selection of sumptuous designs featuring some of the most elegant gemstones on Earth.</desc>
     <icon src="http://img.freeviewplay.net/e6086c216aad539762e4c3847e3ef13ba?w=800"/>
   </programme>
-<programme channel="JewelleryMaker.uk" start="20261203020000 +0000" stop="20261203040000 +0000">
-    <title lang="en">Jewellery Maker Repeats</title>
-    <desc lang="en">Jewellery Maker Repeats.</desc>
-  </programme>
 <programme channel="JewelleryMaker.uk" start="20261203040000 +0000" stop="20261203060000 +0000">
     <title lang="en">JewelleryMaker Replay</title>
     <desc lang="en">A replay of today's highlights.</desc>
@@ -22100,16 +22015,6 @@
 <programme channel="JewelleryMaker.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
     <title lang="en">JewelleryMaker Replay</title>
     <desc lang="en">A replay of today's highlights.</desc>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261203030000 +0000" stop="20261203033000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7a9a3f84-91f7-46f5-a4ea-1bf0eaa3bb48/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261203033000 +0000" stop="20261203040000 +0000">
-    <title lang="en">Trails to Oishii Tokyo</title>
-    <desc lang="en">Japanese yams are a traditional ingredient loved for their sticky texture. Experience a harvest using heavy machinery to dig deep underground, then savour dishes including tororo over rice.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e96431a7-0acd-4bc5-b5f2-ef6ccdc64cb9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261203040000 +0000" stop="20261203043000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -24343,10 +24248,6 @@
     <desc lang="en">NHK World-Japan presents news, current affairs, and documentaries focusing on Japan and Asia.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e59374a9-8941-43a7-b654-6e6dc9ff1f76/cover"/>
   </programme>
-<programme channel="QVC.uk" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="en">Beauty Gifts with Simply Beauty</title>
-    <desc lang="en">Unveil the perfect gifting essentials from Simply Beauty, featuring a high-magnification mirror and precision-engineered tweezers for flawless grooming</desc>
-  </programme>
 <programme channel="QVC.uk" start="20261203040000 +0000" stop="20261203050000 +0000">
     <title lang="en">Beauty Gifts with Simply Beauty</title>
     <desc lang="en">Unveil the perfect gifting essentials from Simply Beauty, featuring a high-magnification mirror and precision-engineered tweezers for flawless grooming</desc>
@@ -24906,10 +24807,6 @@
 <programme channel="QVC.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
     <title lang="en">Seasalt Cornwall Fashion</title>
     <desc lang="en">Founded in Penzance, Cornwall in 1981, Seasalt offer high quality, functional and timelessly styling clothing to complement your wardrobe throughout the year</desc>
-  </programme>
-<programme channel="QVCBeauty.uk" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="en">Molton Brown Indulgent Gifts</title>
-    <desc lang="en">Treat friends and family to a little indulgent luxury with fragrance experts Molton Brown. Find the perfect gift sets from London's bath, body and beauty connoisseurs.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261203040000 +0000" stop="20261203050000 +0000">
     <title lang="en">Best of Beauty Gifts</title>
@@ -25567,10 +25464,6 @@
     <title lang="en">Best Of QVC Beauty</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCExtra.uk" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="en">Beauty Gifts with Simply Beauty</title>
-    <desc lang="en">Unveil the perfect gifting essentials from Simply Beauty, featuring a high-magnification mirror and precision-engineered tweezers for flawless grooming.</desc>
-  </programme>
 <programme channel="QVCExtra.uk" start="20261203040000 +0000" stop="20261203050000 +0000">
     <title lang="en">Beauty Gifts with Simply Beauty</title>
     <desc lang="en">Unveil the perfect gifting essentials from Simply Beauty, featuring a high-magnification mirror and precision-engineered tweezers for flawless grooming.</desc>
@@ -26222,10 +26115,6 @@
 <programme channel="QVCExtra.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
     <title lang="en">Best of QVC Extra</title>
     <desc lang="en">All the highlights and star products.</desc>
-  </programme>
-<programme channel="QVCStyle.uk" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="en">Fashion Sale up to 40% off</title>
-    <desc lang="en">Elevate your style with our Fashion Sale, offering up to 40% off! Be quick, there are limited quantities left, so seize these fabulous deals now!</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261203040000 +0000" stop="20261203050000 +0000">
     <title lang="en">Fashion Deals</title>
@@ -29188,11 +29077,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261203030000 +0000" stop="20261203032500 +0000">
-    <title lang="en">Can We Cure Dementia? Tonight</title>
-    <desc lang="en">Dementia is now Britain's biggest killer. Unlike cancer, treatments have changed little in decades - until now. With two new drugs now proven to slow the disease - and another 158 currently being tested - Paul Brand follows one of the most anticipated medical trials, meeting patients and scientists hoping to be part of a breakthrough</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/1ff50cf3-84a9-55ae-9a95-75c675f58a87.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261203032500 +0000" stop="20261203041500 +0000">
     <title lang="en">Payback</title>
     <desc lang="en">Recruited by the police to infiltrate Cal's business empire, Lexie plays a dangerous game to keep her children safe, until a secret from her past jeopardises her future security. Crime drama, starring Morven Christie and Peter Mullan</desc>
@@ -30018,11 +29902,6 @@
     <title lang="en">The Real Ruth Ellis</title>
     <desc lang="en">Ruth Ellis was the last woman to be hanged in Britain. This documentary looks at her early years, Ruth's work in the 1950s club scene, her volatile love affair with David Blakely, and the murder that shocked the nation. The film includes interviews with Ruth's grandchildren, and actors in ITV drama A Cruel Love: The Ruth Ellis Story, including Lucy Boynton (Ruth), and Nigel Havers, who plays his own grandfather</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/e502be74-8ec4-5004-a896-9292cf6ac9bb.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0f56d00d-2351-44e0-8d37-fb92318e7fa1/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261203040000 +0000" stop="20261203050000 +0000">
     <title lang="en">Sky News</title>
@@ -31402,10 +31281,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/52248de3-4809-409e-913a-70aaa3ad429c/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261203030000 +0000" stop="20261203033000 +0000">
-    <title lang="en">Enjoying Everyday Life</title>
-    <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261203033000 +0000" stop="20261203043000 +0000">
     <title lang="en">Better Together</title>
     <desc lang="en">Better Together is TBN's first daily original program made by women for women! We discuss faith, family, friends and so much more-no topic is off limits.</desc>
@@ -32538,10 +32413,6 @@
     <title lang="en">House on the Rock</title>
     <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
   </programme>
-<programme channel="TJC.uk" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="en">Christmas is Coming with with Edd</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
-  </programme>
 <programme channel="TJC.uk" start="20261203040000 +0000" stop="20261203050000 +0000">
     <title lang="en">Christmas is Coming with with Edd</title>
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
@@ -33197,13 +33068,6 @@
 <programme channel="TJC.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
     <title lang="en">TJC Trust, Joy &amp; Community</title>
     <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="en">Murder UK</title>
-    <desc lang="en">Kylie Dembrey from Berkshire fell for Mark Sinclair, unaware his charm hid a violent abuser. She kept the years of abuse secret, until he tragically murdered her. S3, Ep5</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/be9d69c0-49e1-48b6-abff-04253213324d/cover"/>
-    <episode-num system="xmltv_ns">2.4.0</episode-num>
-    <episode-num system="onscreen">S3E5</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261203040000 +0000" stop="20261203045000 +0000">
     <title lang="en">Storm of Suspicion</title>
