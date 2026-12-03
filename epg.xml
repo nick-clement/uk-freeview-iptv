@@ -136,10 +136,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261203000000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Alba Today</title>
-    <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261203060000 +0000" stop="20261203170000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -1190,24 +1186,38 @@
     <title lang="en">This is BBC Four</title>
     <desc lang="en">Programmes start at 7.00pm.</desc>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261203190000 +0000" stop="20261203193000 +0000">
+<programme channel="BBCFourHD.uk" start="20261203190000 +0000" stop="20261203190500 +0000">
+    <title lang="en">Penguin Post Office: Natural World</title>
+    <desc lang="en">Nature documentary looking at a post office in Antarctica that is surrounded by 3,000 gentoo penguins.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/51cb06d0-f3ef-3ca9-b1eb-b0b0e1dd3f10/cover"/>
+    <episode-num system="xmltv_ns">2013.5.0</episode-num>
+    <episode-num system="onscreen">S2014E6</episode-num>
+  </programme>
+<programme channel="BBCFourHD.uk" start="20261203190500 +0000" stop="20261203193500 +0000">
     <title lang="en">Winter Walks</title>
     <desc lang="en">Political veteran Alastair Campbell explores the snow-covered Yorkshire Dales and meets those who call the hills home. He also discusses how walking helps with his mental health.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0a4602d9-d7ce-419c-9fd9-73941da6dbd8/cover"/>
     <episode-num system="xmltv_ns">1.1.0</episode-num>
     <episode-num system="onscreen">S2E2</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261203193000 +0000" stop="20261203200000 +0000">
+<programme channel="BBCFourHD.uk" start="20261203193500 +0000" stop="20261203200500 +0000">
     <title lang="en">Christmas University Challenge</title>
     <desc lang="en">2/9. Alumni of University of East Anglia face graduates of Royal Holloway, University of London in the second match of Christmas University Challenge. Amol Rajan asks the questions.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ef8cbb13-f2ac-3a3a-ae94-26f6ee480ee9/cover"/>
     <episode-num system="xmltv_ns">2022.1.0</episode-num>
     <episode-num system="onscreen">S2023E2</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261203200000 +0000" stop="20261203220000 +0000">
-    <title lang="en">White Christmas</title>
-    <desc lang="en">Christmas classic. Two army buddies travel to a Vermont ski resort for a well-earned rest but end up putting on a show. With Bing Crosby, Danny Kaye and Rosemary Clooney. [1956]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/10295ee1-abb2-4e49-8c7c-ffd345b733d4/cover"/>
+<programme channel="BBCFourHD.uk" start="20261203200500 +0000" stop="20261203210000 +0000">
+    <title lang="en">Michael Caine: Talking Pictures</title>
+    <desc lang="en">A look at the life of acting legend Michael Caine, using rarely seen television interviews and classic archive clips to tell the story of one of Britain's most successful actors.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/749b30d6-c7dd-4c02-bf24-feabe201681c/cover"/>
+    <episode-num system="xmltv_ns">0.32.0</episode-num>
+    <episode-num system="onscreen">S1E33</episode-num>
+  </programme>
+<programme channel="BBCFourHD.uk" start="20261203210000 +0000" stop="20261203220000 +0000">
+    <title lang="en">Parkinson with Michael Caine</title>
+    <desc lang="en">Michael Parkinson talks to actor Michael Caine about his life and career, in a programme that first aired in 2002. Contains language which some may find offensive.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/21ecac13-2339-4497-a90f-9e0fce51293e/cover"/>
   </programme>
 <programme channel="BBCFourHD.uk" start="20261203220000 +0000" stop="20261204005000 +0000">
     <title lang="en">A Bridge Too Far</title>
@@ -1675,16 +1685,6 @@
     <episode-num system="xmltv_ns">0.1.0</episode-num>
     <episode-num system="onscreen">S1E2</episode-num>
   </programme>
-<programme channel="BBCNews.uk" start="20261203053000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Business Today</title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cbb4bc61-a5e8-42de-92f3-8c067659eb39/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261203060000 +0000" stop="20261203063000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/90898f8f-522f-48fb-bba3-7e28b8df8283/cover"/>
-  </programme>
 <programme channel="BBCNews.uk" start="20261203063000 +0000" stop="20261203070000 +0000">
     <title lang="en">Business Today</title>
     <desc lang="en">Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
@@ -1760,12 +1760,7 @@
     <desc lang="en">The latest national and international news from the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1055b84b-9f46-4634-9d60-9185b7f684f5/cover"/>
   </programme>
-<programme channel="BBCNews.uk" start="20261203140000 +0000" stop="20261203143000 +0000">
-    <title lang="en">BBC News Now</title>
-    <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a7db5414-9a47-4fc9-82af-8695e67fe776/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261203143000 +0000" stop="20261203180000 +0000">
+<programme channel="BBCNews.uk" start="20261203140000 +0000" stop="20261203180000 +0000">
     <title lang="en">BBC News: Huang on the Hill</title>
     <desc lang="en">Live coverage as Nvidia boss Jensen Huang appears before the Senate Banking Committee in Washington.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a326480f-f9e0-4213-970b-7d1e6d056af9/cover"/>
@@ -3310,11 +3305,6 @@
     <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/20465772-d323-49a2-84c4-07ac6c2eae8c/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261203011500 +0000" stop="20261203060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f4740ef8-43b2-4bd6-82d1-6d7e9ed9f10a/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261203060000 +0000" stop="20261203093000 +0000">
     <title lang="en">Breakfast</title>
     <desc lang="en">The latest news, sport, business and weather from the BBC's Breakfast team.</desc>
@@ -3407,7 +3397,7 @@
   </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261203190000 +0000" stop="20261203193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Kris Marshall and Richard Curtis join Alex Jones and Roman Kemp on the sofa, and Kate Garraway gives out a special One Big Thank You at the top of Blackpool Tower.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cdc3a251-ef2d-4694-88de-965256952a55/cover"/>
   </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261203193000 +0000" stop="20261203200000 +0000">
@@ -3706,7 +3696,7 @@
   </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261205212000 +0000" stop="20261205221000 +0000">
     <title lang="en">Honey</title>
-    <desc lang="en">5/6. Martha is torn between protecting Kamilla and safeguarding any secrets she holds from Kurt. Friedrich's endeavours pay off, resulting in an unlikely showdown with Martha.</desc>
+    <desc lang="en">5/6. A competitive Martha and Kurt must protect Kamilla with Friedrich closing in. Contains some strong language and some upsetting scenes.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d0280a70-e339-4f1e-9628-ead11b3d273a/cover"/>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
     <episode-num system="onscreen">S1E5</episode-num>
@@ -4339,11 +4329,6 @@
     <desc lang="en">Highlights from the sixth round of matches in the UEFA Champions League group stage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ecd3e4f-aec4-4ea3-906b-6ba0bcb31d52/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261203011500 +0000" stop="20261203060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f4740ef8-43b2-4bd6-82d1-6d7e9ed9f10a/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261203060000 +0000" stop="20261203093000 +0000">
     <title lang="en">Breakfast</title>
     <desc lang="en">The latest news, sport, business and weather from the BBC's Breakfast team.</desc>
@@ -4436,7 +4421,7 @@
   </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261203190000 +0000" stop="20261203193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Kris Marshall and Richard Curtis join Alex Jones and Roman Kemp on the sofa, and Kate Garraway gives out a special One Big Thank You at the top of Blackpool Tower.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cdc3a251-ef2d-4694-88de-965256952a55/cover"/>
   </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261203193000 +0000" stop="20261203200000 +0000">
@@ -4735,7 +4720,7 @@
   </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261205212000 +0000" stop="20261205221000 +0000">
     <title lang="en">Honey</title>
-    <desc lang="en">5/6. Martha is torn between protecting Kamilla and safeguarding any secrets she holds from Kurt. Friedrich's endeavours pay off, resulting in an unlikely showdown with Martha.</desc>
+    <desc lang="en">5/6. A competitive Martha and Kurt must protect Kamilla with Friedrich closing in. Contains some strong language and some upsetting scenes.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d0280a70-e339-4f1e-9628-ead11b3d273a/cover"/>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
     <episode-num system="onscreen">S1E5</episode-num>
@@ -5368,11 +5353,6 @@
     <desc lang="en">Highlights from the sixth round of matches in the UEFA Champions League group stage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ecd3e4f-aec4-4ea3-906b-6ba0bcb31d52/cover"/>
   </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261203011500 +0000" stop="20261203060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f4740ef8-43b2-4bd6-82d1-6d7e9ed9f10a/cover"/>
-  </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261203060000 +0000" stop="20261203093000 +0000">
     <title lang="en">Breakfast</title>
     <desc lang="en">The latest news, sport, business and weather from the BBC's Breakfast team.</desc>
@@ -5470,7 +5450,7 @@
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261203190000 +0000" stop="20261203193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Kris Marshall and Richard Curtis join Alex Jones and Roman Kemp on the sofa, and Kate Garraway gives out a special One Big Thank You at the top of Blackpool Tower.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cdc3a251-ef2d-4694-88de-965256952a55/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261203193000 +0000" stop="20261203200000 +0000">
@@ -5762,7 +5742,7 @@
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261205212000 +0000" stop="20261205221000 +0000">
     <title lang="en">Honey</title>
-    <desc lang="en">5/6. Martha is torn between protecting Kamilla and safeguarding any secrets she holds from Kurt. Friedrich's endeavours pay off, resulting in an unlikely showdown with Martha.</desc>
+    <desc lang="en">5/6. A competitive Martha and Kurt must protect Kamilla with Friedrich closing in. Contains some strong language and some upsetting scenes.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d0280a70-e339-4f1e-9628-ead11b3d273a/cover"/>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
     <episode-num system="onscreen">S1E5</episode-num>
@@ -6417,11 +6397,6 @@
     <desc lang="en">Highlights from the sixth round of matches in the UEFA Champions League group stage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ecd3e4f-aec4-4ea3-906b-6ba0bcb31d52/cover"/>
   </programme>
-<programme channel="BBCOneWest.uk" start="20261203011500 +0000" stop="20261203060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f4740ef8-43b2-4bd6-82d1-6d7e9ed9f10a/cover"/>
-  </programme>
 <programme channel="BBCOneWest.uk" start="20261203060000 +0000" stop="20261203093000 +0000">
     <title lang="en">Breakfast</title>
     <desc lang="en">The latest news, sport, business and weather from the BBC's Breakfast team.</desc>
@@ -6514,7 +6489,7 @@
   </programme>
 <programme channel="BBCOneWest.uk" start="20261203190000 +0000" stop="20261203193000 +0000">
     <title lang="en">The One Show</title>
-    <desc lang="en">Alex Jones and Roman Kemp bring you the stories that matter from across the country.</desc>
+    <desc lang="en">Kris Marshall and Richard Curtis join Alex Jones and Roman Kemp on the sofa, and Kate Garraway gives out a special One Big Thank You at the top of Blackpool Tower.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cdc3a251-ef2d-4694-88de-965256952a55/cover"/>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261203193000 +0000" stop="20261203200000 +0000">
@@ -6813,7 +6788,7 @@
   </programme>
 <programme channel="BBCOneWest.uk" start="20261205212000 +0000" stop="20261205221000 +0000">
     <title lang="en">Honey</title>
-    <desc lang="en">5/6. Martha is torn between protecting Kamilla and safeguarding any secrets she holds from Kurt. Friedrich's endeavours pay off, resulting in an unlikely showdown with Martha.</desc>
+    <desc lang="en">5/6. A competitive Martha and Kurt must protect Kamilla with Friedrich closing in. Contains some strong language and some upsetting scenes.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d0280a70-e339-4f1e-9628-ead11b3d273a/cover"/>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
     <episode-num system="onscreen">S1E5</episode-num>
@@ -7481,10 +7456,15 @@
     <desc lang="en">Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 3 December.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/17db2b00-1033-4f3e-b242-0f3e3c57bc09/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261203113000 +0000" stop="20261203173000 +0000">
+<programme channel="BBCParliament.uk" start="20261203113000 +0000" stop="20261203123000 +0000">
+    <title lang="en">Live National Energy System Operator Statement</title>
+    <desc lang="en">The statement by minister Michael Shanks on the National Energy System Operator (NESO).</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c159efc7-fbab-4fb0-b5d8-65c8e24fb075/cover"/>
+  </programme>
+<programme channel="BBCParliament.uk" start="20261203123000 +0000" stop="20261203173000 +0000">
     <title lang="en">Live House of Commons</title>
     <desc lang="en">Coverage of the day's proceedings in the House of Commons including the debate on the second reading of the Energy Independence Bill, on Thursday 3 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c159efc7-fbab-4fb0-b5d8-65c8e24fb075/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/75f26df0-bbf2-47d1-9c6a-8ce05761e847/cover"/>
   </programme>
 <programme channel="BBCParliament.uk" start="20261203173000 +0000" stop="20261203180000 +0000">
     <title lang="en">Scottish First Minister's Questions</title>
@@ -7960,10 +7940,6 @@
     <title lang="en">House of Lords</title>
     <desc lang="en">Business in the House of Lords on Wednesday 9 December.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/260f14a4-38c9-4bb8-9a34-bc1bee7ebffa/cover"/>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261203000000 +0000" stop="20261203060000 +0000">
-    <title lang="en">This is BBC Scotland</title>
-    <desc lang="en">Highlights from the BBC Scotland channel.</desc>
   </programme>
 <programme channel="BBCScotland.uk" start="20261203060000 +0000" stop="20261203120000 +0000">
     <title lang="en">This is BBC Scotland</title>
@@ -9137,10 +9113,6 @@
     <desc lang="en">7/8. The Top Gear team attempt to race from Northern Canada to the North Pole, 450 miles away. Contains language which some may find offensive.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8b3c9f99-470f-4abb-a4b2-80b7051ce6ab/cover"/>
   </programme>
-<programme channel="BBCTwoHD.uk" start="20261203042500 +0000" stop="20261203063000 +0000">
-    <title lang="en">This is BBC Two</title>
-    <desc lang="en">Highlights of programmes on BBC Two.</desc>
-  </programme>
 <programme channel="BBCTwoHD.uk" start="20261203063000 +0000" stop="20261203070000 +0000">
     <title lang="en">House of Games</title>
     <desc lang="en">48/95. Matt Baker, Charley Marlowe, Rose Matafeo and Jack Rooke test their general knowledge skills on this week's House of Games.</desc>
@@ -9169,7 +9141,7 @@
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261203121500 +0000" stop="20261203130000 +0000">
     <title lang="en">Politics Live</title>
-    <desc lang="en">The big political issues of the day.</desc>
+    <desc lang="en">The world's leading tech companies issue a stark warning about the AI threat to online security.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/03c32387-1b39-48ad-ae3c-173b79ce4e76/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261203130000 +0000" stop="20261203171500 +0000">
@@ -9630,7 +9602,7 @@
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261207030500 +0000" stop="20261207035000 +0000">
     <title lang="en">Honey</title>
-    <desc lang="en">5/6. Martha is torn between protecting Kamilla and safeguarding any secrets she holds from Kurt. Friedrich's endeavours pay off, resulting in an unlikely showdown with Martha.</desc>
+    <desc lang="en">5/6. A competitive Martha and Kurt must protect Kamilla with Friedrich closing in. Contains some strong language and some upsetting scenes.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d0280a70-e339-4f1e-9628-ead11b3d273a/cover"/>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
     <episode-num system="onscreen">S1E5</episode-num>
@@ -10086,10 +10058,6 @@
     <desc lang="en">Drama set in the 1950s about an Irish immigrant who lands in Brooklyn and finds romance. Contains some strong language and some scenes of a sexual nature. [2015]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e042d076-6a59-4457-8c37-9fd1d93f8285/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261203042500 +0000" stop="20261203063000 +0000">
-    <title lang="en">This is BBC Two</title>
-    <desc lang="en">Highlights of programmes on BBC Two.</desc>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261203063000 +0000" stop="20261203070000 +0000">
     <title lang="en">House of Games</title>
     <desc lang="en">48/95. Matt Baker, Charley Marlowe, Rose Matafeo and Jack Rooke test their general knowledge skills on this week's House of Games.</desc>
@@ -10118,7 +10086,7 @@
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261203121500 +0000" stop="20261203130000 +0000">
     <title lang="en">Politics Live</title>
-    <desc lang="en">The big political issues of the day.</desc>
+    <desc lang="en">The world's leading tech companies issue a stark warning about the AI threat to online security.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/03c32387-1b39-48ad-ae3c-173b79ce4e76/cover"/>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261203130000 +0000" stop="20261203171500 +0000">
@@ -10627,7 +10595,7 @@
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261207030500 +0000" stop="20261207035000 +0000">
     <title lang="en">Honey</title>
-    <desc lang="en">5/6. Martha is torn between protecting Kamilla and safeguarding any secrets she holds from Kurt. Friedrich's endeavours pay off, resulting in an unlikely showdown with Martha.</desc>
+    <desc lang="en">5/6. A competitive Martha and Kurt must protect Kamilla with Friedrich closing in. Contains some strong language and some upsetting scenes.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d0280a70-e339-4f1e-9628-ead11b3d273a/cover"/>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
     <episode-num system="onscreen">S1E5</episode-num>
@@ -11073,20 +11041,6 @@
     <title lang="en">Brooklyn</title>
     <desc lang="en">Drama set in the 1950s about an Irish immigrant who lands in Brooklyn and finds romance. Contains some strong language and some scenes of a sexual nature. [2015]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e042d076-6a59-4457-8c37-9fd1d93f8285/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Dickinson's Real Deal</title>
-    <desc lang="en">Join antiques expert and presenter David Dickinson as more collectors try to sell their items to dealers. Will they strike a deal or take a chance at auction instead? (S9, ep 63)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5a36fb14-c678-4785-b324-1eef46d8cfec/cover"/>
-    <episode-num system="xmltv_ns">8.62.0</episode-num>
-    <episode-num system="onscreen">S9E63</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261203060000 +0000" stop="20261203064500 +0000">
-    <title lang="en">Dickinson's Real Deal</title>
-    <desc lang="en">Join antiques expert and presenter David Dickinson as more collectors try to sell their items to dealers. Will they strike a deal or take a chance at auction instead? (S9, ep 20)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/01ca1f7b-1386-47d0-bff3-49516bbeb385/cover"/>
-    <episode-num system="xmltv_ns">8.19.0</episode-num>
-    <episode-num system="onscreen">S9E20</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261203064500 +0000" stop="20261203073000 +0000">
     <title lang="en">Pawn Stars</title>
@@ -12267,7 +12221,7 @@
   </programme>
 <programme channel="Blaze.uk" start="20261208082500 +0000" stop="20261208092000 +0000">
     <title lang="en">American Pickers</title>
-    <desc lang="en">Feudin' Pickers: Mike and Frank scramble for treasures in an old general store. Plus, in an avid collector's garage, they discover rare toys, a Harley frame and a go-cart. (S5, ep 2)</desc>
+    <desc lang="en">Feudin' Pickers: Mike and Frank uncover hidden gems in an old general store, before a collector's garage reveals rare toys, a Harley frame and a vintage go-kart. (S5, ep 2)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f20e85d8-ec9b-427f-8f2c-227d7059c8de/cover"/>
     <episode-num system="xmltv_ns">5.3.0</episode-num>
     <episode-num system="onscreen">S6E4</episode-num>
@@ -12358,7 +12312,7 @@
   </programme>
 <programme channel="Blaze.uk" start="20261208190000 +0000" stop="20261208200000 +0000">
     <title lang="en">American Pickers</title>
-    <desc lang="en">Feudin' Pickers: Mike and Frank scramble for treasures in an old general store. Plus, in an avid collector's garage, they discover rare toys, a Harley frame and a go-cart. (S5, ep 2)</desc>
+    <desc lang="en">Feudin' Pickers: Mike and Frank uncover hidden gems in an old general store, before a collector's garage reveals rare toys, a Harley frame and a vintage go-kart. (S5, ep 2)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f20e85d8-ec9b-427f-8f2c-227d7059c8de/cover"/>
     <episode-num system="xmltv_ns">5.3.0</episode-num>
     <episode-num system="onscreen">S6E4</episode-num>
@@ -12609,11 +12563,6 @@
     <episode-num system="xmltv_ns">2.0.0</episode-num>
     <episode-num system="onscreen">S3E1</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Bloomberg Horizons Middle East &amp; Africa</title>
-    <desc lang="en">Linking the market drivers from overnight in the US and across Asia into the region's trading day, with deep dive analysis of the top business, energy and geopolitical stories.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a1633cde-a55c-486c-bc2c-2afb8eecbff1/cover"/>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261203060000 +0000" stop="20261203070000 +0000">
     <title lang="en">Bloomberg Daybreak: Europe</title>
     <desc lang="en">Live from London, we catch you up with overnight markets news from the US and Asia. Plus, we'll tell you what matters for investors in Europe, giving you insight before trading begins.</desc>
@@ -12773,12 +12722,14 @@
 <programme channel="BloombergTVEurope.uk" start="20261205000000 +0000" stop="20261205003000 +0000">
     <title lang="en">The Circuit</title>
     <desc lang="en">Emily travels to Paris, Seoul and Los Angeles to explore Netflix's next chapter in the entertainment world. S6, Ep5</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/63af542a-470f-4fbb-860d-637d460fe926/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/7a2af11e-bcc9-42af-a5bf-a293aaacb29c/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205003000 +0000" stop="20261205010000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Daron Acemoglu. S1, Ep60</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e860f35d-bdb9-4945-a269-583f4b90c236/cover"/>
+    <episode-num system="xmltv_ns">0.59.0</episode-num>
+    <episode-num system="onscreen">S1E60</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205010000 +0000" stop="20261205020000 +0000">
     <title lang="en">Bloomberg Primer</title>
@@ -12788,7 +12739,9 @@
 <programme channel="BloombergTVEurope.uk" start="20261205020000 +0000" stop="20261205023000 +0000">
     <title lang="en">The David Rubenstein Show</title>
     <desc lang="en">John Travolta, Actor, Writer, Director &amp; Producer. Philanthropist and financier David Rubenstein uncovers inside stories from the most influential minds in business. S12, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2dfe2927-b416-44ca-ae40-0dce5ab02caa/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/13da0b9c-9baf-4a96-94ed-06d6b5b497df/cover"/>
+    <episode-num system="xmltv_ns">11.7.0</episode-num>
+    <episode-num system="onscreen">S12E8</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205023000 +0000" stop="20261205030000 +0000">
     <title lang="en">Bloomberg Originals</title>
@@ -12803,37 +12756,47 @@
 <programme channel="BloombergTVEurope.uk" start="20261205040000 +0000" stop="20261205043000 +0000">
     <title lang="en">Bloomberg Chief Future Officer</title>
     <desc lang="en">This episode profiles Chevron CFO Eimear Bonner, who has helped lead the US energy giant to several of the most profitable quarters in its history. S6, Ep4</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/81568954-af62-46c1-89f8-3267dd8b4934/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c47441b4-3b15-43e3-b1b5-d6c8e2c3e68e/cover"/>
+    <episode-num system="xmltv_ns">2025.3.0</episode-num>
+    <episode-num system="onscreen">S2026E4</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205043000 +0000" stop="20261205050000 +0000">
     <title lang="en">Bloomberg Chief Future Officer</title>
     <desc lang="en">A profile of Valterra Platinum CFO Sayurie Naidoo, who leads the world's largest company producing platinum group metals. S6, Ep3</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9c05f8a0-bd69-4212-b43f-9e4d4a33550f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/cda56a66-7bee-47cc-aec7-21882400b613/cover"/>
+    <episode-num system="xmltv_ns">2025.2.0</episode-num>
+    <episode-num system="onscreen">S2026E3</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205050000 +0000" stop="20261205060000 +0000">
     <title lang="en">Post Credits</title>
     <desc lang="en">Ian Schafer sits down with McPherson to trace his path from the MLB Fan Cave and MTV to Jomboy Media and New York sports radio. S1, Ep11</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4d4d8b1e-1fbd-4416-8de7-62eddc544b16/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0f848f6e-4d68-4572-ab1d-0cab32907333/cover"/>
+    <episode-num system="xmltv_ns">2025.15.0</episode-num>
+    <episode-num system="onscreen">S2026E16</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205060000 +0000" stop="20261205063000 +0000">
     <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
     <desc lang="en">Showcasing intimate conversations with business titans and sports champions that reveal their investment philosophies, missed opportunities and more. S4, Ep7</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4faadf98-46e0-4a04-95b1-eba8d138bba0/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/3bed5b17-25a6-4351-8c4e-00d2b7e21e10/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205063000 +0000" stop="20261205070000 +0000">
     <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
     <desc lang="en">Alex and Jason talk with Henrik Lundqvist, the Hall of Fame hockey player and Madison Square Garden ambassador, about how he built his second career. S4, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/97d6f642-ed74-4de7-a12c-bd37ab7085b6/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/f3092cd6-8bc6-4650-bb33-25d72784842d/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205070000 +0000" stop="20261205073000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Marina Litvinenko. S1, Ep59</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/141a5d3e-a366-4e39-a29a-c4420bafcef6/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/98665ff5-49e8-4c7b-b5a1-23697a1ae7e9/cover"/>
+    <episode-num system="xmltv_ns">0.58.0</episode-num>
+    <episode-num system="onscreen">S1E59</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205073000 +0000" stop="20261205080000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Daron Acemoglu. S1, Ep60</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/53d80bba-e88c-42ad-9d28-35ae6d3616ac/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e860f35d-bdb9-4945-a269-583f4b90c236/cover"/>
+    <episode-num system="xmltv_ns">0.59.0</episode-num>
+    <episode-num system="onscreen">S1E60</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205080000 +0000" stop="20261205090000 +0000">
     <title lang="en">Bloomberg Wall Street Week</title>
@@ -12853,12 +12816,14 @@
 <programme channel="BloombergTVEurope.uk" start="20261205100000 +0000" stop="20261205103000 +0000">
     <title lang="en">The Best of 2026 Bloomberg New Economy Forum</title>
     <desc lang="en">A recap of the 2026 Bloomberg New Economy Forum, held in New Delhi in October 2026, featuring interviews with global leaders in business and government. Hosted by Erik Schatzker.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c6b0cf7d-aa67-4b01-b9fe-6158c908adda/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0c71e8e3-f7f8-452e-98af-e068dbb926e4/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205103000 +0000" stop="20261205110000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Daron Acemoglu. S1, Ep60</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4596da41-0aee-467f-a3ee-e5362a46e70f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e860f35d-bdb9-4945-a269-583f4b90c236/cover"/>
+    <episode-num system="xmltv_ns">0.59.0</episode-num>
+    <episode-num system="onscreen">S1E60</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205110000 +0000" stop="20261205120000 +0000">
     <title lang="en">Bloomberg Wall Street Week</title>
@@ -12878,22 +12843,26 @@
 <programme channel="BloombergTVEurope.uk" start="20261205160000 +0000" stop="20261205163000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Daron Acemoglu. S1, Ep60</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d920b1bc-645b-4d84-b099-30fc21a042a0/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e860f35d-bdb9-4945-a269-583f4b90c236/cover"/>
+    <episode-num system="xmltv_ns">0.59.0</episode-num>
+    <episode-num system="onscreen">S1E60</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205163000 +0000" stop="20261205170000 +0000">
     <title lang="en">The David Rubenstein Show</title>
     <desc lang="en">John Travolta, Actor, Writer, Director &amp; Producer. Philanthropist and financier David Rubenstein uncovers inside stories from the most influential minds in business. S12, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/43eba865-84fd-4462-8d50-92ad79f2010c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/13da0b9c-9baf-4a96-94ed-06d6b5b497df/cover"/>
+    <episode-num system="xmltv_ns">11.7.0</episode-num>
+    <episode-num system="onscreen">S12E8</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205170000 +0000" stop="20261205173000 +0000">
     <title lang="en">The Circuit</title>
     <desc lang="en">Emily travels to Paris, Seoul and Los Angeles to explore Netflix's next chapter in the entertainment world. S6, Ep5</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3b0d4705-5ede-4be8-9f33-d9b90230e1aa/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/7a2af11e-bcc9-42af-a5bf-a293aaacb29c/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205173000 +0000" stop="20261205180000 +0000">
     <title lang="en">The Best of 2026 Bloomberg New Economy Forum</title>
     <desc lang="en">A recap of the 2026 Bloomberg New Economy Forum, held in New Delhi in October 2026, featuring interviews with global leaders in business and government. Hosted by Erik Schatzker.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3bcd0e7a-7526-4666-ae9b-6f7d65d71295/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0c71e8e3-f7f8-452e-98af-e068dbb926e4/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205180000 +0000" stop="20261205183000 +0000">
     <title lang="en">Bloomberg Originals</title>
@@ -12903,52 +12872,62 @@
 <programme channel="BloombergTVEurope.uk" start="20261205183000 +0000" stop="20261205190000 +0000">
     <title lang="en">The David Rubenstein Show</title>
     <desc lang="en">John Travolta, Actor, Writer, Director &amp; Producer. Philanthropist and financier David Rubenstein uncovers inside stories from the most influential minds in business. S12, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a8e86d64-c418-4f89-b2bc-3a52bbb0313f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/13da0b9c-9baf-4a96-94ed-06d6b5b497df/cover"/>
+    <episode-num system="xmltv_ns">11.7.0</episode-num>
+    <episode-num system="onscreen">S12E8</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205190000 +0000" stop="20261205200000 +0000">
     <title lang="en">Post Credits</title>
     <desc lang="en">Ian Schafer sits down with McPherson to trace his path from the MLB Fan Cave and MTV to Jomboy Media and New York sports radio. S1, Ep11</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9acc52d8-7844-426e-862a-c1a86dac5b1b/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0f848f6e-4d68-4572-ab1d-0cab32907333/cover"/>
+    <episode-num system="xmltv_ns">2025.15.0</episode-num>
+    <episode-num system="onscreen">S2026E16</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205200000 +0000" stop="20261205210000 +0000">
     <title lang="en">Post Credits</title>
     <desc lang="en">Hollywood needed its biggest stars. Does YouTube? Reza Izad joins Ian Schafer on Post Credits to explore who holds the power as the creator economy and Hollywood converge. S1, Ep10</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2ae7b383-b873-41f3-82ce-12b684d76286/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9be17b0d-753b-45f2-9cca-50d3a0b12dc8/cover"/>
+    <episode-num system="xmltv_ns">2025.14.0</episode-num>
+    <episode-num system="onscreen">S2026E15</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205210000 +0000" stop="20261205213000 +0000">
     <title lang="en">How Larry Ellison Built His Empire</title>
     <desc lang="en">Expanding from database software into AI and media, Larry Ellison is placing his biggest bets yet. Bloomberg Originals explores what drives the 82-year-old tech billionaire.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/db029c50-bf8d-4e2b-a32f-1294d3cabb36/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/3c8ade07-2fd6-4a06-bcd2-7fb2654c139a/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205213000 +0000" stop="20261205220000 +0000">
     <title lang="en">Bloomberg Screentime</title>
     <desc lang="en">Bloomberg Screentime brings together Hollywood's biggest names to explore how streaming, creators, consolidation and AI are reshaping the entertainment industry.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4fedfbe3-a8fd-48c9-8604-a06411b14c70/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/aa051c25-9076-4e99-a186-84f8605c5ed2/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205220000 +0000" stop="20261205223000 +0000">
     <title lang="en">The Best of 2026 Bloomberg New Economy Forum</title>
     <desc lang="en">A recap of the 2026 Bloomberg New Economy Forum, held in New Delhi in October 2026, featuring interviews with global leaders in business and government. Hosted by Erik Schatzker.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/abaf9cf5-7a2c-4ea3-8d9f-0aa79abef571/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0c71e8e3-f7f8-452e-98af-e068dbb926e4/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205223000 +0000" stop="20261205230000 +0000">
     <title lang="en">Businessweek Convenes: A Frank...</title>
     <desc lang="en">...Conversation on AI &amp; Hollywood. From Bloomberg Screentime, Hollywood leaders examine how AI is reshaping the business of entertainment, from creative work and jobs to economics and ownership.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/91e12c83-d42a-4fd8-a8f4-319ae61ca97c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9a87d429-f1b4-45a0-b4ee-b3ef84325fbe/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205230000 +0000" stop="20261205233000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Marina Litvinenko. S1, Ep59</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/29eb3afd-2de0-49e6-ab81-af8d01827f8f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/98665ff5-49e8-4c7b-b5a1-23697a1ae7e9/cover"/>
+    <episode-num system="xmltv_ns">0.58.0</episode-num>
+    <episode-num system="onscreen">S1E59</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205233000 +0000" stop="20261206000000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Daron Acemoglu. S1, Ep60</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/94e9ec24-d623-4469-8636-de1abe90897b/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e860f35d-bdb9-4945-a269-583f4b90c236/cover"/>
+    <episode-num system="xmltv_ns">0.59.0</episode-num>
+    <episode-num system="onscreen">S1E60</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206000000 +0000" stop="20261206003000 +0000">
     <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
     <desc lang="en">Showcasing intimate conversations with business titans and sports champions that reveal their investment philosophies, missed opportunities and more. S4, Ep7</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5af9e774-667d-4b63-81c3-624445424f29/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/3bed5b17-25a6-4351-8c4e-00d2b7e21e10/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206003000 +0000" stop="20261206010000 +0000">
     <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
@@ -12963,7 +12942,7 @@
 <programme channel="BloombergTVEurope.uk" start="20261206013000 +0000" stop="20261206020000 +0000">
     <title lang="en">The Best of 2026 Bloomberg New Economy Forum</title>
     <desc lang="en">A recap of the 2026 Bloomberg New Economy Forum, held in New Delhi in October 2026, featuring interviews with global leaders in business and government. Hosted by Erik Schatzker.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2973af3f-ff16-4408-8fb1-5b436c1a05fe/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0c71e8e3-f7f8-452e-98af-e068dbb926e4/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206020000 +0000" stop="20261206023000 +0000">
     <title lang="en">Bloomberg Originals</title>
@@ -12973,22 +12952,28 @@
 <programme channel="BloombergTVEurope.uk" start="20261206023000 +0000" stop="20261206030000 +0000">
     <title lang="en">How Larry Ellison Built His Empire</title>
     <desc lang="en">Expanding from database software into AI and media, Larry Ellison is placing his biggest bets yet. Bloomberg Originals explores what drives the 82-year-old tech billionaire.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/730dccb0-e752-4d5b-b57f-7f60c1319649/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/3c8ade07-2fd6-4a06-bcd2-7fb2654c139a/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206030000 +0000" stop="20261206040000 +0000">
     <title lang="en">Post Credits</title>
     <desc lang="en">Ian Schafer sits down with McPherson to trace his path from the MLB Fan Cave and MTV to Jomboy Media and New York sports radio. S1, Ep11</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0f848f6e-4d68-4572-ab1d-0cab32907333/cover"/>
+    <episode-num system="xmltv_ns">2025.15.0</episode-num>
+    <episode-num system="onscreen">S2026E16</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206040000 +0000" stop="20261206043000 +0000">
     <title lang="en">Bloomberg Chief Future Officer</title>
     <desc lang="en">A profile of Valterra Platinum CFO Sayurie Naidoo, who leads the world's largest company producing platinum group metals. S6, Ep3</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/99109f31-649e-4627-9662-dcd4915d6806/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/cda56a66-7bee-47cc-aec7-21882400b613/cover"/>
+    <episode-num system="xmltv_ns">2025.2.0</episode-num>
+    <episode-num system="onscreen">S2026E3</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206043000 +0000" stop="20261206050000 +0000">
     <title lang="en">Bloomberg Chief Future Officer</title>
     <desc lang="en">This episode profiles Chevron CFO Eimear Bonner, who has helped lead the US energy giant to several of the most profitable quarters in its history. S6, Ep4</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/92821d03-372c-4c47-8c6e-27485ba19d38/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c47441b4-3b15-43e3-b1b5-d6c8e2c3e68e/cover"/>
+    <episode-num system="xmltv_ns">2025.3.0</episode-num>
+    <episode-num system="onscreen">S2026E4</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206050000 +0000" stop="20261206053000 +0000">
     <title lang="en">Bloomberg Originals</title>
@@ -12998,27 +12983,33 @@
 <programme channel="BloombergTVEurope.uk" start="20261206053000 +0000" stop="20261206060000 +0000">
     <title lang="en">The Best of 2026 Bloomberg New Economy Forum</title>
     <desc lang="en">A recap of the 2026 Bloomberg New Economy Forum, held in New Delhi in October 2026, featuring interviews with global leaders in business and government. Hosted by Erik Schatzker.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/67d87962-544e-4172-a993-58362b8c542e/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0c71e8e3-f7f8-452e-98af-e068dbb926e4/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
     <title lang="en">Post Credits</title>
     <desc lang="en">Ian Schafer sits down with McPherson to trace his path from the MLB Fan Cave and MTV to Jomboy Media and New York sports radio. S1, Ep11</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/58453278-7548-43f9-9296-17b50614f24b/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0f848f6e-4d68-4572-ab1d-0cab32907333/cover"/>
+    <episode-num system="xmltv_ns">2025.15.0</episode-num>
+    <episode-num system="onscreen">S2026E16</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206070000 +0000" stop="20261206073000 +0000">
     <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
     <desc lang="en">Alex and Jason talk with WWE president Nick Khan at Bloomberg's Screentime conference about his deals with Netflix and ESPN. S4, Ep12</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e6eef4e4-e41a-4289-8313-0c1f7befb9c5/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/432fb217-c192-4786-b0e5-2d5aa3e7d1bd/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206073000 +0000" stop="20261206080000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Daron Acemoglu. S1, Ep60</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5459c036-ec12-44bf-9a14-c045168b737f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e860f35d-bdb9-4945-a269-583f4b90c236/cover"/>
+    <episode-num system="xmltv_ns">0.59.0</episode-num>
+    <episode-num system="onscreen">S1E60</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206080000 +0000" stop="20261206083000 +0000">
     <title lang="en">Bloomberg Chief Future Officer</title>
     <desc lang="en">CFO Mandy Fields has helped lead the cosmetics company e.l.f. Beauty to 30 consecutive quarters of net sales growth. S6, Ep2</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a680b50f-983b-47fa-bbb0-11dd35c21404/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/1688a129-1593-428b-a0d4-59bbfaf2abfb/cover"/>
+    <episode-num system="xmltv_ns">2025.1.0</episode-num>
+    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206083000 +0000" stop="20261206090000 +0000">
     <title lang="en">Property Matters</title>
@@ -13048,22 +13039,28 @@
 <programme channel="BloombergTVEurope.uk" start="20261206150000 +0000" stop="20261206153000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Daron Acemoglu. S1, Ep60</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e30d63cd-f36c-41f4-beec-928ad0d2455b/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e860f35d-bdb9-4945-a269-583f4b90c236/cover"/>
+    <episode-num system="xmltv_ns">0.59.0</episode-num>
+    <episode-num system="onscreen">S1E60</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206153000 +0000" stop="20261206160000 +0000">
     <title lang="en">The David Rubenstein Show</title>
     <desc lang="en">John Travolta, Actor, Writer, Director &amp; Producer. Philanthropist and financier David Rubenstein uncovers inside stories from the most influential minds in business. S12, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/82240ae5-f023-4766-8e26-9e5d7e66ce95/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/13da0b9c-9baf-4a96-94ed-06d6b5b497df/cover"/>
+    <episode-num system="xmltv_ns">11.7.0</episode-num>
+    <episode-num system="onscreen">S12E8</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206160000 +0000" stop="20261206163000 +0000">
     <title lang="en">The Circuit</title>
     <desc lang="en">Emily travels to Paris, Seoul and Los Angeles to explore Netflix's next chapter in the entertainment world. S6, Ep5</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f25afc20-2d25-4706-9212-7b7ee3a19d74/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/7a2af11e-bcc9-42af-a5bf-a293aaacb29c/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206163000 +0000" stop="20261206170000 +0000">
     <title lang="en">Bloomberg Chief Future Officer</title>
     <desc lang="en">A profile of Valterra Platinum CFO Sayurie Naidoo, who leads the world's largest company producing platinum group metals. S6, Ep3</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/23a482ae-6a3d-473a-b104-07dc27da5545/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/cda56a66-7bee-47cc-aec7-21882400b613/cover"/>
+    <episode-num system="xmltv_ns">2025.2.0</episode-num>
+    <episode-num system="onscreen">S2026E3</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206170000 +0000" stop="20261206180000 +0000">
     <title lang="en">Bloomberg Wall Street Week</title>
@@ -13073,22 +13070,26 @@
 <programme channel="BloombergTVEurope.uk" start="20261206180000 +0000" stop="20261206183000 +0000">
     <title lang="en">The David Rubenstein Show</title>
     <desc lang="en">John Travolta, Actor, Writer, Director &amp; Producer. Philanthropist and financier David Rubenstein uncovers inside stories from the most influential minds in business. S12, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bb1a596b-e789-4297-a51e-520d95c85da8/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/13da0b9c-9baf-4a96-94ed-06d6b5b497df/cover"/>
+    <episode-num system="xmltv_ns">11.7.0</episode-num>
+    <episode-num system="onscreen">S12E8</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206183000 +0000" stop="20261206190000 +0000">
     <title lang="en">Bloomberg Chief Future Officer</title>
     <desc lang="en">This episode profiles Chevron CFO Eimear Bonner, who has helped lead the US energy giant to several of the most profitable quarters in its history. S6, Ep4</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d7804d46-5884-4ffb-9a31-299c7c38aabc/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c47441b4-3b15-43e3-b1b5-d6c8e2c3e68e/cover"/>
+    <episode-num system="xmltv_ns">2025.3.0</episode-num>
+    <episode-num system="onscreen">S2026E4</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206190000 +0000" stop="20261206193000 +0000">
     <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
     <desc lang="en">Alex and Jason talk with the sports broadcaster Taylor Rooks about the art of the interview. S4, Ep9</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/08b4b619-a4ea-41ec-8aa7-19ef95af4af0/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/643e70b1-f961-4d26-b4cb-848661fba201/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206193000 +0000" stop="20261206200000 +0000">
     <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
     <desc lang="en">Alex and Jason talk with the Atlanta Dream's Renee Montgomery about why she decided to retire from the WNBA to co-own the team. S4, Ep10</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b5e61239-4003-47ca-8258-171d13e287f8/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/222beba5-4e19-46ec-a2de-1a9de52e5110/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206200000 +0000" stop="20261206203000 +0000">
     <title lang="en">LEADERS with Francine Lacqua</title>
@@ -13098,17 +13099,21 @@
 <programme channel="BloombergTVEurope.uk" start="20261206203000 +0000" stop="20261206210000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Daron Acemoglu. S1, Ep60</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/422e732b-7747-4a4a-88af-9edf8f36e785/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e860f35d-bdb9-4945-a269-583f4b90c236/cover"/>
+    <episode-num system="xmltv_ns">0.59.0</episode-num>
+    <episode-num system="onscreen">S1E60</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206210000 +0000" stop="20261206213000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Marina Litvinenko. S1, Ep59</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5732d3fc-9831-4a87-b108-f42cfdafc267/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/98665ff5-49e8-4c7b-b5a1-23697a1ae7e9/cover"/>
+    <episode-num system="xmltv_ns">0.58.0</episode-num>
+    <episode-num system="onscreen">S1E59</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206213000 +0000" stop="20261206220000 +0000">
     <title lang="en">The Best of 2026 Bloomberg New Economy Forum</title>
     <desc lang="en">A recap of the 2026 Bloomberg New Economy Forum, held in New Delhi in October 2026, featuring interviews with global leaders in business and government. Hosted by Erik Schatzker.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/08736ad6-8203-42f3-93ee-e4ae3813ac6b/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0c71e8e3-f7f8-452e-98af-e068dbb926e4/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206220000 +0000" stop="20261206230000 +0000">
     <title lang="en">Bloomberg Wall Street Week</title>
@@ -13143,7 +13148,9 @@
 <programme channel="BloombergTVEurope.uk" start="20261207070000 +0000" stop="20261207090000 +0000">
     <title lang="en">Bloomberg: The Opening Trade</title>
     <desc lang="en">Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/41796042-20f0-447d-bab5-a3240e63463f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/73202067-3d37-42a5-b5be-c977b23dfa08/cover"/>
+    <episode-num system="xmltv_ns">2025.1.0</episode-num>
+    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261207090000 +0000" stop="20261207100000 +0000">
     <title lang="en">The Pulse with Francine Lacqua</title>
@@ -13223,7 +13230,9 @@
 <programme channel="BloombergTVEurope.uk" start="20261208070000 +0000" stop="20261208090000 +0000">
     <title lang="en">Bloomberg: The Opening Trade</title>
     <desc lang="en">Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ee9edadd-7c5b-4750-8f3e-2d49a738b929/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/73202067-3d37-42a5-b5be-c977b23dfa08/cover"/>
+    <episode-num system="xmltv_ns">2025.1.0</episode-num>
+    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261208090000 +0000" stop="20261208100000 +0000">
     <title lang="en">The Pulse with Francine Lacqua</title>
@@ -13303,7 +13312,9 @@
 <programme channel="BloombergTVEurope.uk" start="20261209070000 +0000" stop="20261209090000 +0000">
     <title lang="en">Bloomberg: The Opening Trade</title>
     <desc lang="en">Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a8fbf301-b0da-4ced-baa8-853f19bb970a/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/73202067-3d37-42a5-b5be-c977b23dfa08/cover"/>
+    <episode-num system="xmltv_ns">2025.1.0</episode-num>
+    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261209090000 +0000" stop="20261209100000 +0000">
     <title lang="en">The Pulse with Francine Lacqua</title>
@@ -13333,7 +13344,9 @@
 <programme channel="BloombergTVEurope.uk" start="20261209170000 +0000" stop="20261209180000 +0000">
     <title lang="en">Bloomberg Deals</title>
     <desc lang="en">A weekly program that delivers high-impact, editorially driven coverage of the most important corporate transactions shaping the global market.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/28c42f2e-75ec-4e21-910b-e20d5b62e26f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/05a46ec1-eb80-41a2-a480-087343f70192/cover"/>
+    <episode-num system="xmltv_ns">2025.1.0</episode-num>
+    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261209180000 +0000" stop="20261209183000 +0000">
     <title lang="en">Bloomberg: Balance of Power</title>
@@ -13343,7 +13356,7 @@
 <programme channel="BloombergTVEurope.uk" start="20261209183000 +0000" stop="20261209203000 +0000">
     <title lang="en">Bloomberg Surveillance: The Fed Decides</title>
     <desc lang="en">The Fed delivers its latest rate decision. Tom Keene, Jonathan Ferro, Lisa Abramowicz and Michael McKee discuss the market implications with some of the biggest names from Wall Street.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a0208dae-4092-44f4-9aa9-d5553dd7f55a/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/2965ce15-32b4-3431-b5bc-ea7b5841c81e/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261209203000 +0000" stop="20261209220000 +0000">
     <title lang="en">Bloomberg The Close</title>
@@ -15591,59 +15604,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261209185800 +0000" stop="20261210005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261203053000 +0000" stop="20261203060000 +0000">
-    <title lang="en">This Is CBeebies</title>
-    <desc lang="en">This Is CBeebies. Programmes start at 6.00am.</desc>
-  </programme>
-<programme channel="CBeebies.uk" start="20261203060000 +0000" stop="20261203060500 +0000">
-    <title lang="en">Tiny Wonders</title>
-    <desc lang="en">Volcanic Rock. The family is walking down the track. The Nogglins have fun discovering some caves. But who is Yapp-Yapp talking to?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/47ff9413-d6e5-3ac9-a703-1ad998fc7cff/cover"/>
-    <episode-num system="xmltv_ns">1.2.0</episode-num>
-    <episode-num system="onscreen">S2E3</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261203060500 +0000" stop="20261203061000 +0000">
-    <title lang="en">Roots and Fruits</title>
-    <desc lang="en">Grapefruit. Live from the Roots and Fruits theatre, it's Grapefruit dedicating the song All My Friends to the close pals who go with her everywhere.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dba64dec-1e54-3fb8-8055-743910afea1f/cover"/>
-    <episode-num system="xmltv_ns">1.9.0</episode-num>
-    <episode-num system="onscreen">S2E10</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261203061000 +0000" stop="20261203062000 +0000">
-    <title lang="en">Bing</title>
-    <desc lang="en">Swing. Children's animation series. Flop is pushing Bing on the swing in the park when Pando arrives and wants to have a go too.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d57635c4-0afd-44a0-8d8b-ed80cde12635/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261203062000 +0000" stop="20261203063500 +0000">
-    <title lang="en">Teletubbies</title>
-    <desc lang="en">Party! Preschool series. It's party time! The Teletubbies have balloons, party blowers and lots of sparkles. In Tummy Tales, twins celebrate their birthday with their friends.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/70e96cb3-9f22-4ae7-b631-0cdce60d1557/cover"/>
-    <episode-num system="xmltv_ns">0.29.0</episode-num>
-    <episode-num system="onscreen">S1E30</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261203063500 +0000" stop="20261203064000 +0000">
-    <title lang="en">Tee and Mo</title>
-    <desc lang="en">Kapow! Pew! Pew! Pew! Tee wants Mo to join in his game but discovers she can't make the right action noises.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cdf7a73d-c8ca-479c-b3e4-efcd844bb7a0/cover"/>
-    <episode-num system="xmltv_ns">1.4.0</episode-num>
-    <episode-num system="onscreen">S2E5</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261203064000 +0000" stop="20261203064500 +0000">
-    <title lang="en">Colourblocks</title>
-    <desc lang="en">It's a Colourful World. All the Colourblocks come together for a big song. Learn different colours and colour mixes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/64c82c11-a7da-4a47-b0f7-b71c2e53ffef/cover"/>
-    <episode-num system="xmltv_ns">0.29.0</episode-num>
-    <episode-num system="onscreen">S1E30</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261203064500 +0000" stop="20261203065000 +0000">
-    <title lang="en">Bluey Minisodes</title>
-    <desc lang="en">Hungry. Dad is hungry and pretends to eat Bingo.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9a5f6d4a-b819-3058-b2d7-1091d2289517/cover"/>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261203065000 +0000" stop="20261203065500 +0000">
     <title lang="en">Bing</title>
@@ -19129,36 +19089,6 @@
 <programme channel="CBeebies.uk" start="20261209185800 +0000" stop="20261210005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261203055449 +0000" stop="20261203060358 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261203060358 +0000" stop="20261203061306 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261203061306 +0000" stop="20261203062215 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261203062215 +0000" stop="20261203063124 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261203063124 +0000" stop="20261203064033 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261203064033 +0000" stop="20261203064942 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261203064942 +0000" stop="20261203065851 +0000">
     <title>Grizzy And The Lemmings</title>
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
@@ -19429,6 +19359,21 @@
     <desc>Squirt is eager to assist his idol, Dr. Sapstein, on his latest quest for the rare mocker bird. Then, McGee discovers a paintbrush that unleashes Sawyer's creative genius.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_883956276_0_20250514T002225498Z_51_imageprocessorclient-tvplus-linear-6fb5b47f79-bpfqr.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261203173014 +0000" stop="20261203175614 +0000">
+    <title>Camp Lakebottom</title>
+    <desc>When McGee vows to "out rock" Buttsquat for Best Camp Song , he signs a contract with Sheba the Bandshee. Then, McGee's beloved, lucky rubber duck goes missing!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_883955915_0_20250514T002226631Z_27_imageprocessorclient-tvplus-linear-6fb5b47f79-bpfqr.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261203175614 +0000" stop="20261203180846 +0000">
+    <title>Total Dramarama</title>
+    <desc>The kids become lazy after too much screen time.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485369099_0_20231018T143814695Z_65.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261203180846 +0000" stop="20261203182132 +0000">
+    <title>Total Dramarama</title>
+    <desc>Izzy takes Chef's advice the wrong way.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485368160_0_20231018T143804606Z_104.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261203053400 +0000" stop="20261203073638 +0000">
     <title>Death Rides a Horse</title>
     <desc>(1967) Brutal western with Lee Van Cleef and John Phillip Law. Fifteen years after his family were massacred by bandits, a young boy is now a skilled gunslinger - and he's hell-bent on revenge...</desc>
@@ -19474,6 +19419,11 @@
     <desc>(2008) Mystery-thriller starring Lindsay Price. A woman inherits a family summer house haunted by a centuries-old curse, leading to a series of strange events that threaten her life.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1589665064_0_20260131T165517228Z_49_imageprocessorclient-tvplus-linear-85d7d49859-twtwh.jpeg"/>
   </programme>
+<programme channel="GBBC900007Q5" start="20261203181730 +0000" stop="20261203195521 +0000">
+    <title>Amber Alert</title>
+    <desc>A troubled young man hijacks a bus load of school children. Meanwhile Detective Amber Cross (Alaina Huffman), battling with her own  demons and issues, is called in to negotiate</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1508142660_0_20260102T191354390Z_48_imageprocessorclient-tvplus-linear-85d7d49859-twtwh.jpeg"/>
+  </programme>
 <programme channel="GBBC900008L9" start="20261203055019 +0000" stop="20261203072212 +0000">
     <title>A Christmas Love Story</title>
     <desc>(2019) Enchanting romance with Kristin Chenoweth. The life of a youth choir director changes forever when she meets a young boy with the voice of an angel, unbeknownst to his discouraging father.</desc>
@@ -19508,11 +19458,6 @@
     <title>Jingle Around the Clock</title>
     <desc>(2018) Holly-jolly rom-com starring Brooke Nevin. An ad exec's Christmas dreams take a turn when she's forced to team up with her rival on a career-altering project.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1177670067_0_20250907T151459740Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-vgnfm.jpeg"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Patrick Christys Tonight Late...</title>
-    <desc lang="en">Edition. Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/66b5b360-32e6-4388-8400-55ce563499e0/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261203060000 +0000" stop="20261203093000 +0000">
     <title lang="en">Breakfast with Stephen and Ellie</title>
@@ -19918,10 +19863,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fb489de9-6568-404d-ab62-bd0ee3b9bdd6/cover"/>
-  </programme>
-<programme channel="GemsTV.uk" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261203060000 +0000" stop="20261203070000 +0000">
     <title lang="en">Live Falling Auctions</title>
@@ -20571,11 +20512,6 @@
     <title lang="en">Great Value Jewellery</title>
     <desc lang="en">Shop and save with live falling jewellery auctions from Gemporia your family jeweller.</desc>
   </programme>
-<programme channel="HobbyMaker.uk" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="en">HobbyMaker REPEATS</title>
-    <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
-    <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
-  </programme>
 <programme channel="HobbyMaker.uk" start="20261203060000 +0000" stop="20261203070000 +0000">
     <title lang="en">HobbyMaker REPEATS</title>
     <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
@@ -20902,9 +20838,9 @@
     <icon src="http://img.freeviewplay.net/e3d711fd38128abc783960e8fbfcba85f?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261206000000 +0000" stop="20261206010000 +0000">
-    <title lang="en">Sweet Poppy Stencils</title>
-    <desc lang="en">Founded by Lucy Ellis in the UK, Sweet Poppy Stencils has been inspiring crafters for nearly two decades with versatile designs and a growing range of creative products.</desc>
-    <icon src="http://img.freeviewplay.net/e8d13c39466e442459c498d9870fd9973?w=800"/>
+    <title lang="en">Sizzix</title>
+    <desc lang="en">Since 1977, Sizzix have led with imaginative solutions for every creative lifestyle. Today, they continue to develop award-winning products with impeccable quality.</desc>
+    <icon src="http://img.freeviewplay.net/e1eb3ddbc75f691f8849bc39fc8d6a1b2?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261206010000 +0000" stop="20261206020000 +0000">
     <title lang="en">Tonic Studios</title>
@@ -20912,14 +20848,14 @@
     <icon src="http://img.freeviewplay.net/e021212140713b5562bf0ef96688f2a21?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261206020000 +0000" stop="20261206030000 +0000">
-    <title lang="en">Stamps Away</title>
-    <desc lang="en">Join Ali Reeve for a relaxed hour of crafting inspiration, featuring new products, expert demos, and great offers to top up your stash.</desc>
-    <icon src="http://img.freeviewplay.net/e7b5a39d19b0767b709d51c70a26c8125?w=800"/>
+    <title lang="en">HobbyMaker Deals</title>
+    <desc lang="en">Grab a cuppa, settle in and join us for 60 minutes of exclusive offers.</desc>
+    <icon src="http://img.freeviewplay.net/e36a8377080f0f181c940630b55ffb9a3?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261206030000 +0000" stop="20261206040000 +0000">
-    <title lang="en">Sweet Poppy Stencils</title>
-    <desc lang="en">Founded by Lucy Ellis in the UK, Sweet Poppy Stencils has been inspiring crafters for nearly two decades with versatile designs and a growing range of creative products.</desc>
-    <icon src="http://img.freeviewplay.net/e8d13c39466e442459c498d9870fd9973?w=800"/>
+    <title lang="en">Draw In 10 Minutes</title>
+    <desc lang="en">Fill your sketchbook with 50 inspiring, realistic portraits, in just 10 minutes each. Join Rosie to learn more about this easy-to-follow, step-by-step book. Plus, more!</desc>
+    <icon src="http://img.freeviewplay.net/e3d711fd38128abc783960e8fbfcba85f?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261206040000 +0000" stop="20261206050000 +0000">
     <title lang="en">Kingston Crafts</title>
@@ -21315,10 +21251,6 @@
     <title lang="en">Silent Auctions</title>
     <desc lang="en">Tune in for an hour dedicated to live jewellery auctions, with a selection of sumptuous designs featuring some of the most elegant gemstones on Earth.</desc>
     <icon src="http://img.freeviewplay.net/e6086c216aad539762e4c3847e3ef13ba?w=800"/>
-  </programme>
-<programme channel="JewelleryMaker.uk" start="20261203040000 +0000" stop="20261203060000 +0000">
-    <title lang="en">JewelleryMaker Replay</title>
-    <desc lang="en">A replay of today's highlights.</desc>
   </programme>
 <programme channel="JewelleryMaker.uk" start="20261203060000 +0000" stop="20261203070000 +0000">
     <title lang="en">Jewellery Maker Repeats</title>
@@ -21883,16 +21815,6 @@
 <programme channel="JewelleryMaker.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
     <title lang="en">JewelleryMaker Replay</title>
     <desc lang="en">A replay of today's highlights.</desc>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261203053000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Today's Close-Up</title>
-    <desc lang="en">Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/46eccade-77f9-432e-87cd-10f7311649d3/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261203060000 +0000" stop="20261203063000 +0000">
-    <title lang="en">Newsline Asia 24</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d10163c9-de0f-42c4-add4-5d312bfbb6be/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261203063000 +0000" stop="20261203070000 +0000">
     <title lang="en">Core Kyoto</title>
@@ -23234,7 +23156,7 @@
 <programme channel="NHKWorldJapan.jp" start="20261207053000 +0000" stop="20261207055500 +0000">
     <title lang="en">The Factory Wonders</title>
     <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f709a5f6-74a7-4bdc-b2dc-3e846ab1c88f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/735a51ce-29e2-4dbf-acd8-4404e1ee9a90/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261207055500 +0000" stop="20261207060000 +0000">
     <title lang="en">Time-Lapse Japan</title>
@@ -23304,7 +23226,7 @@
 <programme channel="NHKWorldJapan.jp" start="20261207103000 +0000" stop="20261207105500 +0000">
     <title lang="en">The Factory Wonders</title>
     <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/373a9ed1-7b7b-41e7-baed-4fe9021e01e3/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/735a51ce-29e2-4dbf-acd8-4404e1ee9a90/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261207105500 +0000" stop="20261207110000 +0000">
     <title lang="en">Time-Lapse Japan</title>
@@ -23369,7 +23291,7 @@
 <programme channel="NHKWorldJapan.jp" start="20261207153000 +0000" stop="20261207155500 +0000">
     <title lang="en">The Factory Wonders</title>
     <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a5fb5a7b-7a13-41eb-a6ff-40ba91fd8a1c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/735a51ce-29e2-4dbf-acd8-4404e1ee9a90/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261207155500 +0000" stop="20261207160000 +0000">
     <title lang="en">Time-Lapse Japan</title>
@@ -24101,10 +24023,6 @@
     <desc lang="en">NHK World-Japan presents news, current affairs, and documentaries focusing on Japan and Asia.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e59374a9-8941-43a7-b654-6e6dc9ff1f76/cover"/>
   </programme>
-<programme channel="QVC.uk" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Beauty Gifts with Simply Beauty</title>
-    <desc lang="en">Unveil the perfect gifting essentials from Simply Beauty, featuring a high-magnification mirror and precision-engineered tweezers for flawless grooming</desc>
-  </programme>
 <programme channel="QVC.uk" start="20261203060000 +0000" stop="20261203070000 +0000">
     <title lang="en">Beauty Gifts with Simply Beauty</title>
     <desc lang="en">Unveil the perfect gifting essentials from Simply Beauty, featuring a high-magnification mirror and precision-engineered tweezers for flawless grooming</desc>
@@ -24656,10 +24574,6 @@
 <programme channel="QVC.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
     <title lang="en">Seasalt Cornwall Fashion</title>
     <desc lang="en">Founded in Penzance, Cornwall in 1981, Seasalt offer high quality, functional and timelessly styling clothing to complement your wardrobe throughout the year</desc>
-  </programme>
-<programme channel="QVCBeauty.uk" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Beauty Gifts with Decleor</title>
-    <desc lang="en">Discover fabulous beauty gifts from cosmetics through to skincare that friends and family will love. Featuring luxury products from the experts at Decleor.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261203060000 +0000" stop="20261203070000 +0000">
     <title lang="en">Shay &amp; Blue Boutique Gifts</title>
@@ -25309,10 +25223,6 @@
     <title lang="en">Best Of QVC Beauty</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCExtra.uk" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Christmas Gift Ideas</title>
-    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
-  </programme>
 <programme channel="QVCExtra.uk" start="20261203060000 +0000" stop="20261203070000 +0000">
     <title lang="en">Last Chance to Buy Mr Christmas</title>
     <desc lang="en">Discover last-chance festive finds from Mr Christmas and add a little extra sparkle to your seasonal celebrations.</desc>
@@ -25956,10 +25866,6 @@
 <programme channel="QVCExtra.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
     <title lang="en">Best of QVC Extra</title>
     <desc lang="en">All the highlights and star products.</desc>
-  </programme>
-<programme channel="QVCStyle.uk" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Step into Style with Sam</title>
-    <desc lang="en">Join stylish Samantha Ovens as she brings fresh fashion finds, easy outfit ideas and confidence-boosting tips to help you refresh your wardrobe and express your personal style every day.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261203060000 +0000" stop="20261203070000 +0000">
     <title lang="en">Fashion Sale up to 40% off</title>
@@ -26608,37 +26514,6 @@
 <programme channel="QVCStyle.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
     <title lang="en">Best of QVC Style</title>
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
-  </programme>
-<programme channel="S4C.uk" start="20261203010000 +0000" stop="20261203060000 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
-    <desc lang="en">..programmes start at 6.00am</desc>
-  </programme>
-<programme channel="S4C.uk" start="20261203060000 +0000" stop="20261203061000 +0000">
-    <title lang="en">Caru Canu a Stori</title>
-    <desc lang="en">Mae Eli'r Eliffant wedi cael ysbienddrych newydd sbon ac yn perswadio Meical Mwnci i fynd am dro drwy'r jwngl gyda hi i chwilio am fwyd! Eli Elephant has a pair of brand new binoculars!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eb53dfb4-7f18-4585-8820-5e836f6d7024/cover"/>
-    <episode-num system="xmltv_ns">1.1.0</episode-num>
-    <episode-num system="onscreen">S2E2</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261203061000 +0000" stop="20261203062500 +0000">
-    <title lang="en">Jen a Jim a'r Cywiadur</title>
-    <desc lang="en">Taith i Begwn y Gogledd ar drywydd het, hances a hosan goll Jangl sy'n wynebu Jen a Jim. Jen and Jim are going on a trip to the North Pole to look for Jangl's hat, handkerchief and sock.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c76cf5a2-67cc-4505-84ca-8fe09cf5cbc7/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261203062500 +0000" stop="20261203063500 +0000">
-    <title lang="en">New: Blociau Cwestiynu</title>
-    <desc lang="en">Stop yw ffrind gorau newydd Cer! Mae hi wrth ei bodd yn meddwl pethau drwodd. Wonderblock Stop is Go's new best friend! She loves to think things through.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9bf708c6-533b-4514-99ce-a03596847c06/cover"/>
-    <premiere/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261203063500 +0000" stop="20261203064500 +0000">
-    <title lang="en">Guto Gwningen</title>
-    <desc lang="en">Mae Hen Ben yn gadael am saib ond mae Guto'n teimlo bod e dal rhy agos. Hen Ben leaves for some peace, his new roost turns out to be a little too close to home for the rabbits.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e9ce949a-7dd0-3e80-a571-c8a02c13e973/cover"/>
-    <episode-num system="xmltv_ns">1.3.0</episode-num>
-    <episode-num system="onscreen">S2E4</episode-num>
   </programme>
 <programme channel="S4C.uk" start="20261203064500 +0000" stop="20261203070000 +0000">
     <title lang="en">Annibendod</title>
@@ -28914,11 +28789,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261203053500 +0000" stop="20261203060000 +0000">
-    <title lang="en">Pictionary</title>
-    <desc lang="en">Celebrity team captains Angela Scanlon and Brian Conley lead contestants on a mission to draw images that match a word or phrase from a specific category. Mel Giedroyc hosts</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/099b2ae4-e4bd-52a6-bc77-f00cae4d5167.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261203060000 +0000" stop="20261203100000 +0000">
     <title lang="en">Good Morning Britain</title>
     <desc lang="en">Morning magazine featuring a lively mix of news and current affairs, plus health, entertainment and lifestyle features</desc>
@@ -28984,17 +28854,17 @@
   </programme>
 <programme channel="STVCentral.uk" start="20261203200000 +0000" stop="20261203203000 +0000">
     <title lang="en">Emmerdale</title>
-    <desc lang="en">Marlon and Paddy attempt to sabotage Kev and chaos soon erupts, while Sarah accepts prescription sleeping pills from Pollard</desc>
+    <desc lang="en">Marlon and Paddy attempt to sabotage Kev. Chaos soon erupts. Sarah accepts prescription sleeping pills from Pollard.</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/17ba275c-59f6-5681-ad32-626b6b2871ed.jpg"/>
   </programme>
 <programme channel="STVCentral.uk" start="20261203203000 +0000" stop="20261203210000 +0000">
     <title lang="en">Coronation Street</title>
-    <desc lang="en">Lucy panics upon hearing Christina on the phone, Betsy implores Brody to team up with Carla, Shona decides to wash her hands of Jodie, and Hope has a birthday demand for Sam</desc>
+    <desc lang="en">Lucy panics upon hearing Christina on the phone, Betsy implores Brody to team up with Carla, Shona decides to wash her hands of Jodie, and Hope has a birthday demand for Sam.</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/cc2ab656-6446-5a5b-a74e-c17ada9e6340.jpg"/>
   </programme>
 <programme channel="STVCentral.uk" start="20261203210000 +0000" stop="20261203223500 +0000">
     <title lang="en">I'm a Celebrity Get Me Out of Here!</title>
-    <desc lang="en">Ant and Dec assess the latest developments in camp as pressure builds on celebrities hoping to reach the final. It remains to be seen who has what it takes to receive the crown from 2025 winner, Angry Ginge</desc>
+    <desc lang="en">Ricky Wilson and Chloe Burrows tackle Sickening Seasonings, in a bid to win stars for camp. However, with snakes involved, will they be able to hold their nerve? Plus, Ant and Dec assess the latest developments in camp as pressure builds on the remaining nine celebrities hoping to reach the final</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/94f3a4d8-edb3-5fa1-9b11-89abd43f4fc4.jpg"/>
   </programme>
 <programme channel="STVCentral.uk" start="20261203223500 +0000" stop="20261203230500 +0000">
@@ -29730,16 +29600,6 @@
     <desc lang="en">Ruth Ellis was the last woman to be hanged in Britain. This documentary looks at her early years, Ruth's work in the 1950s club scene, her volatile love affair with David Blakely, and the murder that shocked the nation. The film includes interviews with Ruth's grandchildren, and actors in ITV drama A Cruel Love: The Ruth Ellis Story, including Lucy Boynton (Ruth), and Nigel Havers, who plays his own grandfather</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/e502be74-8ec4-5004-a896-9292cf6ac9bb.jpg"/>
   </programme>
-<programme channel="SkyNews.uk" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/81e57ada-6d28-490d-a0be-df54486a5895/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261203060000 +0000" stop="20261203063000 +0000">
-    <title lang="en">Mornings</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aaa7adea-b15a-4169-9c24-714b37143f15/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261203063000 +0000" stop="20261203070000 +0000">
     <title lang="en">Mornings</title>
     <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
@@ -30067,6 +29927,7 @@
   </programme>
 <programme channel="SkyNews.uk" start="20261204193000 +0000" stop="20261204200000 +0000">
     <title lang="en">Backstory With Cathy Newman</title>
+    <desc lang="en">Cathy interviews people at the heart of some of the most defining stories of recent history, to examine what happened and why it mattered.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f7146dc2-b443-4772-bbc6-38147aeb47eb/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261204200000 +0000" stop="20261204203000 +0000">
@@ -30276,6 +30137,7 @@
   </programme>
 <programme channel="SkyNews.uk" start="20261205193000 +0000" stop="20261205200000 +0000">
     <title lang="en">Backstory With Cathy Newman</title>
+    <desc lang="en">Cathy interviews people at the heart of some of the most defining stories of recent history, to examine what happened and why it mattered.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ee85356a-9a2b-4a13-b222-8965acf944ec/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261205200000 +0000" stop="20261205203000 +0000">
@@ -31102,14 +30964,6 @@
     <title lang="en">The Wrap With Anna Botting</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/52248de3-4809-409e-913a-70aaa3ad429c/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261203053000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Enjoying Everyday Life</title>
-    <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261203060000 +0000" stop="20261203063000 +0000">
-    <title lang="en">Turning Point</title>
-    <desc lang="en">Bible-based teaching is the foundation of Turning Point with Dr. David Jeremiah, with his goal of delivering the unchanging Word of God to an ever-changing world.</desc>
   </programme>
 <programme channel="TBN.uk" start="20261203063000 +0000" stop="20261203070000 +0000">
     <title lang="en">John Hagee</title>
@@ -32223,177 +32077,173 @@
     <title lang="en">House on the Rock</title>
     <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
   </programme>
-<programme channel="TJC.uk" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="en">Christmas is Coming with with Edd</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
-  </programme>
 <programme channel="TJC.uk" start="20261203060000 +0000" stop="20261203070000 +0000">
-    <title lang="en">Christmas is Coming with with Chloe</title>
+    <title lang="en">Christmas is Coming with with Caroline &amp; Anshu</title>
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203070000 +0000" stop="20261203080000 +0000">
-    <title lang="en">Christmas is Coming with with Chloe</title>
+    <title lang="en">Christmas is Coming with with Caroline &amp; Anshu</title>
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203080000 +0000" stop="20261203090000 +0000">
-    <title lang="en">Christmas is Coming with with Chloe</title>
+    <title lang="en">Christmas is Coming with with Caroline &amp; Anshu</title>
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203090000 +0000" stop="20261203100000 +0000">
-    <title lang="en">Christmas is Coming with with Chloe</title>
+    <title lang="en">Christmas is Coming with with Caroline &amp; Anshu</title>
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203100000 +0000" stop="20261203110000 +0000">
-    <title lang="en">Christmas is Coming with with Carmel</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Fashion and Apparel Collection Collection with Carmel</title>
+    <desc lang="en">Refresh your wardrobe with stylish clothing, fashionable essentials and versatile designs for every occasion.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203110000 +0000" stop="20261203120000 +0000">
-    <title lang="en">Christmas is Coming with with Carmel</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Fashion and Apparel Collection Collection with Carmel</title>
+    <desc lang="en">Refresh your wardrobe with stylish clothing, fashionable essentials and versatile designs for every occasion.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203120000 +0000" stop="20261203130000 +0000">
-    <title lang="en">Christmas is Coming with with Carmel</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Fashion and Apparel Collection Collection with Carmel</title>
+    <desc lang="en">Refresh your wardrobe with stylish clothing, fashionable essentials and versatile designs for every occasion.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203130000 +0000" stop="20261203140000 +0000">
-    <title lang="en">Christmas is Coming with with Carmel</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Fashion and Apparel Collection Collection with Carmel</title>
+    <desc lang="en">Refresh your wardrobe with stylish clothing, fashionable essentials and versatile designs for every occasion.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203140000 +0000" stop="20261203150000 +0000">
-    <title lang="en">Christmas is Coming with with Mark</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Christmas Gifts Under £20 £20 with Mark</title>
+    <desc lang="en">Unwrap the magic of Christmas with unique gift ideas on TJC! Tune in for festive surprises and exclusive deals. (inc. VAT/exc. P&amp;P).</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203150000 +0000" stop="20261203160000 +0000">
-    <title lang="en">Christmas is Coming with with Mark</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Beauty Deals with Mark</title>
+    <desc lang="en">...Mark. Snag the best in beauty without the splurge! Our Beauty Deals showcase offers top-rated makeup and skincare essentials at prices you'll love.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203160000 +0000" stop="20261203170000 +0000">
-    <title lang="en">Christmas is Coming with with Mark</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Home Deals with Mark</title>
+    <desc lang="en">...Mark. Refresh your space for less! Discover incredible savings on home essentials and stylish décor.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203170000 +0000" stop="20261203180000 +0000">
-    <title lang="en">Christmas is Coming with with Mark</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Home Deals with Mark</title>
+    <desc lang="en">...Mark. Refresh your space for less! Discover incredible savings on home essentials and stylish décor.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203180000 +0000" stop="20261203190000 +0000">
-    <title lang="en">Christmas is Coming with with Jenny &amp; Tony</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Jewellery Deals with Jenny Jenny</title>
+    <desc lang="en">We've got some great deals for you on rings, earrings, bracelets, necklaces and more.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203190000 +0000" stop="20261203200000 +0000">
-    <title lang="en">Christmas is Coming with with Jenny &amp; Tony</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Jewellery Deals with Jenny Jenny</title>
+    <desc lang="en">We've got some great deals for you on rings, earrings, bracelets, necklaces and more.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203200000 +0000" stop="20261203210000 +0000">
-    <title lang="en">Christmas is Coming with with Jenny &amp; Tony</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Jewellery Deals with Jenny Jenny</title>
+    <desc lang="en">We've got some great deals for you on rings, earrings, bracelets, necklaces and more.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203210000 +0000" stop="20261203220000 +0000">
-    <title lang="en">Christmas is Coming with with Jenny &amp; Tony</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Jewellery Deals with Jenny Jenny</title>
+    <desc lang="en">We've got some great deals for you on rings, earrings, bracelets, necklaces and more.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203220000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Christmas is Coming with with Marina</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Fashion Edit with Marina</title>
+    <desc lang="en">...Marina. Discover the latest fashion trends, stylish wardrobe essentials and effortlessly chic looks for every occasion.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
-    <title lang="en">Christmas is Coming with with Marina</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Fashion Edit with Marina</title>
+    <desc lang="en">...Marina. Discover the latest fashion trends, stylish wardrobe essentials and effortlessly chic looks for every occasion.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204000000 +0000" stop="20261204010000 +0000">
-    <title lang="en">Christmas is Coming with with Marina</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Marina</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204010000 +0000" stop="20261204020000 +0000">
-    <title lang="en">Christmas is Coming with with Marina</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Marina</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204020000 +0000" stop="20261204030000 +0000">
-    <title lang="en">Christmas is Coming with with Jo</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Jo</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204030000 +0000" stop="20261204040000 +0000">
-    <title lang="en">Christmas is Coming with with Jo</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Jo</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204040000 +0000" stop="20261204050000 +0000">
-    <title lang="en">Christmas is Coming with with Jo</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Jo</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204050000 +0000" stop="20261204060000 +0000">
-    <title lang="en">Christmas is Coming with with Jo</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Jo</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204060000 +0000" stop="20261204070000 +0000">
-    <title lang="en">Christmas is Coming with with Carmel</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Carmel</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204070000 +0000" stop="20261204080000 +0000">
-    <title lang="en">Christmas is Coming with with Carmel</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Carmel</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204080000 +0000" stop="20261204090000 +0000">
-    <title lang="en">Christmas is Coming with with Carmel</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the ...</title>
+    <desc lang="en">...of the Year with Carmel &amp; Perry. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204090000 +0000" stop="20261204100000 +0000">
-    <title lang="en">Christmas is Coming with with Carmel</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Carmel</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204100000 +0000" stop="20261204110000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the ...</title>
+    <desc lang="en">...of the Year with Cris &amp; Vikram. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204110000 +0000" stop="20261204120000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the ...</title>
+    <desc lang="en">...of the Year with Cris &amp; Vikram. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204120000 +0000" stop="20261204130000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the ...</title>
+    <desc lang="en">...of the Year with Cris &amp; Vikram. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204130000 +0000" stop="20261204140000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the ...</title>
+    <desc lang="en">...of the Year with Cris &amp; Vikram. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204140000 +0000" stop="20261204150000 +0000">
-    <title lang="en">Christmas is Coming with with Chloe</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Chloe</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204150000 +0000" stop="20261204160000 +0000">
-    <title lang="en">Christmas is Coming with with Chloe</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Chloe</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204160000 +0000" stop="20261204170000 +0000">
-    <title lang="en">Christmas is Coming with with Chloe</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Chloe</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204170000 +0000" stop="20261204180000 +0000">
-    <title lang="en">Christmas is Coming with with Chloe</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the of the Year with Chloe</title>
+    <desc lang="en">Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204180000 +0000" stop="20261204190000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the ...</title>
+    <desc lang="en">...of the Year with Stacey &amp; Anshu. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204190000 +0000" stop="20261204200000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the ...</title>
+    <desc lang="en">...of the Year with Stacey &amp; Anshu. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204200000 +0000" stop="20261204210000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the ...</title>
+    <desc lang="en">...of the Year with Stacey &amp; Anshu. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204210000 +0000" stop="20261204220000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the ...</title>
+    <desc lang="en">...of the Year with Stacey &amp; Anshu. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204220000 +0000" stop="20261204230000 +0000">
-    <title lang="en">Christmas is Coming with with Alexandria</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the ...</title>
+    <desc lang="en">...of the Year with Alexandria. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Christmas is Coming with with Alexandria</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Only Under-9 Event of the ...</title>
+    <desc lang="en">...of the Year with Alexandria. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">Christmas is Coming with with Alexandria</title>
@@ -33516,7 +33366,7 @@
 <programme channel="TrueCrime.uk" start="20261205220000 +0000" stop="20261205230000 +0000">
     <title lang="en">UK Crime Files: Murder - The Tattoo Clue</title>
     <desc lang="en">A woman's body is found at a pumping station in Hull. Senior Investigating Officer Paul Davison and his team are tasked with identifying her and how she was murdered.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bd4371b9-ca2a-45ce-8b70-a73c82bbe48d/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/11e4a868-4bdf-4ddb-8761-313ba5f75b25/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261205230000 +0000" stop="20261206000000 +0000">
     <title lang="en">UK Crime Files: Murder: Buried Alive</title>
@@ -33753,7 +33603,7 @@
 <programme channel="TrueCrime.uk" start="20261206220000 +0000" stop="20261206230000 +0000">
     <title lang="en">UK Crime Files: Murder - Smoke and Lies</title>
     <desc lang="en">Nikitta Grender, 19, was found dead after a 2012 flat fire in Liswerry, South Wales. Forensics showed she and her unborn daughter were murdered.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6dc85358-b279-46ad-b6f8-6d384341636e/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9eb1af8d-8b5e-43a9-8617-9a09773f6d6a/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261206230000 +0000" stop="20261207000000 +0000">
     <title lang="en">UK Crime Files: The Cliff Top Killer</title>
@@ -34006,7 +33856,7 @@
 <programme channel="TrueCrime.uk" start="20261208000000 +0000" stop="20261208010000 +0000">
     <title lang="en">K Crime Files: Murderers' Mask Mask of Terror</title>
     <desc lang="en">Detectives reveal how they solved the 2013 manslaughter of 8-year-old Ayesha Ali. A forensic psychologist explains the twisted relationship between the killers.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/87adec46-f059-42ee-b054-3da404c7f8e8/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e7267a1f-1294-4f15-8627-c483b9cabf4a/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261208010000 +0000" stop="20261208020000 +0000">
     <title lang="en">UK Crime Files: Murdered For Love</title>
