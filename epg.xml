@@ -136,13 +136,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261203222500 +0000" stop="20261203225500 +0000">
-    <title lang="en">Eòrpa/European Current Affairs</title>
-    <desc lang="en">11/16. Catherine Macleod travels across the Highlands and Islands to meet those struggling with the rising cost of living.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/78cbfb9b-c27d-4ebe-92c1-49f9372cc93d/cover"/>
-    <episode-num system="xmltv_ns">33.10.0</episode-num>
-    <episode-num system="onscreen">S34E11</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261203225500 +0000" stop="20261204000000 +0000">
     <title lang="en">An t-Uisge/Rain Stories</title>
     <desc lang="en">3/3. Anne Lundon explores rain's value to communities around the world. Tha Anne Lundon a' rannsachadh luach an uisge ann an coimhearsnachdan air feadh an t-saoghail.</desc>
@@ -1708,16 +1701,6 @@
     <title lang="en">Being There</title>
     <desc lang="en">When his employer dies, simple-minded gardener Chance is put out on the street with no knowledge of the world except what he has learned from television. Deals with adult themes. [1979]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c515011e-20c1-493a-9f9d-c8316877cfd9/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">BBC News at Ten</title>
-    <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4f04fb2d-6b86-4cb1-9306-03f01f444bf2/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261203223000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Newsnight</title>
-    <desc lang="en">US senators from both sides pummel the newly reappointed Nvidia boss Jensen Huang over affairs and national security. Are we also seeing a loss of authority for President Trump?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d6de655a-057e-4db4-8c1b-21d8d5665600/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
     <title lang="en">BBC World News America</title>
@@ -3469,16 +3452,6 @@
     <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/785aa82f-4267-4b25-b9cf-a1755a6698b4/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">BBC News and Weather</title>
-    <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4f04fb2d-6b86-4cb1-9306-03f01f444bf2/cover"/>
-  </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261203223000 +0000" stop="20261203224000 +0000">
-    <title lang="en">BBC London News</title>
-    <desc lang="en">The latest news, sport and weather from London.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/da6596a2-3256-4df5-ad9b-ad66bba5d8a8/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261203224000 +0000" stop="20261203234000 +0000">
     <title lang="en">Question Time</title>
     <desc lang="en">Fiona Bruce presents an hour of debate from Morecambe, with a panel including Alex Norris MP, Kevin Hollinrake MP, Lisa Smart MP, Lee Anderson MP and economist Faiza Shaheen.</desc>
@@ -4532,16 +4505,6 @@
     <episode-num system="xmltv_ns">6.19.0</episode-num>
     <episode-num system="onscreen">S7E20</episode-num>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">BBC News and Weather</title>
-    <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4f04fb2d-6b86-4cb1-9306-03f01f444bf2/cover"/>
-  </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261203223000 +0000" stop="20261203224000 +0000">
-    <title lang="en">Spotlight</title>
-    <desc lang="en">The latest news, sport, weather and features from the South West of England.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9b779431-e597-4e1d-a1a2-24345f915c8a/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261203224000 +0000" stop="20261203234000 +0000">
     <title lang="en">Question Time</title>
     <desc lang="en">Fiona Bruce presents an hour of debate from Morecambe, with a panel including Alex Norris MP, Kevin Hollinrake MP, Lisa Smart MP, Lee Anderson MP and economist Faiza Shaheen.</desc>
@@ -5594,16 +5557,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/6f67ec46-0d72-4385-9bce-b9c8f8b5b7c8/cover"/>
     <episode-num system="xmltv_ns">6.19.0</episode-num>
     <episode-num system="onscreen">S7E20</episode-num>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">BBC News and Weather</title>
-    <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4f04fb2d-6b86-4cb1-9306-03f01f444bf2/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261203223000 +0000" stop="20261203224000 +0000">
-    <title lang="en">BBC Wales Today</title>
-    <desc lang="en">News and weather from BBC Wales.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e8cd367-dbb4-40a5-8c03-f6f6652ce74e/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261203224000 +0000" stop="20261203234000 +0000">
     <title lang="en">Question Time</title>
@@ -6677,16 +6630,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/6f67ec46-0d72-4385-9bce-b9c8f8b5b7c8/cover"/>
     <episode-num system="xmltv_ns">6.19.0</episode-num>
     <episode-num system="onscreen">S7E20</episode-num>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">BBC News and Weather</title>
-    <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4f04fb2d-6b86-4cb1-9306-03f01f444bf2/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261203223000 +0000" stop="20261203224000 +0000">
-    <title lang="en">Points West</title>
-    <desc lang="en">The latest news, sport, weather and features from the West of England.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a71b03a6-c1af-420e-b8f0-02a393a65c3a/cover"/>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261203224000 +0000" stop="20261203234000 +0000">
     <title lang="en">Question Time</title>
@@ -8285,20 +8228,6 @@
     <desc lang="en">Business in the House of Lords on Thursday 10 December.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3cf27779-9852-44b9-b25a-b6b091e5ef5b/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">Scot Squad</title>
-    <desc lang="en">2/5. Traffic officer Hugh McKirdy gleefully shares his expertise on all things deep-fried as a fast food vlogger records her next online episode. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9c65b265-d005-4066-b639-80a9ae9ec4b2/cover"/>
-    <episode-num system="xmltv_ns">6.1.0</episode-num>
-    <episode-num system="onscreen">S7E2</episode-num>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261203223000 +0000" stop="20261203230000 +0000">
-    <title lang="en">The Chief</title>
-    <desc lang="en">3/4. If the Chief signs a Faustian pact, can he live with his conscience and the judgy comments of his daughter's book group? Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d8597c2c-7fa1-4880-957b-0f40a07f4fe4/cover"/>
-    <episode-num system="xmltv_ns">1.2.0</episode-num>
-    <episode-num system="onscreen">S2E3</episode-num>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261203230000 +0000" stop="20261203233000 +0000">
     <title lang="en">Scotcast</title>
     <desc lang="en">Political analysis with Natalie Higgins, Phil Sim and former Scottish government adviser Liz Lloyd.</desc>
@@ -8785,20 +8714,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/2e57632f-bd2b-4762-b445-67e93f11855d/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261203214500 +0000" stop="20261203223000 +0000">
-    <title lang="en">Ice Road Truckers</title>
-    <desc lang="en">6/8. Scooter hatches a plan to rescue Lisa's truck and get the convoy back on track. Contains language which some may find offensive.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/89489a23-fa7e-4c23-a1d5-8fffc686603c/cover"/>
-    <episode-num system="xmltv_ns">11.5.0</episode-num>
-    <episode-num system="onscreen">S12E6</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261203223000 +0000" stop="20261203231500 +0000">
-    <title lang="en">Ice Road Truckers</title>
-    <desc lang="en">7/8. Bill sends a six-truck convoy, including Lisa, Scooter and Todd, on a near-impossible run. Contains language which some may find offensive.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/091f6df4-e731-4ef5-878b-da840b151f63/cover"/>
-    <episode-num system="xmltv_ns">11.6.0</episode-num>
-    <episode-num system="onscreen">S12E7</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261203231500 +0000" stop="20261204000000 +0000">
     <title lang="en">Ice Road Truckers</title>
@@ -9538,18 +9453,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/a2e90039-67f7-32f9-92de-f3ccd7bf735b/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">Mortimer and Whitehouse: Gone Fishing</title>
-    <desc lang="en">6/6. Paul and Bob fish the River Beaulieu and have their annual catch-up with Dr Anand Patel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d121ac13-79bd-4161-8ea5-835dc43b8a60/cover"/>
-    <episode-num system="xmltv_ns">8.5.0</episode-num>
-    <episode-num system="onscreen">S9E6</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261203223000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Newsnight</title>
-    <desc lang="en">US senators from both sides pummel the newly reappointed Nvidia boss Jensen Huang over affairs and national security. Are we also seeing a loss of authority for President Trump?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d6de655a-057e-4db4-8c1b-21d8d5665600/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261203230000 +0000" stop="20261204003500 +0000">
     <title lang="en">Belfast</title>
@@ -10566,23 +10469,6 @@
     <title lang="en">Licorice Pizza</title>
     <desc lang="en">LA, 1973. Aimless 20-something Alana is drawn into the quirky world of 15-year-old Gary. Contains very strong language. [2021]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2b36cd6a-57b2-4c06-aed2-fdf6cd1c9114/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">Mortimer and Whitehouse: Gone Fishing</title>
-    <desc lang="en">6/6. Paul and Bob fish the River Beaulieu and have their annual catch-up with Dr Anand Patel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d121ac13-79bd-4161-8ea5-835dc43b8a60/cover"/>
-    <episode-num system="xmltv_ns">8.5.0</episode-num>
-    <episode-num system="onscreen">S9E6</episode-num>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261203223000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Newsnight</title>
-    <desc lang="en">US senators from both sides pummel the newly reappointed Nvidia boss Jensen Huang over affairs and national security. Are we also seeing a loss of authority for President Trump?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d6de655a-057e-4db4-8c1b-21d8d5665600/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261203230000 +0000" stop="20261203231500 +0000">
-    <title lang="en">It's My Shout: Short Films from Wales</title>
-    <desc lang="en">4/6. Self-taught rapper Liam dreams of fame - but how far will he go for popularity? Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9580f230-7909-4a2d-948f-961939eaa513/cover"/>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261203231500 +0000" stop="20261203233000 +0000">
     <title lang="en">It's My Shout: Short Films from Wales</title>
@@ -11631,13 +11517,6 @@
     <title lang="en">Licorice Pizza</title>
     <desc lang="en">LA, 1973. Aimless 20-something Alana is drawn into the quirky world of 15-year-old Gary. Contains very strong language. [2021]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2b36cd6a-57b2-4c06-aed2-fdf6cd1c9114/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261203220000 +0000" stop="20261203230000 +0000">
-    <title lang="en">We Are Not Alone</title>
-    <desc lang="en">A young Australian's life takes a startling turn when a mysterious woman claiming to be from another world presents him with an extraordinary choice that he can never forget. (S1, ep 5)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2ffc0983-88c9-46f1-917b-d876b91186fa/cover"/>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
     <title lang="en">MonsterQuest</title>
@@ -13228,11 +13107,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/e99b90cc-f150-444c-8ef8-3d314742bffc/cover"/>
     <episode-num system="xmltv_ns">2.11.0</episode-num>
     <episode-num system="onscreen">S3E12</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261203220000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Bloomberg: Balance of Power</title>
-    <desc lang="en">Bloomberg Balance of Power focuses on politics and policies on Capitol Hill, in President Trump's administration, the federal agencies and the courts.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b6fdd510-fdda-414f-84a8-9ab9a2658c93/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261203230000 +0000" stop="20261204010000 +0000">
     <title lang="en">Bloomberg The Asia Trade</title>
@@ -19833,16 +19707,6 @@
 <programme channel="CBeebies.uk" start="20261210185800 +0000" stop="20261211005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261203221846 +0000" stop="20261203224403 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_0_20250901T060515342Z_81_imageprocessorclient-tvplus-linear-5db7c6bc99-xsvxn.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261203224403 +0000" stop="20261203230924 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_1_20250901T060515478Z_120_imageprocessorclient-tvplus-linear-5db7c6bc99-2fhcs.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261203230924 +0000" stop="20261203233443 +0000">
     <title>Lego DREAMZzz</title>
     <desc>The Dream World is under attack from the Nightmare King.</desc>
@@ -20118,11 +19982,6 @@
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261203212709 +0000" stop="20261203230927 +0000">
-    <title>Universal Soldier: A New Beginning</title>
-    <desc>(2009) Super-soldier showdown with Dolph Lundgren and Jean-Claude Van Damme. Reanimated, reprogrammed and rearmed, can killing machine Luc Deveraux save the world from nuclear catastrophe?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2368940113_0_20261112T155919941Z_57_imageprocessorclient-tvplus-linear-b5879c6c6-z59l8.jpeg"/>
-  </programme>
 <programme channel="GBBC900007Q5" start="20261203230927 +0000" stop="20261204004011 +0000">
     <title>Deadly Voltage</title>
     <desc>(2015) Sci-Fi action with Mike Dopud. A fractured family is caught up in a lethal lightning storm. Amidst the terror and destruction, can they find a way to unite and survive?</desc>
@@ -20163,11 +20022,6 @@
     <desc>(1966) Western starring Jack Nicholson. Mistaken for outlaws, three cowboys find themselves on the run from a relentless posse hungry for justice.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1158465852_0_20250829T093104030Z_142_imageprocessorclient-tvplus-linear-5db7c6bc99-ljxfj.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261203213155 +0000" stop="20261203230702 +0000">
-    <title>Annie Claus Is Coming To Town</title>
-    <desc>Santa's daughter takes her first trip away from the North Pole during the Christmas season.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_507457320_0_20241006T143201652Z_24_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.jpeg"/>
-  </programme>
 <programme channel="GBBC900008L9" start="20261203230702 +0000" stop="20261204004527 +0000">
     <title>Christmas on Honeysuckle Lane</title>
     <desc>After her parents' death, Emma returns home to celebrate Christmas for the last time with her siblings in the house they grew up in. Starring Alicia Witt (2018)</desc>
@@ -20202,11 +20056,6 @@
     <title>Finding Santa</title>
     <desc>Grace faces a crisis organising this year's Christmas Parade when the town's Santa is injured. Can she convince Ben, who dislikes Christmas, to be her substitute Santa? Stars Jodie Sweetin. (2017)</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_507254125_0_20241004T142512451Z_132_imageprocessorclient-tvplus-linear-7cd5d896cc-mw6n8.jpeg"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261203210000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Patrick Christys Tonight</title>
-    <desc lang="en">Join Patrick for two hours of spirited debate and news making interviews. Top guests tackle the issues that matter, with a sharp take on every story.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1d4e7845-37f0-49d0-9aa0-da8cd91d3252/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
     <title lang="en">Patrick Christys Tonight Late Edition</title>
@@ -20632,10 +20481,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/56b70c2b-10dd-4cab-bcaf-4bad80cb28a2/cover"/>
-  </programme>
-<programme channel="GemsTV.uk" start="20261203220000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Deal of the Day</title>
-    <desc lang="en">Join the team as they auction a sensational piece of genuine gemstone jewellery that has been specially selected for today's Deal of the Day.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
     <title lang="en">Great Value Jewellery</title>
@@ -21312,11 +21157,6 @@
 <programme channel="GemsTV.uk" start="20261210230000 +0000" stop="20261211000000 +0000">
     <title lang="en">Great Value Jewellery</title>
     <desc lang="en">Shop and save with live falling jewellery auctions from Gemporia your family jeweller.</desc>
-  </programme>
-<programme channel="HobbyMaker.uk" start="20261203220000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Emlems</title>
-    <desc lang="en">Join Emma for unique dies, stamps, stickers, paper pads, UV DTFs and more. Don't miss out on these fabulous shows.</desc>
-    <icon src="http://img.freeviewplay.net/ec080cca113dc6864e81c5cb56b4a0c04?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
     <title lang="en">Hunkydory</title>
@@ -22642,16 +22482,6 @@
 <programme channel="JewelleryMaker.uk" start="20261210230000 +0000" stop="20261211000000 +0000">
     <title lang="en">JewelleryMaker Replay</title>
     <desc lang="en">A replay of today's highlights.</desc>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/18f0ccbf-968b-4fde-bf30-fada414b7d1e/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261203223000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Core Kyoto</title>
-    <desc lang="en">One Kyoto Buddhist sculpture workshop, founded in 1962, is run by 3rd and 4th generation artisans of a family dedicated to sculpting and adorning an extraordinary array of Buddhist deities.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c3f08b17-f6e7-4299-8153-279192d0c9d0/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261203230000 +0000" stop="20261203233000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -24920,9 +24750,6 @@
     <desc lang="en">Go behind the scenes at Japan's most popular and intriguing places. Discover world-class expertise and advanced technology, driven by imagination, dedication, and attention to detail.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2e8f4990-5f81-4a9f-acc9-eeb6213e1509/cover"/>
   </programme>
-<programme channel="QVC.uk" start="20261203210000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Ruth Langsford New Nightwear and Lounge</title>
-  </programme>
 <programme channel="QVC.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
     <title lang="en">The Christmas Grotto</title>
     <desc lang="en">Whether indoors or outdoors, traditional or modern, Christmas Grotto has it all. The show features animated characters, lighting, fibre optics, Christmas trees, sound and motion-activated toys</desc>
@@ -25482,10 +25309,6 @@
 <programme channel="QVC.uk" start="20261210230000 +0000" stop="20261211000000 +0000">
     <title lang="en">Fashion Brands Deals-Offer Ends Today</title>
     <desc lang="en">Don't miss our amazing fashion brand offers. You'll find some top brands here at QVC, but hurry - the offers end today!</desc>
-  </programme>
-<programme channel="QVCBeauty.uk" start="20261203220000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Dyson Haircare</title>
-    <desc lang="en">Tune in to see Dyson's ground-breaking Supersonic hairdryer and Airwrap styling tool. Discover how quick and quiet drying or styling your hair can be with these intelligent tools.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
     <title lang="en">Beauty Gift Edit</title>
@@ -26163,10 +25986,6 @@
     <title lang="en">Best Of QVC Beauty</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCExtra.uk" start="20261203220000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Accessories Gift Hall</title>
-    <desc lang="en">Find the perfect gift with fashion accessories by some of our most sought-after brands. From chic purses and wallets to cosy PJs and slippers, there's something for everyone.</desc>
-  </programme>
 <programme channel="QVCExtra.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
     <title lang="en">DIY Gifts &amp; Gadgets</title>
     <desc lang="en">Stay tuned for practical gifts for home-improvers, as well as top tips and innovative ideas from QVC's resident experts.</desc>
@@ -26843,10 +26662,6 @@
     <title lang="en">Best of QVC Extra</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCStyle.uk" start="20261203220000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Step into Style with Sam</title>
-    <desc lang="en">Join stylish Samantha Ovens as she brings fresh fashion finds, easy outfit ideas and confidence-boosting tips to help you refresh your wardrobe and express your personal style every day.</desc>
-  </programme>
 <programme channel="QVCStyle.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
     <title lang="en">Sleepwear</title>
     <desc lang="en">Update your nightwear with our fabulous selection from some top brands. From comfy pyjamas and soft, stylish nightdresses to slouchy robes and more, we've got you covered.</desc>
@@ -27522,18 +27337,6 @@
 <programme channel="QVCStyle.uk" start="20261210230000 +0000" stop="20261211000000 +0000">
     <title lang="en">Best of QVC Style</title>
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
-  </programme>
-<programme channel="S4C.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">Portmeirion</title>
-    <desc lang="en">Mae penwythnos dathlu canmlwyddiant Portmeirion wedi cyrraedd. The team prepare to turn the village back into the wonderful world of The Prisoner.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/055d8392-3bc7-4f33-b659-ee22e17b1fe9/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261203223000 +0000" stop="20261203230500 +0000">
-    <title lang="en">Sgwrs Dan y Lloer</title>
-    <desc lang="en">Mae Elin Fflur yn sgwrsio efo'r cyflwynydd a'r rhedwraig sydd wedi torri bob record eleni - Angharad Mair. Elin Fflur chats to presenter and runner, Angharad Mair.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/afeaa8e2-9394-4527-aa6a-2b6582dbe5f2/cover"/>
-    <episode-num system="xmltv_ns">7.0.0</episode-num>
-    <episode-num system="onscreen">S8E1</episode-num>
   </programme>
 <programme channel="S4C.uk" start="20261203230500 +0000" stop="20261204001000 +0000">
     <title lang="en">Cyrraedd Cymru</title>
@@ -29855,20 +29658,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261203210000 +0000" stop="20261203223500 +0000">
-    <title lang="en">I'm a Celebrity Get Me Out of Here!</title>
-    <desc lang="en">Ricky Wilson and Chloe Burrows tackle Sickening Seasonings, in a bid to win stars for camp. However, with snakes involved, will they be able to hold their nerve? Plus, Ant and Dec assess the latest developments in camp as pressure builds on the remaining nine celebrities hoping to reach the final</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/94f3a4d8-edb3-5fa1-9b11-89abd43f4fc4.jpg"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261203223500 +0000" stop="20261203230500 +0000">
-    <title lang="en">ITV News at Ten; Weather</title>
-    <desc lang="en">A fresh perspective on the major stories of the day, featuring national and international news, with reports and analysis from ITV's correspondents</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/2b3c63b3-ebff-56d2-8649-32655725d1ab.jpg"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261203230500 +0000" stop="20261203232000 +0000">
-    <title lang="en">STV News; Weather</title>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/a49e822d-abf3-56bf-905b-c940ead1d15a.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261203232000 +0000" stop="20261203235000 +0000">
     <title lang="en">Energy Squeeze: How to Cut Your Bills - Tonight</title>
     <desc lang="en">With energy bills putting pressure on household budgets, and with further increases to come, could viewers be paying more than they need to? Adam Shaw meets families struggling with rising costs, and uncovers the changes that could save households hundreds of pounds</desc>
@@ -30720,16 +30509,6 @@
     <desc lang="en">Action thriller starring Bruce Willis. When a rogue former government agent threatens to bring the United States computer infrastructure to its knees, it falls to cop John McClane and a young hacker to prevent potential disaster. But can the mix of old-school, tough-guy policing and modern computer expertise foil a group that will stop at nothing?</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/8d50ce32-186d-52a3-9e5a-6815cc8e1cc3.jpg"/>
     <category lang="en">Movie</category>
-  </programme>
-<programme channel="SkyNews.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">The Wrap With Anna Botting</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/80ae8497-669e-49fa-8b9a-d0173dc9ac97/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261203223000 +0000" stop="20261203230000 +0000">
-    <title lang="en">The Wrap With Anna Botting</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5f3032a0-5036-4e2e-b6de-41b9e5ab6d31/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261203230000 +0000" stop="20261203233000 +0000">
     <title lang="en">The Wrap With Anna Botting</title>
@@ -32141,10 +31920,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2b18216e-71a2-4e8e-89c4-b7a33e41e473/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261203220000 +0000" stop="20261203223000 +0000">
-    <title lang="en">Joseph Prince</title>
-    <desc lang="en">Paster Joseph Prince from New Creation Church in Singapore. Join him as he teaches about pure unadulterated grace, desiring to see people blessed by the Lord.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261203223000 +0000" stop="20261203233000 +0000">
     <title lang="en">Better Together</title>
     <desc lang="en">Better Together is TBN's first daily original program made by women for women! We discuss faith, family, friends and so much more-no topic is off limits.</desc>
@@ -33313,10 +33088,6 @@
     <title lang="en">True North</title>
     <desc lang="en">A community that gathers to minister to the heart of God. Our desire is to create spontaneous moments of worship and teaching that invites His manifest presence into the homes of people.</desc>
   </programme>
-<programme channel="TJC.uk" start="20261203220000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Fashion Edit with Marina</title>
-    <desc lang="en">...Marina. Discover the latest fashion trends, stylish wardrobe essentials and effortlessly chic looks for every occasion.</desc>
-  </programme>
 <programme channel="TJC.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
     <title lang="en">Fashion Edit with Marina</title>
     <desc lang="en">...Marina. Discover the latest fashion trends, stylish wardrobe essentials and effortlessly chic looks for every occasion.</desc>
@@ -33992,13 +33763,6 @@
 <programme channel="TJC.uk" start="20261210230000 +0000" stop="20261211000000 +0000">
     <title lang="en">TJC Trust, Joy &amp; Community</title>
     <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261203220000 +0000" stop="20261203230000 +0000">
-    <title lang="en">Murder UK</title>
-    <desc lang="en">At 15, James Fairweather, obsessed with murder, turned fantasies into reality. He killed two random strangers in Colchester before police stopped his terrifying spree. S3, Ep6</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9b7d99d8-319c-4399-ac81-7aba96ddfd4d/cover"/>
-    <episode-num system="xmltv_ns">2.5.0</episode-num>
-    <episode-num system="onscreen">S3E6</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261203230000 +0000" stop="20261204000000 +0000">
     <title lang="en">Murder UK</title>
