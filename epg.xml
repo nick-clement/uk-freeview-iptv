@@ -136,13 +136,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Seirm</title>
-    <desc lang="en">4/4. With performances from Genticorum, Pine Tree Flyers, Kathryn Tickell &amp; The Darkening, Tim O'Brien &amp; Jan Fabricius and Katie Macfarlane.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c3657e51-f73c-382b-8ea4-01b61da73262/cover"/>
-    <episode-num system="xmltv_ns">9.3.0</episode-num>
-    <episode-num system="onscreen">S10E4</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261205000000 +0000" stop="20261205060000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -1173,11 +1166,6 @@
     <episode-num system="xmltv_ns">2025.25.0</episode-num>
     <episode-num system="onscreen">S2026E26</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261204224500 +0000" stop="20261204234500 +0000">
-    <title lang="en">Danny Thompson - 70 Years Serving the Song</title>
-    <desc lang="en">Documentary about influential but unsung British musician Danny Thompson. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f4a6eae5-7643-4f8c-b856-04b0e4204b6b/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261204234500 +0000" stop="20261205004000 +0000">
     <title lang="en">Singer-Songwriters at the BBC</title>
     <desc lang="en">3/4. Compilation of performances from 1970s singer-songwriters, including Donovan, Buffy Sainte-Marie, Carole King, James Taylor, Jimmy Webb, Rod Stewart, Lee Hazlewood and John Martyn.</desc>
@@ -1720,16 +1708,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/fa2a908a-e27e-3ce6-9939-3ea418c5eb9b/cover"/>
     <episode-num system="xmltv_ns">1976.8.0</episode-num>
     <episode-num system="onscreen">S1977E9</episode-num>
-  </programme>
-<programme channel="BBCNews.uk" start="20261204230000 +0000" stop="20261204233000 +0000">
-    <title lang="en">BBC World News America</title>
-    <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/75e011d5-637b-4b3c-ac96-07792943947f/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261204233000 +0000" stop="20261205000000 +0000">
-    <title lang="en">The President's Path</title>
-    <desc lang="en">Nvidia boss Jensen Huang appears before US senators. He faces questions from lawmakers after admitting having an affair with a woman suspected of being a Chinese spy.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/549ab2e2-aef3-405e-8515-71a10ac873c4/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261205000000 +0000" stop="20261205003000 +0000">
     <title lang="en">BBC News</title>
@@ -3476,13 +3454,6 @@
     <desc lang="en">Join Caitríona Perry and Sumi Somaskanda for a dynamic weekly discussion on the US presidency.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/71105ff4-b06c-4eda-ab67-7cbc6ac4d30a/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261204224000 +0000" stop="20261204233000 +0000">
-    <title lang="en">The Graham Norton Show</title>
-    <desc lang="en">Oscar-winning director Danny Boyle, double Oscar nominee Samantha Morton, double Emmy winner Matthew Rhys, and comedian and author Miranda Hart join Graham on his sofa. With music from Ashe.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6c3bdde7-8d72-4a36-a18c-30bcd8863f26/cover"/>
-    <episode-num system="xmltv_ns">33.10.0</episode-num>
-    <episode-num system="onscreen">S34E11</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261204233000 +0000" stop="20261205005500 +0000">
     <title lang="en">Planes, Trains and Automobiles</title>
     <desc lang="en">When bad weather grounds all planes, an uptight advertising man and a laid-back shower curtain ring salesman must get home to Chicago before Thanksgiving. Contains strong language. [1987]</desc>
@@ -4536,13 +4507,6 @@
     <episode-num system="xmltv_ns">2025.567.0</episode-num>
     <episode-num system="onscreen">S2026E568</episode-num>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261204224000 +0000" stop="20261204233000 +0000">
-    <title lang="en">The Graham Norton Show</title>
-    <desc lang="en">Oscar-winning director Danny Boyle, double Oscar nominee Samantha Morton, double Emmy winner Matthew Rhys, and comedian and author Miranda Hart join Graham on his sofa. With music from Ashe.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6c3bdde7-8d72-4a36-a18c-30bcd8863f26/cover"/>
-    <episode-num system="xmltv_ns">33.10.0</episode-num>
-    <episode-num system="onscreen">S34E11</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261204233000 +0000" stop="20261205005500 +0000">
     <title lang="en">Planes, Trains and Automobiles</title>
     <desc lang="en">When bad weather grounds all planes, an uptight advertising man and a laid-back shower curtain ring salesman must get home to Chicago before Thanksgiving. Contains strong language. [1987]</desc>
@@ -5595,13 +5559,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/ed505f4e-a7d9-4de6-bfda-1eac09a6f927/cover"/>
     <episode-num system="xmltv_ns">2025.567.0</episode-num>
     <episode-num system="onscreen">S2026E568</episode-num>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261204224000 +0000" stop="20261204233000 +0000">
-    <title lang="en">The Graham Norton Show</title>
-    <desc lang="en">Oscar-winning director Danny Boyle, double Oscar nominee Samantha Morton, double Emmy winner Matthew Rhys, and comedian and author Miranda Hart join Graham on his sofa. With music from Ashe.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6c3bdde7-8d72-4a36-a18c-30bcd8863f26/cover"/>
-    <episode-num system="xmltv_ns">33.10.0</episode-num>
-    <episode-num system="onscreen">S34E11</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261204233000 +0000" stop="20261205005500 +0000">
     <title lang="en">Planes, Trains and Automobiles</title>
@@ -6669,13 +6626,6 @@
     <episode-num system="xmltv_ns">2025.567.0</episode-num>
     <episode-num system="onscreen">S2026E568</episode-num>
   </programme>
-<programme channel="BBCOneWest.uk" start="20261204224000 +0000" stop="20261204233000 +0000">
-    <title lang="en">The Graham Norton Show</title>
-    <desc lang="en">Oscar-winning director Danny Boyle, double Oscar nominee Samantha Morton, double Emmy winner Matthew Rhys, and comedian and author Miranda Hart join Graham on his sofa. With music from Ashe.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6c3bdde7-8d72-4a36-a18c-30bcd8863f26/cover"/>
-    <episode-num system="xmltv_ns">33.10.0</episode-num>
-    <episode-num system="onscreen">S34E11</episode-num>
-  </programme>
 <programme channel="BBCOneWest.uk" start="20261204233000 +0000" stop="20261205005500 +0000">
     <title lang="en">Planes, Trains and Automobiles</title>
     <desc lang="en">When bad weather grounds all planes, an uptight advertising man and a laid-back shower curtain ring salesman must get home to Chicago before Thanksgiving. Contains strong language. [1987]</desc>
@@ -7729,11 +7679,6 @@
     <episode-num system="xmltv_ns">2025.567.0</episode-num>
     <episode-num system="onscreen">S2026E568</episode-num>
   </programme>
-<programme channel="BBCParliament.uk" start="20261204224500 +0000" stop="20261204232500 +0000">
-    <title lang="en">Scottish Parliament - NHS Simplification Statement</title>
-    <desc lang="en">The statement on cutting 14 territorial health boards down to two Strategic Health Boards.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6c1a70ba-6710-4993-9653-60b2beca1a4d/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261204232500 +0000" stop="20261205012000 +0000">
     <title lang="en">Scottish Parliament - Future of Health and Care Debate</title>
     <desc lang="en">Coverage of the debate in the Scottish Parliament on the future of health and care, from Wednesday 2 December.</desc>
@@ -8239,18 +8184,6 @@
     <desc lang="en">Highlights from the Scottish Parliament.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/63565222-1f7f-4623-bef3-1785543eaa79/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261204230000 +0000" stop="20261204233000 +0000">
-    <title lang="en">Breaking the News</title>
-    <desc lang="en">Val McDermid, Ignacio Lopez, Elaine Malcolmson and Jamie MacDonald join Des Clarke to break down the week's news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/af1121a3-4bd7-41aa-bc71-e504d55ad05d/cover"/>
-    <episode-num system="xmltv_ns">15.8.0</episode-num>
-    <episode-num system="onscreen">S16E9</episode-num>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261204233000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Two Doors Down Christmas Special</title>
-    <desc lang="en">When Eric and Beth put their tree up earlier than usual, they unwittingly kick off Christmas in Latimer Crescent. Contains strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e65871c-b981-446e-ae15-6e360f29db70/cover"/>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261205000000 +0000" stop="20261205060000 +0000">
     <title lang="en">This is BBC Scotland</title>
     <desc lang="en">Highlights from the BBC Scotland channel.</desc>
@@ -8727,13 +8660,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/0d72f0f0-b936-4fc4-890f-7bae0e809d42/cover"/>
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261204230500 +0000" stop="20261204234000 +0000">
-    <title lang="en">Mrs Brown's Boys: Christmas Special 2020</title>
-    <desc lang="en">1/2. Agnes enters a competition to give an alternative Queen's speech. Contains some strong language and adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/894ff7b4-bad1-42c4-9622-d30e23d7ad9e/cover"/>
-    <episode-num system="xmltv_ns">2019.0.0</episode-num>
-    <episode-num system="onscreen">S2020E1</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261204234000 +0000" stop="20261205010500 +0000">
     <title lang="en">Absolutely Fabulous: The Movie</title>
@@ -9470,11 +9396,6 @@
     <title lang="en">In the Loop</title>
     <desc lang="en">A British minister accidentally backs a war on TV and then tries to prevent it. Contains very strong language. [2009]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0a72a1a8-ec5c-455f-bec1-773d3f6e22ba/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261204200000 +0000" stop="20261204235500 +0000">
-    <title lang="en">Snooker: UK Championship 2026</title>
-    <desc lang="en">Live coverage from day 7 of the 2026 UK Snooker Championship.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/159d25ef-8844-441c-95b9-3b5f9329fe34/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261204235500 +0000" stop="20261205015000 +0000">
     <title lang="en">The Krays</title>
@@ -10525,11 +10446,6 @@
     <title lang="en">Aftersun</title>
     <desc lang="en">Sophie is beginning to remember a formative holiday she took as a child. Contains some strong language. [2022]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b3601352-53d1-492c-8aff-4c97ce4ca506/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261204200000 +0000" stop="20261204235500 +0000">
-    <title lang="en">Snooker: UK Championship 2026</title>
-    <desc lang="en">Live coverage from day 7 of the 2026 UK Snooker Championship.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/159d25ef-8844-441c-95b9-3b5f9329fe34/cover"/>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261204235500 +0000" stop="20261205015000 +0000">
     <title lang="en">The Krays</title>
@@ -11600,13 +11516,6 @@
     <title lang="en">Aftersun</title>
     <desc lang="en">Sophie is beginning to remember a formative holiday she took as a child. Contains some strong language. [2022]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b3601352-53d1-492c-8aff-4c97ce4ca506/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Proof Is Out There: Unexplained Edition</title>
-    <desc lang="en">Supernatural Forces: Tony Harris and experts probe chilling paranormal footage, from a ghostly child in Savannah to a toddler speaking with her deceased uncle and a spinning jar. (S1, ep 4)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/560c902c-68b9-4229-a7f8-9dbedbf24cb0/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">Haunted Hospitals</title>
@@ -13166,11 +13075,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/f9e1417a-0b8b-483f-a5d3-b771384d2665/cover"/>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
     <episode-num system="onscreen">S1E5</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Bloomberg Wall Street Week</title>
-    <desc lang="en">A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b9dc447e-659c-4b86-b641-d440afaafab2/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261205000000 +0000" stop="20261205003000 +0000">
     <title lang="en">The Circuit</title>
@@ -19790,16 +19694,6 @@
 <programme channel="CBeebies.uk" start="20261211185800 +0000" stop="20261212005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261204230823 +0000" stop="20261204233339 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_947437043_14_20250604T152427808Z_99_imageprocessorclient-tvplus-linear-6fb5b47f79-m7gkj.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261204233339 +0000" stop="20261204235859 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_1_20250901T060515477Z_112_imageprocessorclient-tvplus-linear-5db7c6bc99-2fhcs.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261204235859 +0000" stop="20261205002419 +0000">
     <title>Lego DREAMZzz</title>
     <desc>The Dream World is under attack from the Nightmare King.</desc>
@@ -20070,10 +19964,40 @@
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261204211930 +0000" stop="20261204231503 +0000">
-    <title>Wanted: Dead or Alive</title>
-    <desc>(1986) Explosive 80s action with Rutger Hauer and Gene Simmons. Business is booming for legendary bounty hunter Nick Randall - but there will be hell to pay when the CIA turn this hunter into prey...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2271934263_0_20261010T150732664Z_135_imageprocessorclient-tvplus-linear-b5879c6c6-pcrmw.jpeg"/>
+<programme channel="GBBC430000128" start="20261205102244 +0000" stop="20261205103216 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261205103216 +0000" stop="20261205104148 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261205104148 +0000" stop="20261205105120 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261205105120 +0000" stop="20261205110052 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261205110052 +0000" stop="20261205111024 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261205111024 +0000" stop="20261205111956 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261205111956 +0000" stop="20261205112928 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261204231503 +0000" stop="20261205005917 +0000">
     <title>Jack Hunter And The Lost Treasure Of Ugarit</title>
@@ -20110,11 +20034,6 @@
     <title>Angel and the Badman</title>
     <desc>(1947) Western with the legendary John Wayne. A wounded gunslinger is taken in by a Quaker girl, who inspires him to give up his old ways - until his past catches up with him and puts her in danger.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1386201396_0_20251128T112255684Z_60_imageprocessorclient-tvplus-linear-85d7d49859-2blcr.jpeg"/>
-  </programme>
-<programme channel="GBBC900008L9" start="20261204214113 +0000" stop="20261204231716 +0000">
-    <title>A Glenbrooke Christmas</title>
-    <desc>(2020) Romance with Autumn Reeser and Antonio Cupo. To escape the spotlight, an heiress takes an incognito trip to her mum's hometown. But 'normal' life gets tricky as sparks fly with the fire chief..</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2408160069_0_20261127T131632393Z_65_imageprocessorclient-tvplus-linear-b5879c6c6-djnqj.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261204231716 +0000" stop="20261205005216 +0000">
     <title>Oh Christmas Tree</title>
@@ -20155,11 +20074,6 @@
     <title>The Mistletoe Promise</title>
     <desc>(2016) Romance starring Jaime King. Two Christmas haters agree to navigate the season together - but with the magic of the season beginning to take hold, will love also be on the cards?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485264703_0_20231015T125635002Z_28.jpeg"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Patrick Christys Tonight Late Edition</title>
-    <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3875d492-3c09-46be-847c-0b588249abdc/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261205000000 +0000" stop="20261205030000 +0000">
     <title lang="en">The Late Show Live</title>
@@ -20580,10 +20494,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c5436367-3fa2-465c-86ef-541127937ca4/cover"/>
-  </programme>
-<programme channel="GemsTV.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Amazing Deals with Jeff Hayden</title>
-    <desc lang="en">Immerse yourself in an exclusive auction showcase, where we unveil a treasure trove of unbeatable jewellery deals on live television. as we bring you Amazing Deals with Jeff Hayden, where you can d...</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">Amazing Deals with Jeff Hayden</title>
@@ -21256,11 +21166,6 @@
 <programme channel="GemsTV.uk" start="20261211230000 +0000" stop="20261212000000 +0000">
     <title lang="en">Amazing Deals with Jeff Hayden</title>
     <desc lang="en">Immerse yourself in an exclusive auction showcase, where we unveil a treasure trove of unbeatable jewellery deals on live television. as we bring you Amazing Deals with Jeff Hayden, where you can d...</desc>
-  </programme>
-<programme channel="HobbyMaker.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Carnation Crafts</title>
-    <desc lang="en">Embrace your creativity with the Carnation Crafts USB collection, packed with high-quality card making SVG files for use with your electronic cutting machine.</desc>
-    <icon src="http://img.freeviewplay.net/e04acb1d8d618d65f9ebf3faaca089afe?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">Silvar Designs</title>
@@ -22007,10 +21912,6 @@
     <desc lang="en">Join Paul for a Creative Groovi Hour! Watch as he crafts beautiful parchment designs using the Groovi system - perfect for adding a personal touch to your handmade projects.</desc>
     <icon src="http://img.freeviewplay.net/e85cbc5fd1cc2db67ceaa28f5bfcf73ed?w=800"/>
   </programme>
-<programme channel="JewelleryMaker.uk" start="20261204220000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Jewellery Maker Repeats</title>
-    <desc lang="en">Jewellery Maker Repeats.</desc>
-  </programme>
 <programme channel="JewelleryMaker.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">Jewellery Maker Repeats</title>
     <desc lang="en">Jewellery Maker Repeats.</desc>
@@ -22590,21 +22491,6 @@
 <programme channel="JewelleryMaker.uk" start="20261211220000 +0000" stop="20261212000000 +0000">
     <title lang="en">Jewellery Maker Repeats</title>
     <desc lang="en">Jewellery Maker Repeats.</desc>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261204231000 +0000" stop="20261204231500 +0000">
-    <title lang="en">Chatroom Japan</title>
-    <desc lang="en">A Chinese woman living in Japan holds gatherings for Chinese children with the goal of boosting their confidence in their international background.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f1699b84-0568-3a04-9276-d657e2931f3b/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261204231500 +0000" stop="20261204233000 +0000">
-    <title lang="en">Japan's Top Inventions</title>
-    <desc lang="en">Discover the stories behind renowned Japanese products alongside our reporter. This time: ceramic masterpiece panels.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/10a09f56-d472-4249-9f22-de41ec0908ce/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261204233000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Japanology Plus</title>
-    <desc lang="en">Once a poor fisher boy, John Manjiro became the first Japanese person to receive a formal education in the US and played a key role in Japan's modernisation. Peter Barakan visits his hometown in Tosa.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3de37493-41fb-4b15-870a-1065d51fa146/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261205000000 +0000" stop="20261205001000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -24908,9 +24794,6 @@
     <desc lang="en">Peter Barakan visits the region of Tosa, famous for the mighty Kuroshio Current and bonito fishing. It is also the place where the high priest Kobo Daishi is said to have attained enlightenment.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b8549c80-5d31-4b7a-8bd0-5d9abc2a5096/cover"/>
   </programme>
-<programme channel="QVC.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Up to 30% off High Street Brands</title>
-  </programme>
 <programme channel="QVC.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">The Jewellery Box</title>
     <desc lang="en">The Jewellery Box</desc>
@@ -25486,10 +25369,6 @@
 <programme channel="QVC.uk" start="20261211230000 +0000" stop="20261212000000 +0000">
     <title lang="en">Kim &amp; Co</title>
     <desc lang="en">Join designer Kim Mendelson as she presents her latest lines. Daytime chic to evening sophistication, weekend comfort to party glamour, the Kim &amp; Co collection is designed for every aspect of life.</desc>
-  </programme>
-<programme channel="QVCBeauty.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Beauty Gift Edit</title>
-    <desc lang="en">Looking for that perfect beauty gift? Discover gorgeous cosmetics, innovative beauty tools plus the pick of our cult products. There's something for every beauty lover in our Gift Edit.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">Must Have Beauty Gifts</title>
@@ -26163,10 +26042,6 @@
     <title lang="en">Best Of QVC Beauty</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCExtra.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Sleepwear</title>
-    <desc lang="en">Update your nightwear with our fabulous selection from some top brands. From comfy pyjamas and soft, stylish nightdresses to slouchy robes and more, we've got you covered.</desc>
-  </programme>
 <programme channel="QVCExtra.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">Top Tech Gifts for Everyone</title>
     <desc lang="en">Discover our range of innovative hi-tech gifts, carefully selected to please the gadget-lover in your life.</desc>
@@ -26839,10 +26714,6 @@
     <title lang="en">Best of QVC Extra</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCStyle.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Butler &amp; Wilson Fashion Jewellery</title>
-    <desc lang="en">Designed and made in London, this range of couture fashion jewellery by the renowned Simon Wilson includes larger-than-life crystal-set pieces.</desc>
-  </programme>
 <programme channel="QVCStyle.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">Accessories Gift Hall</title>
     <desc lang="en">Find the perfect gift with fashion accessories by some of our most sought-after brands. From chic purses and wallets to cosy PJs and slippers, there's something for everyone.</desc>
@@ -27514,18 +27385,6 @@
 <programme channel="QVCStyle.uk" start="20261211230000 +0000" stop="20261212000000 +0000">
     <title lang="en">Best of QVC Style</title>
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
-  </programme>
-<programme channel="S4C.uk" start="20261204215000 +0000" stop="20261204233000 +0000">
-    <title lang="en">Pencampwriaeth Dartiau y Byd 2026</title>
-    <desc lang="en">Heno cawn fwynhau cyffro dwy gêm o'r Chwarteri. Ymunwch a'r tîm yn fyw o Ganolfan Lakeside. The last two matches from the Quarter Finals of both the Men's and Women's Championships.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bde20a69-5d36-49f4-bf1b-3a660091e87a/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261204233000 +0000" stop="20261205000500 +0000">
-    <title lang="en">Cartrefi Cymru - Y Gelli Gandryll</title>
-    <desc lang="en">Aled Samuel a'r hanesydd adeiladau,Dr Bethan Scorey sy'n edrych ar gartrefi ac adeiladau yn Y Gelli Gandryll. We visit homes, buildings and Booth's bookshop in the market town of Hay-on-wye.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6169a8bb-c742-4360-808a-5c92da170d3d/cover"/>
-    <episode-num system="xmltv_ns">2.1.0</episode-num>
-    <episode-num system="onscreen">S3E2</episode-num>
   </programme>
 <programme channel="S4C.uk" start="20261205000500 +0000" stop="20261205010500 +0000">
     <title lang="en">Teleshopping</title>
@@ -29868,10 +29727,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261204231000 +0000" stop="20261204232000 +0000">
-    <title lang="en">STV News; Weather</title>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/a49e822d-abf3-56bf-905b-c940ead1d15a.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261204232000 +0000" stop="20261205005500 +0000">
     <title lang="en">A Good Day to Die Hard</title>
     <desc lang="en">Action thriller starring Bruce Willis. Tough cop John McClane travels to Moscow to help his estranged son, who has somehow become embroiled in an assassination plot. But when McClane senior arrives he discovers that junior is in much deeper than he imagined.</desc>
@@ -30713,16 +30568,6 @@
     <title lang="en">I'm a Celebrity Get Me Out of Here! Coming Out</title>
     <desc lang="en">Ant and Dec present a behind-the-scenes look at what happens when the contestants leave the jungle to return to VIP paradise. The programme meets the stars' friends and family as they wait for their return and follows each star as they are voted off and return to the lap of luxury</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/b76edfd3-1261-5c8f-8892-3ec16528e4a9.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261204230000 +0000" stop="20261204233000 +0000">
-    <title lang="en">The Wrap With Gillian Joseph</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/77292240-7e87-41d8-a989-d78c5294e863/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261204233000 +0000" stop="20261205000000 +0000">
-    <title lang="en">The Wrap With Gillian Joseph</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/574db47e-e54c-45f4-bab5-10c6db0866a7/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">Sky News</title>
@@ -32124,14 +31969,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a06db0a7-a10c-409a-944b-7f0ad89ee4b5/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261204223000 +0000" stop="20261204233000 +0000">
-    <title lang="en">Better Together</title>
-    <desc lang="en">Better Together is TBN's first daily original program made by women for women! We discuss faith, family, friends and so much more-no topic is off limits.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261204233000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Guy Stein Gospel Show</title>
-    <desc lang="en">Join Guy Stein as he empowers viewers to live a life healed, sealed, saved, transformed, and empowered by encountering the power of the Gospel.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261205000000 +0000" stop="20261205003000 +0000">
     <title lang="en">The Sacred Slow</title>
     <desc lang="en">The Sacred Slow is an invitation to slow down and rediscover a consistent and more intimate relationship with God.</desc>
@@ -33292,10 +33129,6 @@
     <title lang="en">Guy Stein Gospel Show</title>
     <desc lang="en">Join Guy Stein as he empowers viewers to live a life healed, sealed, saved, transformed, and empowered by encountering the power of the Gospel.</desc>
   </programme>
-<programme channel="TJC.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Only Under-9 Event of the ...</title>
-    <desc lang="en">...of the Year with Alexandria. Amazing value meets meaningful giving in the only Under-£9 event of the year, where every purchase feeds.</desc>
-  </programme>
 <programme channel="TJC.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">Christmas is Coming with with Alexandria</title>
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
@@ -33967,13 +33800,6 @@
 <programme channel="TJC.uk" start="20261211230000 +0000" stop="20261212000000 +0000">
     <title lang="en">TJC Trust, Joy &amp; Community</title>
     <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Murder UK</title>
-    <desc lang="en">Hannegret Donnelly secretly abused her husband for years in Buckinghamshire. He was found dead with 78 injuries, exposing the systematic domestic cruelty. S3, Ep10</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/afaa66e9-ac17-44b8-84ad-0394aa87af91/cover"/>
-    <episode-num system="xmltv_ns">2.9.0</episode-num>
-    <episode-num system="onscreen">S3E10</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="en">UK Crime Files: Murder - A Fight For Justice</title>
