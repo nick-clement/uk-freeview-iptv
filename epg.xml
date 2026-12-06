@@ -136,25 +136,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261205233000 +0000" stop="20261206001500 +0000">
-    <title lang="en">Ro Thrath don t-Saoghal/Born too Soon</title>
-    <desc lang="en">4/4. Premature twins Hughie and Brodie fight for survival, and Méabh needs heart surgery. Contains some scenes which some viewers may find upsetting.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/23e0d66f-6446-4c8c-a2c6-d1090fed637a/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261206001500 +0000" stop="20261206002000 +0000">
-    <title lang="en">Skipinnish aig a' Chaisteal (Shorts)</title>
-    <desc lang="en">5/10. Skipinnish le The Atholl Set aig cuirm-chiùil bho Chaisteal Dhùn Èideann. Skipinnish perform The Atholl Set at a concert from Edinburgh Castle.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e570badc-8d11-49ee-ac6c-e2480b960240/cover"/>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261206002000 +0000" stop="20261206004000 +0000">
-    <title lang="en">Binneas - Na Trads</title>
-    <desc lang="en">8/8. Mec Lir bring the Trad Awards 2025 to a close. Featured tracks include Smash, Flashback and No Kings/No Masters.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/da62cd21-7d0e-4979-b565-c2aa5129a4dc/cover"/>
-    <episode-num system="xmltv_ns">12.7.0</episode-num>
-    <episode-num system="onscreen">S13E8</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261206004000 +0000" stop="20261206010000 +0000">
     <title lang="en">Binneas - Na Trads</title>
     <desc lang="en">5/8. Màiri NicAonghais agus còmhlan-ciùil aig Duaisean nan Trads, 2025. Featuring Mairi MacInnes and band recorded at the Trad Awards in 2025.</desc>
@@ -1157,16 +1138,6 @@
     <desc lang="en">Eòghann MacEunraig le ceòl agus cleasachd bho Tatù Rìoghail Armailteach Dhùn Èideann. Ewen Henderson presents highlights from the Royal Edinburgh Military Tattoo 2025.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2bd321de-c295-4dd1-88c6-7a2cba3be27b/cover"/>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261205233500 +0000" stop="20261206000500 +0000">
-    <title lang="en">Woman of Stone: A Ghost Story for Christmas</title>
-    <desc lang="en">Edith Nesbit recounts the chilling tale of newlywed Victorians Jack and Laura and the legend of two marble tomb effigies who are said to rise each year and walk.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9eac934c-5cbf-48c1-9e04-33c436593fab/cover"/>
-  </programme>
-<programme channel="BBCFourHD.uk" start="20261206000500 +0000" stop="20261206003500 +0000">
-    <title lang="en">Lot No 249: A Ghost Story for Christmas</title>
-    <desc lang="en">Can experiments bring the breath of life to the horrifying bag of bones, Lot No 249? Contains horror.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e1a7203-89bb-3fdd-83ac-5ede08e0c1ed/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261206003500 +0000" stop="20261206013500 +0000">
     <title lang="en">M.R. James: Ghost Writer</title>
     <desc lang="en">Mark Gatiss steps into the mind of M.R. James, the English master of the supernatural tale, attempting to uncover the inspiration behind stories that chill readers a century on.</desc>
@@ -1708,11 +1679,6 @@
     <title lang="en">What We Were Watching: Christmas 1984</title>
     <desc lang="en">Grace Dent presents another festive fun-packed dash through the BBC's archives.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/56b60248-aa19-4a0f-a382-87ca45094c3d/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261206000000 +0000" stop="20261206003000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b09bc860-9613-4046-9a89-1da54c9b1792/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261206003000 +0000" stop="20261206010000 +0000">
     <title lang="en">Arts in Motion</title>
@@ -7678,11 +7644,6 @@
     <desc lang="en">A rescue mission to the bottom of the ocean is attacked by a massive prehistoric shark previously believed to be extinct for over two million years. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d5c408a7-2efb-4cc7-a318-d6ac7f3de95d/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261206000000 +0000" stop="20261206003500 +0000">
-    <title lang="en">Scottish First Minister's Questions</title>
-    <desc lang="en">Questions in the Scottish Parliament from backbench MSPs to John Swinney, the first minister, on Tuesday 1 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cd39cb5d-2eeb-460d-9d04-8d0a77ec7ab0/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261206003500 +0000" stop="20261206011500 +0000">
     <title lang="en">Scottish First Minister's Questions</title>
     <desc lang="en">Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 3 December.</desc>
@@ -8641,20 +8602,6 @@
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261205235000 +0000" stop="20261206001500 +0000">
-    <title lang="en">Man Like Mobeen</title>
-    <desc lang="en">4/6. Mobeen recalls his first meeting with Khan and his early friendship with Eight and Nate. Contains some strong language and adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/441add82-3bd7-41a9-a49c-ea5ad0a44135/cover"/>
-    <episode-num system="xmltv_ns">4.3.0</episode-num>
-    <episode-num system="onscreen">S5E4</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261206001500 +0000" stop="20261206004000 +0000">
-    <title lang="en">Man Like Mobeen</title>
-    <desc lang="en">5/6. In Turkey, Istanbul offers many distractions, and Mobeen struggles to keep the gang focused on their mission to rescue Aqsa and kill Khan. Contains strong language and adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d9bf7eeb-0845-4388-bf21-20f3657b31a2/cover"/>
-    <episode-num system="xmltv_ns">4.4.0</episode-num>
-    <episode-num system="onscreen">S5E5</episode-num>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261206004000 +0000" stop="20261206011000 +0000">
     <title lang="en">Man Like Mobeen</title>
     <desc lang="en">6/6. Mobeen and the gang face Khan in a final showdown. Can Mobeen save Aqsa and his friends to get back home to the ends? Contains strong language and adult humour.</desc>
@@ -9355,11 +9302,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/c0e4a3a9-8429-41ae-b14b-7812eff0c0cb/cover"/>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
     <episode-num system="onscreen">S1E7</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261205232000 +0000" stop="20261206002000 +0000">
-    <title lang="en">Christmas Hits: The Videos That Sleighed</title>
-    <desc lang="en">From The Pogues to Paul McCartney, Wham! to Mariah Carey, this documentary reveals the magic and mayhem behind the making of the nation's favourite Christmas music videos.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eb897d87-4cc9-4287-829f-b1fac1ff2db7/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261206002000 +0000" stop="20261206010000 +0000">
     <title lang="en">TOTP2: Christmas</title>
@@ -10402,11 +10344,6 @@
     <desc lang="en">A collection of George Michael's best-loved and most acclaimed solo performances and Wham! classics, including such hits as Club Tropicana, Freedom, Faith, Outside and Amazing.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d73583c2-d95a-378e-b98a-f0a4772bd814/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261205232000 +0000" stop="20261206002000 +0000">
-    <title lang="en">Christmas Hits: The Videos That Sleighed</title>
-    <desc lang="en">From The Pogues to Paul McCartney, Wham! to Mariah Carey, this documentary reveals the magic and mayhem behind the making of the nation's favourite Christmas music videos.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eb897d87-4cc9-4287-829f-b1fac1ff2db7/cover"/>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261206002000 +0000" stop="20261206010000 +0000">
     <title lang="en">TOTP2: Christmas</title>
     <desc lang="en">A rundown of the greatest Christmas hits from the archive, introduced by Steve Wright.</desc>
@@ -11436,13 +11373,6 @@
     <title lang="en">George Michael at the BBC</title>
     <desc lang="en">A collection of George Michael's best-loved and most acclaimed solo performances and Wham! classics, including such hits as Club Tropicana, Freedom, Faith, Outside and Amazing.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d73583c2-d95a-378e-b98a-f0a4772bd814/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
-    <title lang="en">The Proof Is Out There</title>
-    <desc lang="en">Modern Day Dinosaur Sighting, Mysterious Lights Above Norway and Girl Punches Down Tree: Look into reports of a dinosaur, odd lights in Norway and a girl with immense strength. (S3, ep 1)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ca98ecc0-1f02-40b2-b6b8-f03200bd62e4/cover"/>
-    <episode-num system="xmltv_ns">2.0.0</episode-num>
-    <episode-num system="onscreen">S3E1</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261206000500 +0000" stop="20261206010000 +0000">
     <title lang="en">The Proof Is Out There</title>
@@ -12995,11 +12925,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/f88b9a0b-ba17-4ebd-991a-5c1fb8b3a93c/cover"/>
     <episode-num system="xmltv_ns">2.3.0</episode-num>
     <episode-num system="onscreen">S3E4</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261206000000 +0000" stop="20261206003000 +0000">
-    <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
-    <desc lang="en">Showcasing intimate conversations with business titans and sports champions that reveal their investment philosophies, missed opportunities and more. S4, Ep7</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3bed5b17-25a6-4351-8c4e-00d2b7e21e10/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206003000 +0000" stop="20261206010000 +0000">
     <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
@@ -19610,16 +19535,6 @@
 <programme channel="CBeebies.uk" start="20261212185800 +0000" stop="20261213005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261205234200 +0000" stop="20261206000720 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_947446894_3_20250604T152426969Z_81_imageprocessorclient-tvplus-linear-6fb5b47f79-xd9xm.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261206000720 +0000" stop="20261206003232 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_1_20250901T060515477Z_106_imageprocessorclient-tvplus-linear-5db7c6bc99-2fhcs.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261206003232 +0000" stop="20261206005752 +0000">
     <title>Lego DREAMZzz</title>
     <desc>The Dream World is under attack from the Nightmare King.</desc>
@@ -19910,13 +19825,35 @@
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261205230218 +0000" stop="20261206003509 +0000">
-    <title>Meteor Storm</title>
-    <desc>(2010) Sci-fi action adventure starring Kari Matchett. An astronomer works to save the city of San Francisco from total annihilation when a once-in-a-lifetime celestial event turns into a nightmare.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_503483337_0_20240830T094113256Z_33_imageprocessorclient-tvplus-linear-64ff86dd75-7dpw7.jpeg"/>
-    <rating>
-      <value>5</value>
-    </rating>
+<programme channel="GBBC430000128" start="20261206112336 +0000" stop="20261206113308 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261206113308 +0000" stop="20261206114240 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261206114240 +0000" stop="20261206115212 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261206115212 +0000" stop="20261206120144 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261206120144 +0000" stop="20261206121116 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261206121116 +0000" stop="20261206122048 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261206003509 +0000" stop="20261206021059 +0000">
     <title>Seattle Superstorm</title>
@@ -19958,10 +19895,10 @@
     <desc>An injured man clings to the rocks after falling into the ocean, and a head-on car collision leaves two tourists fighting for their lives. S5Ep5</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1246135786_0_20251009T114405785Z_40_imageprocessorclient-tvplus-linear-5db7c6bc99-cj6j4.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261205225655 +0000" stop="20261206003428 +0000">
-    <title>Christmas at Graceland</title>
-    <desc>(2018) Festive rom-com with Kellie Pickler. During a buisness trip to Memphis, Laurel runs into old flame Clay, a local musician. This reignites her passion for music... and maybe something more.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_507966320_0_20241011T145901509Z_91_imageprocessorclient-tvplus-linear-7cd5d896cc-b2mvx.jpeg"/>
+<programme channel="GBBC900007Q5" start="20261206112104 +0000" stop="20261206125445 +0000">
+    <title>Stealing Paradise</title>
+    <desc>(2011) Thriller starring Rachael Leigh Cook. A brilliant engineer's design is stolen and patented by her colleague. When he's found murdered, she becomes the prime suspect and must fight for her life.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1387553604_0_20251128T194529991Z_1_imageprocessorclient-tvplus-linear-85d7d49859-mrmsk.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261206003428 +0000" stop="20261206021115 +0000">
     <title>Christmas Crush</title>
@@ -19997,6 +19934,11 @@
     <title>Very British Christmas</title>
     <desc>(2019) Christmas romance with Rachel Shenton. A US opera star finds herself stranded at a handsome widower's BandB in Yorkshire. As Carnegie Hall calls and romance blooms, will it be career or love?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1158983982_0_20250829T143914913Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-7sngq.jpeg"/>
+  </programme>
+<programme channel="GBBC900008L9" start="20261206114502 +0000" stop="20261206132637 +0000">
+    <title>Holiday Wish Come True</title>
+    <desc>Two sisters' only wish is to spend the holidays as a family, forcing their divorced parents to work out their issues and find love again. Starring Schuyler Fisk (2018)</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
   </programme>
 <programme channel="GBNews.uk" start="20261206000000 +0000" stop="20261206030000 +0000">
     <title lang="en">The Late Show Live</title>
@@ -27360,13 +27302,6 @@
     <title lang="en">Best of QVC Style</title>
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
   </programme>
-<programme channel="S4C.uk" start="20261205233000 +0000" stop="20261206000500 +0000">
-    <title lang="en">Stiwdio 24/7</title>
-    <desc lang="en">Perfformiadau gan Aleighcia Scott, Los Blancos a Wrkhouse. Molly Palmer sy'n cyflwyno. Aleighcia Scott performs songs, along with sets by Los Blancos and Wrkhouse. Molly Palmer presents.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3534cc89-5a82-46f6-b7f6-8a7aff8af972/cover"/>
-    <episode-num system="xmltv_ns">1.3.0</episode-num>
-    <episode-num system="onscreen">S2E4</episode-num>
-  </programme>
 <programme channel="S4C.uk" start="20261206000500 +0000" stop="20261206010500 +0000">
     <title lang="en">Teleshopping</title>
     <desc lang="en">Home Shopping.</desc>
@@ -29756,11 +29691,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/f4937a47-7f0e-4e87-b2b4-8aa30d1eb416/cover"/>
     <episode-num system="xmltv_ns">1.4.0</episode-num>
     <episode-num system="onscreen">S2E5</episode-num>
-  </programme>
-<programme channel="STVCentral.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
-    <title lang="en">English Football League Highlights</title>
-    <desc lang="en">Action from the latest matches, including Bolton Wanderers v Blackburn Rovers at Toughsheet Community Stadium, Watford v Millwall at Vicarage Road and Charlton Athletic v Birmingham City at The Valley in the Championship</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/4921a562-7d18-57a8-a776-63caa0a7678b.jpg"/>
   </programme>
 <programme channel="STVCentral.uk" start="20261206000500 +0000" stop="20261206030000 +0000">
     <title lang="en">Shop on TV</title>
