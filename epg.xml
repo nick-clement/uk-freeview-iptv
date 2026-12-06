@@ -136,10 +136,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261206060000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Alba Today</title>
-    <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261206160000 +0000" stop="20261206161000 +0000">
     <title lang="en">Losgannan/Froglets</title>
     <desc lang="en">1/26. After a garden barbecue, Ziff, Pipp and Button turn straws and snacks into agility games.</desc>
@@ -1642,16 +1638,6 @@
     <title lang="en">What We Were Watching: Christmas 1984</title>
     <desc lang="en">Grace Dent presents another festive fun-packed dash through the BBC's archives.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/56b60248-aa19-4a0f-a382-87ca45094c3d/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261206150000 +0000" stop="20261206153000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/978f0465-d2f0-4364-af1f-acc19fd7cc1e/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261206153000 +0000" stop="20261206160000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5ca76d59-395d-4576-8d60-daf7c7cdd860/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261206160000 +0000" stop="20261206163000 +0000">
     <title lang="en">BBC News</title>
@@ -3237,13 +3223,6 @@
     <desc lang="en">Examining the business stories and economic trends that are re-shaping our world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d4763c56-3532-4d14-8832-ab5b715cfc15/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261206150000 +0000" stop="20261206155000 +0000">
-    <title lang="en">Escape to the Country</title>
-    <desc lang="en">26/55. Nicki Chapman is in the Cairngorms with a couple who, after exploring the UK in their campervan for the last two years, have decided to settle in the Scottish countryside.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a8f0cf7c-84f0-462c-932c-388b96215543/cover"/>
-    <episode-num system="xmltv_ns">24.25.0</episode-num>
-    <episode-num system="onscreen">S25E26</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261206155000 +0000" stop="20261206165000 +0000">
     <title lang="en">Blue Planet III</title>
     <desc lang="en">5/6. A journey into the last great frontier on earth: the deep. It was once considered empty, but now, thanks to new technology, we know life thrives there in astonishing abundance.</desc>
@@ -4206,13 +4185,6 @@
     <desc lang="en">A rescue mission to the bottom of the ocean is attacked by a massive prehistoric shark previously believed to be extinct for over two million years. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d5c408a7-2efb-4cc7-a318-d6ac7f3de95d/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261206150000 +0000" stop="20261206155000 +0000">
-    <title lang="en">Escape to the Country</title>
-    <desc lang="en">26/55. Nicki Chapman is in the Cairngorms with a couple who, after exploring the UK in their campervan for the last two years, have decided to settle in the Scottish countryside.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a8f0cf7c-84f0-462c-932c-388b96215543/cover"/>
-    <episode-num system="xmltv_ns">24.25.0</episode-num>
-    <episode-num system="onscreen">S25E26</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261206155000 +0000" stop="20261206165000 +0000">
     <title lang="en">Blue Planet III</title>
     <desc lang="en">5/6. A journey into the last great frontier on earth: the deep. It was once considered empty, but now, thanks to new technology, we know life thrives there in astonishing abundance.</desc>
@@ -5174,13 +5146,6 @@
     <title lang="en">The Meg</title>
     <desc lang="en">A rescue mission to the bottom of the ocean is attacked by a massive prehistoric shark previously believed to be extinct for over two million years. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d5c408a7-2efb-4cc7-a318-d6ac7f3de95d/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261206150000 +0000" stop="20261206155000 +0000">
-    <title lang="en">Escape to the Country</title>
-    <desc lang="en">26/55. Nicki Chapman is in the Cairngorms with a couple who, after exploring the UK in their campervan for the last two years, have decided to settle in the Scottish countryside.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a8f0cf7c-84f0-462c-932c-388b96215543/cover"/>
-    <episode-num system="xmltv_ns">24.25.0</episode-num>
-    <episode-num system="onscreen">S25E26</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261206155000 +0000" stop="20261206162000 +0000">
     <title lang="en">Back in the Day</title>
@@ -6174,13 +6139,6 @@
     <desc lang="en">A rescue mission to the bottom of the ocean is attacked by a massive prehistoric shark previously believed to be extinct for over two million years. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d5c408a7-2efb-4cc7-a318-d6ac7f3de95d/cover"/>
   </programme>
-<programme channel="BBCOneWest.uk" start="20261206150000 +0000" stop="20261206155000 +0000">
-    <title lang="en">Escape to the Country</title>
-    <desc lang="en">26/55. Nicki Chapman is in the Cairngorms with a couple who, after exploring the UK in their campervan for the last two years, have decided to settle in the Scottish countryside.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a8f0cf7c-84f0-462c-932c-388b96215543/cover"/>
-    <episode-num system="xmltv_ns">24.25.0</episode-num>
-    <episode-num system="onscreen">S25E26</episode-num>
-  </programme>
 <programme channel="BBCOneWest.uk" start="20261206155000 +0000" stop="20261206165000 +0000">
     <title lang="en">Blue Planet III</title>
     <desc lang="en">5/6. A journey into the last great frontier on earth: the deep. It was once considered empty, but now, thanks to new technology, we know life thrives there in astonishing abundance.</desc>
@@ -7142,16 +7100,6 @@
     <title lang="en">The Meg</title>
     <desc lang="en">A rescue mission to the bottom of the ocean is attacked by a massive prehistoric shark previously believed to be extinct for over two million years. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d5c408a7-2efb-4cc7-a318-d6ac7f3de95d/cover"/>
-  </programme>
-<programme channel="BBCParliament.uk" start="20261206142500 +0000" stop="20261206151000 +0000">
-    <title lang="en">Prime Minister's Questions</title>
-    <desc lang="en">Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 2 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/52a6701e-bda3-47a2-8207-9ee96c1a964f/cover"/>
-  </programme>
-<programme channel="BBCParliament.uk" start="20261206151000 +0000" stop="20261206154500 +0000">
-    <title lang="en">Scottish First Minister's Questions</title>
-    <desc lang="en">Questions in the Scottish Parliament from backbench MSPs to John Swinney, the first minister, on Tuesday 1 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cd39cb5d-2eeb-460d-9d04-8d0a77ec7ab0/cover"/>
   </programme>
 <programme channel="BBCParliament.uk" start="20261206154500 +0000" stop="20261206162500 +0000">
     <title lang="en">Scottish First Minister's Questions</title>
@@ -8678,11 +8626,6 @@
     <episode-num system="xmltv_ns">0.6.0</episode-num>
     <episode-num system="onscreen">S1E7</episode-num>
   </programme>
-<programme channel="BBCTwoHD.uk" start="20261206143000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Snooker: UK Championship 2026</title>
-    <desc lang="en">Live coverage from day 9 of the 2026 UK Snooker Championship.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5bbaca96-6dcf-464d-ae1a-10d8b9257414/cover"/>
-  </programme>
 <programme channel="BBCTwoHD.uk" start="20261206160000 +0000" stop="20261206170000 +0000">
     <title lang="en">Flog It!</title>
     <desc lang="en">Claire Rawle discovers salt and pepper pots shaped as suffragettes.</desc>
@@ -9652,11 +9595,6 @@
     <desc lang="en">A collection of George Michael's best-loved and most acclaimed solo performances and Wham! classics, including such hits as Club Tropicana, Freedom, Faith, Outside and Amazing.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d73583c2-d95a-378e-b98a-f0a4772bd814/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261206143000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Snooker: UK Championship 2026</title>
-    <desc lang="en">Live coverage from day 9 of the 2026 UK Snooker Championship.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5bbaca96-6dcf-464d-ae1a-10d8b9257414/cover"/>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261206160000 +0000" stop="20261206170000 +0000">
     <title lang="en">Flog It!</title>
     <desc lang="en">Claire Rawle discovers salt and pepper pots shaped as suffragettes.</desc>
@@ -10614,13 +10552,6 @@
     <title lang="en">George Michael at the BBC</title>
     <desc lang="en">A collection of George Michael's best-loved and most acclaimed solo performances and Wham! classics, including such hits as Club Tropicana, Freedom, Faith, Outside and Amazing.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d73583c2-d95a-378e-b98a-f0a4772bd814/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261206150000 +0000" stop="20261206153000 +0000">
-    <title lang="en">Storage Wars</title>
-    <desc lang="en">Darrell Sheets The Bed: Ivy and Rene team up in an attempt to shut Darrell and Brandon out of the bidding. Jarrod and Brandi fall in love with locker buying again. (S6, ep 11)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c1ef38d7-eedd-4337-9d3c-e36cdea7897a/cover"/>
-    <episode-num system="xmltv_ns">5.10.0</episode-num>
-    <episode-num system="onscreen">S6E11</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261206153000 +0000" stop="20261206180500 +0000">
     <title lang="en">Live:Elior Champ Rugby: Chi v Amp</title>
@@ -11992,20 +11923,6 @@
     <episode-num system="xmltv_ns">2.3.0</episode-num>
     <episode-num system="onscreen">S3E4</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261206150000 +0000" stop="20261206153000 +0000">
-    <title lang="en">The Mishal Husain Show</title>
-    <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Daron Acemoglu. S1, Ep60</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e860f35d-bdb9-4945-a269-583f4b90c236/cover"/>
-    <episode-num system="xmltv_ns">0.59.0</episode-num>
-    <episode-num system="onscreen">S1E60</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261206153000 +0000" stop="20261206160000 +0000">
-    <title lang="en">The David Rubenstein Show</title>
-    <desc lang="en">John Travolta, Actor, Writer, Director &amp; Producer. Philanthropist and financier David Rubenstein uncovers inside stories from the most influential minds in business. S12, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/13da0b9c-9baf-4a96-94ed-06d6b5b497df/cover"/>
-    <episode-num system="xmltv_ns">11.7.0</episode-num>
-    <episode-num system="onscreen">S12E8</episode-num>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206160000 +0000" stop="20261206163000 +0000">
     <title lang="en">The Circuit</title>
     <desc lang="en">Emily travels to Paris, Seoul and Los Angeles to explore Netflix's next chapter in the entertainment world. S6, Ep5</desc>
@@ -12684,41 +12601,6 @@
     <title lang="en">Bloomberg Originals</title>
     <desc lang="en">Exploring every angle of climate change, technology, finance, sports and beyond, Bloomberg Originals is business as you've never seen it.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0283f396-1770-4a12-9a9d-06e431eae322/cover"/>
-  </programme>
-<programme channel="CBBC.uk" start="20261206150500 +0000" stop="20261206151500 +0000">
-    <title lang="en">Do Not Watch This Show</title>
-    <desc lang="en">Parents. Wizz's embarrassing parents visit and try to force him to jump over a cactus.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e0b6c8ea-9949-4ace-a8b0-751113dcf9b6/cover"/>
-    <episode-num system="xmltv_ns">0.10.0</episode-num>
-    <episode-num system="onscreen">S1E11</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261206151500 +0000" stop="20261206154000 +0000">
-    <title lang="en">Mystery Lane</title>
-    <desc lang="en">The Attack of the Giant Ant. Clever and Bro investigate a series of cat abductions supposedly committed by a giant ant.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a55b9775-1962-3da4-a511-2914a8e0a661/cover"/>
-    <episode-num system="xmltv_ns">0.10.0</episode-num>
-    <episode-num system="onscreen">S1E11</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261206154000 +0000" stop="20261206154500 +0000">
-    <title lang="en">Grizzy and the Lemmings</title>
-    <desc lang="en">Lemming Fortune. The Lemmings discover a box filled with fortune cookies close to the Great Wall of China.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0d4c8926-5d32-4efe-a648-e7f098bc824e/cover"/>
-    <episode-num system="xmltv_ns">2.0.0</episode-num>
-    <episode-num system="onscreen">S3E1</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261206154500 +0000" stop="20261206155500 +0000">
-    <title lang="en">Duck and Frog</title>
-    <desc lang="en">Art Class. When Duck gets a job helping an art class, he manages to cover the life drawing model in fruit, meaning that Frog must fill in - much to Frog's delight!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c4d37a8-83a3-40f6-a50a-e3096223a4f6/cover"/>
-    <episode-num system="xmltv_ns">0.25.0</episode-num>
-    <episode-num system="onscreen">S1E26</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261206155500 +0000" stop="20261206160000 +0000">
-    <title lang="en">Duck and Frog</title>
-    <desc lang="en">Plumber. Duck is working in a lovely, cosy ski lodge, until Frog turns up and ruins everything. After causing a runaway ski catastrophe, Frog ends up looking like a yeti!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dbe1f21b-7fb9-48ed-93db-04206e076b79/cover"/>
-    <episode-num system="xmltv_ns">0.26.0</episode-num>
-    <episode-num system="onscreen">S1E27</episode-num>
   </programme>
 <programme channel="CBBC.uk" start="20261206160000 +0000" stop="20261206162500 +0000">
     <title lang="en">Dragons: The Nine Realms</title>
@@ -14728,48 +14610,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261212185800 +0000" stop="20261213005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206150500 +0000" stop="20261206151500 +0000">
-    <title lang="en">MaeBee</title>
-    <desc lang="en">Mae, Bee and the Empty Book. Mae and Bee race to fix Nis's Book of Big after his drawings begin erasing themselves!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c1263b98-4cb3-4c25-956a-fcc55259b2dd/cover"/>
-    <episode-num system="xmltv_ns">0.9.0</episode-num>
-    <episode-num system="onscreen">S1E10</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206151500 +0000" stop="20261206152000 +0000">
-    <title lang="en">Tralala</title>
-    <desc lang="en">Sea Shells. Tralala brings a periwinkle home and introduces her to an exciting new taste.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f47cd617-a156-48ac-9d78-b2aea001e9ce/cover"/>
-    <episode-num system="xmltv_ns">0.10.0</episode-num>
-    <episode-num system="onscreen">S1E11</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206152000 +0000" stop="20261206153000 +0000">
-    <title lang="en">Rafi the Wishing Wizard</title>
-    <desc lang="en">The Talk to Animals Wish. Rafi's wish to talk to animals causes confusion. She realises real magic is listening when she helps a sparrow find its family.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/079cf22d-cbce-4f31-87e7-85b8b1bd3891/cover"/>
-    <episode-num system="xmltv_ns">0.13.0</episode-num>
-    <episode-num system="onscreen">S1E14</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206153000 +0000" stop="20261206153500 +0000">
-    <title lang="en">Nick Cope's Popcast</title>
-    <desc lang="en">The Old Oak Tree. Nick and Norman are stuck up a tree and Nick discovers the secret of Grandpa's old guitar.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c2b58df4-40f8-4eac-a5eb-7b9e6a2f238d/cover"/>
-    <episode-num system="xmltv_ns">1.11.0</episode-num>
-    <episode-num system="onscreen">S2E12</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206153500 +0000" stop="20261206154500 +0000">
-    <title lang="en">Love Monster</title>
-    <desc lang="en">Invent Something New Day. Love Monster and Tiniest Fluffiest Bunny enter an inventing contest, but they cannot agree on whose idea to make, so they decide to go it alone.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/704512c6-938f-4a88-9c45-f0db506c7074/cover"/>
-    <episode-num system="xmltv_ns">1.17.0</episode-num>
-    <episode-num system="onscreen">S2E18</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206154500 +0000" stop="20261206155500 +0000">
-    <title lang="en">Topsy and Tim</title>
-    <desc lang="en">Car Wash. Live-action children's show. Topsy and Tim enjoy a morning of fun and games with Dad but grow impatient when they watch him clean the car on his own.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5c20233c-8bb2-45de-bee0-e9636fa97ac1/cover"/>
-    <episode-num system="xmltv_ns">0.7.0</episode-num>
-    <episode-num system="onscreen">S1E8</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261206155500 +0000" stop="20261206160500 +0000">
     <title lang="en">Dylan's Playtime Adventures</title>
@@ -17946,21 +17786,6 @@
 <programme channel="CBeebies.uk" start="20261212185800 +0000" stop="20261213005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261206144619 +0000" stop="20261206151140 +0000">
-    <title>Camp Lakebottom</title>
-    <desc>The kids must find their way out of a Lakebottom dimension populated by giant Turkeysaurus Rexes. Then, McGee is desperate to get Santa Claus OUT of Lakebottom, after he crash-lands in camp!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2417899081_0_20261201T102722811Z_41_imageprocessorclient-tvplus-linear-8768d9877-b5lz4.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261206151140 +0000" stop="20261206153700 +0000">
-    <title>Camp Lakebottom</title>
-    <desc>McGee's toxic-rain induced cold causes his snot to attain future-telling powers! Then, the kids discover that Slimey is secretly hanging out with the Bottomlukers.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2417904821_1_20261201T102723019Z_89_imageprocessorclient-tvplus-linear-8768d9877-g6w9b.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261206153700 +0000" stop="20261206160219 +0000">
-    <title>Camp Lakebottom</title>
-    <desc>Middle-aged McGee travels from the future back to present-day Lakebottom to change the past. Then, the whole Lakebottom gang travels to McGee's town to find out what happened to his parents.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2417917708_1_20261201T102723020Z_115_imageprocessorclient-tvplus-linear-8768d9877-g6w9b.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261206160219 +0000" stop="20261206162704 +0000">
     <title>Camp Lakebottom</title>
     <desc>The kids prepare for the last week of camp by volunteering as staff-in-training to help with the unexpected arrival of two new campers. That is, until Buttsquat takes over the camp!</desc>
@@ -18136,6 +17961,26 @@
     <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489734601_5_20240327T141341889Z_21.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261207022604 +0000" stop="20261207023933 +0000">
+    <title>Bakugan</title>
+    <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489734345_3_20240327T141341811Z_1.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261207023933 +0000" stop="20261207025303 +0000">
+    <title>Bakugan</title>
+    <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489734600_13_20240327T141342495Z_62.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261207025303 +0000" stop="20261207030633 +0000">
+    <title>Bakugan</title>
+    <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489733884_11_20240327T141342400Z_48.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261207030633 +0000" stop="20261207031938 +0000">
+    <title>Bakugan</title>
+    <desc>In the exciting reboot of the BAKUGAN franchise, the VESTROIAN galaxy is made up of six planets each home to a different species of Bakugan.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_489763611_14_20240328T123205490Z_84.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261206142633 +0000" stop="20261206160531 +0000">
     <title>Gone Daughter Gone</title>
     <desc>(2020) Suspenseful thriller starring Andrea Bogart. When her daughter is abducted, Shannon decides to take matters into her own hands, putting her on a collision course with a deadly kidnapper...</desc>
@@ -18170,6 +18015,11 @@
     <title>Farewell to Arms</title>
     <desc>(1932) Romance starring Gary Cooper and Helen Hayes. A passionate romance blooms between a wounded American soldier and a brave nurse amidst the chaos and heartache of World War I.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2418449684_2_20261201T141757301Z_1_imageprocessorclient-tvplus-linear-8768d9877-qzw28.jpeg"/>
+  </programme>
+<programme channel="GBBC900007Q5" start="20261207024924 +0000" stop="20261207045524 +0000">
+    <title>Zulu Dawn</title>
+    <desc>(1979) All-star epic with Peter O'Toole and Burt Lancaster. Under orders to invade the Zulu nation, will Lord Chelmsford's men meet their match in the Battle of Isandlwana? Based on a true story.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2248036327_0_20261002T161426778Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-hdl8g.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261206150323 +0000" stop="20261206163813 +0000">
     <title>A Bramble House Christmas</title>
@@ -18590,10 +18440,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2592a607-3b20-4e6f-ac32-3366ca815396/cover"/>
-  </programme>
-<programme channel="GemsTV.uk" start="20261206150000 +0000" stop="20261206160000 +0000">
-    <title lang="en">The Daily Discount</title>
-    <desc lang="en">Don't miss the Daily Discount!! Grab unbeatable savings every day at 6pm - once it's gone, it's gone! Tune in and save big before time runs out.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261206160000 +0000" stop="20261206170000 +0000">
     <title lang="en">Gemporia Jewellery</title>
@@ -19202,11 +19048,6 @@
 <programme channel="GemsTV.uk" start="20261212230000 +0000" stop="20261213000000 +0000">
     <title lang="en">Amazing Deals with Jeff Hayden</title>
     <desc lang="en">Immerse yourself in an exclusive auction showcase, where we unveil a treasure trove of unbeatable jewellery deals on live television. as we bring you Amazing Deals with Jeff Hayden, where you can d...</desc>
-  </programme>
-<programme channel="HobbyMaker.uk" start="20261206150000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Arden Creative Studios</title>
-    <desc lang="en">Join Lou for the latest from Arden Creative Studio, offering crafters expert guidance, high-quality materials, and thoughtfully curated collections.</desc>
-    <icon src="http://img.freeviewplay.net/e2e0d84c2015e791f72415543015d9c4b?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261206160000 +0000" stop="20261206170000 +0000">
     <title lang="en">Moonstone</title>
@@ -19958,10 +19799,6 @@
     <desc lang="en">Tune in to discover this multi-award-winning, family-run craft company! Explore their latest collection of stunning stamps, papers, embellishments, and creative stamp sets.</desc>
     <icon src="http://img.freeviewplay.net/ed41886a8552b02f9e5f18f9cfa08fb7c?w=800"/>
   </programme>
-<programme channel="JewelleryMaker.uk" start="20261206150000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Jewellery Maker Repeats</title>
-    <desc lang="en">Jewellery Maker Repeats.</desc>
-  </programme>
 <programme channel="JewelleryMaker.uk" start="20261206160000 +0000" stop="20261206170000 +0000">
     <title lang="en">Jewellery Maker Repeats</title>
     <desc lang="en">Jewellery Maker Repeats.</desc>
@@ -20485,31 +20322,6 @@
 <programme channel="JewelleryMaker.uk" start="20261212220000 +0000" stop="20261213000000 +0000">
     <title lang="en">Jewellery Maker Repeats</title>
     <desc lang="en">Jewellery Maker Repeats.</desc>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261206150000 +0000" stop="20261206151000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bf4df35d-d0ea-492c-8709-81bba4663fea/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261206151000 +0000" stop="20261206154000 +0000">
-    <title lang="en">J-Melo</title>
-    <desc lang="en">Japanese fusion is enjoying renewed popularity internationally, so this week we welcome the legendary fusion band CASIOPEA. We'll get to know the band and check out highlights from their hit LA shows.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fd9d753b-7d05-4896-93b4-f067c11184fd/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261206154000 +0000" stop="20261206155000 +0000">
-    <title lang="en">Little Charo</title>
-    <desc lang="en">Little Charo is an animation series about a Japanese dog who got lost in NY. 'I want to see my owner again!' Charo starts his adventure back home. Season 2-13.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/96b76196-7742-4999-b525-e22367248ad3/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261206155000 +0000" stop="20261206155500 +0000">
-    <title lang="en">Japanology Plus mini</title>
-    <desc lang="en">Japan has 9 million vacant homes. We investigate the issue of vacant homes in Japan and see how they're being used creatively to promote population growth and regional revitalisation.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5a925f51-1cc4-3804-b10d-1c58160622a6/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261206155500 +0000" stop="20261206160000 +0000">
-    <title lang="en">A Cat's-Eye View of Japan</title>
-    <desc lang="en">On this unique trip around Japan, discover the lesser-known charms and customs of regions through the eyes of cats! Filmed by wildlife photographer, Iwago Mitsuaki.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e7109fb8-5a6c-4234-ad4b-48ba7ad56181/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261206160000 +0000" stop="20261206161000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -22530,10 +22342,6 @@
     <desc lang="en">Explore the different types of romantic hero who appear in kabuki. From sweet, comic charmers to brooding bad boys, actor Kataoka Ainosuke explains these heroic archetypes.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b70308dc-ba97-4125-96dd-2acd230cc034/cover"/>
   </programme>
-<programme channel="QVC.uk" start="20261206150000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Elemis Skin Therapies</title>
-    <desc lang="en">Care for your mind and body holistically and sensuously with therapeutic aromatherapy. Elemis are famed for their premier spa and salon treatments, and for the absolute purity of their plant oils.</desc>
-  </programme>
 <programme channel="QVC.uk" start="20261206160000 +0000" stop="20261206170000 +0000">
     <title lang="en">Top Tech Gifts with Amazon</title>
     <desc lang="en">Discover some innovative tech gifts with Amazon in this show, who offer you the latest in easy-to-use, cutting edge gadgets that all the family will love</desc>
@@ -23057,10 +22865,6 @@
   </programme>
 <programme channel="QVC.uk" start="20261212220000 +0000" stop="20261213000000 +0000">
     <title lang="en">Celebrating 40 Years of QVC</title>
-  </programme>
-<programme channel="QVCBeauty.uk" start="20261206150000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Liz Earle Radiant Results</title>
-    <desc lang="en">... Skincare. Renowned for her knowledge in skincare, Liz Earle has developed a range of products that feature a high concentration of herbs, vitamins and essential oils to soothe your skin. Repeat.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261206160000 +0000" stop="20261206170000 +0000">
     <title lang="en">Laura Geller Make-Up Gifts</title>
@@ -23670,10 +23474,6 @@
     <title lang="en">Best Of QVC Beauty</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCExtra.uk" start="20261206150000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Partywear Deals</title>
-    <desc lang="en">It's never too early to start the party prep. Join us for an exciting live show filled with beautiful dresses, elegant separates and glamorous accessories, plus unmissable Black Friday offers!</desc>
-  </programme>
 <programme channel="QVCExtra.uk" start="20261206160000 +0000" stop="20261206170000 +0000">
     <title lang="en">Christmas Gift Ideas</title>
     <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
@@ -24281,10 +24081,6 @@
 <programme channel="QVCExtra.uk" start="20261212230000 +0000" stop="20261213000000 +0000">
     <title lang="en">Best of QVC Extra</title>
     <desc lang="en">All the highlights and star products.</desc>
-  </programme>
-<programme channel="QVCStyle.uk" start="20261206150000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Fashion Deals</title>
-    <desc lang="en">Refresh your wardrobe with fabulous fashion deals. Discover stylish finds and great-value pieces designed to bring confidence to every look.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261206160000 +0000" stop="20261206170000 +0000">
     <title lang="en">Footwear Deals</title>
@@ -27922,16 +27718,6 @@
     <desc lang="en">Action from the latest matches, including Wolverhampton Wanderers v Millwall at Molineux, Preston North End v Middlesbrough at Deepdale and Cardiff City v Southampton at Cardiff City Stadium in the Championship</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/356b8e57-1686-557d-a781-e23286bce7ea.jpg"/>
   </programme>
-<programme channel="SkyNews.uk" start="20261206150000 +0000" stop="20261206153000 +0000">
-    <title lang="en">Sky News Today</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/617cf584-94b9-4ee9-a86f-dbe21d460892/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261206153000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Sky News Today</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4ab6131d-9cc9-4e89-8f58-190338f9528c/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261206160000 +0000" stop="20261206163000 +0000">
     <title lang="en">Sky News Today</title>
     <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
@@ -29212,14 +28998,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ee8cdd8b-7ca7-4586-ba3f-e9c52c62ce45/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261206150000 +0000" stop="20261206153000 +0000">
-    <title lang="en">Phaneroo Ministries International</title>
-    <desc lang="en">Apostle Grace Lubega of Phaneroo Ministries unveils the mysteries of scripture, the realities of the spirit and the convictions of Emmanuel; who is God with us.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261206153000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Enjoying Everyday Life</title>
-    <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261206160000 +0000" stop="20261206163000 +0000">
     <title lang="en">Leading The Way</title>
     <desc lang="en">Dr. Michael Youssef is the founding pastor of The Church Of The Apostles in Atlanta, Georgia.</desc>
@@ -30268,10 +30046,6 @@
     <title lang="en">Jesus The Game Changer</title>
     <desc lang="en">To The Ends Of The Earth. Thirteen episode documentary series looks at how Christianity has reached across the centuries and around the world.</desc>
   </programme>
-<programme channel="TJC.uk" start="20261206150000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Jewellery Deals with Jenny Jenny &amp; Buddhi</title>
-    <desc lang="en">We've got some great deals for you on rings, earrings, bracelets, necklaces and more.</desc>
-  </programme>
 <programme channel="TJC.uk" start="20261206160000 +0000" stop="20261206170000 +0000">
     <title lang="en">Jewellery Deals with Jenny Jenny &amp; Buddhi</title>
     <desc lang="en">We've got some great deals for you on rings, earrings, bracelets, necklaces and more.</desc>
@@ -30879,20 +30653,6 @@
 <programme channel="TJC.uk" start="20261212230000 +0000" stop="20261213000000 +0000">
     <title lang="en">TJC Trust, Joy &amp; Community</title>
     <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261206150000 +0000" stop="20261206153000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">Custody of an engagement ring and electronic equipment is disputed by ex-fiancées. S17, Ep185</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/346bc89c-7f59-4bf5-8cda-fda88f2418f3/cover"/>
-    <episode-num system="xmltv_ns">16.176.0</episode-num>
-    <episode-num system="onscreen">S17E177</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261206153000 +0000" stop="20261206155500 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A man sues his former tenant for the balance on a modular home; she claims she and the landlord had no signed contract. S17, Ep186</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e8d000ce-86e6-46cf-8985-e6fee785c184/cover"/>
-    <episode-num system="xmltv_ns">16.177.0</episode-num>
-    <episode-num system="onscreen">S17E178</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261206155500 +0000" stop="20261206162000 +0000">
     <title lang="en">Judge Judy</title>
