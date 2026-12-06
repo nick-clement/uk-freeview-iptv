@@ -136,10 +136,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261206010000 +0000" stop="20261206060000 +0000">
-    <title lang="en">Alba Today</title>
-    <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261206060000 +0000" stop="20261206160000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -1650,16 +1646,6 @@
     <desc lang="en">Grace Dent presents another festive fun-packed dash through the BBC's archives.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/56b60248-aa19-4a0f-a382-87ca45094c3d/cover"/>
   </programme>
-<programme channel="BBCNews.uk" start="20261206053000 +0000" stop="20261206060000 +0000">
-    <title lang="en">Talking Business</title>
-    <desc lang="en">What does the Nvidia scandal tell us about the US China trade war?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c9f8c3eb-a0ca-4b34-b20a-487eda4dbc9d/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261206060000 +0000" stop="20261206063000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/de5a1b1b-b003-4de6-9155-0a46c512055e/cover"/>
-  </programme>
 <programme channel="BBCNews.uk" start="20261206063000 +0000" stop="20261206070000 +0000">
     <title lang="en">AI Decoded: AI and Education</title>
     <desc lang="en">As classrooms embrace artificial intelligence, a bigger question emerges: are we preparing young people for the future, or teaching them to rely on machines to think for them?</desc>
@@ -1687,7 +1673,7 @@
   </programme>
 <programme channel="BBCNews.uk" start="20261206090000 +0000" stop="20261206100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura Kuenssberg interviews Jonathan Reynolds MP, business secretary, Robert Jenrick MP, Reform UK, Richard Horne, NCSC, and Jaan Tallinn, tech investor and co-founder of Skype.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6f964613-b959-4f2e-bf4c-4cd41d663b7d/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -3336,11 +3322,6 @@
     <desc lang="en">Examining the business stories and economic trends that are re-shaping our world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d4763c56-3532-4d14-8832-ab5b715cfc15/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261206013500 +0000" stop="20261206060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/62d3fccf-19df-4a07-ad51-a1819fa48c38/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261206060000 +0000" stop="20261206073200 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
@@ -3353,7 +3334,7 @@
   </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261206090000 +0000" stop="20261206100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura Kuenssberg interviews Jonathan Reynolds MP, business secretary, Robert Jenrick MP, Reform UK, Richard Horne, NCSC, and Jaan Tallinn, tech investor and co-founder of Skype.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6f964613-b959-4f2e-bf4c-4cd41d663b7d/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -4375,11 +4356,6 @@
     <desc lang="en">A rescue mission to the bottom of the ocean is attacked by a massive prehistoric shark previously believed to be extinct for over two million years. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d5c408a7-2efb-4cc7-a318-d6ac7f3de95d/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261206013500 +0000" stop="20261206060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/62d3fccf-19df-4a07-ad51-a1819fa48c38/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261206060000 +0000" stop="20261206073200 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
@@ -4392,7 +4368,7 @@
   </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261206090000 +0000" stop="20261206100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura Kuenssberg interviews Jonathan Reynolds MP, business secretary, Robert Jenrick MP, Reform UK, Richard Horne, NCSC, and Jaan Tallinn, tech investor and co-founder of Skype.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6f964613-b959-4f2e-bf4c-4cd41d663b7d/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -5414,11 +5390,6 @@
     <desc lang="en">A rescue mission to the bottom of the ocean is attacked by a massive prehistoric shark previously believed to be extinct for over two million years. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d5c408a7-2efb-4cc7-a318-d6ac7f3de95d/cover"/>
   </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261206013500 +0000" stop="20261206060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/62d3fccf-19df-4a07-ad51-a1819fa48c38/cover"/>
-  </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261206060000 +0000" stop="20261206073200 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
@@ -5431,7 +5402,7 @@
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261206090000 +0000" stop="20261206100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura Kuenssberg interviews Jonathan Reynolds MP, business secretary, Robert Jenrick MP, Reform UK, Richard Horne, NCSC, and Jaan Tallinn, tech investor and co-founder of Skype.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6f964613-b959-4f2e-bf4c-4cd41d663b7d/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -6483,11 +6454,6 @@
     <desc lang="en">A rescue mission to the bottom of the ocean is attacked by a massive prehistoric shark previously believed to be extinct for over two million years. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d5c408a7-2efb-4cc7-a318-d6ac7f3de95d/cover"/>
   </programme>
-<programme channel="BBCOneWest.uk" start="20261206013500 +0000" stop="20261206060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/62d3fccf-19df-4a07-ad51-a1819fa48c38/cover"/>
-  </programme>
 <programme channel="BBCOneWest.uk" start="20261206060000 +0000" stop="20261206073200 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
@@ -6500,7 +6466,7 @@
   </programme>
 <programme channel="BBCOneWest.uk" start="20261206090000 +0000" stop="20261206100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura Kuenssberg interviews Jonathan Reynolds MP, business secretary, Robert Jenrick MP, Reform UK, Richard Horne, NCSC, and Jaan Tallinn, tech investor and co-founder of Skype.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6f964613-b959-4f2e-bf4c-4cd41d663b7d/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -7522,11 +7488,6 @@
     <desc lang="en">A rescue mission to the bottom of the ocean is attacked by a massive prehistoric shark previously believed to be extinct for over two million years. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d5c408a7-2efb-4cc7-a318-d6ac7f3de95d/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261206055000 +0000" stop="20261206061500 +0000">
-    <title lang="en">Commissioners Questions</title>
-    <desc lang="en">Coverage of Commissioners Questions in the House of Commons, on Thursday 3 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/90184466-7bd7-47df-a1b8-c847176391b5/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261206061500 +0000" stop="20261206104000 +0000">
     <title lang="en">Westminster Hall</title>
     <desc lang="en">House of Commons proceedings in Westminster Hall, from Wednesday 2 December.</desc>
@@ -7976,10 +7937,6 @@
     <title lang="en">Prime Minister's Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 9 December.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c0b55413-af72-446c-aa25-9065ccd0ecce/cover"/>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261206000000 +0000" stop="20261206060000 +0000">
-    <title lang="en">This is BBC Scotland</title>
-    <desc lang="en">Highlights from the BBC Scotland channel.</desc>
   </programme>
 <programme channel="BBCScotland.uk" start="20261206060000 +0000" stop="20261206120000 +0000">
     <title lang="en">This is BBC Scotland</title>
@@ -9098,10 +9055,6 @@
     <episode-num system="xmltv_ns">0.6.0</episode-num>
     <episode-num system="onscreen">S1E7</episode-num>
   </programme>
-<programme channel="BBCTwoHD.uk" start="20261206043000 +0000" stop="20261206063500 +0000">
-    <title lang="en">This is BBC Two</title>
-    <desc lang="en">Highlights of programmes on BBC Two.</desc>
-  </programme>
 <programme channel="BBCTwoHD.uk" start="20261206063500 +0000" stop="20261206073000 +0000">
     <title lang="en">Countryfile</title>
     <desc lang="en">Matt Baker and Margherita Taylor visit RSPB Freiston Shore in Lincolnshire to see an ambitious engineering project being unveiled.</desc>
@@ -10110,10 +10063,6 @@
     <desc lang="en">A collection of George Michael's best-loved and most acclaimed solo performances and Wham! classics, including such hits as Club Tropicana, Freedom, Faith, Outside and Amazing.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d73583c2-d95a-378e-b98a-f0a4772bd814/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261206043000 +0000" stop="20261206063500 +0000">
-    <title lang="en">This is BBC Two</title>
-    <desc lang="en">Highlights of programmes on BBC Two.</desc>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261206063500 +0000" stop="20261206073000 +0000">
     <title lang="en">Countryfile</title>
     <desc lang="en">Matt Baker and Margherita Taylor visit RSPB Freiston Shore in Lincolnshire to see an ambitious engineering project being unveiled.</desc>
@@ -11110,27 +11059,6 @@
     <title lang="en">George Michael at the BBC</title>
     <desc lang="en">A collection of George Michael's best-loved and most acclaimed solo performances and Wham! classics, including such hits as Club Tropicana, Freedom, Faith, Outside and Amazing.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d73583c2-d95a-378e-b98a-f0a4772bd814/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261206050000 +0000" stop="20261206060000 +0000">
-    <title lang="en">In Search Of Aliens</title>
-    <desc lang="en">The Mystery Of The Cyclops: Experts investigate whether an advanced civilisation of giants built Malta's mysterious megaliths. Could they have had extraterrestrial help? (S1, ep 6)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d542ee00-a322-4ede-a1f1-28d64f73ff7b/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261206060000 +0000" stop="20261206062500 +0000">
-    <title lang="en">Hardcore Pawn</title>
-    <desc lang="en">New Blood: Les has stainless steel jewellery coming to the shop, which Ashley refuses to sell. But Ashley and Seth's cousin Karen turns up and overrules her. (S11, ep 13)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5cecd30f-f107-4278-bfa7-3d3aae134972/cover"/>
-    <episode-num system="xmltv_ns">7.12.0</episode-num>
-    <episode-num system="onscreen">S8E13</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261206062500 +0000" stop="20261206064500 +0000">
-    <title lang="en">Hardcore Pawn</title>
-    <desc lang="en">Meet The New Girl: Cousin Karen is ready to shake things up on the showroom floor, but Ashley is less than thrilled to have someone invading her turf. (S12, ep 1)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7db4b165-da97-4ccd-8b26-b3c4bafe75f1/cover"/>
-    <episode-num system="xmltv_ns">7.13.0</episode-num>
-    <episode-num system="onscreen">S8E14</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261206064500 +0000" stop="20261206071000 +0000">
     <title lang="en">Hardcore Pawn</title>
@@ -12620,11 +12548,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/f88b9a0b-ba17-4ebd-991a-5c1fb8b3a93c/cover"/>
     <episode-num system="xmltv_ns">2.3.0</episode-num>
     <episode-num system="onscreen">S3E4</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261206053000 +0000" stop="20261206060000 +0000">
-    <title lang="en">The Best of 2026 Bloomberg New Economy Forum</title>
-    <desc lang="en">A recap of the 2026 Bloomberg New Economy Forum, held in New Delhi in October 2026, featuring interviews with global leaders in business and government. Hosted by Erik Schatzker.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0c71e8e3-f7f8-452e-98af-e068dbb926e4/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
     <title lang="en">Post Credits</title>
@@ -15613,45 +15536,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261212185800 +0000" stop="20261213005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206053000 +0000" stop="20261206060000 +0000">
-    <title lang="en">This Is CBeebies</title>
-    <desc lang="en">This Is CBeebies. Programmes start at 6.00am.</desc>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206060000 +0000" stop="20261206061000 +0000">
-    <title lang="en">Baby Jake</title>
-    <desc lang="en">Baby Jake Loves Sticky Fun. The adventures of magical Baby Jake and friends. Baby Jake and Sydney the Monkey go on a tropical adventure and enjoy sticky fun.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/90c677b0-6c57-4338-aff9-da49d0274fb8/cover"/>
-    <episode-num system="xmltv_ns">0.18.0</episode-num>
-    <episode-num system="onscreen">S1E19</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206061000 +0000" stop="20261206062000 +0000">
-    <title lang="en">Bing</title>
-    <desc lang="en">Snow. Bing can't wait to try out his new sledge, but the garden is too flat for sledging!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a5794faa-b405-4a93-8cfb-0d73ac3cf865/cover"/>
-    <episode-num system="xmltv_ns">1.25.0</episode-num>
-    <episode-num system="onscreen">S2E26</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206062000 +0000" stop="20261206063000 +0000">
-    <title lang="en">Tralala</title>
-    <desc lang="en">Ratta Tat Tat. When Tralala finds her rhythm, Batty searches for hers too. Can they share?   Followed by Small Potatoes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4a9741e9-1a44-44d8-b6b7-b74817f8b4d7/cover"/>
-    <episode-num system="xmltv_ns">0.17.0</episode-num>
-    <episode-num system="onscreen">S1E18</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206063000 +0000" stop="20261206063500 +0000">
-    <title lang="en">Roots and Fruits</title>
-    <desc lang="en">Cabbage. Live from the Roots and Fruits theatre, it's the marvellous Cabbage and his dazzling super-veggie memory skills!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2e22841a-a4ed-386e-83a9-d15a64915bb1/cover"/>
-    <episode-num system="xmltv_ns">1.2.0</episode-num>
-    <episode-num system="onscreen">S2E3</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261206063500 +0000" stop="20261206065000 +0000">
-    <title lang="en">Piggy Builders</title>
-    <desc lang="en">Captain Keith. Keith dreams of a pirate adventure. The Piggies build a wheeled ship and sail across Fine Forest for treasure, but Wilf plans to steal it!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b6385185-5b65-44fa-8a30-b708f40f3f0a/cover"/>
-    <episode-num system="xmltv_ns">0.19.0</episode-num>
-    <episode-num system="onscreen">S1E20</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261206065000 +0000" stop="20261206065500 +0000">
     <title lang="en">Go Jetters Go!</title>
@@ -19167,36 +19051,6 @@
 <programme channel="CBeebies.uk" start="20261212185800 +0000" stop="20261213005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261206054853 +0000" stop="20261206055802 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261206055802 +0000" stop="20261206060623 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261206060623 +0000" stop="20261206061532 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261206061532 +0000" stop="20261206062441 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261206062441 +0000" stop="20261206063350 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261206063350 +0000" stop="20261206064259 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261206064259 +0000" stop="20261206065208 +0000">
     <title>Grizzy And The Lemmings</title>
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
@@ -19472,10 +19326,20 @@
     <desc>When Sawyer closes the beach because of a giant, raging fish, McGee vows to rid the lake of "Old Toothy". Then, Squirt brings home a baby, monster spider despite Rosebud's ban on pets.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_900055516_0_20250519T152747196Z_118_imageprocessorclient-tvplus-linear-6fb5b47f79-pxwkl.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261206042722 +0000" stop="20261206062300 +0000">
-    <title>War of the Wildcats</title>
-    <desc>(1943) Classic western starring John Wayne. A tough cowboy and rich oil baron fight for power, land and love in 1900s Oklahoma. Who will triumph in this explosive battle of wills?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1115960993_0_20250808T160410719Z_49_imageprocessorclient-tvplus-linear-5db7c6bc99-6pdlt.jpeg"/>
+<programme channel="GBBC430000128" start="20261206174515 +0000" stop="20261206175801 +0000">
+    <title>Total Dramarama</title>
+    <desc>Courtney attempts to make Chef a better teacher.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_488324367_1_20240206T140320600Z_168.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261206175801 +0000" stop="20261206181047 +0000">
+    <title>Total Dramarama</title>
+    <desc>Chef locks himself into the school.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_488323986_6_20240206T140322297Z_98.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261206181047 +0000" stop="20261206182333 +0000">
+    <title>Total Dramarama</title>
+    <desc>A broken air conditioner leads to an epic water battle.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_488344901_2_20240207T065836327Z_119.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261206062300 +0000" stop="20261206075127 +0000">
     <title>Ride in The Whirlwind</title>
@@ -19517,6 +19381,11 @@
     <desc>(2018) Thriller starring Olivia d'Abo. Years after he mysteriously disappeared, Sarah's son suddenly shows up at her door. However, as suspicions mount, is he really who he says he is?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_902690865_0_20250520T131909209Z_99_imageprocessorclient-tvplus-linear-6fb5b47f79-jdf69.jpeg"/>
   </programme>
+<programme channel="GBBC900007Q5" start="20261206174336 +0000" stop="20261206191643 +0000">
+    <title>Summer House</title>
+    <desc>(2008) Mystery-thriller starring Lindsay Price. A woman inherits a family summer house haunted by a centuries-old curse, leading to a series of strange events that threaten her life.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1589665064_0_20260131T165517228Z_49_imageprocessorclient-tvplus-linear-85d7d49859-twtwh.jpeg"/>
+  </programme>
 <programme channel="GBBC900008L9" start="20261206051832 +0000" stop="20261206065220 +0000">
     <title>CHRISTMAS LOVE LETTER</title>
     <desc>(2019) Intriguing Christmas romance with Ashley Newbrough. A relationship advice columnist receives an unsigned love letter. But as she hunts for the mystery writer, can she also find true love?</desc>
@@ -19557,10 +19426,10 @@
     <desc>(2019) Joyful romance with Brooke D'Orsay and Trevor Donovan. When NYC toy buyer Anne takes a festive trip down memory lane at her dad's small-town toy store, will it lead to a new happy ever after?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
   </programme>
-<programme channel="GBNews.uk" start="20261206050000 +0000" stop="20261206060000 +0000">
-    <title lang="en">Alex Armstrong Tonight Late Edition</title>
-    <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ca3b74d8-962b-440d-adf1-050c023a98ff/cover"/>
+<programme channel="GBBC900008L9" start="20261206181117 +0000" stop="20261206195011 +0000">
+    <title>Love Always Santa</title>
+    <desc>A struggling writer finds inspiration, and possibly romance, when he finds a letter to Santa from a woman asking for her lonely mother to find love again. Stars Marguerite Moreau, Mike Faiola (2016)</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485490659_0_20231024T181720639Z_24.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261206060000 +0000" stop="20261206093000 +0000">
     <title lang="en">Breakfast with Stephen and Anne</title>
@@ -19966,10 +19835,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2592a607-3b20-4e6f-ac32-3366ca815396/cover"/>
-  </programme>
-<programme channel="GemsTV.uk" start="20261206050000 +0000" stop="20261206060000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
     <title lang="en">Live Falling Auctions</title>
@@ -20618,11 +20483,6 @@
 <programme channel="GemsTV.uk" start="20261212230000 +0000" stop="20261213000000 +0000">
     <title lang="en">Amazing Deals with Jeff Hayden</title>
     <desc lang="en">Immerse yourself in an exclusive auction showcase, where we unveil a treasure trove of unbeatable jewellery deals on live television. as we bring you Amazing Deals with Jeff Hayden, where you can d...</desc>
-  </programme>
-<programme channel="HobbyMaker.uk" start="20261206050000 +0000" stop="20261206060000 +0000">
-    <title lang="en">HobbyMaker REPEATS</title>
-    <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
-    <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
     <title lang="en">HobbyMaker REPEATS</title>
@@ -21424,10 +21284,6 @@
     <desc lang="en">Tune in to discover this multi-award-winning, family-run craft company! Explore their latest collection of stunning stamps, papers, embellishments, and creative stamp sets.</desc>
     <icon src="http://img.freeviewplay.net/ed41886a8552b02f9e5f18f9cfa08fb7c?w=800"/>
   </programme>
-<programme channel="JewelleryMaker.uk" start="20261206040000 +0000" stop="20261206060000 +0000">
-    <title lang="en">JewelleryMaker Replay</title>
-    <desc lang="en">A replay of today's highlights.</desc>
-  </programme>
 <programme channel="JewelleryMaker.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
     <title lang="en">Jewellery Maker Repeats</title>
     <desc lang="en">Jewellery Maker Repeats.</desc>
@@ -21991,16 +21847,6 @@
 <programme channel="JewelleryMaker.uk" start="20261212220000 +0000" stop="20261213000000 +0000">
     <title lang="en">Jewellery Maker Repeats</title>
     <desc lang="en">Jewellery Maker Repeats.</desc>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261206054500 +0000" stop="20261206060000 +0000">
-    <title lang="en">Zero Waste Life</title>
-    <desc lang="en">At Yoshimura Mayu's atelier anyone can come in and make clothes. The materials are discards from industry and major brands. And working together leads to great ideas they couldn't come up with alone.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0fe9247a-d666-4473-8076-619298285177/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261206060000 +0000" stop="20261206061000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/133c43a4-bcc8-4a1d-baab-74c8e72d7bc9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261206061000 +0000" stop="20261206070000 +0000">
     <title lang="en">Manben: Behind the Scenes of Manga</title>
@@ -24171,10 +24017,6 @@
     <desc lang="en">Explore the different types of romantic hero who appear in kabuki. From sweet, comic charmers to brooding bad boys, actor Kataoka Ainosuke explains these heroic archetypes.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b70308dc-ba97-4125-96dd-2acd230cc034/cover"/>
   </programme>
-<programme channel="QVC.uk" start="20261206050000 +0000" stop="20261206060000 +0000">
-    <title lang="en">Christmas Gifts with Amazon</title>
-    <desc lang="en">Find inspiration for fabulous gifts this Christmas from some of your favourite brands including the brand new Amazon Echo Show. All the stress of Christmas shopping, taken care of in one QVC show</desc>
-  </programme>
 <programme channel="QVC.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
     <title lang="en">Christmas Gifts with Amazon</title>
     <desc lang="en">Find inspiration for fabulous gifts this Christmas from some of your favourite brands including the brand new Amazon Echo Show. All the stress of Christmas shopping, taken care of in one QVC show</desc>
@@ -24730,10 +24572,6 @@
   </programme>
 <programme channel="QVC.uk" start="20261212220000 +0000" stop="20261213000000 +0000">
     <title lang="en">Celebrating 40 Years of QVC</title>
-  </programme>
-<programme channel="QVCBeauty.uk" start="20261206050000 +0000" stop="20261206060000 +0000">
-    <title lang="en">All New Beauty Gifts of the Season</title>
-    <desc lang="en">Unwrap all-new beauty gifts of the season! Discover fresh launches and festive favourites to elevate your routine and delight your loved ones with the latest in beauty.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
     <title lang="en">Beauty Gift Edit</title>
@@ -25383,10 +25221,6 @@
     <title lang="en">Best Of QVC Beauty</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCExtra.uk" start="20261206050000 +0000" stop="20261206060000 +0000">
-    <title lang="en">Christmas Gift Ideas</title>
-    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
-  </programme>
 <programme channel="QVCExtra.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
     <title lang="en">Christmas shop with Harry Slatkin</title>
     <desc lang="en">Discover festive finishing touches for your home with Harry Slatkin. Find Christmas decorations and scents to help make your celebrations feel magical.</desc>
@@ -26035,13 +25869,9 @@
     <title lang="en">Best of QVC Extra</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCStyle.uk" start="20261206050000 +0000" stop="20261206060000 +0000">
+<programme channel="QVCStyle.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
     <title lang="en">Partywear Deals</title>
     <desc lang="en">It's never too early to start the party prep. Join us for an exciting live show filled with beautiful dresses, elegant separates and glamorous accessories, plus unmissable Black Friday offers!</desc>
-  </programme>
-<programme channel="QVCStyle.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
-    <title lang="en">ONLY Fashion</title>
-    <desc lang="en">Find your new fashion favourites with Only, a range designed to cater for all ages and sizes, offering a fantastic selection of trendy dresses, stylish jeans, chic jackets and more.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261206070000 +0000" stop="20261206080000 +0000">
     <title lang="en">Skechers Footwear</title>
@@ -26120,12 +25950,12 @@
     <desc lang="en">Diamonique is the finest simulated diamond in the world. In this show we present a range of rings, earrings and pendants to help you find the perfect present for a loved one - or a treat for yourself!</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261207020000 +0000" stop="20261207030000 +0000">
-    <title lang="en">Partywear Deals</title>
-    <desc lang="en">It's never too early to start the party prep. Join us for an exciting live show filled with beautiful dresses, elegant separates and glamorous accessories, plus unmissable Black Friday offers!</desc>
+    <title lang="en">Fashion with ONLY</title>
+    <desc lang="en">Refresh your wardrobe with must-have fashion finds from ONLY. Discover stylish pieces to elevate every look, from everyday essentials to standout statement styles.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261207030000 +0000" stop="20261207040000 +0000">
-    <title lang="en">ONLY Fashion</title>
-    <desc lang="en">Find your new fashion favourites with Only, a range designed to cater for all ages and sizes, offering a fantastic selection of trendy dresses, stylish jeans, chic jackets and more.</desc>
+    <title lang="en">Partywear Deals</title>
+    <desc lang="en">It's never too early to start the party prep. Join us for an exciting live show filled with beautiful dresses, elegant separates and glamorous accessories, plus unmissable Black Friday offers!</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261207040000 +0000" stop="20261207050000 +0000">
     <title lang="en">Skechers Footwear</title>
@@ -26686,38 +26516,6 @@
 <programme channel="QVCStyle.uk" start="20261212230000 +0000" stop="20261213000000 +0000">
     <title lang="en">Best of QVC Style</title>
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
-  </programme>
-<programme channel="S4C.uk" start="20261206010500 +0000" stop="20261206060000 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
-    <desc lang="en">..programmes start at 6.00am</desc>
-  </programme>
-<programme channel="S4C.uk" start="20261206060000 +0000" stop="20261206061000 +0000">
-    <title lang="en">A i Y Awyr Iach</title>
-    <desc lang="en">P yw llythyren heddiw: 'pysgota' a hefyd 'pyllau dwr'. Today's letter is P: 'p' for 'pysgota' (fishing) and 'pyllau dwr' (ponds).</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e35bdcac-ac8e-4d43-8e04-a597687d7dc0/cover"/>
-    <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261206061000 +0000" stop="20261206062000 +0000">
-    <title lang="en">Sion y Chef</title>
-    <desc lang="en">Mae Heledd angen gwneud cyflwyniad eisteddfod ac yn nerfus iawn. Diolch i Siôn, mae ei chyflwyniad yn llwyddiant. Siôn helps Heledd conquer her fear of speaking in public.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eee08c75-52f3-4f97-9878-4777db9d0220/cover"/>
-    <episode-num system="xmltv_ns">0.37.0</episode-num>
-    <episode-num system="onscreen">S1E38</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261206062000 +0000" stop="20261206063500 +0000">
-    <title lang="en">Fferm Fach</title>
-    <desc lang="en">Mae Gwen angen gwybod mwy am y cennin felly mae Hywel y ffermwr hudol yn mynd â hi i Fferm Fach lle mae e'n tyfu'r genhinen. Gwen gets to know more about leeks with Hywel the magical farmer.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6b524d26-61df-4d8b-9e84-bc28c8b02464/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261206063500 +0000" stop="20261206065000 +0000">
-    <title lang="en">Guto Gwningen</title>
-    <desc lang="en">Mae Guto yn defnyddio model o Dylluan i ddychryn Hen Ben ond mae'n dychryn y gwiwerod hefyd!  Guto uses a model Owl to scare off Hen Ben but he ends up scaring the squirrels too!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/54a3d26b-e5ec-3af8-9386-f91dcdad9354/cover"/>
-    <episode-num system="xmltv_ns">1.2.0</episode-num>
-    <episode-num system="onscreen">S2E3</episode-num>
   </programme>
 <programme channel="S4C.uk" start="20261206065000 +0000" stop="20261206070500 +0000">
     <title lang="en">Ne-wff-ion</title>
@@ -29073,11 +28871,6 @@
     <episode-num system="xmltv_ns">1.4.0</episode-num>
     <episode-num system="onscreen">S2E5</episode-num>
   </programme>
-<programme channel="STVCentral.uk" start="20261206050500 +0000" stop="20261206060000 +0000">
-    <title lang="en">Deal or No Deal</title>
-    <desc lang="en">Stephen Mulhern hosts as Peter gets his chance to take on the Banker. Will he choose to take an offer in exchange for what's in his box, or will he hold out until the end and be rewarded?</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/b68fe6c6-a35b-549b-83c3-e6d07e2cb8c1.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
     <title lang="en">James Martin's Great British Adventure</title>
     <desc lang="en">James is joined by chef Lisa Goodwin-Allen in Lancashire, where they visit a food hall and a brewery in Clitheroe, as well Lisa's Michelin-starred restaurant Northcote in the village of Langho. Along the way they prepare barbecued John Dory with kohlrabi and fennel salad, Blackburn and Eccles cakes with a selection of cheeses and a classic lamb hot pot</desc>
@@ -29883,16 +29676,6 @@
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the latest matches, including Wolverhampton Wanderers v Millwall at Molineux, Preston North End v Middlesbrough at Deepdale and Cardiff City v Southampton at Cardiff City Stadium in the Championship</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/356b8e57-1686-557d-a781-e23286bce7ea.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261206050000 +0000" stop="20261206060000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3b54cb79-36db-4bf3-8bdf-c76f02d8a676/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261206060000 +0000" stop="20261206063000 +0000">
-    <title lang="en">Mornings with Jones and Melbourne</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8e9c15eb-d222-4817-bbb2-42d929e6abc9/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261206063000 +0000" stop="20261206070000 +0000">
     <title lang="en">Mornings with Jones and Melbourne</title>
@@ -31259,14 +31042,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ee8cdd8b-7ca7-4586-ba3f-e9c52c62ce45/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261206053000 +0000" stop="20261206060000 +0000">
-    <title lang="en">The Prophetic Connection</title>
-    <desc lang="en">Rev Dr John Tweedie makes prophetic connections between the Old and New Testaments, offering a biblical exploration of Israel's past, present and future.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261206060000 +0000" stop="20261206063000 +0000">
-    <title lang="en">Kingdom Connection</title>
-    <desc lang="en">New York Times best-selling author Jentezen Franklin brings a powerful message of healing and hope through the truths found in the Word of God.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261206063000 +0000" stop="20261206070000 +0000">
     <title lang="en">Winning Ways</title>
     <desc lang="en">Be inspired by practical Bible based teachings from Matthew Ashimolowo, the senior pastor of KICC.</desc>
@@ -32391,73 +32166,69 @@
     <title lang="en">Jesus The Game Changer</title>
     <desc lang="en">To The Ends Of The Earth. Thirteen episode documentary series looks at how Christianity has reached across the centuries and around the world.</desc>
   </programme>
-<programme channel="TJC.uk" start="20261206050000 +0000" stop="20261206060000 +0000">
-    <title lang="en">Christmas is Coming with with Jo</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
-  </programme>
 <programme channel="TJC.uk" start="20261206060000 +0000" stop="20261206070000 +0000">
-    <title lang="en">Christmas is Coming with with Andy H</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Home Deals with Andy H</title>
+    <desc lang="en">...Andy H. Refresh your space for less! Discover incredible savings on home essentials and stylish décor.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206070000 +0000" stop="20261206080000 +0000">
-    <title lang="en">Christmas is Coming with with Andy H</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Home Deals with Andy H</title>
+    <desc lang="en">...Andy H. Refresh your space for less! Discover incredible savings on home essentials and stylish décor.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206080000 +0000" stop="20261206090000 +0000">
-    <title lang="en">Christmas is Coming with with Andy H</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Home Deals with Andy H</title>
+    <desc lang="en">...Andy H. Refresh your space for less! Discover incredible savings on home essentials and stylish décor.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206090000 +0000" stop="20261206100000 +0000">
-    <title lang="en">Christmas is Coming with with Andy H</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Home Deals with Andy H</title>
+    <desc lang="en">...Andy H. Refresh your space for less! Discover incredible savings on home essentials and stylish décor.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206100000 +0000" stop="20261206110000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">natural Guatemalan Type A ...</title>
+    <desc lang="en">...Collection with Cris &amp; Anshu. Ancient beauty meets modern style! Shop exquisite Olmec jade jewellery, rich in history and elegance.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206110000 +0000" stop="20261206120000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">natural Guatemalan Type A ...</title>
+    <desc lang="en">...Collection with Cris &amp; Anshu. Ancient beauty meets modern style! Shop exquisite Olmec jade jewellery, rich in history and elegance.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206120000 +0000" stop="20261206130000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">natural Guatemalan Type A ...</title>
+    <desc lang="en">...Collection with Cris &amp; Anshu. Ancient beauty meets modern style! Shop exquisite Olmec jade jewellery, rich in history and elegance.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206130000 +0000" stop="20261206140000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Opal Jewellery with Cris Cris &amp; Anshu</title>
+    <desc lang="en">With striking colour play and an unlimited variation of colours, the opal is one of the world's most beautiful gemstones. Indulge yourself with our versatile opal collection</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206140000 +0000" stop="20261206150000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Jewellery Deals with Jenny Jenny &amp; Buddhi</title>
+    <desc lang="en">We've got some great deals for you on rings, earrings, bracelets, necklaces and more.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206150000 +0000" stop="20261206160000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Jewellery Deals with Jenny Jenny &amp; Buddhi</title>
+    <desc lang="en">We've got some great deals for you on rings, earrings, bracelets, necklaces and more.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206160000 +0000" stop="20261206170000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Jewellery Deals with Jenny Jenny &amp; Buddhi</title>
+    <desc lang="en">We've got some great deals for you on rings, earrings, bracelets, necklaces and more.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206170000 +0000" stop="20261206180000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Jewellery Deals with Jenny Jenny &amp; Buddhi</title>
+    <desc lang="en">We've got some great deals for you on rings, earrings, bracelets, necklaces and more.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206180000 +0000" stop="20261206190000 +0000">
-    <title lang="en">Christmas is Coming with with Jenny &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Moissanite Collection with Stacey</title>
+    <desc lang="en">This stone offers a truly flawless shine, these stunning stones are ethically sources and expertly crafted in to stunning designs. Tune in for amazing quality and unbeatable value.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206190000 +0000" stop="20261206200000 +0000">
-    <title lang="en">Christmas is Coming with with Jenny &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Moissanite Collection with Stacey</title>
+    <desc lang="en">This stone offers a truly flawless shine, these stunning stones are ethically sources and expertly crafted in to stunning designs. Tune in for amazing quality and unbeatable value.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206200000 +0000" stop="20261206210000 +0000">
-    <title lang="en">Christmas is Coming with with Jenny &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Moissanite Collection with Stacey</title>
+    <desc lang="en">This stone offers a truly flawless shine, these stunning stones are ethically sources and expertly crafted in to stunning designs. Tune in for amazing quality and unbeatable value.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206210000 +0000" stop="20261206220000 +0000">
-    <title lang="en">Christmas is Coming with with Jenny &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Moissanite Collection with Stacey</title>
+    <desc lang="en">This stone offers a truly flawless shine, these stunning stones are ethically sources and expertly crafted in to stunning designs. Tune in for amazing quality and unbeatable value.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261206220000 +0000" stop="20261206230000 +0000">
     <title lang="en">Christmas is Coming with with Derek</title>
