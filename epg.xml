@@ -136,38 +136,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261207060000 +0000" stop="20261207170000 +0000">
-    <title lang="en">Alba Today</title>
-    <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261207170000 +0000" stop="20261207170500 +0000">
-    <title lang="en">Creag nam Buthaidean/Puffin Rock</title>
-    <desc lang="en">15/39. While out exploring with May and Mossy, Baba finds an extra-special gift to bring to Oona.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f0243f43-deaf-4133-912d-11fdd4020226/cover"/>
-    <episode-num system="xmltv_ns">1.14.0</episode-num>
-    <episode-num system="onscreen">S2E15</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261207170500 +0000" stop="20261207171500 +0000">
-    <title lang="en">Creag nam Buthaidean/Puffin Rock</title>
-    <desc lang="en">16/39. Baba unintentionally takes off with Bernie's best shell, wanting to show it to Oona.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/229ecd35-1030-4c30-b1d3-d8dd07ec46ad/cover"/>
-    <episode-num system="xmltv_ns">1.15.0</episode-num>
-    <episode-num system="onscreen">S2E16</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261207171500 +0000" stop="20261207172500 +0000">
-    <title lang="en">Boban is Fuigheag</title>
-    <desc lang="en">2/40. Tha Cladhach Mòr a' gabhail àite - ach bheil Fuigheag foighidneach gu leòr? There's a big dig happening today, but is Fuigheag patient enough?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/84d5c0e2-2cee-35b9-95ca-24c3dd14262b/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261207172500 +0000" stop="20261207173000 +0000">
-    <title lang="en">Losgannan/Froglets</title>
-    <desc lang="en">2/26. On a rainy day, the Froglets have fun making a shadow show for Bertie and puppet friends.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/12d468aa-78cf-4098-9bd7-9795e603aee1/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261207173000 +0000" stop="20261207174500 +0000">
     <title lang="en">Sionnach agus Maigheach (Fox &amp; Hare)</title>
     <desc lang="en">10/26. Fox is fed up with Tusk always boasting about his toughness. When Cousin comes over to stay, Fox is really eager to prove that Cousin is even more tough than Tusk.</desc>
@@ -1155,9 +1123,6 @@
     <episode-num system="xmltv_ns">2024.12.0</episode-num>
     <episode-num system="onscreen">S2025E13</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261207113000 +0000" stop="20261207173000 +0000">
-    <title lang="en">..programmes start at 7.00pm</title>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261207173000 +0000" stop="20261207185800 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -1701,16 +1666,6 @@
     <title lang="en">Winter Journey: Schubert's Winterreise</title>
     <desc lang="en">Baritone Benjamin Appl and pianist James Baillieu reimagine Schubert's song cycle Winterreise in the wintry setting of an Alpine landscape.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/91edceed-3883-4147-b88b-14cf5a36fc1c/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261207164500 +0000" stop="20261207170000 +0000">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/92a4c0d6-4d4d-4a96-8d63-eee561685c5b/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261207170000 +0000" stop="20261207173000 +0000">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/115ea606-0d0a-49c3-9932-44766e4efd4f/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261207173000 +0000" stop="20261207180000 +0000">
     <title lang="en">BBC News</title>
@@ -3253,13 +3208,6 @@
     <desc lang="en">A renewed Houthi campaign of attacks is testing Saudi Arabia's security.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b22cdc9d-adf5-4c87-b47f-1647aeae30df/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261207163000 +0000" stop="20261207171500 +0000">
-    <title lang="en">The Finish Line</title>
-    <desc lang="en">6/30. Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/20854f20-6967-4269-a6c4-7d18189ca764/cover"/>
-    <episode-num system="xmltv_ns">2.5.0</episode-num>
-    <episode-num system="onscreen">S3E6</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261207171500 +0000" stop="20261207180000 +0000">
     <title lang="en">Pointless</title>
     <desc lang="en">10/48. Alexander Armstrong is joined by co-host Hugh Dennis for the quiz where contestants try to score as few points as possible by coming up with the answers no-one else could think of.</desc>
@@ -4208,13 +4156,6 @@
     <desc lang="en">A teenager in recovery unexpectedly returns to the family home for the holiday. Contains strong language and some upsetting scenes. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e3786f88-3716-4bf5-831c-49b51f2bffcb/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261207163000 +0000" stop="20261207171500 +0000">
-    <title lang="en">The Finish Line</title>
-    <desc lang="en">6/30. Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/20854f20-6967-4269-a6c4-7d18189ca764/cover"/>
-    <episode-num system="xmltv_ns">2.5.0</episode-num>
-    <episode-num system="onscreen">S3E6</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261207171500 +0000" stop="20261207180000 +0000">
     <title lang="en">Pointless</title>
     <desc lang="en">10/48. Alexander Armstrong is joined by co-host Hugh Dennis for the quiz where contestants try to score as few points as possible by coming up with the answers no-one else could think of.</desc>
@@ -5162,13 +5103,6 @@
     <title lang="en">Ben Is Back</title>
     <desc lang="en">A teenager in recovery unexpectedly returns to the family home for the holiday. Contains strong language and some upsetting scenes. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e3786f88-3716-4bf5-831c-49b51f2bffcb/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261207163000 +0000" stop="20261207171500 +0000">
-    <title lang="en">The Finish Line</title>
-    <desc lang="en">6/30. Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/20854f20-6967-4269-a6c4-7d18189ca764/cover"/>
-    <episode-num system="xmltv_ns">2.5.0</episode-num>
-    <episode-num system="onscreen">S3E6</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261207171500 +0000" stop="20261207180000 +0000">
     <title lang="en">Pointless</title>
@@ -6140,13 +6074,6 @@
     <title lang="en">Ben Is Back</title>
     <desc lang="en">A teenager in recovery unexpectedly returns to the family home for the holiday. Contains strong language and some upsetting scenes. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e3786f88-3716-4bf5-831c-49b51f2bffcb/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261207163000 +0000" stop="20261207171500 +0000">
-    <title lang="en">The Finish Line</title>
-    <desc lang="en">6/30. Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/20854f20-6967-4269-a6c4-7d18189ca764/cover"/>
-    <episode-num system="xmltv_ns">2.5.0</episode-num>
-    <episode-num system="onscreen">S3E6</episode-num>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261207171500 +0000" stop="20261207180000 +0000">
     <title lang="en">Pointless</title>
@@ -7932,9 +7859,6 @@
     <desc lang="en">Gary Robertson brings you all the main issues from the world of politics and beyond. Big interviews, discussion and analysis of the stories that matter to Scotland.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/521c4544-e73c-438e-9553-ba994a44ebc9/cover"/>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261207113000 +0000" stop="20261207173000 +0000">
-    <title lang="en">..programmes start at 7.00pm</title>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261207173000 +0000" stop="20261207185800 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -8591,13 +8515,6 @@
     <title lang="en">Outnumbered: Christmas Special 2016</title>
     <desc lang="en">The Brockman family have to carry out a special mission for Grandad. Contains adult humour.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d31de222-c2bc-4bae-9af5-c8c30bf3196e/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261207163000 +0000" stop="20261207170500 +0000">
-    <title lang="en">Vintage Antiques Roadshow</title>
-    <desc lang="en">24/26. Michael Aspel and the team are at Montacute House in Somerset. Among the more intriguing finds is a very rare piece of silver which was dug up in a garden.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f5c4f44b-4244-4d77-8afa-0620e3bf5079/cover"/>
-    <episode-num system="xmltv_ns">27.23.0</episode-num>
-    <episode-num system="onscreen">S28E24</episode-num>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261207170500 +0000" stop="20261207180000 +0000">
     <title lang="en">Flog It!</title>
@@ -9553,13 +9470,6 @@
     <desc lang="en">The beach-goers of Amity are threatened again by a giant, man-eating shark. Contains some violent scenes. [1978]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d048ae2b-2615-488a-b921-9b518e5f8ec4/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261207163000 +0000" stop="20261207170500 +0000">
-    <title lang="en">Vintage Antiques Roadshow</title>
-    <desc lang="en">24/26. Michael Aspel and the team are at Montacute House in Somerset. Among the more intriguing finds is a very rare piece of silver which was dug up in a garden.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f5c4f44b-4244-4d77-8afa-0620e3bf5079/cover"/>
-    <episode-num system="xmltv_ns">27.23.0</episode-num>
-    <episode-num system="onscreen">S28E24</episode-num>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261207170500 +0000" stop="20261207180000 +0000">
     <title lang="en">Flog It!</title>
     <desc lang="en">Antiques series. This episode comes from Layer Marney Tower in rural Essex. Paul Martin is joined by experts Elizabeth Talbot and Philip Serrell.</desc>
@@ -10502,20 +10412,6 @@
     <title lang="en">Jaws 2</title>
     <desc lang="en">The beach-goers of Amity are threatened again by a giant, man-eating shark. Contains some violent scenes. [1978]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d048ae2b-2615-488a-b921-9b518e5f8ec4/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261207160500 +0000" stop="20261207170000 +0000">
-    <title lang="en">Ancient Aliens</title>
-    <desc lang="en">Forbidden Caves: Could Earth's deepest caves hide secret conduits to other worlds? Or harbour evidence that aliens once visited our planet? Experts investigate. (S7, ep 3)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/87d42c84-deff-42cb-b2cc-abd334fd3321/cover"/>
-    <episode-num system="xmltv_ns">8.0.0</episode-num>
-    <episode-num system="onscreen">S9E1</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261207170000 +0000" stop="20261207173000 +0000">
-    <title lang="en">Alien Disclosure Files</title>
-    <desc lang="en">The Wonders of the Universe: It is likely that aliens exist in a universe as large as ours. How would they navigate those vast distances and potentially visit us on earth? (S1, ep 12)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5f83b10f-794d-38d7-ac47-b8495b4c91de/cover"/>
-    <episode-num system="xmltv_ns">0.11.0</episode-num>
-    <episode-num system="onscreen">S1E12</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261207173000 +0000" stop="20261207180000 +0000">
     <title lang="en">Alien Disclosure Files</title>
@@ -11917,11 +11813,6 @@
     <desc lang="en">Secret Sin City, Las Vegas: Presenter Don Wildman uncovers the underground secret surveillance nerve centres and the latest technology that beats the cheaters in Las Vegas. (S3, ep 3)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/87da09f6-53cc-46e4-aa2d-fb3922db7f59/cover"/>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261207160000 +0000" stop="20261207170000 +0000">
-    <title lang="en">Bloomberg Tech</title>
-    <desc lang="en">The only daily live technology program with a focus on breaking news, market-moving reporting and analysis of global technology companies and stories.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/844c6226-02e3-4951-a046-0a0b252494f6/cover"/>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
     <title lang="en">Bloomberg ETF IQ</title>
     <desc lang="en">Focusing on the opportunities, risks and current trends tied to the trillions of dollars in the global exchange traded funds industry. Hosted by Scarlet Fu, Katie Greifeld and Eric Balchunas.</desc>
@@ -12653,30 +12544,6 @@
     <title lang="en">Bloomberg The Asia Trade</title>
     <desc lang="en">Live from Tokyo and Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e9272280-5ca5-4f09-9f06-c94b80d86ee7/cover"/>
-  </programme>
-<programme channel="CBBC.uk" start="20261207162000 +0000" stop="20261207165000 +0000">
-    <title lang="en">Zog and the Flying Doctors</title>
-    <desc lang="en">Zog and Gadabout try to rescue Princess Pearl, who has been locked up in her uncle's castle. Based on the book by Julia Donaldson and Axel Scheffler.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/011afe98-5f95-43e6-9643-86e8fa9d2d74/cover"/>
-  </programme>
-<programme channel="CBBC.uk" start="20261207165000 +0000" stop="20261207171000 +0000">
-    <title lang="en">Scooby-Doo and Guess Who?</title>
-    <desc lang="en">The Fastest Food Fiend! Shaggy and Scooby meet Jim Gaffigan in an eating competition.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8a7800c7-da3f-41a1-ac95-884444210ab6/cover"/>
-  </programme>
-<programme channel="CBBC.uk" start="20261207171000 +0000" stop="20261207172500 +0000">
-    <title lang="en">Monster Loving Maniacs</title>
-    <desc lang="en">The Mutated Shark Brothers. A giant three-headed shark monster attacks the city.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/64f71d7d-468d-4d89-87ad-af1fdd96faf8/cover"/>
-    <episode-num system="xmltv_ns">1.8.0</episode-num>
-    <episode-num system="onscreen">S2E9</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261207172500 +0000" stop="20261207173500 +0000">
-    <title lang="en">That's Jokes</title>
-    <desc lang="en">Episode 5. It's pamper day for Posh Pom, the mountains get windy, and Billy burps somewhere epic.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bfcce287-ef45-4a41-99a6-f3a5cb01d415/cover"/>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
   </programme>
 <programme channel="CBBC.uk" start="20261207173500 +0000" stop="20261207174500 +0000">
     <title lang="en">The Amazing World of Gumball</title>
@@ -14636,32 +14503,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261213185800 +0000" stop="20261214005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261207164500 +0000" stop="20261207165000 +0000">
-    <title lang="en">Bluey</title>
-    <desc lang="en">Sticky Gecko. The kids are late for a playdate, but they can't leave before they finish their game.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c73b660e-faab-4eea-9360-1072118675b9/cover"/>
-    <episode-num system="xmltv_ns">1.11.0</episode-num>
-    <episode-num system="onscreen">S2E12</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261207165000 +0000" stop="20261207172000 +0000">
-    <title lang="en">Zog</title>
-    <desc lang="en">A family film based on the picture book written by Julia Donaldson and illustrated by Axel Scheffler. The story of a keen young dragon in his first years at Dragon School.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/225a70b0-166a-46ef-b608-bab325d366da/cover"/>
-  </programme>
-<programme channel="CBeebies.uk" start="20261207172000 +0000" stop="20261207173000 +0000">
-    <title lang="en">Alphablocks: Letters to Santa</title>
-    <desc lang="en">Letters to Santa. Stan Elf is on a mission to deliver all the letters to Santa. Can the Alphablocks help him and save Christmas?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/23c7020a-dbd8-476a-b963-a9d63abb7b39/cover"/>
-    <episode-num system="xmltv_ns">5.3.0</episode-num>
-    <episode-num system="onscreen">S6E4</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261207173000 +0000" stop="20261207173500 +0000">
-    <title lang="en">Hey Duggee</title>
-    <desc lang="en">The Tinsel Badge. Preschool animation. It's nearly Christmas and Duggee is wrapping presents to go under the tree.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f5f3524e-f934-4592-87df-d475918c7e0e/cover"/>
-    <episode-num system="xmltv_ns">0.51.0</episode-num>
-    <episode-num system="onscreen">S1E52</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261207173500 +0000" stop="20261207174500 +0000">
     <title lang="en">JoJo &amp; Gran Gran</title>
@@ -17696,16 +17537,6 @@
 <programme channel="CBeebies.uk" start="20261213185800 +0000" stop="20261214005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261207162905 +0000" stop="20261207165510 +0000">
-    <title>Almost Naked Animals</title>
-    <desc>To avoid being in Bunny's play, Howie and Octo attempt to travel into the future! Then, Piggy has to complete his final ninjitsu-chef test and defeat a spicy goulash!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261207165510 +0000" stop="20261207172118 +0000">
-    <title>Almost Naked Animals</title>
-    <desc>Howie is kicked out of the Dirk Danger fan club and needs to find a new hero. Then, the Banana Cabana is visited by Burt and Burt - two gassy bulls who just want to trash the joint.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261207172118 +0000" stop="20261207174718 +0000">
     <title>Almost Naked Animals</title>
     <desc>Howie's 'long-lost brother' shows up to claim his half of the hotel. Then, Bunny organises a scavenger hunt but accidentally offers up the hotel as the prize.</desc>
@@ -18356,10 +18187,6 @@
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b67bb85c-f895-48ca-a3c5-39b012759b95/cover"/>
   </programme>
-<programme channel="GemsTV.uk" start="20261207160000 +0000" stop="20261207170000 +0000">
-    <title lang="en">Clearance Hour</title>
-    <desc lang="en">Your chance to purchase beautiful, genuine gemstone jewellery at amazing clearance prices!</desc>
-  </programme>
 <programme channel="GemsTV.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
     <title lang="en">Multi Colour Sapphire</title>
     <desc lang="en">Sapphires come in a variety of gorgeous colours from pink to yellow and what better way to showcase this than a piece of our Multi Colour Sapphire jewellery from Gemporia?</desc>
@@ -18963,11 +18790,6 @@
 <programme channel="GemsTV.uk" start="20261213230000 +0000" stop="20261214000000 +0000">
     <title lang="en">Amazing Deals with Jeff Hayden</title>
     <desc lang="en">Immerse yourself in an exclusive auction showcase, where we unveil a treasure trove of unbeatable jewellery deals on live television. as we bring you Amazing Deals with Jeff Hayden, where you can d...</desc>
-  </programme>
-<programme channel="HobbyMaker.uk" start="20261207160000 +0000" stop="20261207170000 +0000">
-    <title lang="en">Katy Sue Designs</title>
-    <desc lang="en">Add a floral touch to your crafting with Katy Sue Designs' In Full Bloom Collection, featuring versatile designs and details to bring your creative projects together.</desc>
-    <icon src="http://img.freeviewplay.net/e4a4247d266ba6a3ea9ed25ab71ac77f6?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
     <title lang="en">Craft Buddy</title>
@@ -19714,10 +19536,6 @@
     <desc lang="en">Spellbinders have been providing tools, inspiration, and creative support for many years, working with some of the best designers in the business. Tune in for the latest release.</desc>
     <icon src="http://img.freeviewplay.net/e588f68a328480905470f8951cdc3cbf7?w=800"/>
   </programme>
-<programme channel="JewelleryMaker.uk" start="20261207160000 +0000" stop="20261207170000 +0000">
-    <title lang="en">JewelleryMaker plus Recorded Demos</title>
-    <desc lang="en">Join the JewellerMaker team as we show a mixture of live product offers and pre recorded content of jewellery making techniques and inspiration.</desc>
-  </programme>
 <programme channel="JewelleryMaker.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
     <title lang="en">JewelleryMaker plus Recorded Demos</title>
     <desc lang="en">Join the JewellerMaker team as we show a mixture of live product offers and pre recorded content of jewellery making techniques and inspiration.</desc>
@@ -20245,26 +20063,6 @@
 <programme channel="JewelleryMaker.uk" start="20261213220000 +0000" stop="20261214000000 +0000">
     <title lang="en">Jewellery Maker Repeats</title>
     <desc lang="en">Jewellery Maker Repeats.</desc>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261207163000 +0000" stop="20261207165700 +0000">
-    <title lang="en">Hometown Stories</title>
-    <desc lang="en">In northern Japan, a senior esports team with an average age of 69 is aiming high. Pushed relentlessly by their coach, more than 30 years their junior, they dream of competing in a world championship.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/93a36e15-4005-4b15-8561-81f8e76648e4/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261207165700 +0000" stop="20261207170000 +0000">
-    <title lang="en">Easy Japanese</title>
-    <desc lang="en">#48 When I graduate, I want to work in Japan. / To explain your plan, say a verb in the 'ta' form followed by 'ra,' to indicate the circumstance, and then whatever your plan is.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/52fb3cab-f970-3b53-8323-638fa32ad991/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261207170000 +0000" stop="20261207173000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7839de21-0233-41fd-aab9-e36004df1f5b/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261207173000 +0000" stop="20261207174000 +0000">
-    <title lang="en">Magical Japanese</title>
-    <desc lang="en">The Japanese language is rich in words and expressions influenced by nature, history, and culture. This episode looks at words related to Mount Fuji. Explore the unique culture behind them.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7a640f73-3737-3f2a-93f4-881d743bff58/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261207174000 +0000" stop="20261207174500 +0000">
     <title lang="en">Easy Japanese</title>
@@ -22275,10 +22073,6 @@
     <desc lang="en">A unique walking-eye view of cities around the globe! Chat to the locals and enjoy encounters that only strolling the streets can bring.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0161c0b7-de92-4c2c-885d-ac8728a85eb9/cover"/>
   </programme>
-<programme channel="QVC.uk" start="20261207160000 +0000" stop="20261207170000 +0000">
-    <title lang="en">In the Salon with Gatineau</title>
-    <desc lang="en">Professional beauty products from the pioneering skincare specialists. Gatineau combines the highest quality plant and marine extracts with cutting-edge biotechnology</desc>
-  </programme>
 <programme channel="QVC.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
     <title lang="en">Skechers Footwear</title>
     <desc lang="en">Step out in style in Skechers! Renowned for their on-trend, sporty designs, you can now find their fab shoes at QVC too!</desc>
@@ -22804,10 +22598,6 @@
   </programme>
 <programme channel="QVC.uk" start="20261213230000 +0000" stop="20261214000000 +0000">
     <title lang="en">QVC Birthday Finale on 5 Pay</title>
-  </programme>
-<programme channel="QVCBeauty.uk" start="20261207160000 +0000" stop="20261207170000 +0000">
-    <title lang="en">Elemis Skin Therapies</title>
-    <desc lang="en">Care for your mind and body holistically and sensuously with therapeutic aromatherapy. Elemis are famed for their premier spa and salon treatments, and for the absolute purity of their plant oils.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
     <title lang="en">Independent Living</title>
@@ -23413,10 +23203,6 @@
     <title lang="en">Best Of QVC Beauty</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCExtra.uk" start="20261207160000 +0000" stop="20261207170000 +0000">
-    <title lang="en">Christmas Gift Ideas</title>
-    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
-  </programme>
 <programme channel="QVCExtra.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
     <title lang="en">Kitchen Gifts and Gadgets</title>
     <desc lang="en">Tantalise those taste buds with a selection of kitchen products guaranteed to help you produce the dishes of your dreams. Join our guests for the latest kitchen gifts and gadgets.</desc>
@@ -24021,10 +23807,6 @@
     <title lang="en">Best of QVC Extra</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCStyle.uk" start="20261207160000 +0000" stop="20261207170000 +0000">
-    <title lang="en">Accessories by Kipling</title>
-    <desc lang="en">Showcasing the fashionable and classic bags created by this international brand, including handbags, rucksacks, travel bags and weekend away bags.</desc>
-  </programme>
 <programme channel="QVCStyle.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
     <title lang="en">Accessories Gift Hall</title>
     <desc lang="en">Find the perfect gift with fashion accessories by some of our most sought-after brands. From chic purses and wallets to cosy PJs and slippers, there's something for everyone.</desc>
@@ -24628,32 +24410,6 @@
 <programme channel="QVCStyle.uk" start="20261213230000 +0000" stop="20261214000000 +0000">
     <title lang="en">Best of QVC Style</title>
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
-  </programme>
-<programme channel="S4C.uk" start="20261207164500 +0000" stop="20261207170000 +0000">
-    <title lang="en">Ne-wff-ion</title>
-    <desc lang="en">Newyddion i blant hyd at 6 oed fydd yn diddannu ac yn eu dysgu am y byd o'u cwmpas, yn ei holl amrywiaeth. News for children up to 6 years old, to entertain and educate them about the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/821be295-6e0a-30f9-b760-146e4846440e/cover"/>
-    <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261207170000 +0000" stop="20261207170500 +0000">
-    <title lang="en">Siwrne Ni</title>
-    <desc lang="en">Y tro hwn, mae Manon a'i theulu yn teithio i Arberth i aros gyda'i mamgu a thadcu ar ôl iddyn nhw ddychwelyd o India. Series following children and their families on a special car journey.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/646fc167-8b8a-4094-8c36-f2e3eaf105d4/cover"/>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261207170500 +0000" stop="20261207171500 +0000">
-    <title lang="en">Dennis a Dannedd</title>
-    <desc lang="en">Mae Dennis yn defnyddio un o ddyfeisiau Von Chwinclyd i gyfathrebu â Dannedd. Dennis uses one of Von Chwinclyd's devices to communicate with Dannedd.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/062f31eb-7301-4187-ac07-b17d6cfedd98/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261207171500 +0000" stop="20261207173000 +0000">
-    <title lang="en">Y Smyrffs</title>
-    <desc lang="en">Mae Smaliwr yn dysgu gwers i Peniog. Wrth iddo gystadlu am deitl dychmygol,  mae 'na heriau amhosib o'i flaen. Peniog goes above and beyond to win the imaginary title: Y Fedal Teylyngdod!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4dba6142-452d-48a1-b075-37268700ea31/cover"/>
-    <episode-num system="xmltv_ns">0.42.0</episode-num>
-    <episode-num system="onscreen">S1E43</episode-num>
   </programme>
 <programme channel="S4C.uk" start="20261207173000 +0000" stop="20261207174500 +0000">
     <title lang="en">Itopia</title>
@@ -26768,11 +26524,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261207160000 +0000" stop="20261207170000 +0000">
-    <title lang="en">Tipping Point</title>
-    <desc lang="en">Ben Shephard hosts the quiz in which contestants answer questions to win turns on an arcade-style machine. Dropping tokens down a choice of four chutes, they hope to knock piles of them off a moving shelf - and the more they collect, the greater the prize fund. The player who has won the least amount is then eliminated, and the last one standing competes for a £10,000 jackpot</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/e9c2e845-b3cc-5922-a526-e25dde43c09d.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
     <title lang="en">The Chase</title>
     <desc lang="en">Bradley Walsh presents as Frazer, Sue, Keith and Louise pit their wits against one of the ruthless Chasers in the hope of winning a potential prize pot worth thousands of pounds. They work as a team and play strategically to answer general knowledge questions against the clock and race down the game board to the exit without being caught</desc>
@@ -27541,16 +27292,6 @@
 <programme channel="STVCentral.uk" start="20261213231500 +0000" stop="20261214001000 +0000">
     <title lang="en">Outlier: Battle of Bramall Lane</title>
     <desc lang="en">In March 2002, a seemingly routine football match between Sheffield United and West Bromwich Albion descended into one of the most chaotic spectacles in English football history. With red cards, mounting injuries and just six Sheffield United players left on the pitch, the referee was forced to abandon the game. This documentary revisits the extraordinary events and simmering tensions behind the infamous match, uncovering how a game spiralled into complete chaos</desc>
-  </programme>
-<programme channel="SkyNews.uk" start="20261207163000 +0000" stop="20261207170000 +0000">
-    <title lang="en">Sky News Today with Jayne Secker</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/07106e38-38b1-4dc4-9c3c-0748a326d9b8/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261207170000 +0000" stop="20261207173000 +0000">
-    <title lang="en">The News Hour With Mark Austin</title>
-    <desc lang="en">A comprehensive round-up of the day's biggest news stories, including analysis and insight from Sky News correspondents.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/61d8b02c-af99-4688-9ee5-b9ffeedbc674/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261207173000 +0000" stop="20261207180000 +0000">
     <title lang="en">The News Hour With Mark Austin</title>
@@ -28807,10 +28548,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ca7fee75-6744-4413-9b23-a2af41dddc13/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261207163000 +0000" stop="20261207170000 +0000">
-    <title lang="en">Hillsong Kids Junior: Cubbyhouse</title>
-    <desc lang="en">An entertaining show for the little ones aged between 2 and 6, with songs, fun craft time, bible stories and animated teaching and illustrations.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
     <title lang="en">Gaither Gospel Hour</title>
     <desc lang="en">Homecoming Friends join Bill and Gloria in this nostalgia-filled video journey.</desc>
@@ -29855,10 +29592,6 @@
     <title lang="en">Voice of Healing</title>
     <desc lang="en">Gery Malanda invites us to open every part of our lives to God's transforming power.</desc>
   </programme>
-<programme channel="TJC.uk" start="20261207160000 +0000" stop="20261207170000 +0000">
-    <title lang="en">Christmas is Coming with with Mark</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
-  </programme>
 <programme channel="TJC.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
     <title lang="en">Christmas is Coming with with Mark</title>
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
@@ -30462,20 +30195,6 @@
 <programme channel="TJC.uk" start="20261213230000 +0000" stop="20261214000000 +0000">
     <title lang="en">TJC Trust, Joy &amp; Community</title>
     <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261207164500 +0000" stop="20261207171000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">The sale of alcohol, a pay to-play talent show and alleged Facebook slander come into play when a dance studio owner is sued. S22, Ep237</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e68f047-0111-3dae-8d65-d8709b813dd8/cover"/>
-    <episode-num system="xmltv_ns">21.236.0</episode-num>
-    <episode-num system="onscreen">S22E237</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261207171000 +0000" stop="20261207173500 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A doctor sues his fraternity brother for an unpaid loan to go back to school. S17, Ep189</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c488f03-fb3e-3850-9276-7d75ee8816f8/cover"/>
-    <episode-num system="xmltv_ns">16.183.0</episode-num>
-    <episode-num system="onscreen">S17E184</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261207173500 +0000" stop="20261207180000 +0000">
     <title lang="en">Judge Judy</title>
