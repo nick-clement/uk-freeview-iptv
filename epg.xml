@@ -1718,16 +1718,6 @@
     <desc lang="en">A look at how mankind's struggle with winter has been reflected in western art throughout the ages, with contributions from Grayson Perry, Will Self, Don McCullin and others.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcddbd50-7314-4f9c-af22-263a30e7951c/cover"/>
   </programme>
-<programme channel="BBCNews.uk" start="20261208063000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Business Today</title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/03f0537b-76d2-4478-9490-eea599aad0ee/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261208070000 +0000" stop="20261208073000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fdc9b4b8-2caa-45f3-95b0-7a5d0ec052de/cover"/>
-  </programme>
 <programme channel="BBCNews.uk" start="20261208073000 +0000" stop="20261208080000 +0000">
     <title lang="en">Business Today</title>
     <desc lang="en">Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
@@ -1945,7 +1935,7 @@
   </programme>
 <programme channel="BBCNews.uk" start="20261209034500 +0000" stop="20261209040000 +0000">
     <title lang="en">Asia Specific</title>
-    <desc lang="en">Asia Specific brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best. Hosted in Singapore by Mariko Oi.</desc>
+    <desc lang="en">How do you get people in Asia to care about climate change when they're struggling to put food on the table? Hosted by Mariko Oi.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/770f484f-c8f5-49e9-9ebe-f8a82f0969bd/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261209040000 +0000" stop="20261209043000 +0000">
@@ -1960,7 +1950,7 @@
   </programme>
 <programme channel="BBCNews.uk" start="20261209044500 +0000" stop="20261209050000 +0000">
     <title lang="en">Asia Specific</title>
-    <desc lang="en">Asia Specific brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best. Hosted in Singapore by Mariko Oi.</desc>
+    <desc lang="en">How do you get people in Asia to care about climate change when they're struggling to put food on the table? Hosted by Mariko Oi.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/770f484f-c8f5-49e9-9ebe-f8a82f0969bd/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261209050000 +0000" stop="20261209053000 +0000">
@@ -7442,11 +7432,6 @@
     <episode-num system="xmltv_ns">6.4.0</episode-num>
     <episode-num system="onscreen">S7E5</episode-num>
   </programme>
-<programme channel="BBCParliament.uk" start="20261208063500 +0000" stop="20261208070000 +0000">
-    <title lang="en">Scotland Office Questions</title>
-    <desc lang="en">Coverage of questions in the House of Commons to Douglas Alexander, the Scottish secretary, and his team of ministers on Wednesday 2 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/838e4403-e616-4fc9-9ed4-5a365b373cda/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261208070000 +0000" stop="20261208081000 +0000">
     <title lang="en">Home Office Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Shabana Mahmood, the home secretary, and her team of ministers on Monday 7 December.</desc>
@@ -7467,10 +7452,20 @@
     <desc lang="en">Coverage of questions in the House of Commons to John Healey, the chancellor of the exchequer, and his team of ministers on Tuesday 8 December.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1b998dc8-9a0f-4f80-8132-7f81c7ec454a/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261208123000 +0000" stop="20261208193000 +0000">
-    <title lang="en">Live House of Commons</title>
-    <desc lang="en">Coverage of the day's proceedings in the House of Commons on Tuesday 8 December.</desc>
+<programme channel="BBCParliament.uk" start="20261208123000 +0000" stop="20261208133000 +0000">
+    <title lang="en">Live School Accountability Statement</title>
+    <desc lang="en">Coverage of the statement in the House of Commons on school accountability, with the education secretary, Lucy Powell, on Tuesday 8 December.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4f4df76a-20b8-4792-b95d-09db46af9a92/cover"/>
+  </programme>
+<programme channel="BBCParliament.uk" start="20261208133000 +0000" stop="20261208143000 +0000">
+    <title lang="en">Live Online Safety and Social Media Statement</title>
+    <desc lang="en">Coverage of the statement in the House of Commons on online safety and raising the age for social media use, with the culture secretary, Lisa Nandy, on Tuesday 8 December.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3dd6e64b-0ceb-4a71-a38d-28ea9315c013/cover"/>
+  </programme>
+<programme channel="BBCParliament.uk" start="20261208143000 +0000" stop="20261208193000 +0000">
+    <title lang="en">Live House of Commons</title>
+    <desc lang="en">Coverage of the day's proceedings in the House of Commons including debate on the motion on the restoration and renewal project for the Palace of Westminster, on Tuesday 8 December.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/05b4aa12-ed0d-4135-8b10-645e1d0f7f09/cover"/>
   </programme>
 <programme channel="BBCParliament.uk" start="20261208193000 +0000" stop="20261208220000 +0000">
     <title lang="en">Live House of Lords</title>
@@ -8405,7 +8400,7 @@
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261208190000 +0000" stop="20261208190500 +0000">
     <title lang="en">The Catch Up</title>
-    <desc lang="en">A round-up of the day's news.</desc>
+    <desc lang="en">A round-up of the day's news with Ben Henley.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/889098db-50db-466e-a566-d6900f7ef9f6/cover"/>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261208190500 +0000" stop="20261208193000 +0000">
@@ -9074,13 +9069,6 @@
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
-<programme channel="BBCTwoHD.uk" start="20261208063000 +0000" stop="20261208071500 +0000">
-    <title lang="en">Bargain Hunt</title>
-    <desc lang="en">Two young couples gallop around an antiques fair at a West Yorkshire racecourse as their experts David Harper and Philip Serrell try to steer them to a win.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5fb4d871-1fa3-4a11-9655-7e1062057078/cover"/>
-    <episode-num system="xmltv_ns">74.25.0</episode-num>
-    <episode-num system="onscreen">S75E26</episode-num>
-  </programme>
 <programme channel="BBCTwoHD.uk" start="20261208071500 +0000" stop="20261208080000 +0000">
     <title lang="en">The Marvellous Miniature Workshop</title>
     <desc lang="en">1/10. Sara Cox and miniaturist Hannah recreate a children's home for Rosie, recalling precious memories of the kind house matron and arranging a first meeting with her daughters.</desc>
@@ -9109,7 +9097,7 @@
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261208121500 +0000" stop="20261208130000 +0000">
     <title lang="en">Politics Live</title>
-    <desc lang="en">The big political issues of the day.</desc>
+    <desc lang="en">Children under 16 will be barred from having social media accounts in the UK from 26 May.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7d505a2c-1bc5-44c8-b397-b77aae89a94a/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261208130000 +0000" stop="20261208134500 +0000">
@@ -10097,13 +10085,6 @@
     <desc lang="en">Two rams go missing from a sheep farmer's flock, reigniting a long-running feud between two warring families. Contains very strong language, prolonged violence and some upsetting... [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/42fd942f-9776-4bbc-8c70-07a6b5f0caac/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261208063000 +0000" stop="20261208071500 +0000">
-    <title lang="en">Bargain Hunt</title>
-    <desc lang="en">Two young couples gallop around an antiques fair at a West Yorkshire racecourse as their experts David Harper and Philip Serrell try to steer them to a win.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5fb4d871-1fa3-4a11-9655-7e1062057078/cover"/>
-    <episode-num system="xmltv_ns">74.25.0</episode-num>
-    <episode-num system="onscreen">S75E26</episode-num>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261208071500 +0000" stop="20261208080000 +0000">
     <title lang="en">The Marvellous Miniature Workshop</title>
     <desc lang="en">1/10. Sara Cox and miniaturist Hannah recreate a children's home for Rosie, recalling precious memories of the kind house matron and arranging a first meeting with her daughters.</desc>
@@ -10132,7 +10113,7 @@
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261208121500 +0000" stop="20261208130000 +0000">
     <title lang="en">Politics Live</title>
-    <desc lang="en">The big political issues of the day.</desc>
+    <desc lang="en">Children under 16 will be barred from having social media accounts in the UK from 26 May.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7d505a2c-1bc5-44c8-b397-b77aae89a94a/cover"/>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261208130000 +0000" stop="20261208134500 +0000">
@@ -11108,20 +11089,6 @@
     <title lang="en">Bring Them Down</title>
     <desc lang="en">Two rams go missing from a sheep farmer's flock, reigniting a long-running feud between two warring families. Contains very strong language, prolonged violence and some upsetting... [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/42fd942f-9776-4bbc-8c70-07a6b5f0caac/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261208060000 +0000" stop="20261208064500 +0000">
-    <title lang="en">Dickinson's Real Deal</title>
-    <desc lang="en">Join antiques expert and presenter David Dickinson as more collectors try to sell their items to dealers. Will they strike a deal or take a chance at auction instead? (S9, ep 23)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7e3302a5-85e0-4847-bfda-52783fc200a2/cover"/>
-    <episode-num system="xmltv_ns">8.22.0</episode-num>
-    <episode-num system="onscreen">S9E23</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261208064500 +0000" stop="20261208073000 +0000">
-    <title lang="en">Pawn Stars</title>
-    <desc lang="en">Roadmaster Rick: Rick and Corey discover an old Buick Roadmaster, Chum checks out a doll and volleyball signed by Tom Hanks and a samurai sword lands on the counter. (S24, ep 10)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b43abd48-99e3-3004-ab01-8370cc1f2381/cover"/>
-    <episode-num system="xmltv_ns">19.6.0</episode-num>
-    <episode-num system="onscreen">S20E7</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261208073000 +0000" stop="20261208082500 +0000">
     <title lang="en">Canadian Pickers</title>
@@ -12586,11 +12553,6 @@
     <episode-num system="xmltv_ns">0.1.0</episode-num>
     <episode-num system="onscreen">S1E2</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261208060000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Bloomberg Daybreak: Europe</title>
-    <desc lang="en">Live from London, we catch you up with overnight markets news from the US and Asia. Plus, we'll tell you what matters for investors in Europe, giving you insight before trading begins.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fbc98e0f-8008-4ed3-b63c-a29b71f17b4e/cover"/>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261208070000 +0000" stop="20261208090000 +0000">
     <title lang="en">Bloomberg: The Opening Trade</title>
     <desc lang="en">Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
@@ -13364,24 +13326,6 @@
     <title lang="en">Bloomberg The Asia Trade</title>
     <desc lang="en">Live from Tokyo and Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/81475cc8-c1fc-4eae-8d4f-edafd00253cf/cover"/>
-  </programme>
-<programme channel="CBBC.uk" start="20261208053000 +0000" stop="20261208070000 +0000">
-    <title lang="en">This is CBBC!</title>
-    <desc lang="en">This is CBBC! Tune every day from 7.00am.</desc>
-  </programme>
-<programme channel="CBBC.uk" start="20261208070000 +0000" stop="20261208071000 +0000">
-    <title lang="en">Shaun the Sheep</title>
-    <desc lang="en">The Genie. Animated series. Shirley lands upon something that could make Shaun's dreams of life in the fast lane come true.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/69c28491-838a-4b61-b82e-db63b50dda5c/cover"/>
-    <episode-num system="xmltv_ns">3.3.0</episode-num>
-    <episode-num system="onscreen">S4E4</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261208071000 +0000" stop="20261208072000 +0000">
-    <title lang="en">Danger Mouse</title>
-    <desc lang="en">Escape from Big Head. Animated series. Squawkencluck reboots the Big Head base computer, which immediately locks up everyone in a maximum security prison.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1f46f215-6d5d-443e-8613-a2831842f170/cover"/>
-    <episode-num system="xmltv_ns">0.23.0</episode-num>
-    <episode-num system="onscreen">S1E24</episode-num>
   </programme>
 <programme channel="CBBC.uk" start="20261208072000 +0000" stop="20261208073500 +0000">
     <title lang="en">Super Happy Magic Forest</title>
@@ -15634,55 +15578,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261214185800 +0000" stop="20261215005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261208063500 +0000" stop="20261208064000 +0000">
-    <title lang="en">Tee and Mo</title>
-    <desc lang="en">Mission Unwakeable. Tee is not in the mood to go to bed, so Mo uses a drive in the car to rock him to sleep.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/64b88ca7-6397-4d55-8476-37c69cad6d7a/cover"/>
-    <episode-num system="xmltv_ns">1.7.0</episode-num>
-    <episode-num system="onscreen">S2E8</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261208064000 +0000" stop="20261208064500 +0000">
-    <title lang="en">Colourblocks</title>
-    <desc lang="en">Name That Colour. Purple is the host of a fun game show called Name That Colour, with Pink and Brown playing along as contestants.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2541e4a9-a749-3d3e-8567-7d37f00e5293/cover"/>
-    <episode-num system="xmltv_ns">1.2.0</episode-num>
-    <episode-num system="onscreen">S2E3</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261208064500 +0000" stop="20261208065000 +0000">
-    <title lang="en">Bluey Minisodes</title>
-    <desc lang="en">Tattoo Shop. Dad visits the 'tattoo shop' and the kids give him some ink - he wants skulls and snakes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aedcac86-325d-3a71-abb3-d939daabde61/cover"/>
-    <episode-num system="xmltv_ns">1.0.0</episode-num>
-    <episode-num system="onscreen">S2E1</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261208065000 +0000" stop="20261208065500 +0000">
-    <title lang="en">Bing</title>
-    <desc lang="en">Skipping. Coco is teaching Bing and Sula how to skip. Sula starts to get quite good at it, but Bing finds it difficult and gets frustrated. Can Coco and Sula help Bing learn to skip?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ecca4aba-c193-4e50-aeff-15347b8cb2be/cover"/>
-    <episode-num system="xmltv_ns">1.22.0</episode-num>
-    <episode-num system="onscreen">S2E23</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261208065500 +0000" stop="20261208071000 +0000">
-    <title lang="en">Mojo Swoptops</title>
-    <desc lang="en">Cliffhanger. Felix the pig is stuck on a cliff ledge where not even Mojo's tops can reach him. They will need to be creative to get Bo up there and save that poor pig!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c1d5f6e-d5e5-44c5-bd5c-b5ff01d96200/cover"/>
-    <episode-num system="xmltv_ns">0.35.0</episode-num>
-    <episode-num system="onscreen">S1E36</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261208071000 +0000" stop="20261208072000 +0000">
-    <title lang="en">Hey Duggee</title>
-    <desc lang="en">The Christmas Badge. The Squirrels try to inspire Duggee's friend Clarence, who has lost his Christmas cheer.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/42330a52-0f57-42d1-a932-22c2b0fab6b5/cover"/>
-    <episode-num system="xmltv_ns">2.31.0</episode-num>
-    <episode-num system="onscreen">S3E32</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261208072000 +0000" stop="20261208072500 +0000">
-    <title lang="en">Hey Duggee</title>
-    <desc lang="en">The Rollercoaster Badge. Hold on tight as the Squirrels build the best rollercoaster ever.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3afdf4f3-2786-4f5c-b04b-22106b651c1d/cover"/>
-    <episode-num system="xmltv_ns">4.15.0</episode-num>
-    <episode-num system="onscreen">S5E16</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261208072500 +0000" stop="20261208073500 +0000">
     <title lang="en">Bluey</title>
@@ -19100,36 +18995,6 @@
 <programme channel="CBeebies.uk" start="20261214185800 +0000" stop="20261215005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261208062914 +0000" stop="20261208063823 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261208063823 +0000" stop="20261208064732 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261208064732 +0000" stop="20261208065641 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261208065641 +0000" stop="20261208070550 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261208070550 +0000" stop="20261208071459 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261208071459 +0000" stop="20261208072408 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261208072408 +0000" stop="20261208073317 +0000">
     <title>Grizzy And The Lemmings</title>
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
@@ -19315,6 +19180,31 @@
     <desc>Duncan goes on a mission to scare Courtney.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846772056_1_20250430T233610576Z_104_imageprocessorclient-tvplus-linear-6fb5b47f79-hkn9j.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261208182724 +0000" stop="20261208184012 +0000">
+    <title>Total Dramarama</title>
+    <desc>Beth is declared as the real class ninja.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846778011_0_20250430T233610130Z_31_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261208184012 +0000" stop="20261208185300 +0000">
+    <title>Total Dramarama</title>
+    <desc>Owen forms a special bond with Duncan during their timeouts.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846775760_1_20250430T233610681Z_113_imageprocessorclient-tvplus-linear-6fb5b47f79-hkn9j.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261208185300 +0000" stop="20261208190547 +0000">
+    <title>Total Dramarama</title>
+    <desc>Bridgette is desperate to get rid of the hiccups.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846777010_0_20250430T233610116Z_119_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261208190547 +0000" stop="20261208191835 +0000">
+    <title>Total Dramarama</title>
+    <desc>Duncan wants to stop musical duo Bananas and Cheese.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846772615_0_20250430T233610131Z_92_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261208191835 +0000" stop="20261208192950 +0000">
+    <title>Total Dramarama</title>
+    <desc>Courtney must earn Gwen's friendship.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846772758_0_20250430T233610116Z_62_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261208062423 +0000" stop="20261208080445 +0000">
     <title>Wrangler</title>
     <desc>(1989) Western with Jeff Fahey. In Australia's untamed outback, a woman will stop at nothing to save her family's ranch, while two rival suitors will risk everything to win her heart...</desc>
@@ -19355,11 +19245,6 @@
     <title>Deadly Misconduct</title>
     <desc>(2021) Thriller with Anna Marie Dobbins. When a prosecutor wakes up beside her murdered rival defence attorney with no memory of the night before, she must navigate a web of deceit to clear her name.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2170110754_0_20260906T132104924Z_132_imageprocessorclient-tvplus-linear-b5879c6c6-pjh7n.jpeg"/>
-  </programme>
-<programme channel="GBBC900008L9" start="20261208051740 +0000" stop="20261208065301 +0000">
-    <title>The Holiday Exchange</title>
-    <desc>(2024) Yuletide romance with Taylor Frey and Rick Cosnett. To escape his recent breakup, LA-based Wilde swaps homes with Oliver on an LGBTQ+ app. But will trading sun for snow spark romance?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2423210033_0_20261203T100909412Z_118_imageprocessorclient-tvplus-linear-8768d9877-nxfpt.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261208065301 +0000" stop="20261208083137 +0000">
     <title>Mingle All the Way</title>
@@ -19806,10 +19691,6 @@
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7f19bb87-a6a4-4c8e-9cdb-1928ff9b27ca/cover"/>
   </programme>
-<programme channel="GemsTV.uk" start="20261208060000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Live Falling Auctions</title>
-    <desc lang="en">Watch live as the prices fall during our jewellery auctions at Gemporia.</desc>
-  </programme>
 <programme channel="GemsTV.uk" start="20261208070000 +0000" stop="20261208080000 +0000">
     <title lang="en">William Morris Gifting: Last Ch...</title>
     <desc lang="en">Don't miss your chance to secure some of the bestselling William Morris gift sets and items for your Christmas shopping! Featuring the iconic Strawberry Thief and Acorn &amp; Oak Leaves designs, choose...</desc>
@@ -19919,16 +19800,16 @@
     <desc lang="en">One of the big 4, this incredible Sapphire that comes from Madagascar showcases a deep, dark, beautiful blue.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261209100000 +0000" stop="20261209110000 +0000">
-    <title lang="en">Clearance Hour</title>
-    <desc lang="en">Your chance to purchase beautiful, genuine gemstone jewellery at amazing clearance prices!</desc>
+    <title lang="en">Diamond Clearance</title>
+    <desc lang="en">Join us for an hour of sparkle, glitz and glamour in this diamond closeout - stocks are limited so don't miss out!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261209110000 +0000" stop="20261209120000 +0000">
     <title lang="en">Coober Pedy Opal</title>
     <desc lang="en">Sourced from Australia, Opal is one of the world's most prized gemstones that displays every colour of the rainbow.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261209120000 +0000" stop="20261209130000 +0000">
-    <title lang="en">Gemporia Jewellery</title>
-    <desc lang="en">Join your host live for beautiful gemstones set in precious gold and silver at incredible prices</desc>
+    <title lang="en">Diamond Showcase</title>
+    <desc lang="en">Beauty, elegance and sophistication - a stunning showcase of Diamonds. Don't miss your chance to join the 'Carat Club' at incredible prices!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261209130000 +0000" stop="20261209140000 +0000">
     <title lang="en">Cavill &amp; Co with Debby Cavill</title>
@@ -19947,16 +19828,16 @@
     <desc lang="en">Marambaia is one of the finest sources of premium grade Topaz. This London Blue possesses the desired Mediterranean sea blue tone and the electric blue hue.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261209170000 +0000" stop="20261209180000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Clearance Hour</title>
+    <desc lang="en">Your chance to purchase beautiful, genuine gemstone jewellery at amazing clearance prices!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261209180000 +0000" stop="20261209190000 +0000">
     <title lang="en">Hot Pick at Six</title>
     <desc lang="en">Tune in this hour for our incredible Hot Pick at Six! A fantastic deal on a beautiful piece of jewellery.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261209190000 +0000" stop="20261209200000 +0000">
-    <title lang="en">Great Value Jewellery</title>
-    <desc lang="en">Shop and save with live falling jewellery auctions from Gemporia your family jeweller.</desc>
+    <title lang="en">Clearance Hour</title>
+    <desc lang="en">Your chance to purchase beautiful, genuine gemstone jewellery at amazing clearance prices!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261209200000 +0000" stop="20261209210000 +0000">
     <title lang="en">Silver Showcase</title>
@@ -20011,40 +19892,40 @@
     <desc lang="en">Your chance to purchase beautiful, genuine gemstone jewellery at amazing clearance prices!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210090000 +0000" stop="20261210100000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Opalina with Toby Cavill</title>
+    <desc lang="en">Join Toby Cavill for this monumental showcase of the never-before-seen Opalina.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210100000 +0000" stop="20261210110000 +0000">
-    <title lang="en">Live Falling Auctions</title>
-    <desc lang="en">Watch live as the prices fall during our jewellery auctions at Gemporia.</desc>
+    <title lang="en">3 For 2</title>
+    <desc lang="en">Buy two, get the third free! Join us for this amazing deal on all your favourite pieces.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210110000 +0000" stop="20261210120000 +0000">
-    <title lang="en">Great Value Jewellery</title>
-    <desc lang="en">Shop and save with live falling jewellery auctions from Gemporia your family jeweller.</desc>
+    <title lang="en">Balinese Artisan Jewellery with...</title>
+    <desc lang="en">Join Toby Cavill as he brings you Balinese jewellery Inspired by the immeasurable beauty of nature and the ancient traditions of Balinese jewellery craftsmanship.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210120000 +0000" stop="20261210130000 +0000">
-    <title lang="en">Gemporia Jewellery</title>
-    <desc lang="en">Join your host live for beautiful gemstones set in precious gold and silver at incredible prices</desc>
+    <title lang="en">Black Diamonds</title>
+    <desc lang="en">Join Gemporia as we showcase dazzling Black Diamonds from the heart of Mother Nature. Tune in live for more!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210130000 +0000" stop="20261210140000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Clearance Hour</title>
+    <desc lang="en">Your chance to purchase beautiful, genuine gemstone jewellery at amazing clearance prices!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210140000 +0000" stop="20261210150000 +0000">
     <title lang="en">Faith &amp; Brown</title>
     <desc lang="en">Founded by Vicki Brown, Faith &amp; Brown was born to offer customers stylish, timeless staple pieces that enhance your jewellery collection and make you look and feel your best.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210150000 +0000" stop="20261210160000 +0000">
-    <title lang="en">The Daily Discount</title>
-    <desc lang="en">Don't miss the Daily Discount!! Grab unbeatable savings every day at 6pm - once it's gone, it's gone! Tune in and save big before time runs out.</desc>
+    <title lang="en">Diamond Showcase</title>
+    <desc lang="en">Beauty, elegance and sophistication - a stunning showcase of Diamonds. Don't miss your chance to join the 'Carat Club' at incredible prices!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210160000 +0000" stop="20261210170000 +0000">
-    <title lang="en">Gemporia Jewellery</title>
-    <desc lang="en">Join your host live for beautiful gemstones set in precious gold and silver at incredible prices</desc>
+    <title lang="en">Kaduna Canary Zircon with Toby ...</title>
+    <desc lang="en">Join Toby Cavill live as he showcases a captivating collection of Kaduna Canary Zircon, all set in 9k gold.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210170000 +0000" stop="20261210180000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Cherry's Picks</title>
+    <desc lang="en">Join Cherry Cavill for her top jewellery picks from the Gemporia vault! From coloured gemstones to unique designs, this is a showcase you won't want to miss!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210180000 +0000" stop="20261210190000 +0000">
     <title lang="en">Hot Pick at Six</title>
@@ -20059,8 +19940,8 @@
     <desc lang="en">An incredible World renowned deposit of glowing, beautiful Emerald - don't miss out on this truly majestic gemstone!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210210000 +0000" stop="20261210220000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Clearance Hour</title>
+    <desc lang="en">Your chance to purchase beautiful, genuine gemstone jewellery at amazing clearance prices!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261210220000 +0000" stop="20261210230000 +0000">
     <title lang="en">Deal of the Day</title>
@@ -20107,16 +19988,16 @@
     <desc lang="en">Your chance to purchase beautiful, genuine gemstone jewellery at amazing clearance prices!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261211090000 +0000" stop="20261211100000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Clearance Hour</title>
+    <desc lang="en">Your chance to purchase beautiful, genuine gemstone jewellery at amazing clearance prices!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261211100000 +0000" stop="20261211110000 +0000">
-    <title lang="en">Live Falling Auctions</title>
-    <desc lang="en">Watch live as the prices fall during our jewellery auctions at Gemporia.</desc>
+    <title lang="en">Thai Ruby with Toby Cavill</title>
+    <desc lang="en">This variety of Ruby originates from what is known as 'The Corundum Capital of the World'; more than 90% of the world's ruby is cut in Thailand.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261211110000 +0000" stop="20261211120000 +0000">
-    <title lang="en">Great Value Jewellery</title>
-    <desc lang="en">Shop and save with live falling jewellery auctions from Gemporia your family jeweller.</desc>
+    <title lang="en">Queen Conch</title>
+    <desc lang="en">Join us live as we showcases the extraordinary Queen Conch Collection. Found in the heart of the Caribbean, chances of finding the Queen Conch is one in two million, so don't miss out!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261211120000 +0000" stop="20261211130000 +0000">
     <title lang="en">Watermelon Tourmaline</title>
@@ -20131,12 +20012,12 @@
     <desc lang="en">Special guest Lindsey Carr will be showcasing stunning watch pieces with clear Quartz. Allow yourself to unlock the door into a magical land, to discover the meaning of 'once upon a time' with our ...</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261211150000 +0000" stop="20261211160000 +0000">
-    <title lang="en">The Daily Discount</title>
-    <desc lang="en">Don't miss the Daily Discount!! Grab unbeatable savings every day at 6pm - once it's gone, it's gone! Tune in and save big before time runs out.</desc>
+    <title lang="en">Kieran's Picks</title>
+    <desc lang="en">Don't miss out on the top picks from gemstone expert Kieran Glen! Join us live to own some of his favourite gemstones.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261211160000 +0000" stop="20261211170000 +0000">
-    <title lang="en">Gemporia Jewellery</title>
-    <desc lang="en">Join your host live for beautiful gemstones set in precious gold and silver at incredible prices</desc>
+    <title lang="en">Balinese Artisan Jewellery with...</title>
+    <desc lang="en">Join Toby Cavill as he brings you Balinese jewellery Inspired by the immeasurable beauty of nature and the ancient traditions of Balinese jewellery craftsmanship.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261211170000 +0000" stop="20261211180000 +0000">
     <title lang="en">Zambian Emerald</title>
@@ -20147,8 +20028,8 @@
     <desc lang="en">Tune in this hour for our incredible Hot Pick at Six! A fantastic deal on a beautiful piece of jewellery.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261211190000 +0000" stop="20261211200000 +0000">
-    <title lang="en">Great Value Jewellery</title>
-    <desc lang="en">Shop and save with live falling jewellery auctions from Gemporia your family jeweller.</desc>
+    <title lang="en">Christmas Gifting</title>
+    <desc lang="en">It's beginning to look a lot like Christmas! Spread the sparkle this Christmas season with our special gifting auction.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261211200000 +0000" stop="20261211210000 +0000">
     <title lang="en">Baltic Ocean Blue Amber</title>
@@ -20203,20 +20084,20 @@
     <desc lang="en">Your chance to purchase beautiful, genuine gemstone jewellery at amazing clearance prices!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261212090000 +0000" stop="20261212100000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Champagne Diamonds</title>
+    <desc lang="en">Alluring and sought after, the appeal of Diamonds is timeless. Join the team for a showcase of the exquisite, champagne variety.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261212100000 +0000" stop="20261212110000 +0000">
-    <title lang="en">Live Falling Auctions</title>
-    <desc lang="en">Watch live as the prices fall during our jewellery auctions at Gemporia.</desc>
+    <title lang="en">Nilamani</title>
+    <desc lang="en">A collection of the finest blue gemstones we have ever offered for auction. Mined high up in the Himalayas these stones were mined extensively for 18 months and now appear to be exhausted.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261212110000 +0000" stop="20261212120000 +0000">
-    <title lang="en">Great Value Jewellery</title>
-    <desc lang="en">Shop and save with live falling jewellery auctions from Gemporia your family jeweller.</desc>
+    <title lang="en">Yellow Zircon with Toby Cavill</title>
+    <desc lang="en">Zircon comes in a variety of different hues, and yellow is one of the most desirable. Join Toby Cavill live for a coveted Yellow Zircon showcase.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261212120000 +0000" stop="20261212130000 +0000">
-    <title lang="en">Gemporia Jewellery</title>
-    <desc lang="en">Join your host live for beautiful gemstones set in precious gold and silver at incredible prices</desc>
+    <title lang="en">Platinum Jewellery</title>
+    <desc lang="en">Tune in for a showcase like no other, featuring elegant Platinum jewellery, only at Gemporia, your family jeweller.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261212130000 +0000" stop="20261212140000 +0000">
     <title lang="en">Enchanted Collection with Linds...</title>
@@ -20231,16 +20112,16 @@
     <desc lang="en">Don't miss the Daily Discount!! Grab unbeatable savings every day at 6pm - once it's gone, it's gone! Tune in and save big before time runs out.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261212160000 +0000" stop="20261212170000 +0000">
-    <title lang="en">Gemporia Jewellery</title>
-    <desc lang="en">Join your host live for beautiful gemstones set in precious gold and silver at incredible prices</desc>
+    <title lang="en">Csarite Collection</title>
+    <desc lang="en">Said to be 10,000 times rarer than Diamonds - The intrigue of this regal gemstone lies within its brilliance and array of colours.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261212170000 +0000" stop="20261212180000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Ethiopian Opal</title>
+    <desc lang="en">One of the world's most prized gemstones that displays every colour of the rainbow. Historically considered a lucky charm that brought beauty, success and happiness to its wearer.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261212180000 +0000" stop="20261212190000 +0000">
-    <title lang="en">Live Falling Auctions</title>
-    <desc lang="en">Watch live as the prices fall during our jewellery auctions at Gemporia.</desc>
+    <title lang="en">Hot Pick at Six</title>
+    <desc lang="en">Tune in this hour for our incredible Hot Pick at Six! A fantastic deal on a beautiful piece of jewellery.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261212190000 +0000" stop="20261212200000 +0000">
     <title lang="en">Great Value Jewellery</title>
@@ -20251,8 +20132,8 @@
     <desc lang="en">Join your host live for beautiful gemstones set in precious gold and silver at incredible prices</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261212210000 +0000" stop="20261212220000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Marambaia Swiss Blue Topaz</title>
+    <desc lang="en">Marambaia is one of the finest sources of premium grade Topaz. This Swiss Blue Topaz possesses a blue hue remeniscent of the skies above the Swiss Alps.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261212220000 +0000" stop="20261212230000 +0000">
     <title lang="en">Deal of the Day</title>
@@ -20299,24 +20180,24 @@
     <desc lang="en">Your chance to purchase beautiful, genuine gemstone jewellery at amazing clearance prices!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Black Diamonds</title>
+    <desc lang="en">Join Gemporia as we showcase dazzling Black Diamonds from the heart of Mother Nature. Tune in live for more!</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213100000 +0000" stop="20261213110000 +0000">
-    <title lang="en">Live Falling Auctions</title>
-    <desc lang="en">Watch live as the prices fall during our jewellery auctions at Gemporia.</desc>
+    <title lang="en">Christmas Gifting</title>
+    <desc lang="en">It's beginning to look a lot like Christmas! Spread the sparkle this Christmas season with our special gifting auction.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213110000 +0000" stop="20261213120000 +0000">
-    <title lang="en">Great Value Jewellery</title>
-    <desc lang="en">Shop and save with live falling jewellery auctions from Gemporia your family jeweller.</desc>
+    <title lang="en">Blue Diamonds</title>
+    <desc lang="en">Blue Diamonds have captured the world's attention throughout history; this coveted colour is one of the rarest in the world.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213120000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Gemporia Jewellery</title>
-    <desc lang="en">Join your host live for beautiful gemstones set in precious gold and silver at incredible prices</desc>
+    <title lang="en">Csarite Collection</title>
+    <desc lang="en">Said to be 10,000 times rarer than Diamonds - The intrigue of this regal gemstone lies within its brilliance and array of colours.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213130000 +0000" stop="20261213140000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Nanhong Agate with Suzie Menham</title>
+    <desc lang="en">Join one of our special guests, Suzie Menham, for a showcase featuring the beautiful Nanhong Agate.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213140000 +0000" stop="20261213150000 +0000">
     <title lang="en">Live Falling Auctions</title>
@@ -20327,28 +20208,28 @@
     <desc lang="en">Don't miss the Daily Discount!! Grab unbeatable savings every day at 6pm - once it's gone, it's gone! Tune in and save big before time runs out.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213160000 +0000" stop="20261213170000 +0000">
-    <title lang="en">Gemporia Jewellery</title>
-    <desc lang="en">Join your host live for beautiful gemstones set in precious gold and silver at incredible prices</desc>
+    <title lang="en">Multi-Colour Sapphire</title>
+    <desc lang="en">Bright and bold, this collection encapsulates summer all year round. This famous gemstone adds a unique flair to each piece.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213170000 +0000" stop="20261213180000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Indicolite Showcase</title>
+    <desc lang="en">Indicolite is the given name to the incredibly rare variety of Blue Tourmaline; a colour is created purely by Mother Nature.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213180000 +0000" stop="20261213190000 +0000">
-    <title lang="en">Live Falling Auctions</title>
-    <desc lang="en">Watch live as the prices fall during our jewellery auctions at Gemporia.</desc>
+    <title lang="en">Hot Pick at Six</title>
+    <desc lang="en">Tune in this hour for our incredible Hot Pick at Six! A fantastic deal on a beautiful piece of jewellery.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213190000 +0000" stop="20261213200000 +0000">
-    <title lang="en">Great Value Jewellery</title>
-    <desc lang="en">Shop and save with live falling jewellery auctions from Gemporia your family jeweller.</desc>
+    <title lang="en">DHJ x Gemporia</title>
+    <desc lang="en">Curated in collaboration with gem expert David Troth, don't miss our DHJ x Gemporia showcase of gemstone jewellery that's both accessible and prestigious.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213200000 +0000" stop="20261213210000 +0000">
-    <title lang="en">Gemporia Jewellery</title>
-    <desc lang="en">Join your host live for beautiful gemstones set in precious gold and silver at incredible prices</desc>
+    <title lang="en">DHJ x Gemporia</title>
+    <desc lang="en">Curated in collaboration with gem expert David Troth, don't miss our DHJ x Gemporia showcase of gemstone jewellery that's both accessible and prestigious.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213210000 +0000" stop="20261213220000 +0000">
-    <title lang="en">Huge Jewellery Savings</title>
-    <desc lang="en">Join us for huge savings on our genuine gemstone jewellery at Gemporia, your family jeweller.</desc>
+    <title lang="en">Champagne Diamonds</title>
+    <desc lang="en">Alluring and sought after, the appeal of Diamonds is timeless. Join the team for a showcase of the exquisite, champagne variety.</desc>
   </programme>
 <programme channel="GemsTV.uk" start="20261213220000 +0000" stop="20261213230000 +0000">
     <title lang="en">Deal of the Day</title>
@@ -20477,11 +20358,6 @@
 <programme channel="GemsTV.uk" start="20261214230000 +0000" stop="20261215000000 +0000">
     <title lang="en">Great Value Jewellery</title>
     <desc lang="en">Shop and save with live falling jewellery auctions from Gemporia your family jeweller.</desc>
-  </programme>
-<programme channel="HobbyMaker.uk" start="20261208060000 +0000" stop="20261208070000 +0000">
-    <title lang="en">HobbyMaker REPEATS</title>
-    <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
-    <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
   </programme>
 <programme channel="HobbyMaker.uk" start="20261208070000 +0000" stop="20261208080000 +0000">
     <title lang="en">HobbyMaker REPEATS</title>
@@ -21273,10 +21149,6 @@
     <desc lang="en">Tune in for an hour dedicated to live jewellery auctions, with a selection of sumptuous designs featuring some of the most elegant gemstones on Earth.</desc>
     <icon src="http://img.freeviewplay.net/e6086c216aad539762e4c3847e3ef13ba?w=800"/>
   </programme>
-<programme channel="JewelleryMaker.uk" start="20261208060000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Jewellery Maker Repeats</title>
-    <desc lang="en">Jewellery Maker Repeats.</desc>
-  </programme>
 <programme channel="JewelleryMaker.uk" start="20261208070000 +0000" stop="20261208080000 +0000">
     <title lang="en">Jewellery Maker Repeats</title>
     <desc lang="en">Jewellery Maker Repeats.</desc>
@@ -21844,16 +21716,6 @@
 <programme channel="JewelleryMaker.uk" start="20261214230000 +0000" stop="20261215000000 +0000">
     <title lang="en">JewelleryMaker Replay</title>
     <desc lang="en">A replay of today's highlights.</desc>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261208063000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Dining with the Chef</title>
-    <desc lang="en">We travel to Rebun, a remote Hokkaido island renowned for its kombu-the seaweed vital for Japanese dashi. We meet a passionate harvester, whose kombu is utilised by Chef Kuwakino in superb cuisine.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ad822c77-94aa-414a-bfda-4cb8c0ba641c/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261208070000 +0000" stop="20261208073000 +0000">
-    <title lang="en">Newsline Asia 24</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fbee3722-d0be-4db1-b3ca-ea3fc13c5a1c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261208073000 +0000" stop="20261208080000 +0000">
     <title lang="en">Document 72 Hours</title>
@@ -24037,10 +23899,6 @@
     <desc lang="en">Stories about people, stories about life - intimate portraits of people from around Japan, each leading diverse lives while enriching the lives of others.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ce39dc5a-7eb7-43f5-b15b-8b2abe1e555d/cover"/>
   </programme>
-<programme channel="QVC.uk" start="20261208060000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Christmas Gifts with Shark</title>
-    <desc lang="en">Find inspiration for fabulous gifts this Christmas from some of your favourite brands including home cleaning from Shark. All the stress of Christmas shopping, taken care of in one QVC show</desc>
-  </programme>
 <programme channel="QVC.uk" start="20261208070000 +0000" stop="20261208080000 +0000">
     <title lang="en">Christmas Gifts with Shark</title>
     <desc lang="en">Find inspiration for fabulous gifts this Christmas from some of your favourite brands including home cleaning from Shark. All the stress of Christmas shopping, taken care of in one QVC show</desc>
@@ -24384,8 +24242,8 @@
     <title lang="en">Celebrating 40 Years of QVC</title>
   </programme>
 <programme channel="QVC.uk" start="20261212110000 +0000" stop="20261212120000 +0000">
-    <title lang="en">QVC Garden Centre Sale</title>
-    <desc lang="en">Welcome to the QVC Garden Centre. Immerse yourself in a world of plants, gardening essentials, seasonal decor, and expert tips from the comfort of home. Plus make great savings with our fantastic sale!</desc>
+    <title lang="en">QVC Garden Centre</title>
+    <desc lang="en">Step into our garden and discover a bounty of plants, outdoor decor and everything in between to get those fingers green! Join us for a bit of fresh air and soak in the great outdoors this season</desc>
   </programme>
 <programme channel="QVC.uk" start="20261212120000 +0000" stop="20261212130000 +0000">
     <title lang="en">Margaret Dabbs London</title>
@@ -24590,7 +24448,7 @@
   </programme>
 <programme channel="QVC.uk" start="20261214200000 +0000" stop="20261214210000 +0000">
     <title lang="en">Neom Organics London</title>
-    <desc lang="en">In this show, explore an array of products from Neom Organics, combining fabulous fragrances with naturally-sourced ingredients to offer you luxury aromatherapy products for the body, bath and home</desc>
+    <desc lang="en">In this show, explore an array of products from Neom Wellbeing, combining fabulous fragrances with naturally-sourced ingredients to offer you luxury aromatherapy products for the body, bath and home.</desc>
   </programme>
 <programme channel="QVC.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
     <title lang="en">Aimee Kestenberg Accessories</title>
@@ -24603,10 +24461,6 @@
 <programme channel="QVC.uk" start="20261214230000 +0000" stop="20261215000000 +0000">
     <title lang="en">Cozee Home</title>
     <desc lang="en">Create a warm and cosy sanctuary in your home, with the Cozee Home range of snuggly bedding, throws and accessories offering comfort and coziness in your home</desc>
-  </programme>
-<programme channel="QVCBeauty.uk" start="20261208060000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Beauty Gift Ideas with Tili</title>
-    <desc lang="en">Discover some fabulous beauty finds in this show with Tili, offering you everything from gorgeous skincare essentials to cult make-up favourites. Go on, treat yourself or someone you love!</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261208070000 +0000" stop="20261208080000 +0000">
     <title lang="en">Must Have Beauty Gifts</title>
@@ -24638,7 +24492,7 @@
   </programme>
 <programme channel="QVCBeauty.uk" start="20261208140000 +0000" stop="20261208150000 +0000">
     <title lang="en">Best of Beauty Gifts</title>
-    <desc lang="en">Give the gift of beauty whether it's a birthday, anniversary or just because! Join us for ideas and inspiration for truly pampering presents.</desc>
+    <desc lang="en">Best of Beauty Gifts</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261208150000 +0000" stop="20261208160000 +0000">
     <title lang="en">All New Beauty Gifts of the Season</title>
@@ -24658,7 +24512,7 @@
   </programme>
 <programme channel="QVCBeauty.uk" start="20261208190000 +0000" stop="20261208200000 +0000">
     <title lang="en">Best of Beauty Gifts</title>
-    <desc lang="en">Give the gift of beauty whether it's a birthday, anniversary or just because! Join us for ideas and inspiration for truly pampering presents.</desc>
+    <desc lang="en">Best of Beauty Gifts</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261208200000 +0000" stop="20261208210000 +0000">
     <title lang="en">All New Beauty Gifts of the Season</title>
@@ -24673,16 +24527,16 @@
     <desc lang="en">Looking for that perfect beauty gift? Discover gorgeous cosmetics, innovative beauty tools plus the pick of our cult products. There's something for every beauty lover in our Gift Edit.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261208230000 +0000" stop="20261209000000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">NassifMD Skincare</title>
+    <desc lang="en">Join us for this exciting beauty range developed by Dr Nassif. Discover products designed to boost your skin's natural radiance and appearance, delivering remarkable results.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209000000 +0000" stop="20261209010000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Must Have Beauty Gifts</title>
+    <desc lang="en">Discover the latest must-have beauty essentials! From skincare to make-up, find top picks to refresh your routine and reveal your best self.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209010000 +0000" stop="20261209020000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gift Ideas with Neom</title>
+    <desc lang="en">Find gorgeous gifts your friends and family will love with this whole hour dedicated to all things Christmas, including wonderful home fragrance and aromatherapy picks from Neom.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209020000 +0000" stop="20261209030000 +0000">
     <title lang="en">Best Of QVC Beauty</title>
@@ -24693,8 +24547,8 @@
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209040000 +0000" stop="20261209050000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Best of Beauty Gifts</title>
+    <desc lang="en">Best of Beauty Gifts</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209050000 +0000" stop="20261209060000 +0000">
     <title lang="en">Best Of QVC Beauty</title>
@@ -24705,8 +24559,8 @@
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209070000 +0000" stop="20261209080000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Must Have Beauty Gifts</title>
+    <desc lang="en">Discover the latest must-have beauty essentials! From skincare to make-up, find top picks to refresh your routine and reveal your best self.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209080000 +0000" stop="20261209090000 +0000">
     <title lang="en">Best Of QVC Beauty</title>
@@ -24725,16 +24579,16 @@
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209120000 +0000" stop="20261209130000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">L'Occitane On 5 Easy Pay</title>
+    <desc lang="en">Discover L'Occitane favourites and enjoy the flexibility of paying in 5 monthly, interest-free instalments. Find a little feel-good luxury for your everyday routine.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209130000 +0000" stop="20261209140000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">QVC Selection</title>
+    <desc lang="en">With specially chosen products from across the QVC range, there's something for everyone in the QVC Selection.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209140000 +0000" stop="20261209150000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Best of Beauty Gifts</title>
+    <desc lang="en">Best of Beauty Gifts</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209150000 +0000" stop="20261209160000 +0000">
     <title lang="en">Best Of QVC Beauty</title>
@@ -24749,20 +24603,20 @@
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209180000 +0000" stop="20261209190000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Nakery Beauty</title>
+    <desc lang="en">Nakery Beauty delivers clean, high-performance skincare and bodycare designed to empower confidence at every age.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209190000 +0000" stop="20261209200000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Best of Beauty Gifts</title>
+    <desc lang="en">Best of Beauty Gifts</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209200000 +0000" stop="20261209210000 +0000">
     <title lang="en">Best Of QVC Beauty</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209210000 +0000" stop="20261209220000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">L'Occitane On 5 Easy Pay</title>
+    <desc lang="en">Discover L'Occitane favourites and enjoy the flexibility of paying in 5 monthly, interest-free instalments. Find a little feel-good luxury for your everyday routine.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261209220000 +0000" stop="20261209230000 +0000">
     <title lang="en">Best Of QVC Beauty</title>
@@ -24825,8 +24679,8 @@
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261210130000 +0000" stop="20261210140000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">In the Salon with SBC</title>
+    <desc lang="en">SBC have captured the essences of plants to soothe your body. Tune in to find out how your skin can benefit from their renowned natural gel formulations.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261210140000 +0000" stop="20261210150000 +0000">
     <title lang="en">Best Of QVC Beauty</title>
@@ -24845,8 +24699,8 @@
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261210180000 +0000" stop="20261210190000 +0000">
-    <title lang="en">Best Of QVC Beauty</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Nails Inc Christmas Gifts</title>
+    <desc lang="en">Hit the nail on the head with Christmas gifts for friends and family from Nails Inc - they'll love the perfecting treatments, on-trend colours and fabulous finishing touches.</desc>
   </programme>
 <programme channel="QVCBeauty.uk" start="20261210190000 +0000" stop="20261210200000 +0000">
     <title lang="en">Best Of QVC Beauty</title>
@@ -25252,10 +25106,6 @@
     <title lang="en">Best Of QVC Beauty</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCExtra.uk" start="20261208060000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Moda In Pelle</title>
-    <desc lang="en">Discover fashionable footwear from Moda In Pelle which combines affordable luxury and complete comfort for you.</desc>
-  </programme>
 <programme channel="QVCExtra.uk" start="20261208070000 +0000" stop="20261208080000 +0000">
     <title lang="en">Kitchen Gifts and Gadgets</title>
     <desc lang="en">Tantalise those taste buds with a selection of kitchen products guaranteed to help you produce the dishes of your dreams. Join our guests for the latest kitchen gifts and gadgets.</desc>
@@ -25265,8 +25115,8 @@
     <desc lang="en">Discover our range of innovative hi-tech gifts, carefully selected to please the gadget-lover in your life.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261208090000 +0000" stop="20261208100000 +0000">
-    <title lang="en">Partywear Deals</title>
-    <desc lang="en">It's never too early to start the party prep. Join us for an exciting live show filled with beautiful dresses, elegant separates and glamorous accessories, plus unmissable Black Friday offers!</desc>
+    <title lang="en">Up to 30% off Finery London</title>
+    <desc lang="en">Refresh your wardrobe with Finery London and save up to 30%. Discover stylish pieces to love, whether you're dressing up or keeping it casual.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261208100000 +0000" stop="20261208110000 +0000">
     <title lang="en">Christmas Gift Ideas</title>
@@ -25325,292 +25175,292 @@
     <desc lang="en">Create a warm and cosy sanctuary in your home, with the Cozee Home range of snuggly bedding, throws and accessories offering comfort and coziness in your home.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209000000 +0000" stop="20261209010000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Top Tech Gifts for Everyone</title>
+    <desc lang="en">Discover our range of innovative hi-tech gifts, carefully selected to please the gadget-lover in your life.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209010000 +0000" stop="20261209020000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">In the Kitchen with Ninja</title>
+    <desc lang="en">Get ready to whip up a variety of delicious dishes and try something new in the kitchen with a little help from Ninja.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209020000 +0000" stop="20261209030000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gifts with Blink</title>
+    <desc lang="en">Discover clever Christmas gifts with Blink! Explore handy home gadgets and thoughtful tech treats to delight everyone on your list.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209030000 +0000" stop="20261209040000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gifts with Blink</title>
+    <desc lang="en">Discover clever Christmas gifts with Blink! Explore handy home gadgets and thoughtful tech treats to delight everyone on your list.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209040000 +0000" stop="20261209050000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gifts with Blink</title>
+    <desc lang="en">Discover clever Christmas gifts with Blink! Explore handy home gadgets and thoughtful tech treats to delight everyone on your list.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209050000 +0000" stop="20261209060000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gift Ideas</title>
+    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209060000 +0000" stop="20261209070000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Accessories Gift Hall</title>
+    <desc lang="en">Find the perfect gift with fashion accessories by some of our most sought-after brands. From chic purses and wallets to cosy PJs and slippers, there's something for everyone.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209070000 +0000" stop="20261209080000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">In the Kitchen with Ninja</title>
+    <desc lang="en">Get ready to whip up a variety of delicious dishes and try something new in the kitchen with a little help from Ninja.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209080000 +0000" stop="20261209090000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Morning Style with Katy</title>
+    <desc lang="en">Join Katy and our trusted stylists and fashion experts as we help you create your perfect wardrobe, showing you how to bring key pieces and different looks together to showcase your personal style.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209090000 +0000" stop="20261209100000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Morning Style with Katy</title>
+    <desc lang="en">Join Katy and our trusted stylists and fashion experts as we help you create your perfect wardrobe, showing you how to bring key pieces and different looks together to showcase your personal style.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209100000 +0000" stop="20261209110000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gift Ideas</title>
+    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209110000 +0000" stop="20261209120000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Cozee Home</title>
+    <desc lang="en">Create a warm and cosy sanctuary in your home, with the Cozee Home range of snuggly bedding, throws and accessories offering comfort and coziness in your home.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209120000 +0000" stop="20261209130000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Stand Out Fashion Deals</title>
+    <desc lang="en">Discover Stand Out Fashion Deals at QVC, where you can find stylish pieces that elevate your wardrobe without breaking the bank. Grab the latest trends and timeless classics now!</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209130000 +0000" stop="20261209140000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Independent Living</title>
+    <desc lang="en">Join us as we showcase products that help people with reduced mobility enjoy an active lifestyle. From mobility scooters to sound amplifiers, our range can help people improve their quality of life.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209140000 +0000" stop="20261209150000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Top Tech Gifts for Everyone</title>
+    <desc lang="en">Discover our range of innovative hi-tech gifts, carefully selected to please the gadget-lover in your life.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209150000 +0000" stop="20261209160000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Sleepwear</title>
+    <desc lang="en">Update your nightwear with our fabulous selection from some top brands. From comfy pyjamas and soft, stylish nightdresses to slouchy robes and more, we've got you covered.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209160000 +0000" stop="20261209170000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gift Ideas</title>
+    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209170000 +0000" stop="20261209180000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Skechers Footwear</title>
+    <desc lang="en">Step out in style in Skechers! Renowned for their on-trend, sporty designs, you can now find their fab shoes at QVC too!</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209180000 +0000" stop="20261209190000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Apricot Clothing</title>
+    <desc lang="en">Discover Apricot fashion, showcasing chic wardrobe staples and elegant pieces to bring your style to life. From fabulous prints to bold pops of colours, discover how you can enliven your look today!</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209190000 +0000" stop="20261209200000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">In the Kitchen with Ninja</title>
+    <desc lang="en">Get ready to whip up a variety of delicious dishes and try something new in the kitchen with a little help from Ninja.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209200000 +0000" stop="20261209210000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Kitchen Gifts and Gadgets</title>
+    <desc lang="en">Tantalise those taste buds with a selection of kitchen products guaranteed to help you produce the dishes of your dreams. Join our guests for the latest kitchen gifts and gadgets.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209210000 +0000" stop="20261209220000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Cozee Home</title>
+    <desc lang="en">Create a warm and cosy sanctuary in your home, with the Cozee Home range of snuggly bedding, throws and accessories offering comfort and coziness in your home.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209220000 +0000" stop="20261209230000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Stand Out Fashion Deals</title>
+    <desc lang="en">Discover Stand Out Fashion Deals at QVC, where you can find stylish pieces that elevate your wardrobe without breaking the bank. Grab the latest trends and timeless classics now!</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Sleepwear</title>
+    <desc lang="en">Update your nightwear with our fabulous selection from some top brands. From comfy pyjamas and soft, stylish nightdresses to slouchy robes and more, we've got you covered.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210000000 +0000" stop="20261210010000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Top Tech Gifts for Everyone</title>
+    <desc lang="en">Discover our range of innovative hi-tech gifts, carefully selected to please the gadget-lover in your life.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210010000 +0000" stop="20261210020000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">In the Kitchen with Ninja</title>
+    <desc lang="en">Get ready to whip up a variety of delicious dishes and try something new in the kitchen with a little help from Ninja.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210020000 +0000" stop="20261210030000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gifts with Liz Earle</title>
+    <desc lang="en">Discover festive beauty treats with Liz Earle. Find thoughtful Christmas gifts and skincare favourites to delight your loved ones and add a touch of luxury to the holiday season.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210030000 +0000" stop="20261210040000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gifts with Liz Earle</title>
+    <desc lang="en">Discover festive beauty treats with Liz Earle. Find thoughtful Christmas gifts and skincare favourites to delight your loved ones and add a touch of luxury to the holiday season.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210040000 +0000" stop="20261210050000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gifts with Liz Earle</title>
+    <desc lang="en">Discover festive beauty treats with Liz Earle. Find thoughtful Christmas gifts and skincare favourites to delight your loved ones and add a touch of luxury to the holiday season.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210050000 +0000" stop="20261210060000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gift Ideas</title>
+    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210060000 +0000" stop="20261210070000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">In the Kitchen with Ninja</title>
+    <desc lang="en">Get ready to whip up a variety of delicious dishes and try something new in the kitchen with a little help from Ninja.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210070000 +0000" stop="20261210080000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Morning Style with Katy</title>
+    <desc lang="en">Join Katy and our trusted stylists and fashion experts as we help you create your perfect wardrobe, showing you how to bring key pieces and different looks together to showcase your personal style.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210080000 +0000" stop="20261210090000 +0000">
     <title lang="en">Best of QVC Extra</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210090000 +0000" stop="20261210100000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gift Ideas</title>
+    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210100000 +0000" stop="20261210110000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Accessories Gift Guide</title>
+    <desc lang="en">Find the perfect gift with fashion accessories by some of our most sought-after brands. From chic purses and wallets to cosy pyjamas and slippers, there's something for everyone.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210110000 +0000" stop="20261210120000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Cozee Home</title>
+    <desc lang="en">Create a warm and cosy sanctuary in your home, with the Cozee Home range of snuggly bedding, throws and accessories offering comfort and coziness in your home.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210120000 +0000" stop="20261210130000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Stand Out Fashion Deals</title>
+    <desc lang="en">Discover Stand Out Fashion Deals at QVC, where you can find stylish pieces that elevate your wardrobe without breaking the bank. Grab the latest trends and timeless classics now!</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210130000 +0000" stop="20261210140000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">QVC Garden Centre</title>
+    <desc lang="en">Step into our garden and discover a bounty of plants, outdoor decor and everything in between to get those fingers green! Join us for a bit of fresh air and soak in the great outdoors this season.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210140000 +0000" stop="20261210150000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Top Tech Gifts for Everyone</title>
+    <desc lang="en">Discover our range of innovative hi-tech gifts, carefully selected to please the gadget-lover in your life.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210150000 +0000" stop="20261210160000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Sleepwear</title>
+    <desc lang="en">Update your nightwear with our fabulous selection from some top brands. From comfy pyjamas and soft, stylish nightdresses to slouchy robes and more, we've got you covered.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210160000 +0000" stop="20261210170000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gift Ideas</title>
+    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210170000 +0000" stop="20261210180000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Skechers Footwear</title>
+    <desc lang="en">Step out in style in Skechers! Renowned for their on-trend, sporty designs, you can now find their fab shoes at QVC too!</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210180000 +0000" stop="20261210190000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Apricot Clothing</title>
+    <desc lang="en">Discover Apricot fashion, showcasing chic wardrobe staples and elegant pieces to bring your style to life. From fabulous prints to bold pops of colours, discover how you can enliven your look today!</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210190000 +0000" stop="20261210200000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">In the Kitchen with Ninja</title>
+    <desc lang="en">Get ready to whip up a variety of delicious dishes and try something new in the kitchen with a little help from Ninja.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210200000 +0000" stop="20261210210000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Kitchen Gifts and Gadgets</title>
+    <desc lang="en">Tantalise those taste buds with a selection of kitchen products guaranteed to help you produce the dishes of your dreams. Join our guests for the latest kitchen gifts and gadgets.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210210000 +0000" stop="20261210220000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Cozee Home</title>
+    <desc lang="en">Create a warm and cosy sanctuary in your home, with the Cozee Home range of snuggly bedding, throws and accessories offering comfort and coziness in your home.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210220000 +0000" stop="20261210230000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Stand Out Fashion Deals</title>
+    <desc lang="en">Discover Stand Out Fashion Deals at QVC, where you can find stylish pieces that elevate your wardrobe without breaking the bank. Grab the latest trends and timeless classics now!</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261210230000 +0000" stop="20261211000000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Sleepwear</title>
+    <desc lang="en">Update your nightwear with our fabulous selection from some top brands. From comfy pyjamas and soft, stylish nightdresses to slouchy robes and more, we've got you covered.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211000000 +0000" stop="20261211010000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Top Tech Gifts for Everyone</title>
+    <desc lang="en">Discover our range of innovative hi-tech gifts, carefully selected to please the gadget-lover in your life.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211010000 +0000" stop="20261211020000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">In the Kitchen with Ninja</title>
+    <desc lang="en">Get ready to whip up a variety of delicious dishes and try something new in the kitchen with a little help from Ninja.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211020000 +0000" stop="20261211030000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Beauty Gifts with Philip Kingsley</title>
+    <desc lang="en">...Kingsley. Tune in to our Beauty Gifts show for inspiration on festive gifts and spoil your loved ones this Christmas. Today we've got a host of treats from leading haircare brand Philip Kingsley.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211030000 +0000" stop="20261211040000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Beauty Gifts with Philip Kingsley</title>
+    <desc lang="en">...Kingsley. Tune in to our Beauty Gifts show for inspiration on festive gifts and spoil your loved ones this Christmas. Today we've got a host of treats from leading haircare brand Philip Kingsley.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211040000 +0000" stop="20261211050000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Beauty Gifts with Philip Kingsley</title>
+    <desc lang="en">...Kingsley. Tune in to our Beauty Gifts show for inspiration on festive gifts and spoil your loved ones this Christmas. Today we've got a host of treats from leading haircare brand Philip Kingsley.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211050000 +0000" stop="20261211060000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gift Ideas</title>
+    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211060000 +0000" stop="20261211070000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Accessories Gift Guide</title>
+    <desc lang="en">Find the perfect gift with fashion accessories by some of our most sought-after brands. From chic purses and wallets to cosy pyjamas and slippers, there's something for everyone.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211070000 +0000" stop="20261211080000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">In the Kitchen with Ninja</title>
+    <desc lang="en">Get ready to whip up a variety of delicious dishes and try something new in the kitchen with a little help from Ninja.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211080000 +0000" stop="20261211090000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Morning Style with Katy</title>
+    <desc lang="en">Join Katy and our trusted stylists and fashion experts as we help you create your perfect wardrobe, showing you how to bring key pieces and different looks together to showcase your personal style.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211090000 +0000" stop="20261211100000 +0000">
     <title lang="en">Best of QVC Extra</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211100000 +0000" stop="20261211110000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gift Ideas</title>
+    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211110000 +0000" stop="20261211120000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Cozee Home</title>
+    <desc lang="en">Create a warm and cosy sanctuary in your home, with the Cozee Home range of snuggly bedding, throws and accessories offering comfort and coziness in your home.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211120000 +0000" stop="20261211130000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Stand Out Fashion Deals</title>
+    <desc lang="en">Discover Stand Out Fashion Deals at QVC, where you can find stylish pieces that elevate your wardrobe without breaking the bank. Grab the latest trends and timeless classics now!</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211130000 +0000" stop="20261211140000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Independent Living</title>
+    <desc lang="en">Join us as we showcase products that help people with reduced mobility enjoy an active lifestyle. From mobility scooters to sound amplifiers, our range can help people improve their quality of life.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211140000 +0000" stop="20261211150000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Top Tech Gifts for Everyone</title>
+    <desc lang="en">Discover our range of innovative hi-tech gifts, carefully selected to please the gadget-lover in your life.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211150000 +0000" stop="20261211160000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Sleepwear</title>
+    <desc lang="en">Update your nightwear with our fabulous selection from some top brands. From comfy pyjamas and soft, stylish nightdresses to slouchy robes and more, we've got you covered.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211160000 +0000" stop="20261211170000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Christmas Gift Ideas</title>
+    <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211170000 +0000" stop="20261211180000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Skechers Footwear</title>
+    <desc lang="en">Step out in style in Skechers! Renowned for their on-trend, sporty designs, you can now find their fab shoes at QVC too!</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211180000 +0000" stop="20261211190000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Seasalt Cornwall Fashion</title>
+    <desc lang="en">Founded in Penzance, Cornwall in 1981, Seasalt offer high quality, functional and timelessly styling clothing to complement your wardrobe throughout the year.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211190000 +0000" stop="20261211200000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">In the Kitchen with Ninja</title>
+    <desc lang="en">Get ready to whip up a variety of delicious dishes and try something new in the kitchen with a little help from Ninja.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211200000 +0000" stop="20261211210000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Kitchen Gifts and Gadgets</title>
+    <desc lang="en">Tantalise those taste buds with a selection of kitchen products guaranteed to help you produce the dishes of your dreams. Join our guests for the latest kitchen gifts and gadgets.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211210000 +0000" stop="20261211220000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Cozee Home</title>
+    <desc lang="en">Create a warm and cosy sanctuary in your home, with the Cozee Home range of snuggly bedding, throws and accessories offering comfort and coziness in your home.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211220000 +0000" stop="20261211230000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Outerwear upto 50% off</title>
+    <desc lang="en">Wrap up in style with up to 50% off outerwear. Discover cosy coats and jackets to keep you warm and on-trend this season.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261211230000 +0000" stop="20261212000000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
+    <title lang="en">Sleepwear</title>
+    <desc lang="en">Update your nightwear with our fabulous selection from some top brands. From comfy pyjamas and soft, stylish nightdresses to slouchy robes and more, we've got you covered.</desc>
   </programme>
 <programme channel="QVCExtra.uk" start="20261212000000 +0000" stop="20261212010000 +0000">
     <title lang="en">Best of QVC Extra</title>
@@ -25900,10 +25750,6 @@
     <title lang="en">Best of QVC Extra</title>
     <desc lang="en">All the highlights and star products.</desc>
   </programme>
-<programme channel="QVCStyle.uk" start="20261208060000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Up to 30% off High Street Fashion</title>
-    <desc lang="en">High Street New to Sale.</desc>
-  </programme>
 <programme channel="QVCStyle.uk" start="20261208070000 +0000" stop="20261208080000 +0000">
     <title lang="en">Skechers Footwear</title>
     <desc lang="en">Step out in style in Skechers! Renowned for their on-trend, sporty designs, you can now find their fab shoes at QVC too!</desc>
@@ -25973,80 +25819,80 @@
     <desc lang="en">Discover some incredible deals on Moda in Pelle's fabulous footwear and bags, and elevate your seasonal style.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209000000 +0000" stop="20261209010000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Accessories Gift Hall</title>
+    <desc lang="en">Find the perfect gift with fashion accessories by some of our most sought-after brands. From chic purses and wallets to cosy PJs and slippers, there's something for everyone.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209010000 +0000" stop="20261209020000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Denim &amp; Co</title>
+    <desc lang="en">Join us to see Denim &amp; Co's clothing range offering trend-focused pieces combined with timeless style and chic choices for your smart or casual looks.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209020000 +0000" stop="20261209030000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">White Stuff</title>
+    <desc lang="en">Discover White Stuff in this show, featuring inspired fashion that combines eclectic prints, flattering shapes and fresh designs. Update your wardrobe with pieces you'll wear again and again.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209030000 +0000" stop="20261209040000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Up to 30% off High Street Fashion</title>
+    <desc lang="en">Refresh your wardrobe for less with up to 30% off High Street fashion. Discover stylish finds to make every look your own.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209040000 +0000" stop="20261209050000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Diamonique Gifts</title>
+    <desc lang="en">Diamonique is the finest simulated diamond in the world. In this show we present a range of rings, earrings and pendants to help you find the perfect present for a loved one - or a treat for yourself!</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209050000 +0000" stop="20261209060000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Skechers Footwear</title>
+    <desc lang="en">Step out in style in Skechers! Renowned for their on-trend, sporty designs, you can now find their fab shoes at QVC too!</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209060000 +0000" stop="20261209070000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Denim &amp; Co</title>
+    <desc lang="en">Join us to see Denim &amp; Co's clothing range offering trend-focused pieces combined with timeless style and chic choices for your smart or casual looks.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209070000 +0000" stop="20261209080000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">New Season East Clothing</title>
+    <desc lang="en">Step into the new season in style with East Clothing. Discover effortless fashion, flattering silhouettes and versatile pieces to refresh your wardrobe.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209080000 +0000" stop="20261209090000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">ONLY Fashion</title>
+    <desc lang="en">Find your new fashion favourites with Only, a range designed to cater for all ages and sizes, offering a fantastic selection of trendy dresses, stylish jeans, chic jackets and more.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209090000 +0000" stop="20261209100000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Step into Style with Sam</title>
+    <desc lang="en">Join stylish Samantha Ovens as she brings fresh fashion finds, easy outfit ideas and confidence-boosting tips to help you refresh your wardrobe and express your personal style every day.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209100000 +0000" stop="20261209110000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Winter Accessories with Muk Luks</title>
+    <desc lang="en">Discover cosy boots, shoes, slippers and accessories from Muk Luks inspired by vintage fashion and the latest trends.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209110000 +0000" stop="20261209120000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Denim &amp; Co</title>
+    <desc lang="en">Join us to see Denim &amp; Co's clothing range offering trend-focused pieces combined with timeless style and chic choices for your smart or casual looks.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209120000 +0000" stop="20261209130000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Fashion Deals</title>
+    <desc lang="en">Refresh your wardrobe with fabulous fashion deals. Discover stylish finds and great-value pieces designed to bring confidence to every look.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209130000 +0000" stop="20261209140000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Up to 30% off Monsoon Sale</title>
+    <desc lang="en">Refresh your wardrobe for less with up to 30% off Monsoon. Discover fashion-forward styles and timeless favourites in this must-shop sale event.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209140000 +0000" stop="20261209150000 +0000">
     <title lang="en">Kim &amp; Co</title>
     <desc lang="en">Join designer Kim Mendelson as she presents her latest lines. Daytime chic to evening sophistication, weekend comfort to party glamour, the Kim &amp; Co collection is designed for every aspect of life.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209150000 +0000" stop="20261209160000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Kim &amp; Co</title>
+    <desc lang="en">Join designer Kim Mendelson as she presents her latest lines. Daytime chic to evening sophistication, weekend comfort to party glamour, the Kim &amp; Co collection is designed for every aspect of life.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209160000 +0000" stop="20261209170000 +0000">
     <title lang="en">Skechers Footwear</title>
     <desc lang="en">Step out in style in Skechers! Renowned for their on-trend, sporty designs, you can now find their fab shoes at QVC too!</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209170000 +0000" stop="20261209180000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Ben de Lisi Up To 50% Off</title>
+    <desc lang="en">Discover timeless fashion at great prices from Ben de Lisi. With a focus on beautiful fabrics and innovative design, Ben's distinctive look is the epitome of modern elegance.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209180000 +0000" stop="20261209190000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Up to 50% off Denim &amp; Co</title>
+    <desc lang="en">Up to 50% off Denim &amp; Co.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209190000 +0000" stop="20261209200000 +0000">
     <title lang="en">Kim &amp; Co</title>
@@ -26057,24 +25903,24 @@
     <desc lang="en">Join designer Kim Mendelson as she presents her latest lines. Daytime chic to evening sophistication, weekend comfort to party glamour, the Kim &amp; Co collection is designed for every aspect of life.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209210000 +0000" stop="20261209220000 +0000">
-    <title lang="en">EMU Footwear</title>
-    <desc lang="en">Showcase of Australian born, based and owned brand EMU that has passionately produced the world's finest premium sheepskin and Merino wool products for over 20 years.</desc>
+    <title lang="en">Skechers Footwear</title>
+    <desc lang="en">Step out in style in Skechers! Renowned for their on-trend, sporty designs, you can now find their fab shoes at QVC too!</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209220000 +0000" stop="20261209230000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Up to 30% off Monsoon Sale</title>
+    <desc lang="en">Refresh your wardrobe for less with up to 30% off Monsoon. Discover fashion-forward styles and timeless favourites in this must-shop sale event.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
     <title lang="en">Best of QVC Style</title>
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261210000000 +0000" stop="20261210010000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Up to 30% off High Street Brands</title>
+    <desc lang="en">Refresh your wardrobe for less with up to 30% off High Street brands. Discover stylish finds and inspiring looks to make your own.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261210010000 +0000" stop="20261210020000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Denim &amp; Co</title>
+    <desc lang="en">Join us to see Denim &amp; Co's clothing range offering trend-focused pieces combined with timeless style and chic choices for your smart or casual looks.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261210020000 +0000" stop="20261210030000 +0000">
     <title lang="en">Best of QVC Style</title>
@@ -26125,12 +25971,12 @@
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261210140000 +0000" stop="20261210150000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Fashion Deals</title>
+    <desc lang="en">Refresh your wardrobe with fabulous fashion deals. Discover stylish finds and great-value pieces designed to bring confidence to every look.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261210150000 +0000" stop="20261210160000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Accessories Gift Hall</title>
+    <desc lang="en">Find the perfect gift with fashion accessories by some of our most sought-after brands. From chic purses and wallets to cosy PJs and slippers, there's something for everyone.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261210160000 +0000" stop="20261210170000 +0000">
     <title lang="en">Apricot Clothing</title>
@@ -26165,8 +26011,8 @@
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261211000000 +0000" stop="20261211010000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Diamonique Gifts</title>
+    <desc lang="en">Diamonique is the finest simulated diamond in the world. In this show we present a range of rings, earrings and pendants to help you find the perfect present for a loved one - or a treat for yourself!</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261211010000 +0000" stop="20261211020000 +0000">
     <title lang="en">Best of QVC Style</title>
@@ -26249,8 +26095,8 @@
     <desc lang="en">Offering great colours, quality fabrics and exciting fashion designs for every woman. Treat yourself and go shopping with Julia Roberts!</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261211210000 +0000" stop="20261211220000 +0000">
-    <title lang="en">Osprey London Handbags</title>
-    <desc lang="en">Elevate your look with Osprey London. Discover beautifully crafted handbags and accessories designed to add timeless elegance to any outfit.</desc>
+    <title lang="en">JDY Fashion</title>
+    <desc lang="en">Go on, give your wardrobe a refresh with our stylish selection from JDY, a fashion brand dedicated to creating pieces that showcase your individuality.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261211220000 +0000" stop="20261211230000 +0000">
     <title lang="en">Best of QVC Style</title>
@@ -26261,8 +26107,8 @@
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261212000000 +0000" stop="20261212010000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">JDY Fashion</title>
+    <desc lang="en">Go on, give your wardrobe a refresh with our stylish selection from JDY, a fashion brand dedicated to creating pieces that showcase your individuality.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261212010000 +0000" stop="20261212020000 +0000">
     <title lang="en">Best of QVC Style</title>
@@ -26357,8 +26203,8 @@
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261213000000 +0000" stop="20261213010000 +0000">
-    <title lang="en">Best of QVC Style</title>
-    <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
+    <title lang="en">Denim &amp; Co</title>
+    <desc lang="en">Join us to see Denim &amp; Co's clothing range offering trend-focused pieces combined with timeless style and chic choices for your smart or casual looks.</desc>
   </programme>
 <programme channel="QVCStyle.uk" start="20261213010000 +0000" stop="20261213020000 +0000">
     <title lang="en">Best of QVC Style</title>
@@ -26547,40 +26393,6 @@
 <programme channel="QVCStyle.uk" start="20261214230000 +0000" stop="20261215000000 +0000">
     <title lang="en">Best of QVC Style</title>
     <desc lang="en">Catch all the recent highlights from our sister channel with the Best of QVC Style.</desc>
-  </programme>
-<programme channel="S4C.uk" start="20261208063500 +0000" stop="20261208064500 +0000">
-    <title lang="en">Guto Gwningen</title>
-    <desc lang="en">Mae Guto Gwningen a'i ffrindiau'n camgymryd synau Tomi Broch am anghenfil yn eu twneli. Guto and his friends mistake the sounds of a lost Tomi Broch for a monster in their tunnels.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/95acb368-a574-3686-b135-a0e82235f3df/cover"/>
-    <episode-num system="xmltv_ns">1.4.0</episode-num>
-    <episode-num system="onscreen">S2E5</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261208064500 +0000" stop="20261208070000 +0000">
-    <title lang="en">Annibendod</title>
-    <desc lang="en">Rhaid meddwl sut i godi arian i brynu offer chwaraeon newydd rhag ofn na fydd Gari Gofalwr yn gallu'i trwsio. A plan is needed to raise money to replace the broken sports equipment.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/02a2d853-fa38-4c82-863d-89b9d2764755/cover"/>
-    <episode-num system="xmltv_ns">0.19.0</episode-num>
-    <episode-num system="onscreen">S1E20</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261208070000 +0000" stop="20261208070500 +0000">
-    <title lang="en">Sali Mali</title>
-    <desc lang="en">Penderfyna Sali Mali a'i ffrindiau blannu hadau yn yr ardd. Ni all Jac Do aros i'r tyfu, felly mae'n penderfynu cyflymu pethau! Sali Mali and friends decide to plant seeds in the garden.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3a558917-e61f-4c0c-b788-644ab1d3de22/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261208070500 +0000" stop="20261208071000 +0000">
-    <title lang="en">New: Odo</title>
-    <desc lang="en">Mae'r banditos yn cystadlu yn erbyn ei gilydd i ennill cystadleuaeth 'Y Mwyaf a'r Gorau' er mwyn torri record y Gwersyll. The campers try to get in the Forest Park Book of Records.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b2b38ea9-305d-4964-b203-3c719b5e0ed1/cover"/>
-    <premiere/>
-    <episode-num system="xmltv_ns">1.46.0</episode-num>
-    <episode-num system="onscreen">S2E47</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261208071000 +0000" stop="20261208072500 +0000">
-    <title lang="en">Octonots</title>
-    <desc lang="en">Pan fydd siarc rhesog yn llyncu camera sydd gan Ceri y crwban môr, ac yna yn bygwth Ceri ei hun, mae'n rhaid i Ira a'r Octonots ddod i'w hachub. A turtle needs rescuing from a tiger shark.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3832c63b-6277-46d3-8203-a61f8542b981/cover"/>
-    <episode-num system="xmltv_ns">2016.5.0</episode-num>
-    <episode-num system="onscreen">S2017E6</episode-num>
   </programme>
 <programme channel="S4C.uk" start="20261208072500 +0000" stop="20261208073500 +0000">
     <title lang="en">New: Ger a Gu</title>
@@ -26952,21 +26764,21 @@
     <episode-num system="xmltv_ns">0.7.0</episode-num>
     <episode-num system="onscreen">S1E8</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209070000 +0000" stop="20261209071000 +0000">
+<programme channel="S4C.uk" start="20261209070000 +0000" stop="20261209070500 +0000">
     <title lang="en">Blwi</title>
     <desc lang="en">Mae Coco yn chwarae cysgodion gyda Blwi a Snicyrs, ond mae hi'n trio newid y rheolau. Blwi tries to help Coco understand that sometimes it's more fun if you follow the rules.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/35e2cbc8-cccc-4e15-8008-4bc5544b8692/cover"/>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
     <episode-num system="onscreen">S1E5</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209071000 +0000" stop="20261209072000 +0000">
+<programme channel="S4C.uk" start="20261209070500 +0000" stop="20261209071500 +0000">
     <title lang="en">Shwshaswyn</title>
     <desc lang="en">Mae pawb wedi dod â danteithion yn ôl o'r ffair heddiw - candi fflos, cneuen goco ac afal taffi! Everyone's been to the fair today and brought back candy floss, coconut and toffee apples!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/487a3cec-4e6c-47e5-8d34-5e01c2ebf7c9/cover"/>
     <episode-num system="xmltv_ns">2017.19.0</episode-num>
     <episode-num system="onscreen">S2018E20</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209072000 +0000" stop="20261209073500 +0000">
+<programme channel="S4C.uk" start="20261209071500 +0000" stop="20261209072500 +0000">
     <title lang="en">New: Caban Jam Gareth</title>
     <desc lang="en">Criw Ysgol Hamadryad sy'n helpu Gareth y tro hwn i greu 'bangar o gân' ar gyfer y Nadolig. This time, the Hamadryad school crew help Gareth to create a 'banger of a song' for Christmas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/97a4f207-2fad-477b-9baf-1f6fa91d3d8d/cover"/>
@@ -26974,7 +26786,7 @@
     <episode-num system="xmltv_ns">1.7.0</episode-num>
     <episode-num system="onscreen">S2E8</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209073500 +0000" stop="20261209074500 +0000">
+<programme channel="S4C.uk" start="20261209072500 +0000" stop="20261209074000 +0000">
     <title lang="en">New: PiriPengwins</title>
     <desc lang="en">Granwen yn perswadio Pancos, Craff, Pigonwy a Bwrlwm i chwarae hoci. Granwen drags Pancos, Craff, Pigonwy and Bwrlwm off to play hockey.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e5dea3dc-8788-40ec-9336-479bbbec5eab/cover"/>
@@ -26982,7 +26794,7 @@
     <episode-num system="xmltv_ns">0.4.0</episode-num>
     <episode-num system="onscreen">S1E5</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209074500 +0000" stop="20261209080000 +0000">
+<programme channel="S4C.uk" start="20261209074000 +0000" stop="20261209080000 +0000">
     <title lang="en">Help Llaw</title>
     <desc lang="en">Wrth bod Harri a Harri Bach yn glanhau'r bondo, mae Hafwen yn cysylltu a'u danfon i drwsio bath yr adar yng Nghanolfan yr Adar Ysglyfaethus. Harri is called to fix a bird bath.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d08273c3-3ba8-4fbf-827e-ade37273fdd0/cover"/>
@@ -26996,56 +26808,56 @@
     <episode-num system="xmltv_ns">1.10.0</episode-num>
     <episode-num system="onscreen">S2E11</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209081000 +0000" stop="20261209082500 +0000">
+<programme channel="S4C.uk" start="20261209081000 +0000" stop="20261209082000 +0000">
     <title lang="en">Digbi Draig</title>
     <desc lang="en">Mae Digbi yn poeni nad ydy e'n dda iawn am fod yn ddraig.  Dydy e ddim yn gallu hedfan nac anadlu tân fel Gruffudd Goch. Digbi is worried he's no good at being a dragon.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b2251239-c801-42d8-a9d5-8970b21bd15b/cover"/>
     <episode-num system="xmltv_ns">0.8.0</episode-num>
     <episode-num system="onscreen">S1E9</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209082500 +0000" stop="20261209084000 +0000">
+<programme channel="S4C.uk" start="20261209082000 +0000" stop="20261209083500 +0000">
     <title lang="en">Parc Glan Gwil</title>
     <desc lang="en">Mae Cai Caffi'n trefnu noson byrgyrs yn y caffi, ond mae Sioned Siop yn cael trafferth gyda'r popty a does dim modd eu coginio. Cai Caffi organises a burger night in the cafe.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3cf470a4-7e64-4065-9701-080522fcdab2/cover"/>
     <episode-num system="xmltv_ns">0.20.0</episode-num>
     <episode-num system="onscreen">S1E21</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209084000 +0000" stop="20261209085000 +0000">
+<programme channel="S4C.uk" start="20261209083500 +0000" stop="20261209084500 +0000">
     <title lang="en">Sion y Chef</title>
     <desc lang="en">Mae Siôn, Sam, Sid a Mama Polenta'n sownd mewn coeden. Beth wnân nhw? Siôn, Sam, Sid and Mama Polenta find themselves stuck up a tree. What to do?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/abbc54f8-856e-4a07-872f-9d74a9fdac0d/cover"/>
     <episode-num system="xmltv_ns">0.40.0</episode-num>
     <episode-num system="onscreen">S1E41</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209085000 +0000" stop="20261209090500 +0000">
+<programme channel="S4C.uk" start="20261209084500 +0000" stop="20261209090000 +0000">
     <title lang="en">Byd Tad-cu</title>
     <desc lang="en">Mae Nel yn holi 'Pam bod arogl neis ar flodau?', ac mae Tad-cu'n adrodd stori am arddwr gorau'n byd a'i phridd arbennig. Today Nel asks Tad-cu, 'Why do flowers smell so nice?'.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cfc0b935-8a61-3342-b2ce-9e61b48017b2/cover"/>
     <episode-num system="xmltv_ns">1.2.0</episode-num>
     <episode-num system="onscreen">S2E3</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209090500 +0000" stop="20261209091000 +0000">
+<programme channel="S4C.uk" start="20261209090000 +0000" stop="20261209090500 +0000">
     <title lang="en">Y Tralalas</title>
     <desc lang="en">Yng nghanol y goedwig, allwch chi glywed yr holl synau gwahanol? Ma Harmoni, Melodi a Bop eisiau gwybod pwy sy'n swnio fel ffliwt. Harmoni, Melodi and Bop wonder who makes a hooting sound.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/29914bbc-80b8-4f30-b442-6bbc34f446c0/cover"/>
     <episode-num system="xmltv_ns">0.25.0</episode-num>
     <episode-num system="onscreen">S1E26</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209091000 +0000" stop="20261209092000 +0000">
+<programme channel="S4C.uk" start="20261209090500 +0000" stop="20261209091500 +0000">
     <title lang="en">Blero'n Mynd i Ocido</title>
     <desc lang="en">A fydd Blero'n llwyddo i reoli'r crynu yn fol er mwyn perfformio fflip driphlyg yn y syrcas? Can Blero conquer his tummy flutters so he can perform a triple flip at the Ocido circus?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6b13fe73-c996-325a-8406-32f33c0828b1/cover"/>
     <episode-num system="xmltv_ns">2.0.0</episode-num>
     <episode-num system="onscreen">S3E1</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209092000 +0000" stop="20261209093500 +0000">
+<programme channel="S4C.uk" start="20261209091500 +0000" stop="20261209093000 +0000">
     <title lang="en">Dal Dy Ddannedd</title>
     <desc lang="en">Timau o Ysgol Pontybrenin sy'n ymuno â Pwdryn a Melys i chwarae llond trol o gemau lliwgar! Teams from Ysgol Pontybrenin join Pwdryn and Melys to play a series of candyland themed games.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2a1acf1d-5c2f-4f0b-95eb-e4e3cfe39175/cover"/>
     <episode-num system="xmltv_ns">1.12.0</episode-num>
     <episode-num system="onscreen">S2E13</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209093500 +0000" stop="20261209094500 +0000">
+<programme channel="S4C.uk" start="20261209093000 +0000" stop="20261209094500 +0000">
     <title lang="en">Mojo Swoptop</title>
     <desc lang="en">Mae aderyn sydd ar goll angen help gleider Mojo a Bo i'w gludo adref!  A lost bird needs Mojo, and Bo's hang glider, to help it get home!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8868e6bf-dd19-45c3-a8f9-c1ce03f0e94e/cover"/>
@@ -27113,14 +26925,14 @@
     <episode-num system="xmltv_ns">0.6.0</episode-num>
     <episode-num system="onscreen">S1E7</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209113000 +0000" stop="20261209114500 +0000">
+<programme channel="S4C.uk" start="20261209113000 +0000" stop="20261209114000 +0000">
     <title lang="en">Abadas</title>
     <desc lang="en">Dim ond un o'r Abadas gall fynd i chwilio am y 'cwmwl', pam tybed? Join another fun-filled adventure as the Abadas search for today's new word: 'Cloud'!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/54c4bddb-6e9d-471e-aeb8-acddabab6775/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
     <episode-num system="onscreen">S1E4</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209114500 +0000" stop="20261209120000 +0000">
+<programme channel="S4C.uk" start="20261209114000 +0000" stop="20261209120000 +0000">
     <title lang="en">Kim a Cai a Cranc</title>
     <desc lang="en">Mae Kim a Cai a Cranc yn cwrdd â Morlo dioglyd iawn. Kim, Cai and Cranc meet the very lazy Morlo.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5997f897-e8a1-497e-8a05-36f399c3b0a4/cover"/>
@@ -27141,7 +26953,7 @@
   </programme>
 <programme channel="S4C.uk" start="20261209123000 +0000" stop="20261209130000 +0000">
     <title lang="en">Heno</title>
-    <desc lang="en">Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with stories from all over Wales and special guests.</desc>
+    <desc lang="en">Bydd Y Brodyr Gregory yn ymuno â ni i ddathlu deugain mlynedd ers rhyddhau eu halbwm cyntaf. Y Brodyr Gregory will join us to celebrate 40 years since the release of their first album.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6a2d2576-4fd9-492e-83e5-06725a4d8672/cover"/>
     <episode-num system="xmltv_ns">2025.179.0</episode-num>
     <episode-num system="onscreen">S2026E180</episode-num>
@@ -27167,7 +26979,7 @@
   </programme>
 <programme channel="S4C.uk" start="20261209140500 +0000" stop="20261209150000 +0000">
     <title lang="en">New: Prynhawn Da</title>
-    <desc lang="en">Cyfres gylchgrawn gydag eitemau am lyfrau, coginio, ffasiwn a chyngor am bopeth o addurno'ch cartref i ffilm da!. Magazine series including features on fashion, style, antiques and cookery.</desc>
+    <desc lang="en">Bydd Megan Nobile yn rhannu ei dewis o lyfrau Nadolig, a chawn flas ar garol Ysgol yr Hendy yng Nghystadleuaeth Carol yr Wyl eleni. We'll share cocktails &amp; mocktails for the festive season.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7c975b6a-9501-442b-8695-4bd05364e61d/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2025.180.0</episode-num>
@@ -27206,14 +27018,14 @@
     <episode-num system="xmltv_ns">1.5.0</episode-num>
     <episode-num system="onscreen">S2E6</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209163500 +0000" stop="20261209165000 +0000">
+<programme channel="S4C.uk" start="20261209163500 +0000" stop="20261209164500 +0000">
     <title lang="en">Ger a Gu</title>
     <desc lang="en">Mae Ger a Gu yn gallu arogli pîn-afalau ym mhobman ym Mhorthoer ond 'dy'n nhw methu dod o hyd iddyn nhw! Ger &amp; Gu can smell pineapples everywhere in Porthoer, but there are none to be seen.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8e8d654b-b1be-41fb-a905-170bbdcd440f/cover"/>
     <episode-num system="xmltv_ns">0.30.0</episode-num>
     <episode-num system="onscreen">S1E31</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261209165000 +0000" stop="20261209170000 +0000">
+<programme channel="S4C.uk" start="20261209164500 +0000" stop="20261209170000 +0000">
     <title lang="en">Annibendod</title>
     <desc lang="en">Mae Gwyneth Gwrtaith yn cynnal te prynhawn. Ond mae pethau'n mynd yn anniben iawn pan bod gyrr o wartheg yn ymyrryd. An afternoon tea turns into chaos when a herd of cows turn up.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/19c2cbad-ad43-41c3-a91a-1444626a5ba9/cover"/>
@@ -27258,7 +27070,7 @@
   </programme>
 <programme channel="S4C.uk" start="20261209190000 +0000" stop="20261209193000 +0000">
     <title lang="en">New: Heno</title>
-    <desc lang="en">Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with stories from all over Wales and special guests.</desc>
+    <desc lang="en">Mae Daf Wyn wedi bod yng Nghrymych i sgwrsio â pherchnogion Siop Sian, sy'n ymddeol ar ôl 50 mlynedd. Stifyn Parry will discuss Crio-Chwerthin, his new radio programme with Matthew Rhys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea4f904-b485-451a-914d-7e4ce9138ee3/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2025.180.0</episode-num>
@@ -27367,7 +27179,7 @@
     <episode-num system="xmltv_ns">1.47.0</episode-num>
     <episode-num system="onscreen">S2E48</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210071000 +0000" stop="20261210072500 +0000">
+<programme channel="S4C.uk" start="20261210071000 +0000" stop="20261210072000 +0000">
     <title lang="en">New: Bendibwmbwls</title>
     <desc lang="en">Mae Ben Dant ar antur i droi sbwriel yn sbeshal yn Ysgol Gymraeg Caerffili. Ben Dant is on an adventure to turn rubbish into something special in Ysgol Gymraeg Caerffili.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/07438352-d372-4f50-8c9e-78ee4c2af030/cover"/>
@@ -27375,7 +27187,7 @@
     <episode-num system="xmltv_ns">2.7.0</episode-num>
     <episode-num system="onscreen">S3E8</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210072500 +0000" stop="20261210074000 +0000">
+<programme channel="S4C.uk" start="20261210072000 +0000" stop="20261210073500 +0000">
     <title lang="en">New: Ger a Gu</title>
     <desc lang="en">Mae Porthoer yn llawn sbwriel ac mae ymwelwyr anarferol wedi ymgartrefu yn y bin ailgylchu. Porthoer is covered in litter and some unusual visitors have made a home in the recycling bin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e4112714-1d1c-4e55-acba-f5b66e005061/cover"/>
@@ -27383,7 +27195,7 @@
     <episode-num system="xmltv_ns">0.38.0</episode-num>
     <episode-num system="onscreen">S1E39</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210074000 +0000" stop="20261210080000 +0000">
+<programme channel="S4C.uk" start="20261210073500 +0000" stop="20261210080000 +0000">
     <title lang="en">Waw! - Lliwiau</title>
     <desc lang="en">Lliwiau sy'n cael sylw Awi a chriw Waw y tro yma. The attention turns to colours this time, in the company of Awi and the 'Waw' crew.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/33117d48-3994-4086-bcf2-11cc645a5384/cover"/>
@@ -27397,54 +27209,54 @@
     <episode-num system="xmltv_ns">0.34.0</episode-num>
     <episode-num system="onscreen">S1E35</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210080500 +0000" stop="20261210082000 +0000">
+<programme channel="S4C.uk" start="20261210080500 +0000" stop="20261210081500 +0000">
     <title lang="en">Twm Twrch</title>
     <desc lang="en">Mae'r bobol Uwchben y Pridd yn gadael sbwriel ymhobman ar ôl cynnal cyngerdd ac felly mae'r tyrchod yn elwa wrth ei gasglu. The moles take advantage of collecting and recycling litter.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/61f3cfc8-8898-4a67-a458-c3bbf2245e70/cover"/>
     <episode-num system="xmltv_ns">0.4.0</episode-num>
     <episode-num system="onscreen">S1E5</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210082000 +0000" stop="20261210083000 +0000">
+<programme channel="S4C.uk" start="20261210081500 +0000" stop="20261210082500 +0000">
     <title lang="en">Anifeiliaid Bach y Byd</title>
     <desc lang="en">Dewch ar antur gyda ni i gwrdd ag anifeiliaid bach y byd. Y tro hwn yr Hwyatbig a'r Loris fydd yn cael y sylw. This time it's the Platypus and the Slow Loris that get the attention.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f9bb8518-6b56-4692-9cfc-2ddeb174ddfd/cover"/>
     <episode-num system="xmltv_ns">0.44.0</episode-num>
     <episode-num system="onscreen">S1E45</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210083000 +0000" stop="20261210084500 +0000">
+<programme channel="S4C.uk" start="20261210082500 +0000" stop="20261210083500 +0000">
     <title lang="en">Pentre Papur Pop</title>
     <desc lang="en">Ar yr antur popwych heddiw mae'r ffrindiau ar saffari!  Ond pan mae pethau'n mynd yn fwdlyd, allen nhw gwblhau'r safari? On today's poptastic adventure, the friends are on safari!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4c25cde7-f36a-3da6-a437-57714b1cc7db/cover"/>
     <episode-num system="xmltv_ns">0.39.0</episode-num>
     <episode-num system="onscreen">S1E40</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210084500 +0000" stop="20261210090000 +0000">
+<programme channel="S4C.uk" start="20261210083500 +0000" stop="20261210085500 +0000">
     <title lang="en">Awyr Iach</title>
     <desc lang="en">Heddiw: chwilio am drychfilod, antur yn y goedlan yn Sain Ffagan, a cwrdd â'r anturiaethwr bach Gruff ac Ioan ger y Wyddgrug. Join Meleri and Huw for more adventures in the open air.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d3525d26-100a-432a-88b5-fb9965553d34/cover"/>
     <episode-num system="xmltv_ns">0.7.0</episode-num>
     <episode-num system="onscreen">S1E8</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210090000 +0000" stop="20261210091500 +0000">
+<programme channel="S4C.uk" start="20261210085500 +0000" stop="20261210090500 +0000">
     <title lang="en">Popi'r Gath</title>
     <desc lang="en">Mae Alma'n dod o hyd i "chwilen hud" ond does neb yn gallu cael dymuniad ond yn yr Anialwch Hud. Alma's new magic beetle fails to grant a wish so the crew investigate.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/93416277-841e-49b8-9fb4-e1d1cd227fe6/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261210091500 +0000" stop="20261210092500 +0000">
+<programme channel="S4C.uk" start="20261210090500 +0000" stop="20261210092000 +0000">
     <title lang="en">Chwedlau Tinga Tinga</title>
     <desc lang="en">Straeon lliwgar o Affrica am anifeiliaid y byd.  Heddiw, cawn glywed pam mae Parot yn wael am gadw cyfrinach. Today, we find out why Parrot can't keep a secret.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ab41db5-8cd8-46b1-82ec-77f7cd8025a1/cover"/>
     <episode-num system="xmltv_ns">1.14.0</episode-num>
     <episode-num system="onscreen">S2E15</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210092500 +0000" stop="20261210093500 +0000">
+<programme channel="S4C.uk" start="20261210092000 +0000" stop="20261210093000 +0000">
     <title lang="en">Ein Byd Bach Ni</title>
     <desc lang="en">Dewch ar daith o gwmpas y byd! Beth am deithio i'r ynys werdd, sef Iwerddon? This time we visit both the Republic of Ireland and Northern Ireland to learn more about the cultures.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2e364322-5e2d-3298-9344-f6025600452b/cover"/>
     <episode-num system="xmltv_ns">0.28.0</episode-num>
     <episode-num system="onscreen">S1E29</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210093500 +0000" stop="20261210094500 +0000">
+<programme channel="S4C.uk" start="20261210093000 +0000" stop="20261210094500 +0000">
     <title lang="en">Joni Jet</title>
     <desc lang="en">Wedi i Peredur Plagus ddwyn pob copi o rifyn newydd Panda Prysur, mae Jetboi a Dan Jerus yn dysgu cydweithio er mwyn ei drechu. Jetboi and Dan Jerus work together to defeat Peredur Plagus.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0b881c8c-7d49-400a-9fe1-b6135035daa0/cover"/>
@@ -27470,54 +27282,54 @@
     <desc lang="en">Taith i Begwn y Gogledd ar drywydd het, hances a hosan goll Jangl sy'n wynebu Jen a Jim. Jen and Jim are going on a trip to the North Pole to look for Jangl's hat, handkerchief and sock.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c76cf5a2-67cc-4505-84ca-8fe09cf5cbc7/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261210102500 +0000" stop="20261210103000 +0000">
+<programme channel="S4C.uk" start="20261210102500 +0000" stop="20261210103500 +0000">
     <title lang="en">Blociau Cwestiynu</title>
     <desc lang="en">Stop yw ffrind gorau newydd Cer! Mae hi wrth ei bodd yn meddwl pethau drwodd. Wonderblock Stop is Go's new best friend! She loves to think things through.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/20c027b0-dd63-4fc4-900b-bca55f5f6bba/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261210103000 +0000" stop="20261210104500 +0000">
+<programme channel="S4C.uk" start="20261210103500 +0000" stop="20261210105000 +0000">
     <title lang="en">Guto Gwningen</title>
     <desc lang="en">Mae Hen Ben yn gadael am saib ond mae Guto'n teimlo bod e dal rhy agos. Hen Ben leaves for some peace, his new roost turns out to be a little too close to home for the rabbits.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e9ce949a-7dd0-3e80-a571-c8a02c13e973/cover"/>
     <episode-num system="xmltv_ns">1.3.0</episode-num>
     <episode-num system="onscreen">S2E4</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210104500 +0000" stop="20261210105500 +0000">
+<programme channel="S4C.uk" start="20261210105000 +0000" stop="20261210110000 +0000">
     <title lang="en">Annibendod</title>
     <desc lang="en">Mae Cai ac Anni'n mynd i'r ardd, tra bod Dad a Gwyneth yn glanhau'r ty ble maen nhw am drio twba twym Bela. Cai and Anni head for the garden while Dad and Gwyneth clean the house.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bb95117e-4aed-4d50-a89f-c162dbcb77ee/cover"/>
     <episode-num system="xmltv_ns">0.18.0</episode-num>
     <episode-num system="onscreen">S1E19</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210105500 +0000" stop="20261210110000 +0000">
+<programme channel="S4C.uk" start="20261210110000 +0000" stop="20261210110500 +0000">
     <title lang="en">Pum Munud o Lonydd</title>
     <desc lang="en">Cyfle i'r gwylwyr iau ymlacio a thawelu ynghanol byd natur. Y thema y tro hwn yw 'ar lan y môr'. A peaceful and mindful experience for the young audience to enjoy, surrounded by nature.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/07dd555d-b70c-4567-a95b-7936fea8b870/cover"/>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
     <episode-num system="onscreen">S1E7</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210110000 +0000" stop="20261210111000 +0000">
+<programme channel="S4C.uk" start="20261210110500 +0000" stop="20261210111500 +0000">
     <title lang="en">Odo</title>
     <desc lang="en">Mae Odo a Dwdl yn ceisio dysgu Leonardo i rannu. Odo and Doodle resolve to try and help Leonardo learn to share.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/caa23e9c-7452-417e-9dbf-6b91b2fc745f/cover"/>
     <episode-num system="xmltv_ns">1.45.0</episode-num>
     <episode-num system="onscreen">S2E46</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210111000 +0000" stop="20261210112500 +0000">
+<programme channel="S4C.uk" start="20261210111500 +0000" stop="20261210112500 +0000">
     <title lang="en">Bendibwmbwls</title>
     <desc lang="en">Mae Ben Dant ar antur i droi sbwriel yn sbeshal yn Ysgol Bro Penfro. Ben Dant is on an adventure to turn rubbish into something special in Ysgol Bro Penfro.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/967e3579-e142-4cab-84a7-05dfa930be28/cover"/>
     <episode-num system="xmltv_ns">2.6.0</episode-num>
     <episode-num system="onscreen">S3E7</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210112500 +0000" stop="20261210114000 +0000">
+<programme channel="S4C.uk" start="20261210112500 +0000" stop="20261210113500 +0000">
     <title lang="en">Ger a Gu</title>
     <desc lang="en">Mae haid o wylanod yn ymgynnull ym Mhorthoer ac yn anelu'n syth at stondin taco pysgod Eli. A mysterious cloud of gulls descends over Porthoer and besieges Ellie's fish taco stall.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f968e52b-c7a7-4008-86c5-c9e0041c82b4/cover"/>
     <episode-num system="xmltv_ns">0.33.0</episode-num>
     <episode-num system="onscreen">S1E34</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210114000 +0000" stop="20261210120000 +0000">
+<programme channel="S4C.uk" start="20261210113500 +0000" stop="20261210120000 +0000">
     <title lang="en">Waw! - Y Corff</title>
     <desc lang="en">Y corff sy'n cael sylw Awi a chriw Waw y tro yma. The body gets the attention of Awi and the crew.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1e9dd37e-173c-46ec-8b05-28f60807d5ac/cover"/>
@@ -27538,7 +27350,7 @@
   </programme>
 <programme channel="S4C.uk" start="20261210123000 +0000" stop="20261210130000 +0000">
     <title lang="en">Heno</title>
-    <desc lang="en">Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with stories from all over Wales and special guests.</desc>
+    <desc lang="en">Mae Daf Wyn wedi bod yng Nghrymych i sgwrsio â pherchnogion Siop Sian, sy'n ymddeol ar ôl 50 mlynedd. Stifyn Parry will discuss Crio-Chwerthin, his new radio programme with Matthew Rhys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea4f904-b485-451a-914d-7e4ce9138ee3/cover"/>
     <episode-num system="xmltv_ns">2025.180.0</episode-num>
     <episode-num system="onscreen">S2026E181</episode-num>
@@ -27564,7 +27376,7 @@
   </programme>
 <programme channel="S4C.uk" start="20261210140500 +0000" stop="20261210150000 +0000">
     <title lang="en">New: Prynhawn Da</title>
-    <desc lang="en">Cyfres gylchgrawn gydag eitemau am lyfrau, coginio, ffasiwn a chyngor am bopeth o addurno'ch cartref i ffilm da!. Magazine series including features on fashion, style, antiques and cookery.</desc>
+    <desc lang="en">Bydd Huw yn y stiwdio gyda'i awgrymiadau ffasiwn diweddaraf, a chawn gyngor coginio gan Mikey Bell. We'll hear the next carol in our festive Carol Competition.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/835f83c4-51a1-460a-8186-99507278ac1e/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2025.181.0</episode-num>
@@ -27617,7 +27429,7 @@
     <episode-num system="xmltv_ns">0.3.0</episode-num>
     <episode-num system="onscreen">S1E4</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210170000 +0000" stop="20261210171000 +0000">
+<programme channel="S4C.uk" start="20261210170000 +0000" stop="20261210170500 +0000">
     <title lang="en">New: Grisi a'r Lemingod</title>
     <desc lang="en">Mae Grisi eisiau dychwelyd at ei freuddwyd, ond mae'r Lemingod yn dal i'w aflonyddu. Grisi wants to return to his dream - however, the Lemmings keep disturbing him!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcfd933c-fc5d-4725-891d-a382b9c52aa3/cover"/>
@@ -27625,7 +27437,7 @@
     <episode-num system="xmltv_ns">0.41.0</episode-num>
     <episode-num system="onscreen">S1E42</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261210171000 +0000" stop="20261210172000 +0000">
+<programme channel="S4C.uk" start="20261210170500 +0000" stop="20261210172000 +0000">
     <title lang="en">Prys a'r Pryfed</title>
     <desc lang="en">Mae'r Frenhines Libby yn derbyn cynnig Prys i ffeindio pla sydd wedi cymryd bwyd o'r drefedigaeth ac wedi gadael y larfa yn llwglyd. Can Prys find a pest to help Queen Libby?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a36d4ba3-9dab-3be2-9e73-c1da708f7050/cover"/>
@@ -27767,28 +27579,28 @@
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211070000 +0000" stop="20261211071000 +0000">
+<programme channel="S4C.uk" start="20261211070000 +0000" stop="20261211070500 +0000">
     <title lang="en">Yr Whws</title>
     <desc lang="en">Pan mae Wini'n colli ei morthwyl gwichlyd ar yr ynys, mae'r ffrindiau'n ail-droedio'u llwybr ac yn defnyddio eu synhwyrau! Wynona loses her squeaky hammer somewhere on the island!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1a3980c4-f565-4bfd-9c18-02af801725d3/cover"/>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
     <episode-num system="onscreen">S1E7</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211071000 +0000" stop="20261211072000 +0000">
+<programme channel="S4C.uk" start="20261211070500 +0000" stop="20261211071500 +0000">
     <title lang="en">Shwshaswyn</title>
     <desc lang="en">Pa gartrefi allwn ni sylwi arnynt yn y parc? Mae malwod yn cario eu cartrefi ar eu cefnau, ac adar yn gallu byw mewn tai adar. What world-of-nature homes can we see in the park?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9265eaf9-3a27-4a74-a670-5adb54e45efe/cover"/>
     <episode-num system="xmltv_ns">2017.20.0</episode-num>
     <episode-num system="onscreen">S2018E21</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211072000 +0000" stop="20261211073500 +0000">
+<programme channel="S4C.uk" start="20261211071500 +0000" stop="20261211072500 +0000">
     <title lang="en">Dreigiau Cadi</title>
     <desc lang="en">Mae Storm Dewi wedi cyrraedd y dyffryn, ac mae Cadi'n cael galwad yn dweud fod coeden wedi cwympo. Storm Dewi has arrived, and Cadi gets a call saying that a tree has fallen on the tracks!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d497c3d8-8b65-33d8-adca-0953001560de/cover"/>
     <episode-num system="xmltv_ns">1.1.0</episode-num>
     <episode-num system="onscreen">S2E2</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211073500 +0000" stop="20261211074500 +0000">
+<programme channel="S4C.uk" start="20261211072500 +0000" stop="20261211074000 +0000">
     <title lang="en">New: PiriPengwins</title>
     <desc lang="en">Mae straeon yn dechrau ymddangos ym mhapur wythnosol y Mynydd Iâ am y Piris a'u ffrindiau. Stories start appearing in the weekly newspaper about the Piripenguin friends.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/17f4493c-c8be-40e0-94ad-4cb128854f2b/cover"/>
@@ -27796,7 +27608,7 @@
     <episode-num system="xmltv_ns">0.5.0</episode-num>
     <episode-num system="onscreen">S1E6</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211074500 +0000" stop="20261211080000 +0000">
+<programme channel="S4C.uk" start="20261211074000 +0000" stop="20261211080000 +0000">
     <title lang="en">New: Deian a Loli</title>
     <desc lang="en">Mae'r efeilliaid ar frys i achub y felin cyn i'r pentref gael ei ddinistrio! The twins are in a hurry to save the mill before the village is destroyed!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1cd75c18-eca2-43a4-94f6-fcd882a58481/cover"/>
@@ -27804,68 +27616,68 @@
     <episode-num system="xmltv_ns">5.7.0</episode-num>
     <episode-num system="onscreen">S6E8</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211080000 +0000" stop="20261211081000 +0000">
+<programme channel="S4C.uk" start="20261211080000 +0000" stop="20261211080500 +0000">
     <title lang="en">Cywion Bach</title>
     <desc lang="en">Mae gair gwych heddiw. Dere i ddysgu ac arwyddo'r gair 'sbectol' gyda Bip Bip, Pi Po, Bop a Bw! Come to learn and sign the word 'sbectol' (glasses) with Bip Bip, Pi Po, Bop and Bw.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/33ff4400-631d-48a0-baed-cf3d3b9e474f/cover"/>
     <episode-num system="xmltv_ns">1.11.0</episode-num>
     <episode-num system="onscreen">S2E12</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211081000 +0000" stop="20261211082500 +0000">
+<programme channel="S4C.uk" start="20261211080500 +0000" stop="20261211082000 +0000">
     <title lang="en">Digbi Draig</title>
     <desc lang="en">Mae Glenys yn dod o hyd i fap sy'n dangos lle mae'r cnau yn yr helfa gnau yn cael eu cuddio ac mae'n ymuno yn y gêm. Glenys finds a map showing where the nuts for the Nut Hunt are hidden!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8946d34f-1c09-4bdc-b5ba-2bc77029ee6f/cover"/>
     <episode-num system="xmltv_ns">0.9.0</episode-num>
     <episode-num system="onscreen">S1E10</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211082500 +0000" stop="20261211083500 +0000">
+<programme channel="S4C.uk" start="20261211082000 +0000" stop="20261211083000 +0000">
     <title lang="en">Misho</title>
     <desc lang="en">Cyfres sydd yn edrych ar pob math o sefyllfaoedd all godi pryder i blentyn bach. Today, Jon Sblash makes it very difficult for a small child to go to his swimming lessons.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/568d50c6-1da8-331c-9fbf-42b0e65a7cd0/cover"/>
     <episode-num system="xmltv_ns">0.5.0</episode-num>
     <episode-num system="onscreen">S1E6</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211083500 +0000" stop="20261211084500 +0000">
+<programme channel="S4C.uk" start="20261211083000 +0000" stop="20261211084000 +0000">
     <title lang="en">Sion y Chef</title>
     <desc lang="en">Pan mae Magi'n cynhaeafu kohlrabi, mae Jay a Mario'n siwr bod aliwn wedi dod i Bentre Braf. Jay and Mario are convinced that aliens have come to Pentre Braf!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a97defc9-f893-4b78-8993-146d8a2de57c/cover"/>
     <episode-num system="xmltv_ns">0.41.0</episode-num>
     <episode-num system="onscreen">S1E42</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211084500 +0000" stop="20261211090000 +0000">
+<programme channel="S4C.uk" start="20261211084000 +0000" stop="20261211085500 +0000">
     <title lang="en">Byd Tad-cu</title>
     <desc lang="en">Ar ôl gweld twrch daear yn yr ardd, mae Jamal yn holi, 'Pam bod twrch daear yn byw o dan y ddaear?'. After seeing a mole in the garden, Jamal asks 'Why do moles live underground'?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2d479333-1fe8-3cd4-b2a2-4768b7441cc5/cover"/>
     <episode-num system="xmltv_ns">1.3.0</episode-num>
     <episode-num system="onscreen">S2E4</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211090000 +0000" stop="20261211090500 +0000">
+<programme channel="S4C.uk" start="20261211085500 +0000" stop="20261211090000 +0000">
     <title lang="en">Nos Da Cyw 'Dolig</title>
     <desc lang="en">Ameer Davies-Rana sy'n darllen stori hyfryd am antur Triog efo pengwin a glôb eira arbennig. Ameer Davies-Rana reads a magical story about Triog's adventure with a penguin and snow globe.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a3a81baf-aca5-3d47-9818-c833f708963d/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261211090500 +0000" stop="20261211092000 +0000">
+<programme channel="S4C.uk" start="20261211090000 +0000" stop="20261211091500 +0000">
     <title lang="en">Blero'n Mynd i Ocido</title>
     <desc lang="en">Mae'r igian sydd ar Blero'n achosi tirlithriad. Fydd e'n gallu dod o hyd i'w ffordd adre?  Blero's hiccups cause a landslide. Can he stop and find his way home?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/397e3939-267e-303a-b5b1-b4d342c3737b/cover"/>
     <episode-num system="xmltv_ns">2.1.0</episode-num>
     <episode-num system="onscreen">S3E2</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211092000 +0000" stop="20261211093500 +0000">
+<programme channel="S4C.uk" start="20261211091500 +0000" stop="20261211093000 +0000">
     <title lang="en">Dal Dy Ddannedd</title>
     <desc lang="en">Timau o Ysgol Gellionnen sy'n ymuno â Pwdryn a Melys i chwarae llond trol o gemau lliwgar! Teams from Ysgol Gellionnen join Pwdryn and Melys to play a series of candyland themed games.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f827f2cd-dbeb-4e57-b8f9-9495ada06353/cover"/>
     <episode-num system="xmltv_ns">1.13.0</episode-num>
     <episode-num system="onscreen">S2E14</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211093500 +0000" stop="20261211094500 +0000">
+<programme channel="S4C.uk" start="20261211093000 +0000" stop="20261211094000 +0000">
     <title lang="en">Mojo Swoptops</title>
     <desc lang="en">Mae un o fysedd y cloc ar goll, ac mae'r ditectifs Mojo a Bo yn ymchwilio!  The clock tower is missing a hand, but detectives Mojo and Bo are on the case!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b3aa8253-9099-4440-a09a-226b55405b74/cover"/>
     <episode-num system="xmltv_ns">0.29.0</episode-num>
     <episode-num system="onscreen">S1E30</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211094500 +0000" stop="20261211100000 +0000">
+<programme channel="S4C.uk" start="20261211094000 +0000" stop="20261211100000 +0000">
     <title lang="en">Kim a Cai a Cranc</title>
     <desc lang="en">Mae Kim a Cai yn mwynhau ar y traeth ond yna mae 'na bethau rhyfedd iawn yn digwydd. Kim and Cai are enjoying on the beach, but then some very odd things happen.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04710d30-6628-460d-871b-42e93422aba2/cover"/>
@@ -27893,49 +27705,49 @@
     <episode-num system="xmltv_ns">1.3.0</episode-num>
     <episode-num system="onscreen">S2E4</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211103000 +0000" stop="20261211104500 +0000">
+<programme channel="S4C.uk" start="20261211103000 +0000" stop="20261211104000 +0000">
     <title lang="en">Crawc a'i Ffrindiau</title>
     <desc lang="en">Mae Gwiber yn creu trafferth glan yr afon er mwyn cael bwyta tarten afal taffi Dan i gyd. Gwiber sets one riverbanker against the other in order to seize all of Dan's toffee apple pie.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/321d9853-8ea4-3883-ad06-48dabc4694bc/cover"/>
     <episode-num system="xmltv_ns">0.33.0</episode-num>
     <episode-num system="onscreen">S1E34</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211104500 +0000" stop="20261211110000 +0000">
+<programme channel="S4C.uk" start="20261211104000 +0000" stop="20261211105500 +0000">
     <title lang="en">Fferm Fach</title>
     <desc lang="en">Mae Mari angen gwybod beth yw blodfresych felly mae Hywel y ffermwr hudol yn mynd â hi i Fferm Fach lle mae e'n tyfu'r llysieuyn. Today, Mari needs to know what a cauliflower is!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a396eaa6-d992-4d04-9b0d-c80eb3efb300/cover"/>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
     <episode-num system="onscreen">S1E7</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211110000 +0000" stop="20261211111000 +0000">
+<programme channel="S4C.uk" start="20261211105500 +0000" stop="20261211110500 +0000">
     <title lang="en">Yr Whws</title>
     <desc lang="en">Mae Gelert yn credu ei fod wedi ffeindio malwen gyflyma'r byd! Iggy thinks he's found the world's fastest snail!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/95062752-6b36-4675-8c7a-2c2e09c6f88e/cover"/>
     <episode-num system="xmltv_ns">0.5.0</episode-num>
     <episode-num system="onscreen">S1E6</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211111000 +0000" stop="20261211112000 +0000">
+<programme channel="S4C.uk" start="20261211110500 +0000" stop="20261211111000 +0000">
     <title lang="en">Shwshaswyn</title>
     <desc lang="en">Beth yw siâp y gragen sydd gan y Capten? Siâp côn! Beth arall sy'n siâp côn? Corned hufen iâ! What shape is the seashell? A cone! And what else comes in a cone? An ice cream, woohoo!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ccbbaf4c-74da-4bfa-96d7-4734ff24e7a2/cover"/>
     <episode-num system="xmltv_ns">2017.18.0</episode-num>
     <episode-num system="onscreen">S2018E19</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211112000 +0000" stop="20261211113500 +0000">
+<programme channel="S4C.uk" start="20261211111000 +0000" stop="20261211112500 +0000">
     <title lang="en">Dreigiau Cadi</title>
     <desc lang="en">Mae Cadi a'r dreigiau yn mynd i weld eu hoff raglen yn cael ei ffilmio. Cadi and friends go to watch their favourite programme being filmed.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e49dac93-6aa8-3125-ae1d-31b7d790d700/cover"/>
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211113500 +0000" stop="20261211114500 +0000">
+<programme channel="S4C.uk" start="20261211112500 +0000" stop="20261211113500 +0000">
     <title lang="en">PiriPengwins</title>
     <desc lang="en">Mae'r Piris yn mwynhau eu dosbarth dawnsio - ond mae Pancos yn teimlo fod y cyfan yn rhy egniol iddo. The Piris are enjoying a dancing class!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ed2392f8-ab5e-4f49-9b4b-5a02c4ebd986/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211114500 +0000" stop="20261211120000 +0000">
+<programme channel="S4C.uk" start="20261211113500 +0000" stop="20261211120000 +0000">
     <title lang="en">Deian a Loli</title>
     <desc lang="en">Wrth ymweld ag ogof daw'r ddau ardraws drws sydd yn eu harwain at gastell y Brenin Arthur. While visiting a cave, the twins come across a magic door that leads them to King Arthur's castle!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/24f18d13-47e7-434b-a39b-a12562d167ff/cover"/>
@@ -27982,7 +27794,7 @@
   </programme>
 <programme channel="S4C.uk" start="20261211140500 +0000" stop="20261211150000 +0000">
     <title lang="en">New: Prynhawn Da</title>
-    <desc lang="en">Cyfres gylchgrawn gydag eitemau am lyfrau, coginio, ffasiwn a chyngor am bopeth o addurno'ch cartref i ffilm da!. Magazine series including features on fashion, style, antiques and cookery.</desc>
+    <desc lang="en">Byddwn ni'n ffonio enillydd cystadleuaeth Nadolig Prynhawn Da. Bydd Sarah Louise yn trafod anrhegion technoleg. We'll call the winner of the Prynhawn Da Christmas competition.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/769934ec-4baf-4db7-a03a-012f6296c6cf/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2025.182.0</episode-num>
@@ -28019,14 +27831,14 @@
     <episode-num system="xmltv_ns">1.17.0</episode-num>
     <episode-num system="onscreen">S2E18</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211163000 +0000" stop="20261211164500 +0000">
+<programme channel="S4C.uk" start="20261211163000 +0000" stop="20261211164000 +0000">
     <title lang="en">Guto Gwningen</title>
     <desc lang="en">Mae Flops a Mops yn benthyg dyddiadur Guto Gwningen ond mae'n rhaid i Guto achub y ddau rhag Hen Ben. When Flops and Mops borrow Guto Gwningen's diary he has to save the two from Hen Ben.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e45d999c-cfc0-4eac-bcbd-6b66214c27a2/cover"/>
     <episode-num system="xmltv_ns">1.53.0</episode-num>
     <episode-num system="onscreen">S2E54</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211164500 +0000" stop="20261211170000 +0000">
+<programme channel="S4C.uk" start="20261211164000 +0000" stop="20261211170000 +0000">
     <title lang="en">Deian a Loli</title>
     <desc lang="en">Mae hi'n troi'n flêr wrth i'r Robotiaid gyfarfod a Bari, y Robot mwyaf cystadleuol a pheryg yn y fro! Things get out of hand as the twins' robots meet Bari, the most competitive Robot!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8af6fcf0-11db-4a93-b911-a5bc873b62e1/cover"/>
@@ -28041,14 +27853,14 @@
     <episode-num system="xmltv_ns">0.42.0</episode-num>
     <episode-num system="onscreen">S1E43</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211170500 +0000" stop="20261211172500 +0000">
+<programme channel="S4C.uk" start="20261211170500 +0000" stop="20261211173000 +0000">
     <title lang="en">Dyffryn Mwmin</title>
     <desc lang="en">Mae ymdrechion y teulu Mwmin i helpu merch swil iawn yn gwneud pethau'n waeth. A fedr Mwmintrol ddysgu gwrando'n iawn arni? The Moomin family's efforts to help a shy girl make things worse.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2b1bad6e-b9b7-31ab-9776-cd3e78427b71/cover"/>
     <episode-num system="xmltv_ns">0.11.0</episode-num>
     <episode-num system="onscreen">S1E12</episode-num>
   </programme>
-<programme channel="S4C.uk" start="20261211172500 +0000" stop="20261211174500 +0000">
+<programme channel="S4C.uk" start="20261211173000 +0000" stop="20261211174500 +0000">
     <title lang="en">EPIG</title>
     <desc lang="en">Awn i fyd y campau anturus. Y tro hwn, mae Lloyd, Lona a Noni yng nghystadleuaeth sglefrfyrddio yn Warrington. Lloyd, Lona and Noni are at the skateboarding championships in Warrington.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/842e2ec7-dd04-4024-837d-6469a0534087/cover"/>
@@ -28077,7 +27889,7 @@
   </programme>
 <programme channel="S4C.uk" start="20261211190000 +0000" stop="20261211193000 +0000">
     <title lang="en">New: Heno</title>
-    <desc lang="en">Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with stories from all over Wales and special guests.</desc>
+    <desc lang="en">Bydd sêr y gyfres gomedi Gwagle, Jac Northfield a Gwion Ifan, yn ymuno â Trystan yn y stiwdio. The stars of the comedy series Gwagle, Jac Northfield and Gwion Ifan, will join Trystan.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/475c309d-8cf9-4e99-a936-b77ccbd31214/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2025.182.0</episode-num>
@@ -28783,7 +28595,7 @@
   </programme>
 <programme channel="S4C.uk" start="20261214123000 +0000" stop="20261214130000 +0000">
     <title lang="en">Heno</title>
-    <desc lang="en">Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with stories from all over Wales and special guests.</desc>
+    <desc lang="en">Bydd sêr y gyfres gomedi Gwagle, Jac Northfield a Gwion Ifan, yn ymuno â Trystan yn y stiwdio. The stars of the comedy series Gwagle, Jac Northfield and Gwion Ifan, will join Trystan.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/475c309d-8cf9-4e99-a936-b77ccbd31214/cover"/>
     <episode-num system="xmltv_ns">2025.182.0</episode-num>
     <episode-num system="onscreen">S2026E183</episode-num>
@@ -29771,16 +29583,6 @@
     <title lang="en">The Last to Disappear</title>
     <desc lang="en">Alex and Agatha delve deeper into Kittila's troubled past, investigating the mysterious disappearances of several women over the previous two decades. As they question locals and revisit old evidence, disturbing connections begin to emerge</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/4987d8c9-d0fb-50f1-90b9-27bfceea80d1.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261208063000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Mornings</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4764b5c5-a281-4c52-b8f1-48a2b6996144/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261208070000 +0000" stop="20261208073000 +0000">
-    <title lang="en">Mornings with Ridge and Frost</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8a171b38-281e-4998-8e7d-f76a33c18d84/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261208073000 +0000" stop="20261208080000 +0000">
     <title lang="en">Mornings with Ridge and Frost</title>
@@ -31137,14 +30939,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/78ba3cff-33ea-4275-a4ea-1c91ab7ebd65/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261208063000 +0000" stop="20261208070000 +0000">
-    <title lang="en">John Hagee</title>
-    <desc lang="en">Pastor Hagee is the founder and Senior Pastor of Cornerstone Church in San Antonio, Texas. His passion is to reach the lost, fulfilling the Great Commission of proclaiming the gospel of Jesus.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261208070000 +0000" stop="20261208073000 +0000">
-    <title lang="en">Joel Osteen</title>
-    <desc lang="en">Join Joel and Victoria Osteen as they share the message of unconditional love and unending hope from Lakewood Church.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261208073000 +0000" stop="20261208080000 +0000">
     <title lang="en">Joseph Prince</title>
     <desc lang="en">Paster Joseph Prince from New Creation Church in Singapore. Join him as he teaches about pure unadulterated grace, desiring to see people blessed by the Lord.</desc>
@@ -32252,10 +32046,6 @@
 <programme channel="TBN.uk" start="20261214233000 +0000" stop="20261215000000 +0000">
     <title lang="en">God Saw That It Was Good</title>
     <desc lang="en">Sky - Looking at the ever-changing wonder of the sky, shaping the environment of the Earth and our lives.</desc>
-  </programme>
-<programme channel="TJC.uk" start="20261208060000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Beauty  Fest with Carmel</title>
-    <desc lang="en">...with Carmel. Discover a variety of beauty favourites and everyday treats at great prices.</desc>
   </programme>
 <programme channel="TJC.uk" start="20261208070000 +0000" stop="20261208080000 +0000">
     <title lang="en">Beauty  Fest with Carmel with Carmel &amp; Liana</title>
