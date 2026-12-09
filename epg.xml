@@ -104,20 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261208210000 +0000" stop="20261208214500 +0000">
-    <title lang="en">Cùram (Care)</title>
-    <desc lang="en">2/3. With an ageing population across the country, pressure on care for the elderly has never been so acute.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ebe5a272-ebd0-413e-8a5a-e5419e4a06ff/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261208214500 +0000" stop="20261208220000 +0000">
-    <title lang="en">Binneas - Na Trads</title>
-    <desc lang="en">8/9. Roghainn bho oidhche mhòr duaisean Na Trads 2022. A nochd ceòl bho Mischa MacPherson agus caraidean. Highlights from the Trad Awards with music from Mischa Macpherson and friends.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d27e5989-060b-3e1b-8a75-1f7d0fc7d296/cover"/>
-    <episode-num system="xmltv_ns">8.7.0</episode-num>
-    <episode-num system="onscreen">S9E8</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261208220000 +0000" stop="20261208225000 +0000">
     <title lang="en">Rum gu Rum na Nollaig</title>
     <desc lang="en">Tha an dealbhaiche thaighean, Erica Nic a Phearsain, dhar toirt tro beachdan seolta air stoidhle na Nollaig. Erica MacPherson guides us through style tips for Christmas.</desc>
@@ -1155,11 +1141,6 @@
     <episode-num system="xmltv_ns">0.13.0</episode-num>
     <episode-num system="onscreen">S1E14</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261208210000 +0000" stop="20261208221000 +0000">
-    <title lang="en">One Foot in the Grave: Endgame</title>
-    <desc lang="en">Victor accidentally kidnaps a businessman's mother. There is a mix-up over a holiday cottage, Victor buys a haunted caravan, and Margaret has a heart attack.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/255d504b-9d6b-4594-b9b3-88acec9bc1d5/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261208221000 +0000" stop="20261208224000 +0000">
     <title lang="en">Count Magnus: A Ghost Story for Christmas</title>
     <desc lang="en">The inquisitive Mr Wraxhall discovers that a long-dead Swedish nobleman does not lie easy in his tomb. Contains some scenes which some viewers may find upsetting.</desc>
@@ -1755,16 +1736,6 @@
     <title lang="en">What We Were Watching: Christmas 1984</title>
     <desc lang="en">Grace Dent presents another festive fun-packed dash through the BBC's archives.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/56b60248-aa19-4a0f-a382-87ca45094c3d/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261208210000 +0000" stop="20261208213000 +0000">
-    <title lang="en">The Context</title>
-    <desc lang="en">A regular panel of guests from across the political spectrum discuss the biggest international stories of the day.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c0f1f4bb-c6f7-496b-85fb-014eca4a4696/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261208213000 +0000" stop="20261208220000 +0000">
-    <title lang="en">The Context</title>
-    <desc lang="en">A regular panel of guests from across the political spectrum discuss the biggest international stories of the day.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8b9c36ad-97fb-445b-9595-a091dc0beea8/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">BBC News at Ten</title>
@@ -3522,13 +3493,6 @@
     <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e36844aa-35b0-4d6c-a763-d969b97b9f1e/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261208210000 +0000" stop="20261208220000 +0000">
-    <title lang="en">MasterChef: The Professionals</title>
-    <desc lang="en">16/21. It's semi-finals week, and just eight chefs remain, all determined to claim the title.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c7a44d7-7baa-4685-bfdc-37c52747cb9c/cover"/>
-    <episode-num system="xmltv_ns">18.15.0</episode-num>
-    <episode-num system="onscreen">S19E16</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">BBC News and Weather</title>
     <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
@@ -4564,13 +4528,6 @@
     <desc lang="en">A crew of oceanographers venture into uncharted territory and investigate a shady criminal operation amid threats from giant prehistoric sharks. Contains scenes of moderate violence. [2023]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a24c61e7-2081-3e59-83a8-89f36d68711a/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261208210000 +0000" stop="20261208220000 +0000">
-    <title lang="en">MasterChef: The Professionals</title>
-    <desc lang="en">16/21. It's semi-finals week, and just eight chefs remain, all determined to claim the title.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c7a44d7-7baa-4685-bfdc-37c52747cb9c/cover"/>
-    <episode-num system="xmltv_ns">18.15.0</episode-num>
-    <episode-num system="onscreen">S19E16</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">BBC News and Weather</title>
     <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
@@ -5603,13 +5560,6 @@
     <title lang="en">Meg 2: The Trench</title>
     <desc lang="en">A crew of oceanographers venture into uncharted territory and investigate a shady criminal operation amid threats from giant prehistoric sharks. Contains scenes of moderate violence. [2023]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a24c61e7-2081-3e59-83a8-89f36d68711a/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261208210000 +0000" stop="20261208220000 +0000">
-    <title lang="en">MasterChef: The Professionals</title>
-    <desc lang="en">16/21. It's semi-finals week, and just eight chefs remain, all determined to claim the title.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c7a44d7-7baa-4685-bfdc-37c52747cb9c/cover"/>
-    <episode-num system="xmltv_ns">18.15.0</episode-num>
-    <episode-num system="onscreen">S19E16</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">BBC News and Weather</title>
@@ -6677,13 +6627,6 @@
     <desc lang="en">A crew of oceanographers venture into uncharted territory and investigate a shady criminal operation amid threats from giant prehistoric sharks. Contains scenes of moderate violence. [2023]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a24c61e7-2081-3e59-83a8-89f36d68711a/cover"/>
   </programme>
-<programme channel="BBCOneWest.uk" start="20261208210000 +0000" stop="20261208220000 +0000">
-    <title lang="en">MasterChef: The Professionals</title>
-    <desc lang="en">16/21. It's semi-finals week, and just eight chefs remain, all determined to claim the title.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c7a44d7-7baa-4685-bfdc-37c52747cb9c/cover"/>
-    <episode-num system="xmltv_ns">18.15.0</episode-num>
-    <episode-num system="onscreen">S19E16</episode-num>
-  </programme>
 <programme channel="BBCOneWest.uk" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">BBC News and Weather</title>
     <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
@@ -7717,11 +7660,6 @@
     <desc lang="en">A crew of oceanographers venture into uncharted territory and investigate a shady criminal operation amid threats from giant prehistoric sharks. Contains scenes of moderate violence. [2023]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a24c61e7-2081-3e59-83a8-89f36d68711a/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261208193000 +0000" stop="20261208220000 +0000">
-    <title lang="en">Live House of Lords</title>
-    <desc lang="en">Coverage of proceedings in the House of Lords including the eighth day of debate on the committee stage of the Health Bill, on Tuesday 8 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dbe185f5-0215-415e-b46f-3afd2861a04d/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261208220000 +0000" stop="20261208230000 +0000">
     <title lang="en">Welsh First Minister's Questions</title>
     <desc lang="en">Questions in the Senedd, the Welsh Parliament, to the first minister, Rhun ap Iorwerth, on Tuesday 8 December.</desc>
@@ -8242,13 +8180,6 @@
     <desc lang="en">Questions in the House of Lords to government ministers on Tuesday 15 December.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d21dd1d2-18e4-4635-b157-6c395d73e7be/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261208210000 +0000" stop="20261208220000 +0000">
-    <title lang="en">The Hunt for the World's End Killers</title>
-    <desc lang="en">1/2. Detectives in Edinburgh hunt the killers of two young women. Contains some scenes which some viewers may find upsetting.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/24ae5447-1b27-4e77-a5ae-c1ce4a84d73e/cover"/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261208220000 +0000" stop="20261208230000 +0000">
     <title lang="en">The Hunt for the World's End Killers</title>
     <desc lang="en">2/2. Detectives in Edinburgh hunt the killers of two young women. Contains some scenes which some viewers may find upsetting.</desc>
@@ -8756,20 +8687,6 @@
     <title lang="en">Short Stuff</title>
     <desc lang="en">Quick, fresh and funny stuff from Scotland. Contains very strong language and adult humour</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4b80dd94-dd8f-3338-bff1-5af6b9df32c2/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261208210000 +0000" stop="20261208213000 +0000">
-    <title lang="en">Santa Claus: The Serial Killer</title>
-    <desc lang="en">1/6. Mobeen Azhar arrives in Toronto to investigate the story behind men who went missing. Contains scenes which some viewers may find upsetting.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d64e2ffb-a998-4aee-8b09-9c33880d33ed/cover"/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261208213000 +0000" stop="20261208220000 +0000">
-    <title lang="en">Santa Claus: The Serial Killer</title>
-    <desc lang="en">2/6. In his search for answers, Mobeen heads to the garden of a suburban Toronto home. Contains some strong language and upsetting scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e6fc2375-b2ed-494f-8481-a0629faeefc9/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">Santa Claus: The Serial Killer</title>
@@ -9507,14 +9424,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/c7b5567f-325b-49c0-9340-79bc99823080/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
     <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261208210000 +0000" stop="20261208214500 +0000">
-    <title lang="en">New: QI XL</title>
-    <desc lang="en">5/16. Sandi Toksvig presents an Xtra-curricular episode of QI and is joined by Maisie Adam, Tom Allen, Lewis MacLeod and Alan Davies. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/67903501-de42-44f3-a0e1-2cf84f82f254/cover"/>
-    <premiere/>
-    <episode-num system="xmltv_ns">23.4.0</episode-num>
-    <episode-num system="onscreen">S24E5</episode-num>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261208214500 +0000" stop="20261208223000 +0000">
     <title lang="en">Live at the Apollo: Christmas Special</title>
@@ -10586,14 +10495,6 @@
     <desc lang="en">Roxanne has fallen for the handsome Christian but is also loved by her friend Cyrano. [2021]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2a69aa47-c594-4740-ba77-4d1988303b6f/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261208210000 +0000" stop="20261208214500 +0000">
-    <title lang="en">New: QI XL</title>
-    <desc lang="en">5/16. Sandi Toksvig presents an Xtra-curricular episode of QI and is joined by Maisie Adam, Tom Allen, Lewis MacLeod and Alan Davies. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/67903501-de42-44f3-a0e1-2cf84f82f254/cover"/>
-    <premiere/>
-    <episode-num system="xmltv_ns">23.4.0</episode-num>
-    <episode-num system="onscreen">S24E5</episode-num>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261208214500 +0000" stop="20261208223000 +0000">
     <title lang="en">Live at the Apollo: Christmas Special</title>
     <desc lang="en">1/7. The brilliant Judi Love introduces comedians Dan Tiernan and John Kearns to the stage. Contains some strong language and adult humour.</desc>
@@ -11652,13 +11553,6 @@
     <title lang="en">Cyrano</title>
     <desc lang="en">Roxanne has fallen for the handsome Christian but is also loved by her friend Cyrano. [2021]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2a69aa47-c594-4740-ba77-4d1988303b6f/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261208210000 +0000" stop="20261208220000 +0000">
-    <title lang="en">Digging For Britain</title>
-    <desc lang="en">WWII and King Arthur: Dr Alice Roberts explores finds from the west of Britain, including the lost World War I training trenches on Salisbury Plain. (S5, ep 1)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5dff18a0-9226-3fd3-a2c7-0867aae7225b/cover"/>
-    <episode-num system="xmltv_ns">4.0.0</episode-num>
-    <episode-num system="onscreen">S5E1</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261208220000 +0000" stop="20261208230000 +0000">
     <title lang="en">Weird Britain</title>
@@ -13220,11 +13114,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/a8aa8b45-4be4-3a3c-89fd-73b7986a1713/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
     <episode-num system="onscreen">S1E4</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261208200000 +0000" stop="20261208220000 +0000">
-    <title lang="en">Bloomberg The Close</title>
-    <desc lang="en">Romaine Bostick and Katie Greifeld break down the day's top market-moving stories and trading action around the closing bell.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e4138fa1-eef7-48c4-bed5-41f6002c9696/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261208220000 +0000" stop="20261208230000 +0000">
     <title lang="en">Bloomberg: Balance of Power</title>
@@ -19814,26 +19703,6 @@
 <programme channel="CBeebies.uk" start="20261215185800 +0000" stop="20261216005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261208210758 +0000" stop="20261208212022 +0000">
-    <title>Total Dramarama</title>
-    <desc>Gwen creates a believable monster during story-time.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846771488_0_20250430T233610129Z_81_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261208212022 +0000" stop="20261208213245 +0000">
-    <title>Total Dramarama</title>
-    <desc>A goo creature consumes the kids in class.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846771680_0_20250430T233618448Z_93_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261208213245 +0000" stop="20261208214508 +0000">
-    <title>Total Dramarama</title>
-    <desc>Izzy is told she's the world's best advice giver.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846772102_1_20250430T233615560Z_101_imageprocessorclient-tvplus-linear-6fb5b47f79-hkn9j.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261208214508 +0000" stop="20261208215731 +0000">
-    <title>Total Dramarama</title>
-    <desc>The kids blame a toy rabbit for everything they do wrong.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846772081_0_20250430T233610130Z_105_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261208215731 +0000" stop="20261208222343 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -20039,6 +19908,36 @@
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261209082846 +0000" stop="20261209083755 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261209083755 +0000" stop="20261209084704 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261209084704 +0000" stop="20261209085613 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261209085613 +0000" stop="20261209090545 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261209090545 +0000" stop="20261209091517 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261209091517 +0000" stop="20261209092449 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261208210304 +0000" stop="20261208230121 +0000">
     <title>Driven</title>
     <desc>(2018) Drama with Jason Sudeikis. The rise and fall of auto-mogul John DeLorean, told through his friendship with FBI informant Jim Hoffman - proving that even the fastest cars can hit dead ends.</desc>
@@ -20089,10 +19988,10 @@
     <desc>(1960) Western with James Craig. A former gunslinger tries to restore order to a lawless town, but is foiled by the efforts of an evil saloon owner whose infirmity grants him immunity from violence.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261208195055 +0000" stop="20261208212941 +0000">
-    <title>The Picture of Christmas</title>
-    <desc>(2021) Enchanting romance with Chelsea Hobbs and Giles Panton. An inheritance brings aspiring storybook illustrator Ember back to her hometown. But will Christmas in Willow Hill rewrite her future?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
+<programme channel="GBBC900007Q5" start="20261209090240 +0000" stop="20261209103108 +0000">
+    <title>Ride in The Whirlwind</title>
+    <desc>(1966) Western starring Jack Nicholson. Mistaken for outlaws, three cowboys find themselves on the run from a relentless posse hungry for justice.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1158465852_0_20250829T093104030Z_142_imageprocessorclient-tvplus-linear-5db7c6bc99-ljxfj.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261208212941 +0000" stop="20261208230433 +0000">
     <title>Christmas in Evergreen: Tidings of Joy</title>
@@ -20128,6 +20027,11 @@
     <title>Reunited at Christmas</title>
     <desc>(2018) Christmas romance with Nikki DeLoach. When Sam's fractured family gathers for one last Christmas at her late grandmother's home, will reviving lost festive traditions lead to second chances?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_509962072_0_20241031T054719323Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.jpeg"/>
+  </programme>
+<programme channel="GBBC900008L9" start="20261209082704 +0000" stop="20261209100417 +0000">
+    <title>Dashing Home For Christmas</title>
+    <desc>(2020) Festive rom com with Paniz Zade and Adrian Spencer. Every possible obstacle is trying to stop Emily getting home for Christmas. Can teaming up with fellow traveller Simon get her back in time?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
   </programme>
 <programme channel="GBNews.uk" start="20261208210000 +0000" stop="20261208230000 +0000">
     <title lang="en">Patrick Christys Tonight</title>
@@ -20558,16 +20462,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e7e5e0f4-2565-4c9c-8d4e-f558304b5109/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261208210000 +0000" stop="20261208213000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eb2533f7-99b9-4ce6-9c43-befe86fbbde3/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261208213000 +0000" stop="20261208220000 +0000">
-    <title lang="en">Journeys in Japan</title>
-    <desc lang="en">Explore a different side of Japan. Meet the locals and discover traditions and cultures not usually found in guidebooks!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/264c85a1-72b0-4608-8026-0140f0d6afa1/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -22860,13 +22754,6 @@
     <title lang="en">Dining with the Chef mini</title>
     <desc lang="en">Traditional techniques and resourceful recipes in just five minutes as Chefs Saito and Rika present their unique approaches to cooking delicious Japanese food!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/358efd1d-4458-3f7e-a834-85614835e7c7/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261208210000 +0000" stop="20261208220000 +0000">
-    <title lang="en">Y Ffair Aeaf 2026</title>
-    <desc lang="en">Yr holl gystadlu o Ffair Aeaf Frenhinol Cymru 2026 gyda Mari ac Ifan. All the action from the Royal Welsh Winter Fair 2026 with Mari and Ifan.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a3a01188-fc82-40e0-bcee-5eaef42fd7e2/cover"/>
-    <episode-num system="xmltv_ns">2025.8.0</episode-num>
-    <episode-num system="onscreen">S2026E9</episode-num>
   </programme>
 <programme channel="S4C.uk" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">New: Clwb Rygbi: Super Rygbi Cymru</title>
@@ -25337,11 +25224,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261208210000 +0000" stop="20261208220000 +0000">
-    <title lang="en">Accidental Tourist</title>
-    <desc lang="en">Ant and Dec send Stephen Mulhern to far-flung locations to broaden his horizons. In the first challenge, the Catchphrase and Deal or No Deal host confronts his deep-rooted fear of animals in Bali, where wildlife, nature and the great outdoors are impossible to escape. The duo have curated a list designed to help Stephen face his fears, from extraordinary wildlife encounters on land and sea, to a nerve-shredding abseil through a waterfall, topped off with a night surrounded by the terrifying sounds of the rainforest</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/4e19ab61-0ef2-5ecb-9e47-c05e5cd7af82.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">ITV News at Ten; Weather</title>
     <desc lang="en">A fresh perspective on the major stories of the day, featuring national and international news, with reports and analysis from ITV's correspondents</desc>
@@ -26197,11 +26079,6 @@
     <title lang="en">The Last to Disappear</title>
     <desc lang="en">The unexpected arrival of Alex's colleague Charlie brings a new dimension to the investigation, as plans for a major development in Kittila raise troubling questions. Agatha uncovers fresh evidence surrounding the missing women, while Alex begins to suspect that his sister knew more about the town's affairs than anyone realised</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/f094d47e-ff87-5484-acfe-68dd5323e414.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261208210000 +0000" stop="20261208220000 +0000">
-    <title lang="en">The World with Yalda Hakim</title>
-    <desc lang="en">Eyewitness reports, interviews and analysis on the big stories around the world with Yalda Hakim.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/86b2fd7b-c3b4-47e3-87a3-856109a8ead4/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">The Wrap With Anna Botting</title>
@@ -27623,14 +27500,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/21448135-f906-43ae-8422-0f9be742e94f/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261208210000 +0000" stop="20261208213000 +0000">
-    <title lang="en">Enjoying Everyday Life</title>
-    <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261208213000 +0000" stop="20261208220000 +0000">
-    <title lang="en">Word And Spirit</title>
-    <desc lang="en">R.T. Kendall, author and pastor of Westminster Chapel for over 25 years, presents some of his favourite messages from his many years in ministry.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">Joseph Prince</title>
     <desc lang="en">Paster Joseph Prince from New Creation Church in Singapore. Join him as he teaches about pure unadulterated grace, desiring to see people blessed by the Lord.</desc>
@@ -28806,11 +28675,6 @@
 <programme channel="TBN.uk" start="20261215233000 +0000" stop="20261216000000 +0000">
     <title lang="en">Inherit Life Church</title>
     <desc lang="en">Inherit Life Church with Pastors Lisa and Andrew: Don't just live, inherit life! Discover your amazing inheritance in Jesus and live in the fullness and freedom that God has for you!.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261208210000 +0000" stop="20261208220000 +0000">
-    <title lang="en">UK Crime Files: Bus Stop Rapist</title>
-    <desc lang="en">In 1992, an attack in Nottingham led to an investigation which lasted nearly a quarter of a century. In time, DNA profiling would help to close the case.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/051c85a0-c83e-4600-ab0e-21d4e7335f8a/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261208220000 +0000" stop="20261208230000 +0000">
     <title lang="en">Killers: Caught on Camera</title>
