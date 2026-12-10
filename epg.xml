@@ -104,13 +104,6 @@
     <display-name>Great! Christmas</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900008L9_20261207T104344SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261209232500 +0000" stop="20261210000000 +0000">
-    <title lang="en">An Clo Mor</title>
-    <desc lang="en">6/6. Hellbent on revenge, Murdina confronts Johan, while Sìleas hatches a plan to save the mill.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/36fb7c53-4e7f-43d3-91eb-df056b049b88/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261210000000 +0000" stop="20261210060000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -1104,13 +1097,6 @@
     <desc lang="en">2/3. Ceòl is còmhradh bho cuirm shònraichte le Sian aig Celtic Connections. Music and conversation from a special concert by Sian at Celtic Connections.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/31540e5e-441c-47cc-b01d-af9446590f30/cover"/>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261209234000 +0000" stop="20261210003000 +0000">
-    <title lang="en">Martin Chuzzlewit</title>
-    <desc lang="en">2/6. The Pecksniffs return to Wiltshire to carry out Old Martin's orders. After a tender parting from Mrs Lupin, Mark Tapley helps Young Martin to a secret rendezvous with Mary Graham.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/12935307-9f47-4a00-bc22-2ec290b116b8/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261210003000 +0000" stop="20261210013000 +0000">
     <title lang="en">Cruel Sea: The Penlee Lifeboat Disaster</title>
     <desc lang="en">Using actual radio footage, eyewitness testimony and memories of bereaved family members, the story of the 1981 Penlee lifeboat tragedy off the Cornish coast. First shown in 2006.</desc>
@@ -1695,16 +1681,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/db2d427d-1330-4646-b3fb-7bd58bcf1a95/cover"/>
     <episode-num system="xmltv_ns">6.17.0</episode-num>
     <episode-num system="onscreen">S7E18</episode-num>
-  </programme>
-<programme channel="BBCNews.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
-    <title lang="en">BBC World News America</title>
-    <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/20465772-d323-49a2-84c4-07ac6c2eae8c/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261210000000 +0000" stop="20261210003000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/958fb636-06e9-4158-85f4-0ac908615f2c/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261210003000 +0000" stop="20261210010000 +0000">
     <title lang="en">Newscast</title>
@@ -3442,11 +3418,6 @@
     <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f2ee7467-1f12-44aa-930c-78c1471a8960/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261209224000 +0000" stop="20261210000000 +0000">
-    <title lang="en">MOTD: UEFA Champions League</title>
-    <desc lang="en">Highlights from the sixth round of matches in the UEFA Champions League group stage.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7ecd3e4f-aec4-4ea3-906b-6ba0bcb31d52/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261210000000 +0000" stop="20261210013500 +0000">
     <title lang="en">Booksmart</title>
     <desc lang="en">Two booksmart girls try to cram in four years of fun on the eve of their graduation. Contains very strong language and some scenes of a sexual nature. [2019]</desc>
@@ -4444,11 +4415,6 @@
     <desc lang="en">The tumultuous life story of the 18th-century Duchess of Devonshire (Keira Knightley). Contains some scenes of a sexual nature. [2008]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/830fd022-001a-43c8-ab8a-36426a34dc58/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261209224000 +0000" stop="20261210000000 +0000">
-    <title lang="en">MOTD: UEFA Champions League</title>
-    <desc lang="en">Highlights from the sixth round of matches in the UEFA Champions League group stage.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7ecd3e4f-aec4-4ea3-906b-6ba0bcb31d52/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261210000000 +0000" stop="20261210013500 +0000">
     <title lang="en">Booksmart</title>
     <desc lang="en">Two booksmart girls try to cram in four years of fun on the eve of their graduation. Contains very strong language and some scenes of a sexual nature. [2019]</desc>
@@ -5443,11 +5409,6 @@
     <title lang="en">The Duchess</title>
     <desc lang="en">The tumultuous life story of the 18th-century Duchess of Devonshire (Keira Knightley). Contains some scenes of a sexual nature. [2008]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/830fd022-001a-43c8-ab8a-36426a34dc58/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261209224000 +0000" stop="20261210000000 +0000">
-    <title lang="en">MOTD: UEFA Champions League</title>
-    <desc lang="en">Highlights from the sixth round of matches in the UEFA Champions League group stage.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7ecd3e4f-aec4-4ea3-906b-6ba0bcb31d52/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261210000000 +0000" stop="20261210013500 +0000">
     <title lang="en">Booksmart</title>
@@ -6476,11 +6437,6 @@
     <title lang="en">The Duchess</title>
     <desc lang="en">The tumultuous life story of the 18th-century Duchess of Devonshire (Keira Knightley). Contains some scenes of a sexual nature. [2008]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/830fd022-001a-43c8-ab8a-36426a34dc58/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261209224000 +0000" stop="20261210000000 +0000">
-    <title lang="en">MOTD: UEFA Champions League</title>
-    <desc lang="en">Highlights from the sixth round of matches in the UEFA Champions League group stage.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7ecd3e4f-aec4-4ea3-906b-6ba0bcb31d52/cover"/>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261210000000 +0000" stop="20261210013500 +0000">
     <title lang="en">Booksmart</title>
@@ -7982,13 +7938,6 @@
     <desc lang="en">Business in the House of Lords on Wednesday 16 December.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f7e244b6-ea94-462f-87ea-877ba84aa814/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261209233000 +0000" stop="20261210000000 +0000">
-    <title lang="en">Martin Compston's Scottish Fling</title>
-    <desc lang="en">6/6. Martin and Phil end their tour of Scotland in the lowlands, before heading to Martin's hometown of Greenock for a heartfelt sign-off. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/95401f03-d87b-4b43-9488-0d4dde5177a4/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261210000000 +0000" stop="20261210060000 +0000">
     <title lang="en">This is BBC Scotland</title>
     <desc lang="en">Highlights from the BBC Scotland channel.</desc>
@@ -8477,11 +8426,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/8ebe733c-3880-3f7a-94f7-964dd4e53eed/cover"/>
     <episode-num system="xmltv_ns">1.3.0</episode-num>
     <episode-num system="onscreen">S2E4</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261209234500 +0000" stop="20261210005000 +0000">
-    <title lang="en">Top Gear: Polar Challenge</title>
-    <desc lang="en">7/8. The Top Gear team attempt to race from Northern Canada to the North Pole, 450 miles away. Contains language which some may find offensive.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8b3c9f99-470f-4abb-a4b2-80b7051ce6ab/cover"/>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261210005000 +0000" stop="20261210015000 +0000">
     <title lang="en">Top Gear</title>
@@ -9210,11 +9154,6 @@
     <title lang="en">Meg 2: The Trench</title>
     <desc lang="en">A crew of oceanographers venture into uncharted territory and investigate a shady criminal operation amid threats from giant prehistoric sharks. Contains scenes of moderate violence. [2023]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a24c61e7-2081-3e59-83a8-89f36d68711a/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261209230000 +0000" stop="20261210004500 +0000">
-    <title lang="en">Brooklyn</title>
-    <desc lang="en">Drama set in the 1950s about an Irish immigrant who lands in Brooklyn and finds romance. Contains some strong language and some scenes of a sexual nature. [2015]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e042d076-6a59-4457-8c37-9fd1d93f8285/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261210004500 +0000" stop="20261210014500 +0000">
     <title lang="en">Lucy Worsley's Keys to the Castle</title>
@@ -10269,11 +10208,6 @@
     <desc lang="en">A secretary on the run checks into a motel managed by a man living alone with his mother. Contains some violence and some upsetting scenes. [1960]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5acb74de-a259-4c8b-bf8c-448baf824be2/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261209230000 +0000" stop="20261210004500 +0000">
-    <title lang="en">Brooklyn</title>
-    <desc lang="en">Drama set in the 1950s about an Irish immigrant who lands in Brooklyn and finds romance. Contains some strong language and some scenes of a sexual nature. [2015]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e042d076-6a59-4457-8c37-9fd1d93f8285/cover"/>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261210004500 +0000" stop="20261210014500 +0000">
     <title lang="en">Lucy Worsley's Keys to the Castle</title>
     <desc lang="en">3/4. Lucy Worsley has the keys to Blenheim Palace, hoping to uncover how a twist of fate, the invention of the corridor and a stolen head helped Winston Churchill fulfil his destiny.</desc>
@@ -11315,13 +11249,6 @@
     <title lang="en">Psycho</title>
     <desc lang="en">A secretary on the run checks into a motel managed by a man living alone with his mother. Contains some violence and some upsetting scenes. [1960]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5acb74de-a259-4c8b-bf8c-448baf824be2/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
-    <title lang="en">Secrets In The Ice</title>
-    <desc lang="en">Finger of Death: A grim discovery in a Swedish lake reveals shocking ancient practices. Meanwhile, in the Canadian Arctic, the fossil of a previously unknown mammal is found. (S3, ep 1)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4ec38a59-1d66-3d13-8ba5-6339dcb02e9e/cover"/>
-    <episode-num system="xmltv_ns">2.0.0</episode-num>
-    <episode-num system="onscreen">S3E1</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261210000000 +0000" stop="20261210010000 +0000">
     <title lang="en">Secrets In The Ice</title>
@@ -19447,16 +19374,6 @@
 <programme channel="CBeebies.uk" start="20261216185800 +0000" stop="20261217005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261209234549 +0000" stop="20261210001200 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426892588_2_20261204T152448676Z_33_imageprocessorclient-tvplus-linear-8768d9877-g6w9b.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261210001200 +0000" stop="20261210003813 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426974333_2_20261204T152448676Z_52_imageprocessorclient-tvplus-linear-8768d9877-g6w9b.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261210003813 +0000" stop="20261210010424 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -19687,10 +19604,20 @@
     <desc>The hottest new game just got real when digital creepy crawlies run riot!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382568912_0_20251127T085635203Z_18_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261209224127 +0000" stop="20261210003908 +0000">
-    <title>The Ballad of Lefty Brown</title>
-    <desc>(2017) Action-packed western with Bill Pullman, Peter Fonda and Jim Caviezel. Loyalty and friendship are tested when an ageing gunslinger sets out to avenge his murdered friend.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2434129858_0_20261207T123020161Z_45_imageprocessorclient-tvplus-linear-8768d9877-fp9kr.jpeg"/>
+<programme channel="GBBC430000128" start="20261210111208 +0000" stop="20261210113818 +0000">
+    <title>Totally Spies</title>
+    <desc>Digital smart appliances start turning on their owners and wreaking havoc.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382605395_0_20251127T085646748Z_36_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261210113818 +0000" stop="20261210120429 +0000">
+    <title>Totally Spies</title>
+    <desc>A test turns real when the Spies encounter Vikings at the Singapore Museum.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382582717_0_20251127T085646747Z_51_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261210120429 +0000" stop="20261210123040 +0000">
+    <title>Totally Spies</title>
+    <desc>There's a new troll in town, and Sam's video game gets trashed.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382647747_0_20251127T085634851Z_1_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261210003908 +0000" stop="20261210013441 +0000">
     <title>Total War</title>
@@ -19751,10 +19678,10 @@
     <desc>Fly with the pilots and intensive care paramedics of The Westpac Lifesaver Rescue Helicopter Service who provide emergency medical treatment and assistance to those in life-threatening situations.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1246135786_0_20251009T114405785Z_40_imageprocessorclient-tvplus-linear-5db7c6bc99-cj6j4.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261209223225 +0000" stop="20261210001946 +0000">
-    <title>Christmas Overtime</title>
-    <desc>(2024) Romance with Megan Carrasquillo. A workaholic ad executive hires a charming actress to help him convince his team to finish a project on Christmas Eve, but soon finds himself falling for her.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2423162577_2_20261203T100911828Z_40_imageprocessorclient-tvplus-linear-8768d9877-4hk5l.jpeg"/>
+<programme channel="GBBC900007Q5" start="20261210112902 +0000" stop="20261210130439 +0000">
+    <title>Ties That Bind</title>
+    <desc>(2010) Tense thriller starring Kristanna Loken. A young woman is drawn into a web of deception when she arrives in New York to settle the affairs of her murdered best friend.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_911386539_0_20250523T115057362Z_119_imageprocessorclient-tvplus-linear-6fb5b47f79-j48bz.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261210001946 +0000" stop="20261210015327 +0000">
     <title>Charming Christmas</title>
@@ -19791,10 +19718,10 @@
     <desc>(2011) Festive romance starring Melissa Gilbert. A temperamental director is forced to direct a Christmas pageant. She finds herself swept up by the magic of Christmas, and an ex-lover.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_486205684_2_20231116T132427895Z_21.jpeg"/>
   </programme>
-<programme channel="GBNews.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
-    <title lang="en">Patrick Christys Tonight Late Edition</title>
-    <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fb489de9-6568-404d-ab62-bd0ee3b9bdd6/cover"/>
+<programme channel="GBBC900008L9" start="20261210112859 +0000" stop="20261210125626 +0000">
+    <title>Christmas A La Carte</title>
+    <desc>Carly is given the chance to make her own TV Christmas special, following renowned chef Grant Quinn as he opens his new eatery. But will they both open their hearts to the prospect of love? (2021)</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487126206_5_20231222T103717296Z_114.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261210000000 +0000" stop="20261210030000 +0000">
     <title lang="en">The Late Show Live</title>
@@ -20215,16 +20142,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/73b4c07f-3689-4a74-86aa-1f7ee5277974/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261209233000 +0000" stop="20261210000000 +0000">
-    <title lang="en">Eyes of the Soul</title>
-    <desc lang="en">Itako are mediums who convey the words of the dead. It's been a livelihood for women with visual disabilities for centuries. We meet 93-year-old Nakamura Take, said to be the last fully blind itako.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6f71c76f-9c67-4f3e-8ea2-ff40aad1c180/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261210000000 +0000" stop="20261210003000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c71e5278-9dbd-4f0e-bd2d-c9b98e35de62/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261210003000 +0000" stop="20261210010000 +0000">
     <title lang="en">Today's Close-Up</title>
@@ -22480,10 +22397,6 @@
     <title lang="en">Eyes of the Soul</title>
     <desc lang="en">Itako are mediums who convey the words of the dead. It's been a livelihood for women with visual disabilities for centuries. We meet 93-year-old Nakamura Take, said to be the last fully blind itako.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/acd052e0-feda-4e40-bf9e-4255e2d6304f/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261209234000 +0000" stop="20261210000000 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
-    <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
 <programme channel="S4C.uk" start="20261210000000 +0000" stop="20261210010000 +0000">
     <title lang="en">Teleshopping</title>
@@ -24938,16 +24851,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261209230500 +0000" stop="20261210001000 +0000">
-    <title lang="en">Parkinson: Sir Michael Caine</title>
-    <desc lang="en">Michael Caine drops in to chat with the veteran broadcaster about his role as Cutter in The Prestige, while singer Tony Bennett talks about his musical career - including his new album Duets: An American Classic - and turning 80. Also appearing is Paul Simon, who is currently touring the country</desc>
-    <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/ovp.itv.com/v2/images/episode/bjpg7qw/itv_hub/08_Episodic/16x9_distributionPartner=itv_hub_fallback=standard_w=767_h=767_q=65_blur=0_bg=false"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261210001000 +0000" stop="20261210003500 +0000">
-    <title lang="en">Gallagher PREM Unleashed</title>
-    <desc lang="en">Action from the sixth round of fixtures, featuring Bath Rugby v Bristol Bears, Gloucester Rugby v Newcastle Red Bulls, Harlequins v Leicester Tigers, Saracens v Northampton Saints and Sale Sharks v Exeter Chiefs</desc>
-    <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/45ffd818-0694-5649-b7f5-92104b3e5b9a.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261210003500 +0000" stop="20261210030000 +0000">
     <title lang="en">Shop on TV</title>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/aac68f56-48b3-5869-a5fd-7e0462b7c6d7.jpg"/>
@@ -25759,11 +25662,6 @@
     <title lang="en">Sorry, I Didn't Know</title>
     <desc lang="en">Chizzy Akudolu returns with the panel show, with Jonathan Ross, Gbemi Oladipo, Sukh Ojla and Remel London joining captains Richard Blackwood and Eddie Kadi. The teams battle it out over four rounds with subjects ranging from guessing why unknown faces from history should be famous to uncovering a treasure trove of facts about Africa</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/b801b2d5-a1ed-5995-9754-c43ae1eeedf3.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261209233000 +0000" stop="20261210000000 +0000">
-    <title lang="en">The Wrap With Anna Botting</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/52248de3-4809-409e-913a-70aaa3ad429c/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261210000000 +0000" stop="20261210010000 +0000">
     <title lang="en">Sky News</title>
@@ -27165,10 +27063,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/43ae994f-3251-441d-ac6b-d4a1b9342289/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261209233000 +0000" stop="20261210000000 +0000">
-    <title lang="en">House on the Rock</title>
-    <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261210000000 +0000" stop="20261210010000 +0000">
     <title lang="en">Takeaways with Kirk Cameron</title>
     <desc lang="en">Join Kirk Cameron to discuss pressing issues Christians are facing with compassionate, well-informed guests, and together, find actionable takeaways that we can use to bring more of Heaven to Earth.</desc>
@@ -28332,13 +28226,6 @@
 <programme channel="TBN.uk" start="20261216233000 +0000" stop="20261217000000 +0000">
     <title lang="en">House on the Rock</title>
     <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261209230000 +0000" stop="20261210000000 +0000">
-    <title lang="en">Killers: Caught on Camera</title>
-    <desc lang="en">In the US, a camera hidden in a bag of chocolates solves a murder in a laundry room. In the UK, a gloating social media post entraps a killer. S1, Ep6</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ef232bbc-28bf-3d29-9e53-003115c61e84/cover"/>
-    <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261210000000 +0000" stop="20261210010000 +0000">
     <title lang="en">UK Crime Files: Unravelling the Murder Of Janet Commins</title>
