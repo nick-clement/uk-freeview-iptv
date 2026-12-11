@@ -1086,13 +1086,6 @@
     <episode-num system="xmltv_ns">2025.0.0</episode-num>
     <episode-num system="onscreen">S2026E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261211011500 +0000" stop="20261211020000 +0000">
-    <title lang="en">Shirley MacLaine: Talking Pictures</title>
-    <desc lang="en">A retrospective look at television appearances made over the years by one of Hollywood's most outspoken stars, Shirley MacLaine. Narrated by Sylvia Syms.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f1999282-d183-42ea-a213-3b6136839853/cover"/>
-    <episode-num system="xmltv_ns">0.18.0</episode-num>
-    <episode-num system="onscreen">S1E19</episode-num>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261211020000 +0000" stop="20261211030000 +0000">
     <title lang="en">Cruel Sea: The Penlee Lifeboat Disaster</title>
     <desc lang="en">The story of the 1981 tragedy off Cornwall, using radio footage and eyewitness testimony.</desc>
@@ -1679,16 +1672,6 @@
     <title lang="en">Close Encounters of the Third Kind</title>
     <desc lang="en">A power repairman has an encounter with a spacecraft and is obsessed with seeing it again. Contains language which some may find offensive. [1980]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/13305ea2-b669-4239-b414-d95e5a1c89d8/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261211013000 +0000" stop="20261211020000 +0000">
-    <title lang="en">The Interface</title>
-    <desc lang="en">Cyber warnings, outages and AI breakthroughs keep coming. Thomas Germain and Jessica Maddox ask Facebook's former security chief just how worried we should be.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8b7a29a2-3e2d-4ddd-891c-566966ca108c/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261211020000 +0000" stop="20261211023000 +0000">
-    <title lang="en">Newsday</title>
-    <desc lang="en">Live from Singapore, the latest international news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f3d53dfd-80f0-49a7-932f-7cdcaff99054/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261211023000 +0000" stop="20261211024500 +0000">
     <title lang="en">Business Today</title>
@@ -3409,18 +3392,6 @@
     <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9c0408df-e016-46bf-82e7-4b79afc27ee7/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261211005500 +0000" stop="20261211014000 +0000">
-    <title lang="en">The Hit List</title>
-    <desc lang="en">9/9. Teams from Manchester, Blackpool and Linlithgow compete to win up to £10,000. Which pair will able to name the hits before their opponents?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4fd95035-ee71-4425-ac28-0dad6a1e0bf0/cover"/>
-    <episode-num system="xmltv_ns">8.8.0</episode-num>
-    <episode-num system="onscreen">S9E9</episode-num>
-  </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261211014000 +0000" stop="20261211014500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/68349cd1-4075-4927-964c-f0b76a6e0a5f/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261211014500 +0000" stop="20261211060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
@@ -4381,18 +4352,6 @@
     <desc lang="en">An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston. Contains very strong language and prolonged violent scenes. [2006]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d9e2d34f-c510-4278-9484-5b9cff999d14/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261211005500 +0000" stop="20261211014000 +0000">
-    <title lang="en">The Hit List</title>
-    <desc lang="en">9/9. Teams from Manchester, Blackpool and Linlithgow compete to win up to £10,000. Which pair will able to name the hits before their opponents?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4fd95035-ee71-4425-ac28-0dad6a1e0bf0/cover"/>
-    <episode-num system="xmltv_ns">8.8.0</episode-num>
-    <episode-num system="onscreen">S9E9</episode-num>
-  </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261211014000 +0000" stop="20261211014500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/68349cd1-4075-4927-964c-f0b76a6e0a5f/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261211014500 +0000" stop="20261211060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
@@ -5350,18 +5309,6 @@
     <title lang="en">The Departed</title>
     <desc lang="en">An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston. Contains very strong language and prolonged violent scenes. [2006]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d9e2d34f-c510-4278-9484-5b9cff999d14/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261211004000 +0000" stop="20261211014000 +0000">
-    <title lang="en">Michael McIntyre's The Wheel</title>
-    <desc lang="en">4/14. Michael McIntyre hosts his hit game show. The celebrity experts are ChrisMD, Alex Horne, Oti Mabuse, Briony May Williams, Jill Scott, Tim Vine, Martin Kemp and Roman Kemp.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9d05247a-9559-457c-b4e9-b75391ba1edc/cover"/>
-    <episode-num system="xmltv_ns">6.3.0</episode-num>
-    <episode-num system="onscreen">S7E4</episode-num>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261211014000 +0000" stop="20261211014500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/68349cd1-4075-4927-964c-f0b76a6e0a5f/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261211014500 +0000" stop="20261211060000 +0000">
     <title lang="en">BBC News</title>
@@ -6358,18 +6305,6 @@
     <desc lang="en">An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston. Contains very strong language and prolonged violent scenes. [2006]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d9e2d34f-c510-4278-9484-5b9cff999d14/cover"/>
   </programme>
-<programme channel="BBCOneWest.uk" start="20261211005500 +0000" stop="20261211014000 +0000">
-    <title lang="en">The Hit List</title>
-    <desc lang="en">9/9. Teams from Manchester, Blackpool and Linlithgow compete to win up to £10,000. Which pair will able to name the hits before their opponents?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4fd95035-ee71-4425-ac28-0dad6a1e0bf0/cover"/>
-    <episode-num system="xmltv_ns">8.8.0</episode-num>
-    <episode-num system="onscreen">S9E9</episode-num>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261211014000 +0000" stop="20261211014500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/68349cd1-4075-4927-964c-f0b76a6e0a5f/cover"/>
-  </programme>
 <programme channel="BBCOneWest.uk" start="20261211014500 +0000" stop="20261211060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
@@ -7327,16 +7262,6 @@
     <title lang="en">The Departed</title>
     <desc lang="en">An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston. Contains very strong language and prolonged violent scenes. [2006]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d9e2d34f-c510-4278-9484-5b9cff999d14/cover"/>
-  </programme>
-<programme channel="BBCParliament.uk" start="20261211012500 +0000" stop="20261211015500 +0000">
-    <title lang="en">House of Lords - Tenancy Deposit Schemes</title>
-    <desc lang="en">Coverage of the debate in the House of Lords to approve the Housing (Tenancy Deposit Schemes) Order 2026, on Thursday 10 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/31594d55-d56a-410f-a4ba-d37a63023fd9/cover"/>
-  </programme>
-<programme channel="BBCParliament.uk" start="20261211015500 +0000" stop="20261211020000 +0000">
-    <title lang="en">House of Lords - Introductions</title>
-    <desc lang="en">Coverage of the introduction in the House of Lords to the chamber of the Bishop of Ely, Sarah Clark, on Thursday 10 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/58470c64-7a08-46f6-b5f2-cc844c5baf3a/cover"/>
   </programme>
 <programme channel="BBCParliament.uk" start="20261211020000 +0000" stop="20261211031000 +0000">
     <title lang="en">Transport Questions</title>
@@ -8327,13 +8252,6 @@
     <episode-num system="xmltv_ns">0.3.0</episode-num>
     <episode-num system="onscreen">S1E4</episode-num>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261211011000 +0000" stop="20261211015500 +0000">
-    <title lang="en">Gaia: A Death on Dancing Ledge</title>
-    <desc lang="en">3/3. Zara McDermott discovers the final pieces of the mystery surrounding Gaia's death. Contains some strong language and upsetting scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7b7674b9-41fa-3f05-b00a-d5f0bf54ee64/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261211015500 +0000" stop="20261211025500 +0000">
     <title lang="en">Stacey Dooley: Death in the Barracks</title>
     <desc lang="en">Stacey Dooley explores the unexpected death of 19-year-old soldier Jaysley Beck. Contains scenes which some viewers may find upsetting.</desc>
@@ -9040,11 +8958,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/1a3147a3-f0d4-3675-b39c-6da2694723ec/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261211010500 +0000" stop="20261211020500 +0000">
-    <title lang="en">Why Sinkholes Collapse</title>
-    <desc lang="en">Astonishing video of the 2025 Bangkok sinkhole, one of the largest to hit a major city, and an investigation into what caused it. Why are sinkholes in cities increasing?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0cdbedf0-8fbd-46a4-a8a2-b0cf6ae27d5d/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261211020500 +0000" stop="20261211023500 +0000">
     <title lang="en">A Course Called Ireland</title>
@@ -10107,11 +10020,6 @@
     <desc lang="en">A star-studded documentary revealing the private man behind Britain's great comic genius.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/67e8834e-7aaa-4352-b9f3-b4351ad59439/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261211010500 +0000" stop="20261211020500 +0000">
-    <title lang="en">Why Sinkholes Collapse</title>
-    <desc lang="en">Astonishing video of the 2025 Bangkok sinkhole, one of the largest to hit a major city, and an investigation into what caused it. Why are sinkholes in cities increasing?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0cdbedf0-8fbd-46a4-a8a2-b0cf6ae27d5d/cover"/>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261211020500 +0000" stop="20261211023500 +0000">
     <title lang="en">A Course Called Ireland</title>
     <desc lang="en">5/6. Life on the road is taking its toll on Bill, but family offers a welcome escape. Contains strong language.</desc>
@@ -11161,20 +11069,6 @@
     <title lang="en">Ken Dodd: A Legacy of Happiness</title>
     <desc lang="en">A star-studded documentary revealing the private man behind Britain's great comic genius.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/67e8834e-7aaa-4352-b9f3-b4351ad59439/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261211010000 +0000" stop="20261211020000 +0000">
-    <title lang="en">Alien Files Reopened</title>
-    <desc lang="en">A team of experts investigate some of the most well-known UFO cases of the last 75 years, hoping to uncover the truth. (S1, ep 6)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/151a35cd-4854-4dec-9bf1-51685520cab9/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261211020000 +0000" stop="20261211023000 +0000">
-    <title lang="en">Cops Uncensored</title>
-    <desc lang="en">A cop is drawn into a dangerous high-speed chase in pursuit of a reckless driver on a busy highway. (S1, ep 3)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/671938cb-0ea0-487f-96e3-04543e9d6bc6/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261211023000 +0000" stop="20261211030000 +0000">
     <title lang="en">Cops Uncensored</title>
@@ -19170,21 +19064,6 @@
 <programme channel="CBeebies.uk" start="20261217185800 +0000" stop="20261218005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261211013413 +0000" stop="20261211020025 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2422873360_2_20261203T065948816Z_73_imageprocessorclient-tvplus-linear-8768d9877-9jw6f.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261211020025 +0000" stop="20261211020441 +0000">
-    <title>Shasha and Milo: Shorts</title>
-    <desc>Milo getting to school on time no matter what!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2428578393_0_20261205T091249551Z_43_imageprocessorclient-tvplus-linear-8768d9877-nxfpt.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261211020441 +0000" stop="20261211022958 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_0_20250901T060515342Z_81_imageprocessorclient-tvplus-linear-5db7c6bc99-xsvxn.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261211022958 +0000" stop="20261211025518 +0000">
     <title>Lego DREAMZzz</title>
     <desc>The Dream World is under attack from the Nightmare King.</desc>
@@ -19414,11 +19293,6 @@
     <title>Totally Spies</title>
     <desc>A gateway opens to an underwater world, threatening all of Singapore.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382606872_0_20251127T085634858Z_90_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
-  </programme>
-<programme channel="GBBC900007Q5" start="20261211002316 +0000" stop="20261211021045 +0000">
-    <title>Redemption Day</title>
-    <desc>(2021) Action thriller with Gary Dourdan, Serinda Swan and Andy Garcia. A war hero embarks on a daring rescue mission when his wife is kidnapped. As the clock counts down, can he get to her in time?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1156832325_0_20250828T153521646Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261211021045 +0000" stop="20261211035850 +0000">
     <title>Hell River</title>
@@ -19919,16 +19793,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4cdc2ae2-3973-45a1-aff9-ae333294b031/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261211013000 +0000" stop="20261211020000 +0000">
-    <title lang="en">Asia Insight</title>
-    <desc lang="en">An in-depth look at the realities of Asia today - a dynamic region which faces political, economic, cultural, and technological change.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/672390fc-ac2e-408c-806e-a569aa641277/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261211020000 +0000" stop="20261211023000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6b81f478-c2be-4b75-be2e-60560b30acb5/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261211023000 +0000" stop="20261211025500 +0000">
     <title lang="en">Sumo: A Ring of Community</title>
@@ -25397,11 +25261,6 @@
     <desc lang="en">Ant and Dec want to help Stephen Mulhern overcome another of his phobias by giving him the fearless backpacking trip he never had. Their destination is Vietnam, where generations of young travellers go to immerse themselves into the local culture and throw themselves into new experiences, which is exactly what Stephen has spent a lifetime avoiding. From living with locals to adrenaline-filled mountain adventures, the trip is packed with challenges designed to push him further than ever before</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/29b07c7a-8fa4-57a1-8099-df9f942c2687.jpg"/>
   </programme>
-<programme channel="SkyNews.uk" start="20261211010000 +0000" stop="20261211020000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8effb4b9-e079-4947-b441-ef2d1762de97/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261211020000 +0000" stop="20261211030000 +0000">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
@@ -26792,14 +26651,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/931b7ed2-1d28-4824-a922-eadcf9643986/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261211013000 +0000" stop="20261211020000 +0000">
-    <title lang="en">Joel Osteen</title>
-    <desc lang="en">Join Joel and Victoria Osteen as they share the message of unconditional love and unending hope from Lakewood Church.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261211020000 +0000" stop="20261211023000 +0000">
-    <title lang="en">Power Point</title>
-    <desc lang="en">Pastor Jack Graham equips you to fulfil God's plan and purpose for your life. Teachings that will help you turn disappointments into opportunities, and make choices that impact your destiny!</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261211023000 +0000" stop="20261211030000 +0000">
     <title lang="en">The Coming King</title>
     <desc lang="en">Discover the transforming power Jesus, The Coming King, in this Christmas teaching series. Hillsong pastor Dan Watson talks about the transforming power of The Coming King In Our Hearts.</desc>
@@ -27943,11 +27794,6 @@
 <programme channel="TBN.uk" start="20261217233000 +0000" stop="20261218000000 +0000">
     <title lang="en">True North</title>
     <desc lang="en">A community that gathers to minister to the heart of God. Our desire is to create spontaneous moments of worship and teaching that invites His manifest presence into the homes of people.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261211010000 +0000" stop="20261211020000 +0000">
-    <title lang="en">UK Crime Files: The Leanne Tiernan Murder</title>
-    <desc lang="en">Simon Toyne travels to Yorkshire to investigate the abduction and murder of Leanne Tiernan.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d30c44ad-16d9-4f32-a83b-d67e70e24652/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261211020000 +0000" stop="20261211030000 +0000">
     <title lang="en">Killers: Caught on Camera</title>
