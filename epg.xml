@@ -1660,16 +1660,6 @@
     <desc lang="en">A power repairman has an encounter with a spacecraft and is obsessed with seeing it again. Contains language which some may find offensive. [1980]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/13305ea2-b669-4239-b414-d95e5a1c89d8/cover"/>
   </programme>
-<programme channel="BBCNews.uk" start="20261211060000 +0000" stop="20261211063000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8ea7243c-94f3-4b80-8dfb-a4e81960e76a/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261211063000 +0000" stop="20261211070000 +0000">
-    <title lang="en">Business Today</title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6a529d14-30e1-4ef4-910e-47ac825f6242/cover"/>
-  </programme>
 <programme channel="BBCNews.uk" start="20261211070000 +0000" stop="20261211073000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
@@ -1842,7 +1832,7 @@
   </programme>
 <programme channel="BBCNews.uk" start="20261211233000 +0000" stop="20261212000000 +0000">
     <title lang="en">The President's Path</title>
-    <desc lang="en">Join Caitríona Perry and Sumi Somaskanda for a dynamic weekly discussion on the US presidency.</desc>
+    <desc lang="en">The upcoming G20 summit in Florida, hosted by Donald Trump.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/71105ff4-b06c-4eda-ab67-7cbc6ac4d30a/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261212000000 +0000" stop="20261212003000 +0000">
@@ -2186,7 +2176,7 @@
   </programme>
 <programme channel="BBCNews.uk" start="20261213113000 +0000" stop="20261213120000 +0000">
     <title lang="en">The President's Path</title>
-    <desc lang="en">Join Caitríona Perry and Sumi Somaskanda for a dynamic weekly discussion on the US presidency.</desc>
+    <desc lang="en">The upcoming G20 summit in Florida, hosted by Donald Trump.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/71105ff4-b06c-4eda-ab67-7cbc6ac4d30a/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261213120000 +0000" stop="20261213123000 +0000">
@@ -3336,7 +3326,7 @@
   </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261211093000 +0000" stop="20261211104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">Michelle Ackerley and Rav Wilding chat to Nick Stapleton about the latest Christmas scam warnings. Plus, advice for residents on unadopted roads.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/254fd8d7-8d53-44e2-9977-3a68cc5ce7c6/cover"/>
     <episode-num system="xmltv_ns">7.132.0</episode-num>
     <episode-num system="onscreen">S8E133</episode-num>
@@ -4291,7 +4281,7 @@
   </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261211093000 +0000" stop="20261211104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">Michelle Ackerley and Rav Wilding chat to Nick Stapleton about the latest Christmas scam warnings. Plus, advice for residents on unadopted roads.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/254fd8d7-8d53-44e2-9977-3a68cc5ce7c6/cover"/>
     <episode-num system="xmltv_ns">7.132.0</episode-num>
     <episode-num system="onscreen">S8E133</episode-num>
@@ -5244,7 +5234,7 @@
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261211093000 +0000" stop="20261211104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">Michelle Ackerley and Rav Wilding chat to Nick Stapleton about the latest Christmas scam warnings. Plus, advice for residents on unadopted roads.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/254fd8d7-8d53-44e2-9977-3a68cc5ce7c6/cover"/>
     <episode-num system="xmltv_ns">7.132.0</episode-num>
     <episode-num system="onscreen">S8E133</episode-num>
@@ -6234,7 +6224,7 @@
   </programme>
 <programme channel="BBCOneWest.uk" start="20261211093000 +0000" stop="20261211104500 +0000">
     <title lang="en">Morning Live at Christmas</title>
-    <desc lang="en">Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.</desc>
+    <desc lang="en">Michelle Ackerley and Rav Wilding chat to Nick Stapleton about the latest Christmas scam warnings. Plus, advice for residents on unadopted roads.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/254fd8d7-8d53-44e2-9977-3a68cc5ce7c6/cover"/>
     <episode-num system="xmltv_ns">7.132.0</episode-num>
     <episode-num system="onscreen">S8E133</episode-num>
@@ -7180,11 +7170,6 @@
     <desc lang="en">An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston. Contains very strong language and prolonged violent scenes. [2006]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d9e2d34f-c510-4278-9484-5b9cff999d14/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261211044000 +0000" stop="20261211065500 +0000">
-    <title lang="en">Scottish Parliament - Women's Health Debate</title>
-    <desc lang="en">Coverage of the debate on a series of petitions relating to women's health, including gynaecology, fertility, early pregnancy and maternity care, from Thursday 10 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d5295865-2c57-4243-a884-be3caac6d177/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261211065500 +0000" stop="20261211080000 +0000">
     <title lang="en">Westminster Hall</title>
     <desc lang="en">House of Commons proceedings in Westminster Hall, from Monday 7 December.</desc>
@@ -7243,7 +7228,7 @@
 <programme channel="BBCParliament.uk" start="20261212003000 +0000" stop="20261212010000 +0000">
     <title lang="en">Scottish Parliament - Economy Questions</title>
     <desc lang="en">Coverage of questions in the Scottish Parliament to the cabinet secretary for the economy, tourism and transport, Stephen Flynn, from Wednesday 9 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0473089c-2d51-42ff-b45b-ea17378640bf/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/63565222-1f7f-4623-bef3-1785543eaa79/cover"/>
   </programme>
 <programme channel="BBCParliament.uk" start="20261212010000 +0000" stop="20261212020000 +0000">
     <title lang="en">Welsh First Minister's Questions</title>
@@ -7253,7 +7238,7 @@
 <programme channel="BBCParliament.uk" start="20261212020000 +0000" stop="20261212025000 +0000">
     <title lang="en">Senedd Cymru - Welsh Parliament...</title>
     <desc lang="en">...- Government Effectiveness Questions. Questions to government effectiveness and constitution minister Dafydd Trystan Davies.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e675c15e-7a0d-41a7-b130-0cad3a6f2663/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b42c97a9-c1d4-4e11-8e76-957a9daf3b8d/cover"/>
   </programme>
 <programme channel="BBCParliament.uk" start="20261212025000 +0000" stop="20261212034000 +0000">
     <title lang="en">Senedd Cymru - National...</title>
@@ -7263,7 +7248,7 @@
 <programme channel="BBCParliament.uk" start="20261212034000 +0000" stop="20261212043000 +0000">
     <title lang="en">Senedd Cymru - Defence Ethical...</title>
     <desc lang="en">...Investment Framework Statement. The statement by Adam Price on the Defence Ethical Investment Framework for Wales.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a02f003c-6bea-492b-b691-95e8b412ec01/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e675c15e-7a0d-41a7-b130-0cad3a6f2663/cover"/>
   </programme>
 <programme channel="BBCParliament.uk" start="20261212043000 +0000" stop="20261212051500 +0000">
     <title lang="en">Northern Ireland Assembly -...</title>
@@ -7273,7 +7258,7 @@
 <programme channel="BBCParliament.uk" start="20261212051500 +0000" stop="20261212060000 +0000">
     <title lang="en">Northern Ireland Assembly - Infrastructure Questions</title>
     <desc lang="en">Questions in the Northern Ireland Assembly in Stormont to the infrastructure minister, Liz Kimmins, on Monday 7 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5355393a-2aed-4981-ba90-79d61079e410/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c0b5d94a-5db6-4953-808e-cf04ed62779e/cover"/>
   </programme>
 <programme channel="BBCParliament.uk" start="20261212060000 +0000" stop="20261212110000 +0000">
     <title lang="en">Westminster Hall</title>
@@ -8843,10 +8828,6 @@
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
-<programme channel="BBCTwoHD.uk" start="20261211033500 +0000" stop="20261211061500 +0000">
-    <title lang="en">This is BBC Two</title>
-    <desc lang="en">Highlights of programmes on BBC Two.</desc>
-  </programme>
 <programme channel="BBCTwoHD.uk" start="20261211061500 +0000" stop="20261211071500 +0000">
     <title lang="en">Homes Under the Hammer</title>
     <desc lang="en">A painter and decorator in Cheshire goes the extra mile.</desc>
@@ -9892,10 +9873,6 @@
     <desc lang="en">A star-studded documentary revealing the private man behind Britain's great comic genius.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/67e8834e-7aaa-4352-b9f3-b4351ad59439/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261211033500 +0000" stop="20261211061500 +0000">
-    <title lang="en">This is BBC Two</title>
-    <desc lang="en">Highlights of programmes on BBC Two.</desc>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261211061500 +0000" stop="20261211071500 +0000">
     <title lang="en">Homes Under the Hammer</title>
     <desc lang="en">A painter and decorator in Cheshire goes the extra mile.</desc>
@@ -10929,13 +10906,6 @@
     <title lang="en">Ken Dodd: A Legacy of Happiness</title>
     <desc lang="en">A star-studded documentary revealing the private man behind Britain's great comic genius.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/67e8834e-7aaa-4352-b9f3-b4351ad59439/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261211060000 +0000" stop="20261211064500 +0000">
-    <title lang="en">Dickinson's Real Deal</title>
-    <desc lang="en">Join antiques expert and presenter David Dickinson as more collectors try to sell their items to dealers. Will they strike a deal or take a chance at auction instead? (S9, ep 26)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0f740dbf-2974-42f1-9833-2f9bc089a367/cover"/>
-    <episode-num system="xmltv_ns">8.25.0</episode-num>
-    <episode-num system="onscreen">S9E26</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261211064500 +0000" stop="20261211073000 +0000">
     <title lang="en">Pawn Stars</title>
@@ -12405,11 +12375,6 @@
     <episode-num system="xmltv_ns">2.12.0</episode-num>
     <episode-num system="onscreen">S3E13</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261211060000 +0000" stop="20261211070000 +0000">
-    <title lang="en">Bloomberg Daybreak: Europe</title>
-    <desc lang="en">Live from London, we catch you up with overnight markets news from the US and Asia. Plus, we'll tell you what matters for investors in Europe, giving you insight before trading begins.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5ac941da-69a3-49de-a04e-0b7088964abe/cover"/>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261211070000 +0000" stop="20261211083000 +0000">
     <title lang="en">Bloomberg: The Opening Trade</title>
     <desc lang="en">Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
@@ -12825,7 +12790,9 @@
 <programme channel="BloombergTVEurope.uk" start="20261214070000 +0000" stop="20261214090000 +0000">
     <title lang="en">Bloomberg: The Opening Trade</title>
     <desc lang="en">Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ef3a0c91-bfc1-40ce-850d-63a19ae33e16/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/73202067-3d37-42a5-b5be-c977b23dfa08/cover"/>
+    <episode-num system="xmltv_ns">2025.1.0</episode-num>
+    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261214090000 +0000" stop="20261214100000 +0000">
     <title lang="en">The Pulse with Francine Lacqua</title>
@@ -12905,7 +12872,9 @@
 <programme channel="BloombergTVEurope.uk" start="20261215070000 +0000" stop="20261215090000 +0000">
     <title lang="en">Bloomberg: The Opening Trade</title>
     <desc lang="en">Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/69a8e670-a439-43eb-ba4f-8369499ee97e/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/73202067-3d37-42a5-b5be-c977b23dfa08/cover"/>
+    <episode-num system="xmltv_ns">2025.1.0</episode-num>
+    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261215090000 +0000" stop="20261215100000 +0000">
     <title lang="en">The Pulse with Francine Lacqua</title>
@@ -12985,7 +12954,9 @@
 <programme channel="BloombergTVEurope.uk" start="20261216070000 +0000" stop="20261216090000 +0000">
     <title lang="en">Bloomberg: The Opening Trade</title>
     <desc lang="en">Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7414a637-9996-4778-a314-9c0155519a4d/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/73202067-3d37-42a5-b5be-c977b23dfa08/cover"/>
+    <episode-num system="xmltv_ns">2025.1.0</episode-num>
+    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261216090000 +0000" stop="20261216100000 +0000">
     <title lang="en">The Pulse with Francine Lacqua</title>
@@ -13015,7 +12986,9 @@
 <programme channel="BloombergTVEurope.uk" start="20261216170000 +0000" stop="20261216180000 +0000">
     <title lang="en">Bloomberg Deals</title>
     <desc lang="en">A weekly program that delivers high-impact, editorially driven coverage of the most important corporate transactions shaping the global market.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cc83904d-7b47-4476-a4e7-50b0741ee6c4/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/05a46ec1-eb80-41a2-a480-087343f70192/cover"/>
+    <episode-num system="xmltv_ns">2025.1.0</episode-num>
+    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261216180000 +0000" stop="20261216190000 +0000">
     <title lang="en">Bloomberg: Balance of Power</title>
@@ -13065,7 +13038,9 @@
 <programme channel="BloombergTVEurope.uk" start="20261217070000 +0000" stop="20261217090000 +0000">
     <title lang="en">Bloomberg: The Opening Trade</title>
     <desc lang="en">Everything you need to know as markets open across Europe. We break down today's biggest stories and speak to guests with skin in the game.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9245c803-f77b-4e9f-8e79-623cc64150f9/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/73202067-3d37-42a5-b5be-c977b23dfa08/cover"/>
+    <episode-num system="xmltv_ns">2025.1.0</episode-num>
+    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261217090000 +0000" stop="20261217100000 +0000">
     <title lang="en">The Pulse with Francine Lacqua</title>
@@ -13126,10 +13101,6 @@
     <title lang="en">Bloomberg The Asia Trade</title>
     <desc lang="en">Live from Tokyo and Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/da5718f5-04ca-495f-a0ca-65715da57a5b/cover"/>
-  </programme>
-<programme channel="CBBC.uk" start="20261211053000 +0000" stop="20261211070000 +0000">
-    <title lang="en">This is CBBC!</title>
-    <desc lang="en">This is CBBC! Tune every day from 7.00am.</desc>
   </programme>
 <programme channel="CBBC.uk" start="20261211070000 +0000" stop="20261211071000 +0000">
     <title lang="en">Shaun the Sheep</title>
@@ -13461,7 +13432,7 @@
 <programme channel="CBBC.uk" start="20261211185000 +0000" stop="20261211185800 +0000">
     <title lang="en">Blue Peter - Here's One I Made Earlier</title>
     <desc lang="en">DIY Christmas Card. Joel and Hacker show how to make a festive Christmas card puppet.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/18b4b6b0-8ff5-4c2c-a447-9f603ef49339/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/a3daa574-47cf-4646-bca9-fc3aeec138e1/cover"/>
   </programme>
 <programme channel="CBBC.uk" start="20261211185800 +0000" stop="20261212005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
@@ -15395,48 +15366,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261217185800 +0000" stop="20261218005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261211061000 +0000" stop="20261211062000 +0000">
-    <title lang="en">Bing</title>
-    <desc lang="en">Shadow. Children's animation series. Bing is playing shadow tag with Flop, but he is confused when a raincloud covers the sun and the shadows disappear.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9f5d0500-eba6-4361-bc3e-faccf4c8f5c1/cover"/>
-    <episode-num system="xmltv_ns">0.8.0</episode-num>
-    <episode-num system="onscreen">S1E9</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261211062000 +0000" stop="20261211063500 +0000">
-    <title lang="en">Teletubbies</title>
-    <desc lang="en">Catch the Ball. Preschool series. The Teletubbies play with a bubble, and then Po and Laa-Laa play catch with a ball. In Tummy Tales, two brothers learn to catch a ball.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/65de2b57-1681-4d0a-93e8-c231f4f4f8d9/cover"/>
-    <episode-num system="xmltv_ns">0.35.0</episode-num>
-    <episode-num system="onscreen">S1E36</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261211063500 +0000" stop="20261211064000 +0000">
-    <title lang="en">Tee and Mo</title>
-    <desc lang="en">Music Can Be Fun. When Tee refuses to play the recorder, Mo has to come up with clever ways of getting him to make music with her.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d9f66d32-672d-490e-a761-b6b06d4ac904/cover"/>
-    <episode-num system="xmltv_ns">1.10.0</episode-num>
-    <episode-num system="onscreen">S2E11</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261211064000 +0000" stop="20261211064500 +0000">
-    <title lang="en">Colourblocks</title>
-    <desc lang="en">Printing Crew to the Rescue. The Printing Crew come to the rescue and print signs for their friends Red, Blue and Green.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ebba871a-ff66-3d11-9d8a-b00acfe3ace4/cover"/>
-    <episode-num system="xmltv_ns">1.4.0</episode-num>
-    <episode-num system="onscreen">S2E5</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261211064500 +0000" stop="20261211065000 +0000">
-    <title lang="en">Bluey Minisodes</title>
-    <desc lang="en">Government. Dad is using Bingo's back as a typewriter to type a letter to the government.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7a949ebb-55c0-3182-925e-0eedd4647a79/cover"/>
-    <episode-num system="xmltv_ns">1.3.0</episode-num>
-    <episode-num system="onscreen">S2E4</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261211065000 +0000" stop="20261211065500 +0000">
-    <title lang="en">Bing</title>
-    <desc lang="en">Snow. Bing can't wait to try out his new sledge, but the garden is too flat for sledging!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a5794faa-b405-4a93-8cfb-0d73ac3cf865/cover"/>
-    <episode-num system="xmltv_ns">1.25.0</episode-num>
-    <episode-num system="onscreen">S2E26</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261211065500 +0000" stop="20261211071000 +0000">
     <title lang="en">Mojo Swoptops</title>
@@ -18836,36 +18765,6 @@
 <programme channel="CBeebies.uk" start="20261217185800 +0000" stop="20261218005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261211060553 +0000" stop="20261211061427 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261211061427 +0000" stop="20261211062336 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261211062336 +0000" stop="20261211063157 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261211063157 +0000" stop="20261211064106 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261211064106 +0000" stop="20261211065015 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261211065015 +0000" stop="20261211065924 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261211065924 +0000" stop="20261211070833 +0000">
     <title>Grizzy And The Lemmings</title>
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
@@ -19051,6 +18950,16 @@
     <desc>Howie convinces Bunny to be his lucky charm for the Robot Ruckus tournament. Then, Poodle and Howie have to run a successful business together for one day - or lose their hotels.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1096623732_0_20250730T054148331Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-kqq7k.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261211173803 +0000" stop="20261211180309 +0000">
+    <title>Almost Naked Animals</title>
+    <desc>Octo, Piggy and Narwhal try to keep an overly-excited Howie from ruining Bunny's sleepover. Then, Howie tries to do enough good deeds to convince the mayor he's worthy of his own special day.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1096623732_0_20250730T054148331Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-kqq7k.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261211180309 +0000" stop="20261211181602 +0000">
+    <title>Total Dramarama</title>
+    <desc>Bridgette donates her hair to a charity that makes wigs.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485409977_0_20231019T103950943Z_74.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261211053704 +0000" stop="20261211071516 +0000">
     <title>Rage at Dawn</title>
     <desc>(1955) Classic western with Randolph Scott and Forrest Tucker. When the notorious Reno Brothers start rampaging through the west, a special agent is sent to bring them to justice.</desc>
@@ -19096,10 +19005,10 @@
     <desc>(2020) Thriller starring Aubrey Reynolds. Meeting the parents becomes more of an ordeal than normal when a woman is thrown into drama surrounding the death of a family member.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1601803560_0_20260205T130249714Z_63_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261211045803 +0000" stop="20261211063020 +0000">
-    <title>Christmas Sail</title>
-    <desc>(2021) Festive drama with Katee Sackhoff, Terry O'Quinn and Patrick Sabongui. Will it be smooth sailing for Liz as she tries to salvage family ties and rekindle the magic of a Portside Christmas?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
+<programme channel="GBBC900007Q5" start="20261211180621 +0000" stop="20261211193951 +0000">
+    <title>Labor, Lies And Murder</title>
+    <desc>(2022) Thriller with Brooke Burfitt. A pregnant woman hires a doula to help with her home birth. But as delivery day approaches and shocking secrets emerge, who can she really trust?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1742262910_0_20260401T121243409Z_1_imageprocessorclient-tvplus-linear-74d4c47476-lnxhz.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261211063020 +0000" stop="20261211075427 +0000">
     <title>A Christmas Recipe For Romance</title>
@@ -19135,6 +19044,11 @@
     <title>Christmas Crush</title>
     <desc>Addie makes a whimsical Christmas wish for her next-door neighbour to fall in love with her. But will she be able to break the spell when her wish goes awry? Starring Cindy Sampson (2019)</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_486609823_1_20231201T144003571Z_125.jpeg"/>
+  </programme>
+<programme channel="GBBC900008L9" start="20261211173506 +0000" stop="20261211191103 +0000">
+    <title>A Bride For Christmas</title>
+    <desc>(2012) Festive fun with Arielle Kebbel. After making a wager that he can find a fiancée by Christmas, Aiden meets a woman who has sworn off relationships - but all bets are off when it comes to love!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485557759_0_20231026T130447080Z_1.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261211060000 +0000" stop="20261211093000 +0000">
     <title lang="en">Breakfast with Stephen and Ellie</title>
@@ -19312,9 +19226,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/098ba1fe-5527-4704-9ed0-69af34458265/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261214060000 +0000" stop="20261214093000 +0000">
-    <title lang="en">Breakfast with Eamonn and Ellie</title>
-    <desc lang="en">Join Eamonn Holmes &amp; Ellie Costello to start your day across the United Kingdom. This is your breakfast show. Join the conversation about what is happening in our nation and the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bdcade87-595c-41b6-a923-d5d9ef3ced94/cover"/>
+    <title lang="en">Breakfast with Alex and Ellie</title>
+    <desc lang="en">Join Alex Armstrong and Ellie Costello to start your day across the United Kingdom. Join the conversation about what is happening in our nation and the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/75a4f2d7-143e-4b8b-aa15-103be60708df/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261214093000 +0000" stop="20261214120000 +0000">
     <title lang="en">Britain's Newsroom</title>
@@ -19372,9 +19286,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/4de73be8-2ea3-43c2-8de8-a783a2045f09/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261215060000 +0000" stop="20261215093000 +0000">
-    <title lang="en">Breakfast with Eamonn and Ellie</title>
-    <desc lang="en">Join Eamonn Holmes &amp; Ellie Costello to start your day across the United Kingdom. This is your breakfast show. Join the conversation about what is happening in our nation and the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ff6561bf-8115-4c24-8136-3cdd5ec691d9/cover"/>
+    <title lang="en">Breakfast with Alex and Ellie</title>
+    <desc lang="en">Join Alex Armstrong and Ellie Costello to start your day across the United Kingdom. Join the conversation about what is happening in our nation and the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b3623e50-9312-415b-9825-b43534ecbf69/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261215093000 +0000" stop="20261215120000 +0000">
     <title lang="en">Britain's Newsroom</title>
@@ -19432,9 +19346,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/c382c6ea-f385-4be1-9c31-177fe4cce28c/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261216060000 +0000" stop="20261216093000 +0000">
-    <title lang="en">Breakfast with Eamonn and Ellie</title>
-    <desc lang="en">Join Eamonn Holmes &amp; Ellie Costello to start your day across the United Kingdom. This is your breakfast show. Join the conversation about what is happening in our nation and the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/39f87827-80eb-4a77-ae12-0916262e4e9a/cover"/>
+    <title lang="en">Breakfast with Alex and Ellie</title>
+    <desc lang="en">Join Alex Armstrong and Ellie Costello to start your day across the United Kingdom. Join the conversation about what is happening in our nation and the world.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e36ff171-86c1-4438-b70a-28d42863ae7e/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261216093000 +0000" stop="20261216120000 +0000">
     <title lang="en">Britain's Newsroom</title>
@@ -19541,16 +19455,6 @@
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4cdc2ae2-3973-45a1-aff9-ae333294b031/cover"/>
   </programme>
-<programme channel="NHKWorldJapan.jp" start="20261211060000 +0000" stop="20261211063000 +0000">
-    <title lang="en">Newsline Asia 24</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3f9510c7-9d7d-4f0b-9127-b38afcf812f2/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261211063000 +0000" stop="20261211070000 +0000">
-    <title lang="en">Asia Insight</title>
-    <desc lang="en">An in-depth look at the realities of Asia today - a dynamic region which faces political, economic, cultural, and technological change.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/672390fc-ac2e-408c-806e-a569aa641277/cover"/>
-  </programme>
 <programme channel="NHKWorldJapan.jp" start="20261211070000 +0000" stop="20261211073000 +0000">
     <title lang="en">Newsline Asia 24</title>
     <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
@@ -19562,9 +19466,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/a8012bf7-70a7-47b1-bce7-bb2ffee37690/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261211075500 +0000" stop="20261211080000 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">NHK World-Japan presents a wide range of programmes from news, current affairs, documentaries, etc. focusing on Japan and Asia.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9d79882b-45ae-4cef-bf37-d52e6fec25c5/cover"/>
+    <title lang="en">National Parks of Japan</title>
+    <desc lang="en">Daisen-Oki National Park comprises the Oki Islands, which boast spectacular geological formations, and a mainland area with shrines and sacred mountains that gave rise to myths and legends.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4ee9ff89-aea9-3bb5-96da-d187830ab1b7/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261211080000 +0000" stop="20261211083000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -19583,7 +19487,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261211093000 +0000" stop="20261211100000 +0000">
     <title lang="en">Japan Railway Journal</title>
-    <desc lang="en">Go behind the scenes of Japan's amazing railways! Interesting facts, new technologies, expert tips plus where to go, how to get there and more!</desc>
+    <desc lang="en">With the expansion of the Shinkansen, Japan's night trains all but disappeared. Now, the last remaining sleeper expresses, along with a new night train, are trending once more. We take a closer look.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1f50eddb-d099-441d-a2e7-8abcade554e8/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261211100000 +0000" stop="20261211103000 +0000">
@@ -19637,9 +19541,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/a8012bf7-70a7-47b1-bce7-bb2ffee37690/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261211135500 +0000" stop="20261211140000 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">NHK World-Japan presents a wide range of programmes from news, current affairs, documentaries, etc. focusing on Japan and Asia.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3b6d2baa-6cad-4ac4-a8d4-b6caa60428be/cover"/>
+    <title lang="en">National Parks of Japan</title>
+    <desc lang="en">Daisen-Oki National Park comprises the Oki Islands, which boast spectacular geological formations, and a mainland area with shrines and sacred mountains that gave rise to myths and legends.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4ee9ff89-aea9-3bb5-96da-d187830ab1b7/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261211140000 +0000" stop="20261211143000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -19712,9 +19616,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/a8012bf7-70a7-47b1-bce7-bb2ffee37690/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261211195500 +0000" stop="20261211200000 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">NHK World-Japan presents a wide range of programmes from news, current affairs, documentaries, etc. focusing on Japan and Asia.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/76d5b184-d039-472e-9419-87c3e5821d1c/cover"/>
+    <title lang="en">National Parks of Japan</title>
+    <desc lang="en">Daisen-Oki National Park comprises the Oki Islands, which boast spectacular geological formations, and a mainland area with shrines and sacred mountains that gave rise to myths and legends.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4ee9ff89-aea9-3bb5-96da-d187830ab1b7/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261211200000 +0000" stop="20261211203000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -19773,7 +19677,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212001000 +0000" stop="20261212010000 +0000">
     <title lang="en">Documentary 360</title>
-    <desc lang="en">NHK World-Japan's flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
+    <desc lang="en">Micro-dramas, one-minute videos with algorithm-based stories, are going viral in China, while cast and crew work inhumane hours. Now, the further use of AI threatens to push humans out of the picture.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b504a7ce-80ca-407b-8fab-ce2c941a662e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212010000 +0000" stop="20261212011000 +0000">
@@ -19858,7 +19762,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212061000 +0000" stop="20261212070000 +0000">
     <title lang="en">Documentary 360</title>
-    <desc lang="en">NHK World-Japan's flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
+    <desc lang="en">Micro-dramas, one-minute videos with algorithm-based stories, are going viral in China, while cast and crew work inhumane hours. Now, the further use of AI threatens to push humans out of the picture.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b504a7ce-80ca-407b-8fab-ce2c941a662e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212070000 +0000" stop="20261212071000 +0000">
@@ -19943,7 +19847,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212121000 +0000" stop="20261212130000 +0000">
     <title lang="en">Documentary 360</title>
-    <desc lang="en">NHK World-Japan's flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
+    <desc lang="en">Micro-dramas, one-minute videos with algorithm-based stories, are going viral in China, while cast and crew work inhumane hours. Now, the further use of AI threatens to push humans out of the picture.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b504a7ce-80ca-407b-8fab-ce2c941a662e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212130000 +0000" stop="20261212131000 +0000">
@@ -19963,8 +19867,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212141000 +0000" stop="20261212144000 +0000">
     <title lang="en">Biz Stream</title>
-    <desc lang="en">This upbeat programme combines business and economic news with in-depth feature stories that give you a closer look at the latest trends within Japan and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c3e8bcdd-e1de-47ca-a538-090997103d31/cover"/>
+    <desc lang="en">A Nose for Using Sensors: This episode looks at how AI-powered devices are taking the guesswork out of food and beverage inspections once done using human senses like taste and smell.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5c792281-f5f8-4bba-8899-05380d59e9bc/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212144000 +0000" stop="20261212145000 +0000">
     <title lang="en">Rockie and Her Friends</title>
@@ -20028,7 +19932,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212181000 +0000" stop="20261212190000 +0000">
     <title lang="en">Documentary 360</title>
-    <desc lang="en">NHK World-Japan's flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
+    <desc lang="en">Micro-dramas, one-minute videos with algorithm-based stories, are going viral in China, while cast and crew work inhumane hours. Now, the further use of AI threatens to push humans out of the picture.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b504a7ce-80ca-407b-8fab-ce2c941a662e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212190000 +0000" stop="20261212191000 +0000">
@@ -20048,8 +19952,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212201000 +0000" stop="20261212204000 +0000">
     <title lang="en">Biz Stream</title>
-    <desc lang="en">This upbeat programme combines business and economic news with in-depth feature stories that give you a closer look at the latest trends within Japan and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/597c957f-1630-459f-b375-dbfc0e9d9467/cover"/>
+    <desc lang="en">A Nose for Using Sensors: This episode looks at how AI-powered devices are taking the guesswork out of food and beverage inspections once done using human senses like taste and smell.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5c792281-f5f8-4bba-8899-05380d59e9bc/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261212204000 +0000" stop="20261212205000 +0000">
     <title lang="en">Rockie and Her Friends</title>
@@ -20107,9 +20011,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/b70308dc-ba97-4125-96dd-2acd230cc034/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213000000 +0000" stop="20261213010000 +0000">
-    <title lang="en">Documentary 360</title>
-    <desc lang="en">NHK World-Japan's flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ce34c3fc-ea16-40c5-a7e7-18292f4f279e/cover"/>
+    <title lang="en">Banned in Texas</title>
+    <desc lang="en">The debate over patriotic education and book bans is dividing Texas public schools, students, parents, and lawmakers. How should American history be taught to the next generation?</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/92eb70b0-162d-4a92-9bfa-d747cd7f55d7/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213010000 +0000" stop="20261213011000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -20117,9 +20021,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/bd43ddba-6993-4f88-9feb-1576050ef3e1/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213011000 +0000" stop="20261213015500 +0000">
-    <title lang="en">NHK World TV Special Programme</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/07525092-094f-4192-a3e7-684207af300c/cover"/>
+    <title lang="en">Backstage Japan</title>
+    <desc lang="en">In this special edition, the NHK Symphony celebrates its 100th anniversary. We meet the musicians and the people behind the scenes who work tirelessly to make each performance perfect.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/20e5bcc8-c184-4825-94b0-c765b7e72421/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213015500 +0000" stop="20261213020000 +0000">
     <title lang="en">National Parks of Japan</title>
@@ -20187,9 +20091,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/defb75c5-0328-4685-9435-99b438c5b34b/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213051000 +0000" stop="20261213052500 +0000">
-    <title lang="en">NHK World-Japan Special Programme</title>
-    <desc lang="en">NHK World-Japan presents a wide range of programmes from news, current affairs, documentaries, etc. focusing on Japan and Asia.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d6c18485-1afb-4bcc-a0ac-135e1fe343c3/cover"/>
+    <title lang="en">Ekiben Japan</title>
+    <desc lang="en">Rice balls, or onigiri, are indispensable to Japanese food culture. Discover the story of a new kind of onigiri, packed with locally sourced ingredients, that's actually environmentally friendly.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a1b3a0f8-8d2c-4646-95ed-fce08db7d34a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213052500 +0000" stop="20261213053000 +0000">
     <title lang="en">Core Kyoto Mini</title>
@@ -20211,10 +20115,15 @@
     <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7c5333b8-8f07-4a5e-8383-1849fa79cf5b/cover"/>
   </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213061000 +0000" stop="20261213070000 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">NHK World-Japan presents a wide range of programmes from news, current affairs, documentaries, etc. focusing on Japan and Asia.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a5dc6fcf-cd15-4bdd-aa84-62f32c2a97c3/cover"/>
+<programme channel="NHKWorldJapan.jp" start="20261213061000 +0000" stop="20261213065500 +0000">
+    <title lang="en">Fujii Kaze: Climb to the World</title>
+    <desc lang="en">A renowned Japanese artist and international star, 27-year-old Fujii Kaze is taking on the world. We look behind the scenes and explore the appeal of his continually-evolving music.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d79aeb17-46eb-4506-b42a-59c56406d94b/cover"/>
+  </programme>
+<programme channel="NHKWorldJapan.jp" start="20261213065500 +0000" stop="20261213070000 +0000">
+    <title lang="en">Japan Delish 5min.</title>
+    <desc lang="en">Ever heard of an-pan?! From fruit sandwiches to curry-filled delights, Japanese bread is full of delicious surprises!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e6d82f01-11e5-4704-b549-dc8207865db9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213070000 +0000" stop="20261213071000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -20222,9 +20131,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/fdb9db78-47c7-455d-ad97-ad7740097419/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213071000 +0000" stop="20261213075500 +0000">
-    <title lang="en">NHK World TV Special Programme</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b76cbcec-8315-4aeb-9b5d-e9bd6d5c9a60/cover"/>
+    <title lang="en">Backstage Japan</title>
+    <desc lang="en">In this special edition, the NHK Symphony celebrates its 100th anniversary. We meet the musicians and the people behind the scenes who work tirelessly to make each performance perfect.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/20e5bcc8-c184-4825-94b0-c765b7e72421/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213075500 +0000" stop="20261213080000 +0000">
     <title lang="en">National Parks of Japan</title>
@@ -20292,9 +20201,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/73512142-ddaa-46b6-b69d-0823f1e8a25d/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213111000 +0000" stop="20261213112500 +0000">
-    <title lang="en">NHK World-Japan Special Programme</title>
-    <desc lang="en">NHK World-Japan presents a wide range of programmes from news, current affairs, documentaries, etc. focusing on Japan and Asia.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d5d604e4-bcaa-4de7-a058-22296d59fe37/cover"/>
+    <title lang="en">Ekiben Japan</title>
+    <desc lang="en">Rice balls, or onigiri, are indispensable to Japanese food culture. Discover the story of a new kind of onigiri, packed with locally sourced ingredients, that's actually environmentally friendly.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a1b3a0f8-8d2c-4646-95ed-fce08db7d34a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213112500 +0000" stop="20261213113000 +0000">
     <title lang="en">Core Kyoto Mini</title>
@@ -20316,10 +20225,15 @@
     <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/42bfda7b-f3c3-4405-88e0-760b359884db/cover"/>
   </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213121000 +0000" stop="20261213130000 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">NHK World-Japan presents a wide range of programmes from news, current affairs, documentaries, etc. focusing on Japan and Asia.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/53655dc1-191d-4f41-a98d-7eb3e08a9493/cover"/>
+<programme channel="NHKWorldJapan.jp" start="20261213121000 +0000" stop="20261213125500 +0000">
+    <title lang="en">Fujii Kaze: Now, in the World</title>
+    <desc lang="en">We follow Fujii Kaze as he records his first English album, shoots music videos, and performs worldwide. What inspires his creativity? How did his dream become reality, and what will he aim for next?</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/1438be2a-7eb0-47ef-b30d-bf5ede200389/cover"/>
+  </programme>
+<programme channel="NHKWorldJapan.jp" start="20261213125500 +0000" stop="20261213130000 +0000">
+    <title lang="en">Japan Delish 5min.</title>
+    <desc lang="en">Ever heard of an-pan?! From fruit sandwiches to curry-filled delights, Japanese bread is full of delicious surprises!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e6d82f01-11e5-4704-b549-dc8207865db9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213130000 +0000" stop="20261213131000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -20327,9 +20241,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/ee11e986-c857-46d8-9a61-ddc6e3083877/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213131000 +0000" stop="20261213135500 +0000">
-    <title lang="en">NHK World TV Special Programme</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/82da03b8-5d7e-411d-a067-cba6ce65c99f/cover"/>
+    <title lang="en">Backstage Japan</title>
+    <desc lang="en">In this special edition, the NHK Symphony celebrates its 100th anniversary. We meet the musicians and the people behind the scenes who work tirelessly to make each performance perfect.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/20e5bcc8-c184-4825-94b0-c765b7e72421/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213135500 +0000" stop="20261213140000 +0000">
     <title lang="en">National Parks of Japan</title>
@@ -20397,9 +20311,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/add40527-8800-4a48-a348-1a2ce9d3b07f/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213171000 +0000" stop="20261213172500 +0000">
-    <title lang="en">NHK World-Japan Special Programme</title>
-    <desc lang="en">NHK World-Japan presents a wide range of programmes from news, current affairs, documentaries, etc. focusing on Japan and Asia.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c25dce9d-2358-4558-b68c-e472d3054ad0/cover"/>
+    <title lang="en">Ekiben Japan</title>
+    <desc lang="en">Rice balls, or onigiri, are indispensable to Japanese food culture. Discover the story of a new kind of onigiri, packed with locally sourced ingredients, that's actually environmentally friendly.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a1b3a0f8-8d2c-4646-95ed-fce08db7d34a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213172500 +0000" stop="20261213173000 +0000">
     <title lang="en">Core Kyoto Mini</title>
@@ -20417,9 +20331,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/703b1904-5ac0-4619-b563-d7f11ea91544/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213180000 +0000" stop="20261213190000 +0000">
-    <title lang="en">Documentary 360</title>
-    <desc lang="en">NHK World-Japan's flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e3e2ebd0-5627-4ac4-b1f5-8ff12d5c11d6/cover"/>
+    <title lang="en">Banned in Texas</title>
+    <desc lang="en">The debate over patriotic education and book bans is dividing Texas public schools, students, parents, and lawmakers. How should American history be taught to the next generation?</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/92eb70b0-162d-4a92-9bfa-d747cd7f55d7/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213190000 +0000" stop="20261213191000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -20427,9 +20341,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/0f4422a7-17ea-46d4-89ac-2c1d7bbc5509/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213191000 +0000" stop="20261213200000 +0000">
-    <title lang="en">NHK World TV Special Programme</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e0289cfa-5aed-4bbe-822e-c4ac2b2a2616/cover"/>
+    <title lang="en">Backstage Japan</title>
+    <desc lang="en">In this special edition, the NHK Symphony celebrates its 100th anniversary. We meet the musicians and the people behind the scenes who work tirelessly to make each performance perfect.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/20e5bcc8-c184-4825-94b0-c765b7e72421/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213200000 +0000" stop="20261213201000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -20441,10 +20355,15 @@
     <desc lang="en">We travel the Izumo Highway, which has been used since ages past, and meet people who value human connection, such as a magatama jewellery artisan and a pro wrestler learning farming in a village.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bf054456-9b10-4ac3-8372-e7d1f80aa64f/cover"/>
   </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213204000 +0000" stop="20261213210000 +0000">
-    <title lang="en">Kids Edutainment</title>
-    <desc lang="en">NHK World-Japan presents a variety of programmes focusing on Japan.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c9201c63-db70-46e8-88c1-a36fef542c86/cover"/>
+<programme channel="NHKWorldJapan.jp" start="20261213204000 +0000" stop="20261213205000 +0000">
+    <title lang="en">I Love 'Mee'</title>
+    <desc lang="en">After mastering writing autographs, Mee heads to the park only to find a huge white statue! Feeling a strong urge to sign it and seeing no-one else around, Mee gives in to temptation...</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/1e1856af-1ebf-4c95-bf3a-5f963ca7bea5/cover"/>
+  </programme>
+<programme channel="NHKWorldJapan.jp" start="20261213205000 +0000" stop="20261213210000 +0000">
+    <title lang="en">Design Ah! Neo</title>
+    <desc lang="en">Design is fun! Design feels good! Cutting-edge images and music guide children to enjoy exploring the ideas and tweaks in the designs all around us. An 'Assemble' special episode.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/233283e6-573c-4717-b6aa-a1465ddd756c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213210000 +0000" stop="20261213211000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -20453,22 +20372,22 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213211000 +0000" stop="20261213214000 +0000">
     <title lang="en">J-Melo</title>
-    <desc lang="en">Japan's exciting music scene with pop, rock, traditional, live performances, artist interviews, all the latest news, video releases and more!</desc>
+    <desc lang="en">This week, a live special with anisong singer Suzuki Konomi, genre-crossing enka star Hikawa Kiyoshi, Setouchi-based idol group STU48, and all-female heavy metal band Heavy Metal Princess Academy.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/02594e03-02cd-481c-9877-7fced51557e7/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213214000 +0000" stop="20261213215000 +0000">
     <title lang="en">Little Charo</title>
-    <desc lang="en">An animated series about a Japanese dog who gets lost in New York City. Charo says 'I want to see my owner again!', and so he starts his adventure to find his way back home.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e2851ad9-4de3-41af-850e-57be349b0105/cover"/>
+    <desc lang="en">Little Charo is an animation series about a Japanese dog who got lost in NY. 'I want to see my owner again!' Charo starts his adventure back home. Season 2-14.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/39d80cef-a41d-435d-b5d7-72cfc17cffb0/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213215000 +0000" stop="20261213215500 +0000">
     <title lang="en">Japanology Plus mini</title>
-    <desc lang="en">A digest series presenting the limitless kaleidoscopic appeal of Japanese culture, traditions, and lifestyles in sushi-sized helpings.</desc>
+    <desc lang="en">Ueno is home to world-class cultural facilities, a bustling street market, a historic shrine, and much more. We look at some of the many features that make this diverse urban environment so popular.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/63d0bf5d-e4be-3928-838e-6be380b9317c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213215500 +0000" stop="20261213220000 +0000">
     <title lang="en">A Cat's-Eye View of Japan</title>
-    <desc lang="en">Discover the lesser-known charms and customs of regions through the eyes of cats in this unique trip around Japan filmed by wildlife photographer Iwago Mitsuaki!</desc>
+    <desc lang="en">Cats brave the Tsugaru winter. The owner of an apple orchard works, watched over by cats. Rakko is a good jumper. How does his rooftop leap turn out?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/95a689cb-f166-4d07-af8b-19dc22eaaf83/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213220000 +0000" stop="20261213221000 +0000">
@@ -20477,23 +20396,23 @@
     <icon src="https://images.metadata.sky.com/pd-image/44335e80-e02d-4de2-a6a4-fec12e5b1cf5/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213221000 +0000" stop="20261213222500 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/879c5d07-222e-4c48-9643-1aabbb646812/cover"/>
+    <title lang="en">Ekiben Japan</title>
+    <desc lang="en">Rice balls, or onigiri, are indispensable to Japanese food culture. Discover the story of a new kind of onigiri, packed with locally sourced ingredients, that's actually environmentally friendly.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a1b3a0f8-8d2c-4646-95ed-fce08db7d34a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213222500 +0000" stop="20261213223000 +0000">
     <title lang="en">Core Kyoto Mini</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
+    <desc lang="en">Nishijin-ori, beauty synthesised in a Kyoto brocade. Dive deep into the beauty of the ancient capital, still innovative 1,200 years after its foundation.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6d43e815-f2ce-3bc6-895b-61103e910e0d/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213223000 +0000" stop="20261213224500 +0000">
     <title lang="en">Easy Japanese for Work</title>
-    <desc lang="en">Accelerate your Japanese language skills! Learn practical and effective workplace expressions, understand business culture, and improve your kanji.</desc>
+    <desc lang="en">Putri-san, from Indonesia, works entirely in Japanese, but finds some katakana words difficult. By receiving guidance from experts, she'll learn how to politely ask someone to repeat something.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a004207d-a848-3d9e-8eed-99a6f4d690a3/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213224500 +0000" stop="20261213230000 +0000">
     <title lang="en">Zero Waste Life</title>
-    <desc lang="en">Meet people around Japan who strive for a life without waste under the traditional philosophy of 'mottainai', which values cherishing the things we have.</desc>
+    <desc lang="en">Maro Kuratani knits scarves and other items with surplus yarn, using threads of varying colour and thickness. She says yarn is the ultimate eco-friendly material as reknitting is always an option.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/703b1904-5ac0-4619-b563-d7f11ea91544/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213230000 +0000" stop="20261213231000 +0000">
@@ -20503,7 +20422,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213231000 +0000" stop="20261214000000 +0000">
     <title lang="en">Somewhere Street</title>
-    <desc lang="en">A unique walking-eye view of cities around the globe! Chat to the locals and enjoy encounters that only strolling the streets can bring.</desc>
+    <desc lang="en">Built for the 1889 Paris World's Fair, the Eiffel Tower rose 300 meters above Paris, becoming the world's tallest structure. Today, nearly seven million people visit this iconic landmark every year.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0161c0b7-de92-4c2c-885d-ac8728a85eb9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214000000 +0000" stop="20261214001000 +0000">
@@ -20513,27 +20432,27 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214001000 +0000" stop="20261214001500 +0000">
     <title lang="en">Chatroom Japan</title>
-    <desc lang="en">A spotlight on our diverse international community as we report on issues, speak to those involved, and get a fresh look at what it's like to live in Japan.</desc>
+    <desc lang="en">A monk from Myanmar came to Japan to build a temple for the people of his country. He believes it's his mission to offer them a place of sanctuary and provide them with physical and mental comfort.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4f12164c-e1dc-3ef5-a01a-ec60f33e09f3/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214001500 +0000" stop="20261214002500 +0000">
-    <title lang="en">Impacts</title>
-    <desc lang="en">The entire Earth is affected by climate change occurring with a greater speed and scale than ever before - this programme uses scientific data and the latest findings to raise awareness on its impact.</desc>
+    <title lang="en">Impacts: Climates Change the World</title>
+    <desc lang="en">What happens to lake water when it no longer freezes in winter? Detailed records of a 'divine' freezing phenomenon of Lake Suwa in Japan have been kept for 580 years, but since 2018 it has not frozen.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/de4af7f6-fecd-42b0-993c-4b24f7510a19/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214002500 +0000" stop="20261214003000 +0000">
     <title lang="en">Design Museum Japan</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
+    <desc lang="en">Hokkaido/Takeya Takayuki (model maker). Fishing boats in the herring industry-which thrived here until the 1950s-featured swirling decorations that made a big impression on Takeya, a Hokkaido native.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/17045f58-bf0c-3f3e-a946-1c2a75888862/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214003000 +0000" stop="20261214005500 +0000">
     <title lang="en">The Factory Wonders</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
+    <desc lang="en">We visit one of Japan's last remaining full-process wedding dress factories and learn about the months of hard work and attention to detail that ensure Japanese brides are beautiful on their big day.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/09fcfbf3-e1f5-4c17-a3a0-05a2cb2b428a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214005500 +0000" stop="20261214010000 +0000">
-    <title lang="en">Time-Lapse Japan</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
+    <title lang="en">Tosa</title>
+    <desc lang="en">A centuries-old eel catching technique. Bridges designed to be submerged in the river. Locals have found ingenious ways to coexist with the Shimanto. See this mighty river in time-lapse.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/52db04be-0f83-4e2f-898a-695be769353b/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214010000 +0000" stop="20261214011000 +0000">
@@ -20543,32 +20462,32 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214011000 +0000" stop="20261214011500 +0000">
     <title lang="en">The Seasons of Yamato</title>
-    <desc lang="en">A series of poetic videos by Koichi Hozan, a videographer living in Nara, in collaboration with pianist Mine Kawakami - for which she plays exclusive pieces - helps you experience each season.</desc>
+    <desc lang="en">A series of poetic videos by Koichi Hozan, a videographer living in Nara, in collaboration with a pianist, Mine Kawakami, for which she plays exclusive pieces, makes you experience each seasons.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2587b862-678c-340a-9e9d-bf5a1613fac6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214011500 +0000" stop="20261214013000 +0000">
     <title lang="en">Bosai: Science That Can Save Your Life</title>
-    <desc lang="en">Japan has a long history of natural disasters - 'Bosai' explores how to overcome them and save lives with the power of science.</desc>
+    <desc lang="en">Road collapses due to disasters can severely hinder rescue and recovery efforts. We'll look at ways to improve road foundations.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/16490f48-827e-4595-84ec-21bb0e26dbc6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214013000 +0000" stop="20261214014000 +0000">
     <title lang="en">Magical Japanese</title>
-    <desc lang="en">We look at the unique world of the Japanese language accompanied with scenes from Japan - many fascinating aspects of Japanese like onomatopoeia are also introduced.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ae236265-cd71-4a2d-b172-57ce7b0fe35a/cover"/>
+    <desc lang="en">The Japanese language is rich in words and expressions influenced by nature, history, and culture. This episode looks at words related to snow. Explore the unique culture behind them.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9e6b5876-3a51-49bc-a74a-71e87a19df01/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214014000 +0000" stop="20261214014500 +0000">
     <title lang="en">Easy Japanese</title>
-    <desc lang="en">A new version of Easy Japanese is coming to TV first this time. Learn simple expressions you can put to use whether you're visiting or staying; tune in and start speaking.</desc>
+    <desc lang="en">#3 I'm from Vietnam. / Learn how to say where you're from. The formula is the name of the place, followed by 'kara kimashita'.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4dea3071-ab6b-3ad9-801f-83cb223f547e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214014500 +0000" stop="20261214015500 +0000">
     <title lang="en">Culture Crossroads</title>
-    <desc lang="en">This programme provides information for a multicultural society - we cover interesting topics from various angles such as Japanese local movements and disaster preparedness.</desc>
+    <desc lang="en">Ramune, a descendant of Japanese emigrants to Brazil, is a performer of rakugo, Japan's traditional storytelling. Performing in multiple languages, she helps foreigners experience Japanese culture.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d70d143a-3215-4200-9f26-b940fa35a4ec/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214015500 +0000" stop="20261214020000 +0000">
     <title lang="en">Hello! NHK World-Japan</title>
-    <desc lang="en">We introduce the contents and activities of NHK World-Japan to make the channel and its programmes known to more people - this is the window of the station to the world!</desc>
+    <desc lang="en">We introduce the contents and activities of NHK World-Japan to make the station and programmes known to more people all over the world. This is the window of the station to the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aa70a920-d0c2-4c13-b5fa-06024697c192/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214020000 +0000" stop="20261214023000 +0000">
@@ -20588,8 +20507,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214033000 +0000" stop="20261214040000 +0000">
     <title lang="en">Biz Stream</title>
-    <desc lang="en">This upbeat programme combines business and economic news with in-depth feature stories that give you a closer look at the latest trends within Japan and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7631a165-5461-41b7-92bd-c528abd9e964/cover"/>
+    <desc lang="en">A Nose for Using Sensors: This episode looks at how AI-powered devices are taking the guesswork out of food and beverage inspections once done using human senses like taste and smell.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5c792281-f5f8-4bba-8899-05380d59e9bc/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214040000 +0000" stop="20261214043000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -20598,7 +20517,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214043000 +0000" stop="20261214050000 +0000">
     <title lang="en">Hometown Stories</title>
-    <desc lang="en">Stories about people, stories about life - intimate portraits of people from around Japan, each leading diverse lives while enriching the lives of others.</desc>
+    <desc lang="en">Every 20 years, Ise Jingu, Japan's most sacred shrine, is rebuilt from the ground up using special timber during a festive ceremony. What does this 500-year-old ritual mean to the local community?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ce39dc5a-7eb7-43f5-b15b-8b2abe1e555d/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214050000 +0000" stop="20261214053000 +0000">
@@ -20608,12 +20527,12 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214053000 +0000" stop="20261214055500 +0000">
     <title lang="en">The Factory Wonders</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
+    <desc lang="en">We visit one of Japan's last remaining full-process wedding dress factories and learn about the months of hard work and attention to detail that ensure Japanese brides are beautiful on their big day.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/09fcfbf3-e1f5-4c17-a3a0-05a2cb2b428a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214055500 +0000" stop="20261214060000 +0000">
-    <title lang="en">Time-Lapse Japan</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
+    <title lang="en">Tosa</title>
+    <desc lang="en">A centuries-old eel catching technique. Bridges designed to be submerged in the river. Locals have found ingenious ways to coexist with the Shimanto. See this mighty river in time-lapse.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/52db04be-0f83-4e2f-898a-695be769353b/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214060000 +0000" stop="20261214063000 +0000">
@@ -20623,22 +20542,22 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214063000 +0000" stop="20261214064000 +0000">
     <title lang="en">Magical Japanese</title>
-    <desc lang="en">We look at the unique world of the Japanese language accompanied with scenes from Japan - many fascinating aspects of Japanese like onomatopoeia are also introduced.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3468e5ed-248d-48e9-a7c2-7a9d8822e04e/cover"/>
+    <desc lang="en">The Japanese language is rich in words and expressions influenced by nature, history, and culture. This episode looks at words related to snow. Explore the unique culture behind them.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8ae4c9af-3e15-4c28-8fe4-9c2712f58ad2/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214064000 +0000" stop="20261214064500 +0000">
     <title lang="en">Easy Japanese</title>
-    <desc lang="en">A new version of Easy Japanese is coming to TV first this time. Learn simple expressions you can put to use whether you're visiting or staying; tune in and start speaking.</desc>
+    <desc lang="en">#3 I'm from Vietnam. / Learn how to say where you're from. The formula is the name of the place, followed by 'kara kimashita'.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4dea3071-ab6b-3ad9-801f-83cb223f547e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214064500 +0000" stop="20261214065500 +0000">
     <title lang="en">Culture Crossroads</title>
-    <desc lang="en">This programme provides information for a multicultural society - we cover interesting topics from various angles such as Japanese local movements and disaster preparedness.</desc>
+    <desc lang="en">Ramune, a descendant of Japanese emigrants to Brazil, is a performer of rakugo, Japan's traditional storytelling. Performing in multiple languages, she helps foreigners experience Japanese culture.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d70d143a-3215-4200-9f26-b940fa35a4ec/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214065500 +0000" stop="20261214070000 +0000">
     <title lang="en">Hello! NHK World-Japan</title>
-    <desc lang="en">We introduce the contents and activities of NHK World-Japan to make the channel and its programmes known to more people - this is the window of the station to the world!</desc>
+    <desc lang="en">We introduce the contents and activities of NHK World-Japan to make the station and programmes known to more people all over the world. This is the window of the station to the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aa70a920-d0c2-4c13-b5fa-06024697c192/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214070000 +0000" stop="20261214073000 +0000">
@@ -20658,7 +20577,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214083000 +0000" stop="20261214090000 +0000">
     <title lang="en">Hometown Stories</title>
-    <desc lang="en">Stories about people, stories about life - intimate portraits of people from around Japan, each leading diverse lives while enriching the lives of others.</desc>
+    <desc lang="en">Every 20 years, Ise Jingu, Japan's most sacred shrine, is rebuilt from the ground up using special timber during a festive ceremony. What does this 500-year-old ritual mean to the local community?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ce39dc5a-7eb7-43f5-b15b-8b2abe1e555d/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214090000 +0000" stop="20261214093000 +0000">
@@ -20678,12 +20597,12 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214103000 +0000" stop="20261214105500 +0000">
     <title lang="en">The Factory Wonders</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
+    <desc lang="en">We visit one of Japan's last remaining full-process wedding dress factories and learn about the months of hard work and attention to detail that ensure Japanese brides are beautiful on their big day.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/09fcfbf3-e1f5-4c17-a3a0-05a2cb2b428a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214105500 +0000" stop="20261214110000 +0000">
-    <title lang="en">Time-Lapse Japan</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
+    <title lang="en">Tosa</title>
+    <desc lang="en">A centuries-old eel catching technique. Bridges designed to be submerged in the river. Locals have found ingenious ways to coexist with the Shimanto. See this mighty river in time-lapse.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/52db04be-0f83-4e2f-898a-695be769353b/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214110000 +0000" stop="20261214112800 +0000">
@@ -20693,17 +20612,17 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214112800 +0000" stop="20261214114300 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/90e6bb86-1ab4-4861-b3df-fb186102a9ad/cover"/>
+    <desc lang="en">Ito Junji is a horror manga artist renowned worldwide for his intricate artwork and unique vision, which earned him a place in the prestigious Eisner Awards Hall of Fame in 2025. What inspires him?</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/44800159-f16a-48d1-b21e-954c772e2530/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214114300 +0000" stop="20261214115500 +0000">
     <title lang="en">Culture Crossroads</title>
-    <desc lang="en">This programme provides information for a multicultural society - we cover interesting topics from various angles such as Japanese local movements and disaster preparedness.</desc>
+    <desc lang="en">Ramune, a descendant of Japanese emigrants to Brazil, is a performer of rakugo, Japan's traditional storytelling. Performing in multiple languages, she helps foreigners experience Japanese culture.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d70d143a-3215-4200-9f26-b940fa35a4ec/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214115500 +0000" stop="20261214120000 +0000">
     <title lang="en">Hello! NHK World-Japan</title>
-    <desc lang="en">We introduce the contents and activities of NHK World-Japan to make the channel and its programmes known to more people - this is the window of the station to the world!</desc>
+    <desc lang="en">We introduce the contents and activities of NHK World-Japan to make the station and programmes known to more people all over the world. This is the window of the station to the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aa70a920-d0c2-4c13-b5fa-06024697c192/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214120000 +0000" stop="20261214123000 +0000">
@@ -20713,7 +20632,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214123000 +0000" stop="20261214130000 +0000">
     <title lang="en">Dive in Tokyo</title>
-    <desc lang="en">Tokyo: a place where both tradition and the latest trends coexist. Join us on a journey to historic old towns and encounter many fun surprises along the way!</desc>
+    <desc lang="en">Shinagawa is home to a major train terminal used by 500,000 people a day. We explore a historic lodging area, an old garden with abundant nature, and more as we unravel 1,000 years of history.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1a32504e-a93b-4ce3-b64e-75e4f364c868/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214130000 +0000" stop="20261214133000 +0000">
@@ -20733,7 +20652,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214143000 +0000" stop="20261214150000 +0000">
     <title lang="en">Medical Frontiers</title>
-    <desc lang="en">From prevention to cure, the groundbreaking world of Japanese medical technology and healthcare! This programme offers tips for superfoods and easy exercises for a healthy lifestyle.</desc>
+    <desc lang="en">Faecal microbiota transplantation transfers gut bacteria from a healthy donor's stool into a patient's colon. It is being explored as a treatment for ulcerative colitis, Parkinson's disease and ADHD.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f3b1574c-a3ce-4bf8-92e2-7c744cb20682/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214150000 +0000" stop="20261214153000 +0000">
@@ -20743,12 +20662,12 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214153000 +0000" stop="20261214155500 +0000">
     <title lang="en">The Factory Wonders</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
+    <desc lang="en">We visit one of Japan's last remaining full-process wedding dress factories and learn about the months of hard work and attention to detail that ensure Japanese brides are beautiful on their big day.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/09fcfbf3-e1f5-4c17-a3a0-05a2cb2b428a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214155500 +0000" stop="20261214160000 +0000">
-    <title lang="en">Time-Lapse Japan</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
+    <title lang="en">Tosa</title>
+    <desc lang="en">A centuries-old eel catching technique. Bridges designed to be submerged in the river. Locals have found ingenious ways to coexist with the Shimanto. See this mighty river in time-lapse.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/52db04be-0f83-4e2f-898a-695be769353b/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214160000 +0000" stop="20261214163000 +0000">
@@ -20758,7 +20677,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214163000 +0000" stop="20261214170000 +0000">
     <title lang="en">Hometown Stories</title>
-    <desc lang="en">Stories about people, stories about life - intimate portraits of people from around Japan, each leading diverse lives while enriching the lives of others.</desc>
+    <desc lang="en">Every 20 years, Ise Jingu, Japan's most sacred shrine, is rebuilt from the ground up using special timber during a festive ceremony. What does this 500-year-old ritual mean to the local community?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ce39dc5a-7eb7-43f5-b15b-8b2abe1e555d/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214170000 +0000" stop="20261214173000 +0000">
@@ -20768,22 +20687,22 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214173000 +0000" stop="20261214174000 +0000">
     <title lang="en">Magical Japanese</title>
-    <desc lang="en">We look at the unique world of the Japanese language accompanied with scenes from Japan - many fascinating aspects of Japanese like onomatopoeia are also introduced.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/829e4cfb-eabe-47d1-97be-2a9ad4b6f8c7/cover"/>
+    <desc lang="en">The Japanese language is rich in words and expressions influenced by nature, history, and culture. This episode looks at words related to snow. Explore the unique culture behind them.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/433af264-fde8-4d5b-a3ad-1fe9595aa2f9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214174000 +0000" stop="20261214174500 +0000">
     <title lang="en">Easy Japanese</title>
-    <desc lang="en">A new version of Easy Japanese is coming to TV first this time. Learn simple expressions you can put to use whether you're visiting or staying; tune in and start speaking.</desc>
+    <desc lang="en">#3 I'm from Vietnam. / Learn how to say where you're from. The formula is the name of the place, followed by 'kara kimashita'.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4dea3071-ab6b-3ad9-801f-83cb223f547e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214174500 +0000" stop="20261214175500 +0000">
     <title lang="en">Culture Crossroads</title>
-    <desc lang="en">This programme provides information for a multicultural society - we cover interesting topics from various angles such as Japanese local movements and disaster preparedness.</desc>
+    <desc lang="en">Ramune, a descendant of Japanese emigrants to Brazil, is a performer of rakugo, Japan's traditional storytelling. Performing in multiple languages, she helps foreigners experience Japanese culture.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d70d143a-3215-4200-9f26-b940fa35a4ec/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214175500 +0000" stop="20261214180000 +0000">
     <title lang="en">Hello! NHK World-Japan</title>
-    <desc lang="en">We introduce the contents and activities of NHK World-Japan to make the channel and its programmes known to more people - this is the window of the station to the world!</desc>
+    <desc lang="en">We introduce the contents and activities of NHK World-Japan to make the station and programmes known to more people all over the world. This is the window of the station to the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aa70a920-d0c2-4c13-b5fa-06024697c192/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214180000 +0000" stop="20261214182800 +0000">
@@ -20793,23 +20712,23 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214182800 +0000" stop="20261214184300 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2b09d45f-ed8d-4682-9420-b2789b7b5df4/cover"/>
+    <desc lang="en">Ito Junji is a horror manga artist renowned worldwide for his intricate artwork and unique vision, which earned him a place in the prestigious Eisner Awards Hall of Fame in 2025. What inspires him?</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/44800159-f16a-48d1-b21e-954c772e2530/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214184300 +0000" stop="20261214185500 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0695b999-d01c-4977-b2a9-72e81786d852/cover"/>
+    <title lang="en">Living Through Fire</title>
+    <desc lang="en">Tokyo's oldest izakaya, with its traditional fare and lucky cats, surviving war and pandemic, has been a place to feel at ease for over 100 years.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/251f3722-c83f-470b-9817-05bf081418d0/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214185500 +0000" stop="20261214190000 +0000">
     <title lang="en">Ukiyo-e Edo-Life</title>
-    <desc lang="en">Centuries ago, Tokyo was known as Edo - more than a million people enjoyed life in this city, and they live on in ukiyo-e woodblock prints. Take a deep dive into ukiyo-e and explore old Tokyo's soul.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/28bd6833-d667-4359-b913-41654f86a030/cover"/>
+    <desc lang="en">The top 3 geisha idol celebrities in Edo: Tomimoto Toyohina, Takashima Ohisa, and Naniwaya Kita. See how Kitagawa Utamaro, the master of female beauty has illustrated them so differently.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/87a05aa0-dc3d-47a6-bd48-49ebad82788f/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214190000 +0000" stop="20261214193000 +0000">
     <title lang="en">Today's Close-Up</title>
-    <desc lang="en">Dig deeper into current affairs with cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d8364988-e3a9-4d65-a189-c5ff9a8364a5/cover"/>
+    <desc lang="en">Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/0a0d378f-c556-4dd0-93ce-901b316f41d9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214193000 +0000" stop="20261214200000 +0000">
     <title lang="en">Seasoning the Seasons</title>
@@ -20823,7 +20742,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214203000 +0000" stop="20261214210000 +0000">
     <title lang="en">Medical Frontiers</title>
-    <desc lang="en">From prevention to cure, the groundbreaking world of Japanese medical technology and healthcare! This programme offers tips for superfoods and easy exercises for a healthy lifestyle.</desc>
+    <desc lang="en">Faecal microbiota transplantation transfers gut bacteria from a healthy donor's stool into a patient's colon. It is being explored as a treatment for ulcerative colitis, Parkinson's disease and ADHD.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f3b1574c-a3ce-4bf8-92e2-7c744cb20682/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214210000 +0000" stop="20261214213000 +0000">
@@ -20833,17 +20752,17 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214213000 +0000" stop="20261214214500 +0000">
     <title lang="en">Bosai: Science That Can Save Your Life</title>
-    <desc lang="en">Japan has a long history of natural disasters - 'Bosai' explores how to overcome them and save lives with the power of science.</desc>
+    <desc lang="en">Road collapses due to disasters can severely hinder rescue and recovery efforts. We'll look at ways to improve road foundations.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/16490f48-827e-4595-84ec-21bb0e26dbc6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214214500 +0000" stop="20261214215500 +0000">
-    <title lang="en">Impacts</title>
-    <desc lang="en">The entire Earth is affected by climate change occurring with a greater speed and scale than ever before - this programme uses scientific data and the latest findings to raise awareness on its impact.</desc>
+    <title lang="en">Impacts: Climates Change the World</title>
+    <desc lang="en">What happens to lake water when it no longer freezes in winter? Detailed records of a 'divine' freezing phenomenon of Lake Suwa in Japan have been kept for 580 years, but since 2018 it has not frozen.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/de4af7f6-fecd-42b0-993c-4b24f7510a19/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214215500 +0000" stop="20261214220000 +0000">
-    <title lang="en">Time-Lapse Japan</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
+    <title lang="en">Tosa</title>
+    <desc lang="en">The world's thinnest washi (traditional paper) is just 0.03 mm thick but tough, and is used to restore cultural artifacts. See Tosa's natural landscape and washi artisans at work, in time-lapse.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a5995810-1c90-4201-81f9-08f350141ae9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214220000 +0000" stop="20261214223000 +0000">
@@ -20853,22 +20772,22 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214223000 +0000" stop="20261214224000 +0000">
     <title lang="en">Magical Japanese</title>
-    <desc lang="en">We look at the unique world of the Japanese language accompanied with scenes from Japan - many fascinating aspects of Japanese like onomatopoeia are also introduced.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9961fca5-661c-4fb9-8fd9-68e2503f5f69/cover"/>
+    <desc lang="en">The Japanese language is rich in words and expressions influenced by nature, history, and culture. This episode looks at words related to snow. Explore the unique culture behind them.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/0159daf5-634b-47bc-a339-44b47f9955d3/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214224000 +0000" stop="20261214224500 +0000">
     <title lang="en">Easy Japanese</title>
-    <desc lang="en">A new version of Easy Japanese is coming to TV first this time. Learn simple expressions you can put to use whether you're visiting or staying; tune in and start speaking.</desc>
+    <desc lang="en">#3 I'm from Vietnam. / Learn how to say where you're from. The formula is the name of the place, followed by 'kara kimashita'.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4dea3071-ab6b-3ad9-801f-83cb223f547e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214224500 +0000" stop="20261214225500 +0000">
     <title lang="en">Culture Crossroads</title>
-    <desc lang="en">This programme provides information for a multicultural society - we cover interesting topics from various angles such as Japanese local movements and disaster preparedness.</desc>
+    <desc lang="en">Ramune, a descendant of Japanese emigrants to Brazil, is a performer of rakugo, Japan's traditional storytelling. Performing in multiple languages, she helps foreigners experience Japanese culture.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d70d143a-3215-4200-9f26-b940fa35a4ec/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214225500 +0000" stop="20261214230000 +0000">
     <title lang="en">Hello! NHK World-Japan</title>
-    <desc lang="en">We introduce the contents and activities of NHK World-Japan to make the channel and its programmes known to more people - this is the window of the station to the world!</desc>
+    <desc lang="en">We introduce the contents and activities of NHK World-Japan to make the station and programmes known to more people all over the world. This is the window of the station to the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aa70a920-d0c2-4c13-b5fa-06024697c192/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214230000 +0000" stop="20261214233000 +0000">
@@ -20878,7 +20797,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214233000 +0000" stop="20261215000000 +0000">
     <title lang="en">Hometown Stories</title>
-    <desc lang="en">Stories about people, stories about life - intimate portraits of people from around Japan, each leading diverse lives while enriching the lives of others.</desc>
+    <desc lang="en">Every 20 years, Ise Jingu, Japan's most sacred shrine, is rebuilt from the ground up using special timber during a festive ceremony. What does this 500-year-old ritual mean to the local community?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ce39dc5a-7eb7-43f5-b15b-8b2abe1e555d/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215000000 +0000" stop="20261215003000 +0000">
@@ -20888,8 +20807,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215003000 +0000" stop="20261215010000 +0000">
     <title lang="en">Journeys in Japan</title>
-    <desc lang="en">Explore a different side of Japan by meeting the locals and discovering traditions and cultures not usually found in guidebooks!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eca432c6-6b8c-498d-8f8d-af1d9dec2691/cover"/>
+    <desc lang="en">David Wells visits remote Awashima, an island in the sea of Japan, to discover a place shaped by harsh nature, community spirit, and prayer. He meets fishermen, farmers, and students tending horses.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/adcb0537-48f2-4cd8-90a9-163d0ea15119/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215010000 +0000" stop="20261215013000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -20898,8 +20817,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215013000 +0000" stop="20261215020000 +0000">
     <title lang="en">Dining with the Chef</title>
-    <desc lang="en">Traditional techniques and resourceful recipes as Chefs Saito and Rika present their unique approaches to cooking delicious Japanese food!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/58285b2c-8063-4a03-9e7f-081cdf3d3b3c/cover"/>
+    <desc lang="en">Traditional techniques and resourceful recipes! Chefs Saito, Rika, and a lineup of master chefs share their unique approaches to Japanese cooking.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4d406e48-c700-470e-8ef1-9af444797bfa/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215020000 +0000" stop="20261215023000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -20908,7 +20827,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215023000 +0000" stop="20261215030000 +0000">
     <title lang="en">Document 72 Hours</title>
-    <desc lang="en">This is an unusual series that explores human dramas through chance encounters with ordinary people at selected locations.</desc>
+    <desc lang="en">Half of the residents of a university dorm in Oita Prefecture are from outside Japan. Students cook food, bathe communally and stay up chatting. We learn about their friendships and frustrations.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/20bce6bc-280f-428a-baa4-a66a3d2ff8c5/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215030000 +0000" stop="20261215033000 +0000">
@@ -20918,7 +20837,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215033000 +0000" stop="20261215040000 +0000">
     <title lang="en">Medical Frontiers</title>
-    <desc lang="en">From prevention to cure, the groundbreaking world of Japanese medical technology and healthcare! This programme offers tips for superfoods and easy exercises for a healthy lifestyle.</desc>
+    <desc lang="en">Faecal microbiota transplantation transfers gut bacteria from a healthy donor's stool into a patient's colon. It is being explored as a treatment for ulcerative colitis, Parkinson's disease and ADHD.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f3b1574c-a3ce-4bf8-92e2-7c744cb20682/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215040000 +0000" stop="20261215043000 +0000">
@@ -20928,17 +20847,17 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215043000 +0000" stop="20261215044500 +0000">
     <title lang="en">Activate Your Japanese!</title>
-    <desc lang="en">Learn how to make the most of your Japanese skills - watch our drama that features useful communication strategies, our snappy videos about onomatopoeia, and our documentaries on 'senpai' in Japan.</desc>
+    <desc lang="en">Learn how to make the most of your Japanese skills. Watch our drama that features useful communication strategies, our snappy videos about onomatopoeia, and our documentaries on 'senpai' in Japan.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/102d5544-af2d-31f9-b4cd-91518c2cd55a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215044500 +0000" stop="20261215045500 +0000">
     <title lang="en">Dig More Japan!</title>
-    <desc lang="en">This show introduces NHK World's many attractive programmes in fun short videos - the clips will also be introduced on social media to meet the needs of people who are interested in Japan.</desc>
+    <desc lang="en">Coffee can calm you, or it can give you sheer joy. Dig a little deeper, hearing stories told over a piping hot cup of coffee.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d9aad350-a847-470a-a2d5-c666d5b2a5d1/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215045500 +0000" stop="20261215050000 +0000">
     <title lang="en">Dining with the Chef mini</title>
-    <desc lang="en">Traditional techniques and resourceful recipes in just five minutes as Chefs Saito and Rika present their unique approaches to cooking delicious Japanese food!</desc>
+    <desc lang="en">Featured recipe: Cherry Blossom-shaped Crab Rice. Learn about Japanese home cooking with Master Chef Saito, based on traditional Japanese cooking techniques in five minutes!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/358efd1d-4458-3f7e-a834-85614835e7c7/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215050000 +0000" stop="20261215053000 +0000">
@@ -20948,8 +20867,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215053000 +0000" stop="20261215060000 +0000">
     <title lang="en">Journeys in Japan</title>
-    <desc lang="en">Explore a different side of Japan by meeting the locals and discovering traditions and cultures not usually found in guidebooks!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/372fc009-7280-4de7-9298-89ccf62d384a/cover"/>
+    <desc lang="en">David Wells visits remote Awashima, an island in the sea of Japan, to discover a place shaped by harsh nature, community spirit, and prayer. He meets fishermen, farmers, and students tending horses.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/adcb0537-48f2-4cd8-90a9-163d0ea15119/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215060000 +0000" stop="20261215063000 +0000">
     <title lang="en">Newsline Asia 24</title>
@@ -20958,8 +20877,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215063000 +0000" stop="20261215070000 +0000">
     <title lang="en">Dining with the Chef</title>
-    <desc lang="en">Traditional techniques and resourceful recipes as Chefs Saito and Rika present their unique approaches to cooking delicious Japanese food!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/28c9b2ea-9d66-45a7-8657-63166c7c8810/cover"/>
+    <desc lang="en">Traditional techniques and resourceful recipes! Chefs Saito, Rika, and a lineup of master chefs share their unique approaches to Japanese cooking.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4d406e48-c700-470e-8ef1-9af444797bfa/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215070000 +0000" stop="20261215073000 +0000">
     <title lang="en">Newsline Asia 24</title>
@@ -20968,7 +20887,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215073000 +0000" stop="20261215080000 +0000">
     <title lang="en">Document 72 Hours</title>
-    <desc lang="en">This is an unusual series that explores human dramas through chance encounters with ordinary people at selected locations.</desc>
+    <desc lang="en">Half of the residents of a university dorm in Oita Prefecture are from outside Japan. Students cook food, bathe communally and stay up chatting. We learn about their friendships and frustrations.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/20bce6bc-280f-428a-baa4-a66a3d2ff8c5/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215080000 +0000" stop="20261215083000 +0000">
@@ -20978,12 +20897,12 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215083000 +0000" stop="20261215084500 +0000">
     <title lang="en">Activate Your Japanese!</title>
-    <desc lang="en">Learn how to make the most of your Japanese skills - watch our drama that features useful communication strategies, our snappy videos about onomatopoeia, and our documentaries on 'senpai' in Japan.</desc>
+    <desc lang="en">Learn how to make the most of your Japanese skills. Watch our drama that features useful communication strategies, our snappy videos about onomatopoeia, and our documentaries on 'senpai' in Japan.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/102d5544-af2d-31f9-b4cd-91518c2cd55a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215084500 +0000" stop="20261215090000 +0000">
     <title lang="en">Bosai: Science That Can Save Your Life</title>
-    <desc lang="en">Japan has a long history of natural disasters - 'Bosai' explores how to overcome them and save lives with the power of science.</desc>
+    <desc lang="en">Road collapses due to disasters can severely hinder rescue and recovery efforts. We'll look at ways to improve road foundations.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/16490f48-827e-4595-84ec-21bb0e26dbc6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215090000 +0000" stop="20261215093000 +0000">
@@ -20993,7 +20912,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215093000 +0000" stop="20261215100000 +0000">
     <title lang="en">Medical Frontiers</title>
-    <desc lang="en">From prevention to cure, the groundbreaking world of Japanese medical technology and healthcare! This programme offers tips for superfoods and easy exercises for a healthy lifestyle.</desc>
+    <desc lang="en">Faecal microbiota transplantation transfers gut bacteria from a healthy donor's stool into a patient's colon. It is being explored as a treatment for ulcerative colitis, Parkinson's disease and ADHD.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f3b1574c-a3ce-4bf8-92e2-7c744cb20682/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215100000 +0000" stop="20261215103000 +0000">
@@ -21003,8 +20922,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215103000 +0000" stop="20261215110000 +0000">
     <title lang="en">Biz Stream</title>
-    <desc lang="en">This upbeat programme combines business and economic news with in-depth feature stories that give you a closer look at the latest trends within Japan and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c424196f-4060-4736-abe7-9a7b3d5a8520/cover"/>
+    <desc lang="en">A Nose for Using Sensors: This episode looks at how AI-powered devices are taking the guesswork out of food and beverage inspections once done using human senses like taste and smell.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5c792281-f5f8-4bba-8899-05380d59e9bc/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215110000 +0000" stop="20261215112800 +0000">
     <title lang="en">Newsroom Tokyo</title>
@@ -21013,17 +20932,17 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215112800 +0000" stop="20261215114300 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">Direct and in-depth. Interviews exploring the minds and motivations of the leaders, visionaries, artists and entrepreneurs who are changing our world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3a093424-96ae-463a-b43f-73b63f8bbea9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215114300 +0000" stop="20261215115500 +0000">
     <title lang="en">Magical Japanese</title>
-    <desc lang="en">We look at the unique world of the Japanese language accompanied with scenes from Japan - many fascinating aspects of Japanese like onomatopoeia are also introduced.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e64b69e-9399-404d-8e44-403952f30c0d/cover"/>
+    <desc lang="en">The Japanese language is rich in words and expressions influenced by nature, history, and culture. This episode looks at words related to snow. Explore the unique culture behind them.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/881c8592-8054-427b-adf4-07a0481e9799/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215115500 +0000" stop="20261215120000 +0000">
     <title lang="en">Easy Japanese</title>
-    <desc lang="en">A new version of Easy Japanese is coming to TV first this time. Learn simple expressions you can put to use whether you're visiting or staying; tune in and start speaking.</desc>
+    <desc lang="en">#3 I'm from Vietnam. / Learn how to say where you're from. The formula is the name of the place, followed by 'kara kimashita'.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4dea3071-ab6b-3ad9-801f-83cb223f547e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215120000 +0000" stop="20261215123000 +0000">
@@ -21033,8 +20952,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215123000 +0000" stop="20261215130000 +0000">
     <title lang="en">Dining with the Chef</title>
-    <desc lang="en">Traditional techniques and resourceful recipes as Chefs Saito and Rika present their unique approaches to cooking delicious Japanese food!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/03065146-0f19-44ef-8566-bc11ff2a2f35/cover"/>
+    <desc lang="en">Traditional techniques and resourceful recipes! Chefs Saito, Rika, and a lineup of master chefs share their unique approaches to Japanese cooking.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4d406e48-c700-470e-8ef1-9af444797bfa/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215130000 +0000" stop="20261215133000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21043,7 +20962,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215133000 +0000" stop="20261215140000 +0000">
     <title lang="en">Document 72 Hours</title>
-    <desc lang="en">This is an unusual series that explores human dramas through chance encounters with ordinary people at selected locations.</desc>
+    <desc lang="en">Half of the residents of a university dorm in Oita Prefecture are from outside Japan. Students cook food, bathe communally and stay up chatting. We learn about their friendships and frustrations.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/20bce6bc-280f-428a-baa4-a66a3d2ff8c5/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215140000 +0000" stop="20261215143000 +0000">
@@ -21053,8 +20972,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215143000 +0000" stop="20261215150000 +0000">
     <title lang="en">Science View</title>
-    <desc lang="en">Science for our future - we look at the cutting-edge research, innovations and technology being created by Japanese scientists and engineers.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f32f65ea-8ca0-4196-8385-6f7f4e9f57dc/cover"/>
+    <desc lang="en">Hydrogels are not quite solid nor liquid. Once unusably fragile, newer stronger ones hold great promise. Plus, biomimicry at the molecular level.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9d50c9c6-b68e-41c1-bd79-e5a4724ca4d0/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215150000 +0000" stop="20261215153000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21063,8 +20982,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215153000 +0000" stop="20261215160000 +0000">
     <title lang="en">Journeys in Japan</title>
-    <desc lang="en">Explore a different side of Japan by meeting the locals and discovering traditions and cultures not usually found in guidebooks!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/13b30c92-6e64-4991-953e-421d1799cad2/cover"/>
+    <desc lang="en">David Wells visits remote Awashima, an island in the sea of Japan, to discover a place shaped by harsh nature, community spirit, and prayer. He meets fishermen, farmers, and students tending horses.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/adcb0537-48f2-4cd8-90a9-163d0ea15119/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215160000 +0000" stop="20261215163000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21073,17 +20992,17 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215163000 +0000" stop="20261215164500 +0000">
     <title lang="en">Activate Your Japanese!</title>
-    <desc lang="en">Learn how to make the most of your Japanese skills - watch our drama that features useful communication strategies, our snappy videos about onomatopoeia, and our documentaries on 'senpai' in Japan.</desc>
+    <desc lang="en">Learn how to make the most of your Japanese skills. Watch our drama that features useful communication strategies, our snappy videos about onomatopoeia, and our documentaries on 'senpai' in Japan.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/102d5544-af2d-31f9-b4cd-91518c2cd55a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215164500 +0000" stop="20261215165500 +0000">
     <title lang="en">Dig More Japan!</title>
-    <desc lang="en">This show introduces NHK World's many attractive programmes in fun short videos - the clips will also be introduced on social media to meet the needs of people who are interested in Japan.</desc>
+    <desc lang="en">Coffee can calm you, or it can give you sheer joy. Dig a little deeper, hearing stories told over a piping hot cup of coffee.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d9aad350-a847-470a-a2d5-c666d5b2a5d1/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215165500 +0000" stop="20261215170000 +0000">
     <title lang="en">Dining with the Chef mini</title>
-    <desc lang="en">Traditional techniques and resourceful recipes in just five minutes as Chefs Saito and Rika present their unique approaches to cooking delicious Japanese food!</desc>
+    <desc lang="en">Featured recipe: Cherry Blossom-shaped Crab Rice. Learn about Japanese home cooking with Master Chef Saito, based on traditional Japanese cooking techniques in five minutes!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/358efd1d-4458-3f7e-a834-85614835e7c7/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215170000 +0000" stop="20261215173000 +0000">
@@ -21093,8 +21012,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215173000 +0000" stop="20261215180000 +0000">
     <title lang="en">Dining with the Chef</title>
-    <desc lang="en">Traditional techniques and resourceful recipes as Chefs Saito and Rika present their unique approaches to cooking delicious Japanese food!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7eb79f68-6dee-4290-8be0-3d346985062d/cover"/>
+    <desc lang="en">Traditional techniques and resourceful recipes! Chefs Saito, Rika, and a lineup of master chefs share their unique approaches to Japanese cooking.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4d406e48-c700-470e-8ef1-9af444797bfa/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215180000 +0000" stop="20261215182800 +0000">
     <title lang="en">Newsroom Tokyo</title>
@@ -21103,27 +21022,27 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215182800 +0000" stop="20261215184300 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">Direct and in-depth. Interviews exploring the minds and motivations of the leaders, visionaries, artists and entrepreneurs who are changing our world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3a093424-96ae-463a-b43f-73b63f8bbea9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215184300 +0000" stop="20261215185500 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0213c89e-be33-4688-bfb2-2cf738ede4d5/cover"/>
+    <title lang="en">Brown Gold</title>
+    <desc lang="en">Using traditional wooden barrels, a soy sauce brewer developed its own original flavour, breathing new life into the world of Japanese soy sauce.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/0c0e9a9b-17c6-445f-95b4-6fc09ca355f8/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215185500 +0000" stop="20261215190000 +0000">
     <title lang="en">Ukiyo-e Edo-Life</title>
-    <desc lang="en">Centuries ago, Tokyo was known as Edo - more than a million people enjoyed life in this city, and they live on in ukiyo-e woodblock prints. Take a deep dive into ukiyo-e and explore old Tokyo's soul.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/15bda332-b30a-4972-88db-694ff7ca225c/cover"/>
+    <desc lang="en">At dusk in summer, a woman is absorbed in reading a letter. This chic lady is actually an advertisement model for Mitsui Echigoya, one of the top kimono fabric stores in Edo.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d0cf7e47-28c7-4840-8424-b5ad8ee1c01d/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215190000 +0000" stop="20261215193000 +0000">
     <title lang="en">Today's Close-Up</title>
-    <desc lang="en">Dig deeper into current affairs with cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/552b48c9-9727-4443-b7f6-72b5c8fd82a3/cover"/>
+    <desc lang="en">Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a9b3add2-deaf-41bb-a04d-a51e348d8ec0/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215193000 +0000" stop="20261215200000 +0000">
     <title lang="en">Document 72 Hours</title>
-    <desc lang="en">This is an unusual series that explores human dramas through chance encounters with ordinary people at selected locations.</desc>
+    <desc lang="en">Half of the residents of a university dorm in Oita Prefecture are from outside Japan. Students cook food, bathe communally and stay up chatting. We learn about their friendships and frustrations.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/20bce6bc-280f-428a-baa4-a66a3d2ff8c5/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215200000 +0000" stop="20261215203000 +0000">
@@ -21133,8 +21052,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215203000 +0000" stop="20261215210000 +0000">
     <title lang="en">Science View</title>
-    <desc lang="en">Science for our future - we look at the cutting-edge research, innovations and technology being created by Japanese scientists and engineers.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/37bea516-83c3-4223-a2e7-1737d1c1339f/cover"/>
+    <desc lang="en">Hydrogels are not quite solid nor liquid. Once unusably fragile, newer stronger ones hold great promise. Plus, biomimicry at the molecular level.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9d50c9c6-b68e-41c1-bd79-e5a4724ca4d0/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215210000 +0000" stop="20261215213000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21143,8 +21062,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215213000 +0000" stop="20261215220000 +0000">
     <title lang="en">Journeys in Japan</title>
-    <desc lang="en">Explore a different side of Japan by meeting the locals and discovering traditions and cultures not usually found in guidebooks!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/43df4ea9-af9a-49fe-b1ef-938ad51440a4/cover"/>
+    <desc lang="en">David Wells visits remote Awashima, an island in the sea of Japan, to discover a place shaped by harsh nature, community spirit, and prayer. He meets fishermen, farmers, and students tending horses.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/adcb0537-48f2-4cd8-90a9-163d0ea15119/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215220000 +0000" stop="20261215223000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21153,8 +21072,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215223000 +0000" stop="20261215230000 +0000">
     <title lang="en">Dining with the Chef</title>
-    <desc lang="en">Traditional techniques and resourceful recipes as Chefs Saito and Rika present their unique approaches to cooking delicious Japanese food!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5302fe3e-306d-4149-8fff-eb4c0021997b/cover"/>
+    <desc lang="en">Traditional techniques and resourceful recipes! Chefs Saito, Rika, and a lineup of master chefs share their unique approaches to Japanese cooking.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4d406e48-c700-470e-8ef1-9af444797bfa/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215230000 +0000" stop="20261215233000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21163,17 +21082,17 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215233000 +0000" stop="20261215234500 +0000">
     <title lang="en">Activate Your Japanese!</title>
-    <desc lang="en">Learn how to make the most of your Japanese skills - watch our drama that features useful communication strategies, our snappy videos about onomatopoeia, and our documentaries on 'senpai' in Japan.</desc>
+    <desc lang="en">Learn how to make the most of your Japanese skills. Watch our drama that features useful communication strategies, our snappy videos about onomatopoeia, and our documentaries on 'senpai' in Japan.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/102d5544-af2d-31f9-b4cd-91518c2cd55a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215234500 +0000" stop="20261215235500 +0000">
     <title lang="en">Dig More Japan!</title>
-    <desc lang="en">This show introduces NHK World's many attractive programmes in fun short videos - the clips will also be introduced on social media to meet the needs of people who are interested in Japan.</desc>
+    <desc lang="en">Coffee can calm you, or it can give you sheer joy. Dig a little deeper, hearing stories told over a piping hot cup of coffee.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d9aad350-a847-470a-a2d5-c666d5b2a5d1/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261215235500 +0000" stop="20261216000000 +0000">
     <title lang="en">Dining with the Chef mini</title>
-    <desc lang="en">Traditional techniques and resourceful recipes in just five minutes as Chefs Saito and Rika present their unique approaches to cooking delicious Japanese food!</desc>
+    <desc lang="en">Featured recipe: Cherry Blossom-shaped Crab Rice. Learn about Japanese home cooking with Master Chef Saito, based on traditional Japanese cooking techniques in five minutes!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/358efd1d-4458-3f7e-a834-85614835e7c7/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216000000 +0000" stop="20261216003000 +0000">
@@ -21183,8 +21102,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216003000 +0000" stop="20261216010000 +0000">
     <title lang="en">Dive in Tokyo</title>
-    <desc lang="en">Tokyo: a place where both tradition and the latest trends coexist. Join us on a journey to historic old towns and encounter many fun surprises along the way!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c635bb5-bac7-402f-8905-f61e514bb6ed/cover"/>
+    <desc lang="en">The Asakusabashi neighbourhood developed along the approach to Asakusa. We trace its evolution from a wholesale district for dolls into a hub of handicrafts, taking in riverside views along the way.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/94fdf2a6-64da-4536-b5b9-a81604b3fdb5/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216010000 +0000" stop="20261216013000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21193,12 +21112,12 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216013000 +0000" stop="20261216014500 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">In February 2026, Fujikura Dai's opera about the celebrated ukiyo-e artist Hokusai premiered in Scotland to great acclaim. He talks about his inspiration and the passion he pours into his music.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f9b65064-675a-4805-b5be-242ab167faca/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216014500 +0000" stop="20261216020000 +0000">
     <title lang="en">Japan's Top Inventions</title>
-    <desc lang="en">The stories and secrets behind world-renowned Japanese products revealed through interviews and reenactments - join our reporter for an exciting behind-the-scenes look at Japanese craftsmanship.</desc>
+    <desc lang="en">Discover the stories behind renowned Japanese products alongside our reporter. This time: portable foetal monitors.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/074f52d0-0ced-4f80-ac46-1e46781a75c6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216020000 +0000" stop="20261216023000 +0000">
@@ -21208,7 +21127,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216023000 +0000" stop="20261216030000 +0000">
     <title lang="en">Frontrunners</title>
-    <desc lang="en">This show highlights professionals at the very forefront of their fields - we showcase their amazing work, discover their motivations, and learn about the challenges they face in the future.</desc>
+    <desc lang="en">Health tech entrepreneur Ajima Masumi has developed an app to analyse the condition of children with developmental disorders, aiming to help them reach their potential regardless of their background.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a404afa7-d4dc-43e3-8ae9-112ddecc934c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216030000 +0000" stop="20261216033000 +0000">
@@ -21218,8 +21137,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216033000 +0000" stop="20261216040000 +0000">
     <title lang="en">Science View</title>
-    <desc lang="en">Science for our future - we look at the cutting-edge research, innovations and technology being created by Japanese scientists and engineers.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/023bd3cb-f3ca-45c9-aa28-2510af2a69b3/cover"/>
+    <desc lang="en">Hydrogels are not quite solid nor liquid. Once unusably fragile, newer stronger ones hold great promise. Plus, biomimicry at the molecular level.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9d50c9c6-b68e-41c1-bd79-e5a4724ca4d0/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216040000 +0000" stop="20261216043000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21227,9 +21146,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/12c3fdd2-7125-4b8c-9734-30468fbc718d/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216043000 +0000" stop="20261216050000 +0000">
-    <title lang="en">Eyes of the Soul</title>
-    <desc lang="en">Itako are mediums who convey the words of the dead. It's been a livelihood for women with visual disabilities for centuries. We meet 93-year-old Nakamura Take, said to be the last fully blind itako.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/53ec7f7c-1d36-4143-ac6e-2bfa0935440d/cover"/>
+    <title lang="en">Japan Delish</title>
+    <desc lang="en">Ever heard of an-pan?! From fruit sandwiches to curry-filled delights, Japanese bread is full of delicious surprises!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e6d82f01-11e5-4704-b549-dc8207865db9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216050000 +0000" stop="20261216053000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21238,8 +21157,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216053000 +0000" stop="20261216060000 +0000">
     <title lang="en">Dive in Tokyo</title>
-    <desc lang="en">Tokyo: a place where both tradition and the latest trends coexist. Join us on a journey to historic old towns and encounter many fun surprises along the way!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c635bb5-bac7-402f-8905-f61e514bb6ed/cover"/>
+    <desc lang="en">The Asakusabashi neighbourhood developed along the approach to Asakusa. We trace its evolution from a wholesale district for dolls into a hub of handicrafts, taking in riverside views along the way.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/94fdf2a6-64da-4536-b5b9-a81604b3fdb5/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216060000 +0000" stop="20261216063000 +0000">
     <title lang="en">Newsline Asia 24</title>
@@ -21248,12 +21167,12 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216063000 +0000" stop="20261216064500 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">In February 2026, Fujikura Dai's opera about the celebrated ukiyo-e artist Hokusai premiered in Scotland to great acclaim. He talks about his inspiration and the passion he pours into his music.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f9b65064-675a-4805-b5be-242ab167faca/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216064500 +0000" stop="20261216070000 +0000">
     <title lang="en">Japan's Top Inventions</title>
-    <desc lang="en">The stories and secrets behind world-renowned Japanese products revealed through interviews and reenactments - join our reporter for an exciting behind-the-scenes look at Japanese craftsmanship.</desc>
+    <desc lang="en">Discover the stories behind renowned Japanese products alongside our reporter. This time: portable foetal monitors.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/074f52d0-0ced-4f80-ac46-1e46781a75c6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216070000 +0000" stop="20261216073000 +0000">
@@ -21263,7 +21182,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216073000 +0000" stop="20261216080000 +0000">
     <title lang="en">Frontrunners</title>
-    <desc lang="en">This show highlights professionals at the very forefront of their fields - we showcase their amazing work, discover their motivations, and learn about the challenges they face in the future.</desc>
+    <desc lang="en">Health tech entrepreneur Ajima Masumi has developed an app to analyse the condition of children with developmental disorders, aiming to help them reach their potential regardless of their background.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a404afa7-d4dc-43e3-8ae9-112ddecc934c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216080000 +0000" stop="20261216083000 +0000">
@@ -21272,9 +21191,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/d252838d-ae6e-4a48-8d17-81628ecc0733/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216083000 +0000" stop="20261216090000 +0000">
-    <title lang="en">Eyes of the Soul</title>
-    <desc lang="en">Itako are mediums who convey the words of the dead. It's been a livelihood for women with visual disabilities for centuries. We meet 93-year-old Nakamura Take, said to be the last fully blind itako.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/80cac1c9-da1f-4aaa-ad53-5b31ef69f37a/cover"/>
+    <title lang="en">Japan Delish</title>
+    <desc lang="en">Curry rice, one of Japan's most iconic national dishes. Why is this dish born in India so beloved by the Japanese?</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6387c13c-4a02-3ce0-9c5a-117a96d5f073/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216090000 +0000" stop="20261216093000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21283,8 +21202,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216093000 +0000" stop="20261216100000 +0000">
     <title lang="en">Science View</title>
-    <desc lang="en">Science for our future - we look at the cutting-edge research, innovations and technology being created by Japanese scientists and engineers.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/418bc7ab-fa4f-478f-b6e0-5d5a2313bf5e/cover"/>
+    <desc lang="en">Hydrogels are not quite solid nor liquid. Once unusably fragile, newer stronger ones hold great promise. Plus, biomimicry at the molecular level.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9d50c9c6-b68e-41c1-bd79-e5a4724ca4d0/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216100000 +0000" stop="20261216103000 +0000">
     <title lang="en">NHK News 7</title>
@@ -21293,17 +21212,17 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216103000 +0000" stop="20261216104500 +0000">
     <title lang="en">Bosai: Science That Can Save Your Life</title>
-    <desc lang="en">Japan has a long history of natural disasters - 'Bosai' explores how to overcome them and save lives with the power of science.</desc>
+    <desc lang="en">Road collapses due to disasters can severely hinder rescue and recovery efforts. We'll look at ways to improve road foundations.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/16490f48-827e-4595-84ec-21bb0e26dbc6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216104500 +0000" stop="20261216105500 +0000">
-    <title lang="en">Impacts</title>
-    <desc lang="en">The entire Earth is affected by climate change occurring with a greater speed and scale than ever before - this programme uses scientific data and the latest findings to raise awareness on its impact.</desc>
+    <title lang="en">Impacts: Climates Change the World</title>
+    <desc lang="en">What happens to lake water when it no longer freezes in winter? Detailed records of a 'divine' freezing phenomenon of Lake Suwa in Japan have been kept for 580 years, but since 2018 it has not frozen.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/de4af7f6-fecd-42b0-993c-4b24f7510a19/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216105500 +0000" stop="20261216110000 +0000">
-    <title lang="en">Time-Lapse Japan</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
+    <title lang="en">Tosa</title>
+    <desc lang="en">The world's thinnest washi (traditional paper) is just 0.03 mm thick but tough, and is used to restore cultural artifacts. See Tosa's natural landscape and washi artisans at work, in time-lapse.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a5995810-1c90-4201-81f9-08f350141ae9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216110000 +0000" stop="20261216112800 +0000">
@@ -21313,18 +21232,18 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216112800 +0000" stop="20261216114300 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">Fujimoto Akio's film 'Lost Land,' about Rohingya siblings in a refugee camp who embark on a perilous journey, was honoured at the 2025 Venice Film Festival. He talks about his passion for filmmaking.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/93ec349e-d7e6-43e8-975b-cfe5225af622/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216114300 +0000" stop="20261216115500 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8f1f0b6b-bac0-4a00-846a-7a96e99b5944/cover"/>
+    <title lang="en">Living Through Fire</title>
+    <desc lang="en">Tokyo's oldest izakaya, with its traditional fare and lucky cats, surviving war and pandemic, has been a place to feel at ease for over 100 years.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/251f3722-c83f-470b-9817-05bf081418d0/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216115500 +0000" stop="20261216120000 +0000">
     <title lang="en">Ukiyo-e Edo-Life</title>
-    <desc lang="en">Centuries ago, Tokyo was known as Edo - more than a million people enjoyed life in this city, and they live on in ukiyo-e woodblock prints. Take a deep dive into ukiyo-e and explore old Tokyo's soul.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d00ead12-e6ea-4360-a5b9-52141035840c/cover"/>
+    <desc lang="en">At dusk in summer, a woman is absorbed in reading a letter. This chic lady is actually an advertisement model for Mitsui Echigoya, one of the top kimono fabric stores in Edo.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2d1d676b-97ce-4cdd-8c3f-33088e49ede7/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216120000 +0000" stop="20261216123000 +0000">
     <title lang="en">Newsroom Tokyo</title>
@@ -21333,12 +21252,12 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216123000 +0000" stop="20261216124500 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">In February 2026, Fujikura Dai's opera about the celebrated ukiyo-e artist Hokusai premiered in Scotland to great acclaim. He talks about his inspiration and the passion he pours into his music.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f9b65064-675a-4805-b5be-242ab167faca/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216124500 +0000" stop="20261216130000 +0000">
     <title lang="en">Japan's Top Inventions</title>
-    <desc lang="en">The stories and secrets behind world-renowned Japanese products revealed through interviews and reenactments - join our reporter for an exciting behind-the-scenes look at Japanese craftsmanship.</desc>
+    <desc lang="en">Discover the stories behind renowned Japanese products alongside our reporter. This time: portable foetal monitors.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/074f52d0-0ced-4f80-ac46-1e46781a75c6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216130000 +0000" stop="20261216133000 +0000">
@@ -21348,7 +21267,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216133000 +0000" stop="20261216140000 +0000">
     <title lang="en">Frontrunners</title>
-    <desc lang="en">This show highlights professionals at the very forefront of their fields - we showcase their amazing work, discover their motivations, and learn about the challenges they face in the future.</desc>
+    <desc lang="en">Health tech entrepreneur Ajima Masumi has developed an app to analyse the condition of children with developmental disorders, aiming to help them reach their potential regardless of their background.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a404afa7-d4dc-43e3-8ae9-112ddecc934c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216140000 +0000" stop="20261216143000 +0000">
@@ -21368,8 +21287,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216153000 +0000" stop="20261216160000 +0000">
     <title lang="en">Dive in Tokyo</title>
-    <desc lang="en">Tokyo: a place where both tradition and the latest trends coexist. Join us on a journey to historic old towns and encounter many fun surprises along the way!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c635bb5-bac7-402f-8905-f61e514bb6ed/cover"/>
+    <desc lang="en">The Asakusabashi neighbourhood developed along the approach to Asakusa. We trace its evolution from a wholesale district for dolls into a hub of handicrafts, taking in riverside views along the way.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/94fdf2a6-64da-4536-b5b9-a81604b3fdb5/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216160000 +0000" stop="20261216163000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21377,9 +21296,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/ea312b7e-c1d9-4c81-81c1-184f7e00da58/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216163000 +0000" stop="20261216170000 +0000">
-    <title lang="en">Eyes of the Soul</title>
-    <desc lang="en">Itako are mediums who convey the words of the dead. It's been a livelihood for women with visual disabilities for centuries. We meet 93-year-old Nakamura Take, said to be the last fully blind itako.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c0563233-4fdd-469a-ad00-832ef4a4766f/cover"/>
+    <title lang="en">Japan Delish</title>
+    <desc lang="en">Ever heard of an-pan?! From fruit sandwiches to curry-filled delights, Japanese bread is full of delicious surprises!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e6d82f01-11e5-4704-b549-dc8207865db9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216170000 +0000" stop="20261216173000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21388,12 +21307,12 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216173000 +0000" stop="20261216174500 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">In February 2026, Fujikura Dai's opera about the celebrated ukiyo-e artist Hokusai premiered in Scotland to great acclaim. He talks about his inspiration and the passion he pours into his music.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f9b65064-675a-4805-b5be-242ab167faca/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216174500 +0000" stop="20261216180000 +0000">
     <title lang="en">Japan's Top Inventions</title>
-    <desc lang="en">The stories and secrets behind world-renowned Japanese products revealed through interviews and reenactments - join our reporter for an exciting behind-the-scenes look at Japanese craftsmanship.</desc>
+    <desc lang="en">Discover the stories behind renowned Japanese products alongside our reporter. This time: portable foetal monitors.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/074f52d0-0ced-4f80-ac46-1e46781a75c6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216180000 +0000" stop="20261216182800 +0000">
@@ -21403,27 +21322,27 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216182800 +0000" stop="20261216184300 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">Fujimoto Akio's film 'Lost Land,' about Rohingya siblings in a refugee camp who embark on a perilous journey, was honoured at the 2025 Venice Film Festival. He talks about his passion for filmmaking.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/93ec349e-d7e6-43e8-975b-cfe5225af622/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216184300 +0000" stop="20261216185500 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/afaad028-0f39-45ff-bb00-97e94c094765/cover"/>
+    <title lang="en">Tokyo Bay Tsukudani</title>
+    <desc lang="en">Nori tsukudani, a popular topping in rice-loving Japan. Made with local nori from Tokyo Bay, it's a taste and tradition preserved for over 100 years.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b4bbc6ca-9b3c-451a-bf63-91b4fcc049fb/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216185500 +0000" stop="20261216190000 +0000">
     <title lang="en">Ukiyo-e Edo-Life</title>
-    <desc lang="en">Centuries ago, Tokyo was known as Edo - more than a million people enjoyed life in this city, and they live on in ukiyo-e woodblock prints. Take a deep dive into ukiyo-e and explore old Tokyo's soul.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c972159a-fc3d-4abd-ac81-77a581e1fc17/cover"/>
+    <desc lang="en">With its splendid branches and white plum blossoms, this famous painting is known for captivating Van Gogh. Discover why people were able to tell this was a specific tree at Kameido Umeyashiki.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/036c1052-37a0-487e-9e6d-5859c1b34c2b/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216190000 +0000" stop="20261216193000 +0000">
-    <title lang="en">Science View</title>
-    <desc lang="en">Science for our future - we look at the cutting-edge research, innovations and technology being created by Japanese scientists and engineers.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f71d4be8-bf69-449b-a79a-229dadcac514/cover"/>
+    <title lang="en">Biz Stream</title>
+    <desc lang="en">A Nose for Using Sensors: This episode looks at how AI-powered devices are taking the guesswork out of food and beverage inspections once done using human senses like taste and smell.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5c792281-f5f8-4bba-8899-05380d59e9bc/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216193000 +0000" stop="20261216200000 +0000">
     <title lang="en">Frontrunners</title>
-    <desc lang="en">This show highlights professionals at the very forefront of their fields - we showcase their amazing work, discover their motivations, and learn about the challenges they face in the future.</desc>
+    <desc lang="en">Health tech entrepreneur Ajima Masumi has developed an app to analyse the condition of children with developmental disorders, aiming to help them reach their potential regardless of their background.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a404afa7-d4dc-43e3-8ae9-112ddecc934c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216200000 +0000" stop="20261216203000 +0000">
@@ -21443,8 +21362,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216213000 +0000" stop="20261216220000 +0000">
     <title lang="en">Dive in Tokyo</title>
-    <desc lang="en">Tokyo: a place where both tradition and the latest trends coexist. Join us on a journey to historic old towns and encounter many fun surprises along the way!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c635bb5-bac7-402f-8905-f61e514bb6ed/cover"/>
+    <desc lang="en">The Asakusabashi neighbourhood developed along the approach to Asakusa. We trace its evolution from a wholesale district for dolls into a hub of handicrafts, taking in riverside views along the way.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/94fdf2a6-64da-4536-b5b9-a81604b3fdb5/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216220000 +0000" stop="20261216223000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21453,12 +21372,12 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216223000 +0000" stop="20261216224500 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">In February 2026, Fujikura Dai's opera about the celebrated ukiyo-e artist Hokusai premiered in Scotland to great acclaim. He talks about his inspiration and the passion he pours into his music.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f9b65064-675a-4805-b5be-242ab167faca/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216224500 +0000" stop="20261216230000 +0000">
     <title lang="en">Japan's Top Inventions</title>
-    <desc lang="en">The stories and secrets behind world-renowned Japanese products revealed through interviews and reenactments - join our reporter for an exciting behind-the-scenes look at Japanese craftsmanship.</desc>
+    <desc lang="en">Discover the stories behind renowned Japanese products alongside our reporter. This time: portable foetal monitors.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/074f52d0-0ced-4f80-ac46-1e46781a75c6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216230000 +0000" stop="20261216233000 +0000">
@@ -21467,9 +21386,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/8ac57d58-7f2d-4b5b-b249-8a1d65bee710/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261216233000 +0000" stop="20261217000000 +0000">
-    <title lang="en">Eyes of the Soul</title>
-    <desc lang="en">Itako are mediums who convey the words of the dead. It's been a livelihood for women with visual disabilities for centuries. We meet 93-year-old Nakamura Take, said to be the last fully blind itako.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/acd052e0-feda-4e40-bf9e-4255e2d6304f/cover"/>
+    <title lang="en">Japan Delish</title>
+    <desc lang="en">Curry rice, one of Japan's most iconic national dishes. Why is this dish born in India so beloved by the Japanese?</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6387c13c-4a02-3ce0-9c5a-117a96d5f073/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217000000 +0000" stop="20261217003000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21478,8 +21397,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217003000 +0000" stop="20261217010000 +0000">
     <title lang="en">Today's Close-Up</title>
-    <desc lang="en">Dig deeper into current affairs with cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7175d1e7-1c5e-426c-b88e-56b6e3f59d24/cover"/>
+    <desc lang="en">Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a7de60b8-e84b-429c-9c1b-e67bb13e6012/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217010000 +0000" stop="20261217013000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21488,7 +21407,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217013000 +0000" stop="20261217020000 +0000">
     <title lang="en">Core Kyoto</title>
-    <desc lang="en">The timeless heart of Japan's ancient capital - against its rich backdrop of culture and tradition, today's Kyoto continues to innovate and inspire.</desc>
+    <desc lang="en">New footwear styles are gaining traction in Kyoto, home of the kimono. Age-old techniques are used to create geta sandals for healthy feet and leather shoes that suit Japanese and Western attire.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f750f89c-a552-4675-a08b-4a1e0ed5fc7c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217020000 +0000" stop="20261217023000 +0000">
@@ -21498,8 +21417,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217023000 +0000" stop="20261217030000 +0000">
     <title lang="en">Japanology Plus</title>
-    <desc lang="en">Deep dives into cultural phenomena with Peter Barakan, a bilingual British broadcaster based in Japan since 1974 - Peter discovers something new about Japan in every episode.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c030bd6-2a23-4884-b7e8-6c4a8323b17b/cover"/>
+    <desc lang="en">Deep dives into cultural phenomena with Peter Barakan, a bilingual British broadcaster based in Japan since 1974. Each time, Peter himself discovers something new about Japan.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b85a381a-b1fa-4643-9b9f-f0c946ba8e23/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217030000 +0000" stop="20261217033000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21518,7 +21437,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217043000 +0000" stop="20261217050000 +0000">
     <title lang="en">Backstage Japan</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
+    <desc lang="en">Sediment layers from a lake in western Japan provide scientists around the world with a window into the distant past. Discover the secrets behind this one-of-a-kind time machine.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/884de27a-25a6-4095-a28b-84e7fbed57a6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217050000 +0000" stop="20261217053000 +0000">
@@ -21528,8 +21447,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217053000 +0000" stop="20261217060000 +0000">
     <title lang="en">Today's Close-Up</title>
-    <desc lang="en">Dig deeper into current affairs with cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a8691f42-45af-40d7-9c9e-e165bc41aff8/cover"/>
+    <desc lang="en">Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/cf829427-2705-44c4-88e0-4a3337544886/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217060000 +0000" stop="20261217063000 +0000">
     <title lang="en">Newsline Asia 24</title>
@@ -21538,7 +21457,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217063000 +0000" stop="20261217070000 +0000">
     <title lang="en">Core Kyoto</title>
-    <desc lang="en">The timeless heart of Japan's ancient capital - against its rich backdrop of culture and tradition, today's Kyoto continues to innovate and inspire.</desc>
+    <desc lang="en">New footwear styles are gaining traction in Kyoto, home of the kimono. Age-old techniques are used to create geta sandals for healthy feet and leather shoes that suit Japanese and Western attire.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f750f89c-a552-4675-a08b-4a1e0ed5fc7c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217070000 +0000" stop="20261217073000 +0000">
@@ -21548,8 +21467,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217073000 +0000" stop="20261217080000 +0000">
     <title lang="en">Japanology Plus</title>
-    <desc lang="en">Deep dives into cultural phenomena with Peter Barakan, a bilingual British broadcaster based in Japan since 1974 - Peter discovers something new about Japan in every episode.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/22b1164e-7dcf-46dc-be7f-fa51901f4eec/cover"/>
+    <desc lang="en">Deep dives into cultural phenomena with Peter Barakan, a bilingual British broadcaster based in Japan since 1974. Each time, Peter himself discovers something new about Japan.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b85a381a-b1fa-4643-9b9f-f0c946ba8e23/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217080000 +0000" stop="20261217083000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21558,7 +21477,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217083000 +0000" stop="20261217090000 +0000">
     <title lang="en">Backstage Japan</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
+    <desc lang="en">Sediment layers from a lake in western Japan provide scientists around the world with a window into the distant past. Discover the secrets behind this one-of-a-kind time machine.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/884de27a-25a6-4095-a28b-84e7fbed57a6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217090000 +0000" stop="20261217093000 +0000">
@@ -21578,8 +21497,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217103000 +0000" stop="20261217110000 +0000">
     <title lang="en">Today's Close-Up</title>
-    <desc lang="en">Dig deeper into current affairs with cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/82e0368f-d2cb-4827-9243-2ab4046686b5/cover"/>
+    <desc lang="en">Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6d0349eb-a2a9-4044-9c2e-0f34d476683a/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217110000 +0000" stop="20261217112800 +0000">
     <title lang="en">Newsroom Tokyo</title>
@@ -21588,18 +21507,18 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217112800 +0000" stop="20261217114300 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">Matsumoto Toshihide delivers toothbrushes to children who fled Myanmar and live in evacuation shelters that lack proper medical facilities. He talks about protecting their lives through oral care.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bafac689-bb82-47b8-b8e7-ca372615ab07/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217114300 +0000" stop="20261217115500 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/87d50ebd-6403-4634-bc9c-0f52ae8a7b21/cover"/>
+    <title lang="en">Brown Gold</title>
+    <desc lang="en">Using traditional wooden barrels, a soy sauce brewer developed its own original flavour, breathing new life into the world of Japanese soy sauce.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/0c0e9a9b-17c6-445f-95b4-6fc09ca355f8/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217115500 +0000" stop="20261217120000 +0000">
     <title lang="en">Ukiyo-e Edo-Life</title>
-    <desc lang="en">Centuries ago, Tokyo was known as Edo - more than a million people enjoyed life in this city, and they live on in ukiyo-e woodblock prints. Take a deep dive into ukiyo-e and explore old Tokyo's soul.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f9ea78dd-c5b1-4e6c-ae29-888b5487b28c/cover"/>
+    <desc lang="en">With its splendid branches and white plum blossoms, this famous painting is known for captivating Van Gogh. Discover why people were able to tell this was a specific tree at Kameido Umeyashiki.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e192fc7b-4652-429b-bacb-3db71c7d7033/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217120000 +0000" stop="20261217123000 +0000">
     <title lang="en">Newsroom Tokyo</title>
@@ -21608,7 +21527,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217123000 +0000" stop="20261217130000 +0000">
     <title lang="en">Core Kyoto</title>
-    <desc lang="en">The timeless heart of Japan's ancient capital - against its rich backdrop of culture and tradition, today's Kyoto continues to innovate and inspire.</desc>
+    <desc lang="en">New footwear styles are gaining traction in Kyoto, home of the kimono. Age-old techniques are used to create geta sandals for healthy feet and leather shoes that suit Japanese and Western attire.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f750f89c-a552-4675-a08b-4a1e0ed5fc7c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217130000 +0000" stop="20261217133000 +0000">
@@ -21618,8 +21537,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217133000 +0000" stop="20261217140000 +0000">
     <title lang="en">Japanology Plus</title>
-    <desc lang="en">Deep dives into cultural phenomena with Peter Barakan, a bilingual British broadcaster based in Japan since 1974 - Peter discovers something new about Japan in every episode.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c20bc115-e3e6-4ada-8e20-988f535d86e2/cover"/>
+    <desc lang="en">Deep dives into cultural phenomena with Peter Barakan, a bilingual British broadcaster based in Japan since 1974. Each time, Peter himself discovers something new about Japan.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b85a381a-b1fa-4643-9b9f-f0c946ba8e23/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217140000 +0000" stop="20261217143000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21628,7 +21547,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217143000 +0000" stop="20261217150000 +0000">
     <title lang="en">Japan Railway Journal</title>
-    <desc lang="en">Go behind the scenes of Japan's amazing railways with interesting facts, new technologies, expert tips, where to go, how to get there and more!</desc>
+    <desc lang="en">Railway Technical Research Institute leads R&amp;D for Japan's railways, from the JR companies to smaller regional lines. See the cutting-edge research that's shaping the future of rail transport.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ed68b4f2-2020-4894-9c13-c9649aad630e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217150000 +0000" stop="20261217153000 +0000">
@@ -21638,8 +21557,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217153000 +0000" stop="20261217160000 +0000">
     <title lang="en">Today's Close-Up</title>
-    <desc lang="en">Dig deeper into current affairs with cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/31c013a9-e216-4120-80c5-e0c46fe2f1a9/cover"/>
+    <desc lang="en">Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/815b423e-16c8-461f-adef-7f947a21d6d1/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217160000 +0000" stop="20261217163000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21648,7 +21567,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217163000 +0000" stop="20261217170000 +0000">
     <title lang="en">Backstage Japan</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
+    <desc lang="en">Sediment layers from a lake in western Japan provide scientists around the world with a window into the distant past. Discover the secrets behind this one-of-a-kind time machine.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/884de27a-25a6-4095-a28b-84e7fbed57a6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217170000 +0000" stop="20261217173000 +0000">
@@ -21658,7 +21577,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217173000 +0000" stop="20261217180000 +0000">
     <title lang="en">Core Kyoto</title>
-    <desc lang="en">The timeless heart of Japan's ancient capital - against its rich backdrop of culture and tradition, today's Kyoto continues to innovate and inspire.</desc>
+    <desc lang="en">New footwear styles are gaining traction in Kyoto, home of the kimono. Age-old techniques are used to create geta sandals for healthy feet and leather shoes that suit Japanese and Western attire.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f750f89c-a552-4675-a08b-4a1e0ed5fc7c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217180000 +0000" stop="20261217182800 +0000">
@@ -21668,28 +21587,28 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217182800 +0000" stop="20261217184300 +0000">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">Matsumoto Toshihide delivers toothbrushes to children who fled Myanmar and live in evacuation shelters that lack proper medical facilities. He talks about protecting their lives through oral care.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bafac689-bb82-47b8-b8e7-ca372615ab07/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217184300 +0000" stop="20261217185500 +0000">
-    <title lang="en">NHK World Selection</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/57b2dc0d-5fed-497d-9b84-344cd0df628a/cover"/>
+    <title lang="en">Tokyo Cut Glass</title>
+    <desc lang="en">Edo Kiriko cut glass techniques, passed from artisan to artisan for over 100 years. More women who now pursue the craft create popular new designs.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/39a45500-50ec-49f0-a963-84c5309680e6/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217185500 +0000" stop="20261217190000 +0000">
     <title lang="en">Ukiyo-e Edo-Life</title>
-    <desc lang="en">Centuries ago, Tokyo was known as Edo - more than a million people enjoyed life in this city, and they live on in ukiyo-e woodblock prints. Take a deep dive into ukiyo-e and explore old Tokyo's soul.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/95abcd59-c5e3-4d25-a229-cdf2975d3c45/cover"/>
+    <desc lang="en">Mornings begin early for fishmongers and vegetable peddlers at Nihonbashi Bridge, and here is a reason. They are not going to bow to the lord's procession. The bustling scene from everyday Edo life.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3048be08-8a79-4dde-81ce-6d76e5387577/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217190000 +0000" stop="20261217193000 +0000">
     <title lang="en">Hometown Stories</title>
-    <desc lang="en">Stories about people, stories about life - intimate portraits of people from around Japan, each leading diverse lives while enriching the lives of others.</desc>
+    <desc lang="en">Every 20 years, Ise Jingu, Japan's most sacred shrine, is rebuilt from the ground up using special timber during a festive ceremony. What does this 500-year-old ritual mean to the local community?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ce39dc5a-7eb7-43f5-b15b-8b2abe1e555d/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217193000 +0000" stop="20261217200000 +0000">
     <title lang="en">Japanology Plus</title>
-    <desc lang="en">Deep dives into cultural phenomena with Peter Barakan, a bilingual British broadcaster based in Japan since 1974 - Peter discovers something new about Japan in every episode.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b30caded-4bde-4600-ae6a-1e4057958b1e/cover"/>
+    <desc lang="en">Deep dives into cultural phenomena with Peter Barakan, a bilingual British broadcaster based in Japan since 1974. Each time, Peter himself discovers something new about Japan.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b85a381a-b1fa-4643-9b9f-f0c946ba8e23/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217200000 +0000" stop="20261217203000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21698,7 +21617,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217203000 +0000" stop="20261217210000 +0000">
     <title lang="en">Japan Railway Journal</title>
-    <desc lang="en">Go behind the scenes of Japan's amazing railways with interesting facts, new technologies, expert tips, where to go, how to get there and more!</desc>
+    <desc lang="en">Railway Technical Research Institute leads R&amp;D for Japan's railways, from the JR companies to smaller regional lines. See the cutting-edge research that's shaping the future of rail transport.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ed68b4f2-2020-4894-9c13-c9649aad630e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217210000 +0000" stop="20261217213000 +0000">
@@ -21708,8 +21627,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217213000 +0000" stop="20261217220000 +0000">
     <title lang="en">Today's Close-Up</title>
-    <desc lang="en">Dig deeper into current affairs with cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/74be574e-f9e0-46a2-bfbe-ce9d9bd98a0e/cover"/>
+    <desc lang="en">Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b7c7f21f-e25c-47c9-b877-3e709778cafa/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217220000 +0000" stop="20261217223000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21718,7 +21637,7 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217223000 +0000" stop="20261217230000 +0000">
     <title lang="en">Core Kyoto</title>
-    <desc lang="en">The timeless heart of Japan's ancient capital - against its rich backdrop of culture and tradition, today's Kyoto continues to innovate and inspire.</desc>
+    <desc lang="en">New footwear styles are gaining traction in Kyoto, home of the kimono. Age-old techniques are used to create geta sandals for healthy feet and leather shoes that suit Japanese and Western attire.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f750f89c-a552-4675-a08b-4a1e0ed5fc7c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217230000 +0000" stop="20261217233000 +0000">
@@ -21728,44 +21647,8 @@
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217233000 +0000" stop="20261218000000 +0000">
     <title lang="en">Backstage Japan</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
+    <desc lang="en">Sediment layers from a lake in western Japan provide scientists around the world with a window into the distant past. Discover the secrets behind this one-of-a-kind time machine.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/884de27a-25a6-4095-a28b-84e7fbed57a6/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261211061000 +0000" stop="20261211062500 +0000">
-    <title lang="en">Pablo</title>
-    <desc lang="en">Mae gan Pablo ei ffordd ei hun o weld y byd, a phan mae o'n hapus mae o'n hoffi fflapio ei freichiau. Palo flaps so much that he flies away and the Book Animals have to track him down.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bccbbebb-9ea0-4222-90fd-a5ba6e992985/cover"/>
-    <episode-num system="xmltv_ns">0.39.0</episode-num>
-    <episode-num system="onscreen">S1E40</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261211062500 +0000" stop="20261211063000 +0000">
-    <title lang="en">New: Blociau Lliw</title>
-    <desc lang="en">Mae Glas yn cwrdd â ffrindiau glas newydd ac yn cael anturiaethau gwych dan y môr ac yn yr awyr. Blue meets new blue friends and enjoys some amazing adventures.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3106533b-dca3-445b-8df2-8f3c95915806/cover"/>
-    <premiere/>
-    <episode-num system="xmltv_ns">1.6.0</episode-num>
-    <episode-num system="onscreen">S2E7</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261211063000 +0000" stop="20261211064500 +0000">
-    <title lang="en">Crawc a'i Ffrindiau</title>
-    <desc lang="en">Mae Dyl yn ennill y fraint o fod yn Chîff am y dydd ac yn penderfynu difetha cerflun Crawc. Dyl wins Chiff's offer of being Chiff for a day and proposes to deface the statue of Crawc.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6c57d5cb-1c08-396c-8234-8f262f5a36dc/cover"/>
-    <episode-num system="xmltv_ns">0.36.0</episode-num>
-    <episode-num system="onscreen">S1E37</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261211064500 +0000" stop="20261211070000 +0000">
-    <title lang="en">Fferm Fach</title>
-    <desc lang="en">Mae Hywel y ffermwr hudol yn dangos Mari yn union o ble mae wyau yn dod wrth iddynt ymweld â Fferm Fach. Hywel the magical farmer shows Mari where eggs come from as they visit Fferm Fach.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e2bb0a50-537c-4fb0-a7d8-e0d6527266f4/cover"/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261211070000 +0000" stop="20261211070500 +0000">
-    <title lang="en">Yr Whws</title>
-    <desc lang="en">Pan mae Wini'n colli ei morthwyl gwichlyd ar yr ynys, mae'r ffrindiau'n ail-droedio'u llwybr ac yn defnyddio eu synhwyrau! Wynona loses her squeaky hammer somewhere on the island!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1a3980c4-f565-4bfd-9c18-02af801725d3/cover"/>
-    <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
   </programme>
 <programme channel="S4C.uk" start="20261211070500 +0000" stop="20261211071500 +0000">
     <title lang="en">Shwshaswyn</title>
@@ -23832,7 +23715,9 @@
 <programme channel="S4C.uk" start="20261217074000 +0000" stop="20261217080000 +0000">
     <title lang="en">Waw! - Aer</title>
     <desc lang="en">Mae Awi a'r criw yn edrych mlaen i ddarganfod mwy am Aer.  Air is the theme, Awi and the 'Waw' crew are excited to learn more.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/81c5d9db-666e-4f44-9d45-027ed5552a78/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/2d10f42c-ab70-4e35-ac4e-11f876dc7317/cover"/>
+    <episode-num system="xmltv_ns">0.9.0</episode-num>
+    <episode-num system="onscreen">S1E10</episode-num>
   </programme>
 <programme channel="S4C.uk" start="20261217080000 +0000" stop="20261217080500 +0000">
     <title lang="en">Brethyn a Fflwff</title>
@@ -24075,7 +23960,9 @@
 <programme channel="S4C.uk" start="20261217171000 +0000" stop="20261217173500 +0000">
     <title lang="en">LEGO® DREAMZzz</title>
     <desc lang="en">Mae'r Cwsgarwyr yn cael trwbwl ffocysu wrth gwblhau y treialon Mesuriadau Asesu Parodrwydd. The dream chasers struggle to stay focused and motivated while competing in the first R.E.M trial.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/de525bf8-b0f3-4b76-8f9f-20eddd18da45/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/98168e91-0726-3186-b344-6e7536cb7a66/cover"/>
+    <episode-num system="xmltv_ns">1.5.0</episode-num>
+    <episode-num system="onscreen">S2E6</episode-num>
   </programme>
 <programme channel="S4C.uk" start="20261217173500 +0000" stop="20261217174500 +0000">
     <title lang="en">Bwystfil</title>
@@ -24146,7 +24033,7 @@
   </programme>
 <programme channel="S4C.uk" start="20261217220000 +0000" stop="20261217223000 +0000">
     <title lang="en">New: Y Byd yn ei Le</title>
-    <desc lang="en">Cyfres wleidyddol sy'n dadansoddi'r diweddara o'r byd gwleidyddol. Political series which analyses the latest from the political world.</desc>
+    <desc lang="en">Mewn rhifyn arbennig, byddwn yn trafod y flwyddyn fawr a fu ac yn edrych ymlaen at beth sydd i ddod yn 2027. We reflect on 2026 in Welsh politics and discuss what is to come in 2027.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1fc95289-e2f6-49ba-adc4-cc9b701f2ab0/cover"/>
     <premiere/>
   </programme>
@@ -24167,7 +24054,9 @@
 <programme channel="S4C.uk" start="20261217233000 +0000" stop="20261218000500 +0000">
     <title lang="en">Codi Hwyl: Yr Alban</title>
     <desc lang="en">Mae Dilwyn a John yn gorfod llogi cwch arall i barhau â'r antur hwylio. Ond a fydd John yn gallu ymdopi â chwch mwy? Dilwyn and John charter a boat to continue their journey in Scotland.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f29eb4c6-fa49-4c4d-ac02-f4b796e2aea8/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e099a7a4-515b-4842-9910-e00ac0d077d3/cover"/>
+    <episode-num system="xmltv_ns">5.0.0</episode-num>
+    <episode-num system="onscreen">S6E1</episode-num>
   </programme>
 <programme channel="STVCentral.uk" start="20261211060000 +0000" stop="20261211100000 +0000">
     <title lang="en">Good Morning Britain</title>
@@ -24229,7 +24118,7 @@
   </programme>
 <programme channel="STVCentral.uk" start="20261211200000 +0000" stop="20261211203000 +0000">
     <title lang="en">Emmerdale</title>
-    <desc lang="en">There is a debate in the Woolpack, while there are concerns for Belle, and Kev imparts some wisdom to Charles</desc>
+    <desc lang="en">Debate in the Woolpack. Concern for Belle. Kev imparts some wisdom to Charles.</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/7f0b9c75-4cea-5f32-b249-26749821ef23.jpg"/>
   </programme>
 <programme channel="STVCentral.uk" start="20261211203000 +0000" stop="20261211210000 +0000">
@@ -24932,16 +24821,6 @@
     <title lang="en">Accidental Tourist</title>
     <desc lang="en">Ant and Dec want to help Stephen Mulhern overcome another of his phobias by giving him the fearless backpacking trip he never had. Their destination is Vietnam, where generations of young travellers go to immerse themselves into the local culture and throw themselves into new experiences, which is exactly what Stephen has spent a lifetime avoiding. From living with locals to adrenaline-filled mountain adventures, the trip is packed with challenges designed to push him further than ever before</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/29b07c7a-8fa4-57a1-8099-df9f942c2687.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261211060000 +0000" stop="20261211063000 +0000">
-    <title lang="en">Mornings with Jones and Melbourne</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/09c1b08e-6f68-45c2-96d6-efee03381dbb/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261211063000 +0000" stop="20261211070000 +0000">
-    <title lang="en">Mornings with Jones and Melbourne</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ff3547d3-de17-46c8-89ec-04ff2e6e61dc/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261211070000 +0000" stop="20261211073000 +0000">
     <title lang="en">Mornings with Jones and Melbourne</title>
@@ -26302,14 +26181,6 @@
     <title lang="en">The Wrap With Anna Botting</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/931b7ed2-1d28-4824-a922-eadcf9643986/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261211060000 +0000" stop="20261211063000 +0000">
-    <title lang="en">Turning Point</title>
-    <desc lang="en">Bible-based teaching is the foundation of Turning Point with Dr. David Jeremiah, with his goal of delivering the unchanging Word of God to an ever-changing world.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261211063000 +0000" stop="20261211070000 +0000">
-    <title lang="en">John Hagee</title>
-    <desc lang="en">Pastor Hagee is the founder and Senior Pastor of Cornerstone Church in San Antonio, Texas. His passion is to reach the lost, fulfilling the Great Commission of proclaiming the gospel of Jesus.</desc>
   </programme>
 <programme channel="TBN.uk" start="20261211070000 +0000" stop="20261211073000 +0000">
     <title lang="en">Joel Osteen</title>
