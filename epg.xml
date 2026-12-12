@@ -104,25 +104,6 @@
     <display-name>Great! Christmas</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900008L9_20261207T104344SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261211210000 +0000" stop="20261211231500 +0000">
-    <title lang="en">Na Trads 2026</title>
-    <desc lang="en">1/2. Na Trads 2026, beò à Pàislig, le Màiri Anna NicUalraig agus Alistair Heather. The 2026 Trad Awards live from Paisley, hosted by Mary Ann Kennedy and Alistair Heather.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d0e60ec1-4065-4177-8b09-4409f74199cf/cover"/>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261211231500 +0000" stop="20261211232500 +0000">
-    <title lang="en">Faodail: Beatha nan Eilean</title>
-    <desc lang="en">2/8. Footage from the Faodail | Found Film Archive of the Outer Hebrides from the 1930s to the 1980s, charting growing up in the islands.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8749fde4-0d9f-4c81-a6be-3b5cabe086eb/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261211232500 +0000" stop="20261211233000 +0000">
-    <title lang="en">Faodail: Beatha nan Eilean</title>
-    <desc lang="en">3/8. Archive film of crofting and growing crops in the Outer Hebrides. Film tasglainn de chroitearachd agus àiteachadh bhàrr ann an Innse Gall bho na 1930an  gu na 1980an.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/603d5ef6-c7ad-418a-8c1b-3c7013ed774b/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261211233000 +0000" stop="20261212000000 +0000">
     <title lang="en">Belladrum 2026 - Valtos</title>
     <desc lang="en">24/30. Skye's own Valtos smash the Garden Stage with their huge electro-trad sounds.</desc>
@@ -1694,16 +1675,6 @@
     <title lang="en">Country at the BBC</title>
     <desc lang="en">Compilation of BBC archive performances by country artists, including Tammy Wynette, Kris Kristofferson, Johnny Cash, Dolly Parton, Charley Pride, Emmylou Harris and Willie Nelson.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/51224f83-ea62-47dd-932f-a954dfa470cc/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261211223000 +0000" stop="20261211230000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ffe30e5e-6cf8-4adf-b1c2-5f004ea1be9f/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261211230000 +0000" stop="20261211233000 +0000">
-    <title lang="en">BBC World News America</title>
-    <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7c59ccac-e753-45fb-a867-f0d6ae4e0b9e/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261211233000 +0000" stop="20261212000000 +0000">
     <title lang="en">The President's Path</title>
@@ -3458,13 +3429,6 @@
     <desc lang="en">Join Caitríona Perry and Sumi Somaskanda for a dynamic weekly discussion on the US presidency.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5f4f974a-8735-4ef4-95e6-20f64eb55d77/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261211224000 +0000" stop="20261211233000 +0000">
-    <title lang="en">The Graham Norton Show</title>
-    <desc lang="en">Timothée Chalamet, Paul Rudd, Pedro Pascal and Katherine Parkinson join Graham on his sofa. With music from Paloma Faith. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/12c1ad99-1a82-4bf1-bfe5-4c0e560e2152/cover"/>
-    <episode-num system="xmltv_ns">33.11.0</episode-num>
-    <episode-num system="onscreen">S34E12</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261211233000 +0000" stop="20261212003000 +0000">
     <title lang="en">Rivals: Fury v Joshua</title>
     <desc lang="en">The inside story of heavyweight boxing's long-awaited showdown, told by those who witnessed it unfold from within the Tyson Fury and Anthony Joshua camps. Contains some strong language.</desc>
@@ -4431,13 +4395,6 @@
     <desc lang="en">Having fallen victim to a telephone scam, a 93-year-old woman tries to reclaim her money. Contains some strong language. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ff03c1fa-010d-3b91-a6fe-abc5ef49e659/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261211224000 +0000" stop="20261211233000 +0000">
-    <title lang="en">The Graham Norton Show</title>
-    <desc lang="en">Timothée Chalamet, Paul Rudd, Pedro Pascal and Katherine Parkinson join Graham on his sofa. With music from Paloma Faith. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/12c1ad99-1a82-4bf1-bfe5-4c0e560e2152/cover"/>
-    <episode-num system="xmltv_ns">33.11.0</episode-num>
-    <episode-num system="onscreen">S34E12</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261211233000 +0000" stop="20261212003000 +0000">
     <title lang="en">Rivals: Fury v Joshua</title>
     <desc lang="en">The inside story of heavyweight boxing's long-awaited showdown, told by those who witnessed it unfold from within the Tyson Fury and Anthony Joshua camps. Contains some strong language.</desc>
@@ -5401,13 +5358,6 @@
     <title lang="en">Thelma</title>
     <desc lang="en">Having fallen victim to a telephone scam, a 93-year-old woman tries to reclaim her money. Contains some strong language. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ff03c1fa-010d-3b91-a6fe-abc5ef49e659/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261211224000 +0000" stop="20261211233000 +0000">
-    <title lang="en">The Graham Norton Show</title>
-    <desc lang="en">Timothée Chalamet, Paul Rudd, Pedro Pascal and Katherine Parkinson join Graham on his sofa. With music from Paloma Faith. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/12c1ad99-1a82-4bf1-bfe5-4c0e560e2152/cover"/>
-    <episode-num system="xmltv_ns">33.11.0</episode-num>
-    <episode-num system="onscreen">S34E12</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261211233000 +0000" stop="20261212003000 +0000">
     <title lang="en">Rivals: Fury v Joshua</title>
@@ -6411,13 +6361,6 @@
     <title lang="en">Thelma</title>
     <desc lang="en">Having fallen victim to a telephone scam, a 93-year-old woman tries to reclaim her money. Contains some strong language. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ff03c1fa-010d-3b91-a6fe-abc5ef49e659/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261211224000 +0000" stop="20261211233000 +0000">
-    <title lang="en">The Graham Norton Show</title>
-    <desc lang="en">Timothée Chalamet, Paul Rudd, Pedro Pascal and Katherine Parkinson join Graham on his sofa. With music from Paloma Faith. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/12c1ad99-1a82-4bf1-bfe5-4c0e560e2152/cover"/>
-    <episode-num system="xmltv_ns">33.11.0</episode-num>
-    <episode-num system="onscreen">S34E12</episode-num>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261211233000 +0000" stop="20261212003000 +0000">
     <title lang="en">Rivals: Fury v Joshua</title>
@@ -7873,20 +7816,6 @@
     <desc lang="en">Highlights from the Scottish Parliament.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f40d76c0-2c14-4047-8f29-e50d3b428534/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261211223000 +0000" stop="20261211230000 +0000">
-    <title lang="en">Breaking the News</title>
-    <desc lang="en">Felicity Ward, Mark Nelson, Jo Caulfield and Jim Smith join Des Clarke to take a distinctly Scottish satirical look at the biggest stories of the last seven days.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2d1a5383-428d-4f8a-87cd-9231f45ac387/cover"/>
-    <episode-num system="xmltv_ns">15.9.0</episode-num>
-    <episode-num system="onscreen">S16E10</episode-num>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261211230000 +0000" stop="20261211233000 +0000">
-    <title lang="en">Two Doors Down</title>
-    <desc lang="en">6/6. Sitcom. Eric and Beth book a holiday, Cathy and Colin host a hot tub party, and Sophie receives her first baby scan picture. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9dc8a3b7-0303-42d3-a707-1f4f6df820bf/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261211233000 +0000" stop="20261212000000 +0000">
     <title lang="en">Limmy's Show</title>
     <desc lang="en">1/6. Falconhoof the adventure phone-in host gets a new sidekick. Contains some strong language and adult humour.</desc>
@@ -8363,18 +8292,6 @@
     <title lang="en">Scotland's Big Night Out</title>
     <desc lang="en">Stand-up comedian and presenter Iain Stirling explores the history of Saturday nights out across Scotland since the 1950s.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4ffe032c-edea-4242-b15c-05c9e690d56d/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261211211500 +0000" stop="20261211224500 +0000">
-    <title lang="en">Death in Paradise: Christmas Special 2024</title>
-    <desc lang="en">We're back on the beautiful island of Saint Marie, and this time with a new detective inspector - Londoner Mervin Wilson - whose first case is to work out who shot Santa.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2f66a29a-39d3-4774-913a-d0879a8464fb/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261211224500 +0000" stop="20261211231500 +0000">
-    <title lang="en">Mrs Brown's Boys: Christmas Special 2021</title>
-    <desc lang="en">1/2. Agnes is in charge of the choir, and Buster and Dermot organise a murder mystery night. Contains some strong language and adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ae36ff55-b89e-4e97-be87-0155e4262371/cover"/>
-    <episode-num system="xmltv_ns">2020.0.0</episode-num>
-    <episode-num system="onscreen">S2021E1</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261211231500 +0000" stop="20261211234500 +0000">
     <title lang="en">Mrs Brown's Boys: Christmas Special 2022</title>
@@ -9129,11 +9046,6 @@
     <title lang="en">Two Doors Down: Christmas Special 2017</title>
     <desc lang="en">The quiet Christmas that Beth and Eric have been planning proves to be anything but. Contains strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4f35e4f0-0918-4986-b192-ec032fa209b8/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261211210000 +0000" stop="20261211231500 +0000">
-    <title lang="en">Gladiator II</title>
-    <desc lang="en">A prisoner of war turned gladiator becomes embroiled in the corruption and scheming at the heart of the Roman Empire. Contains graphic violent scenes. [2024]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e089516-8e76-37ec-9a84-3b7fa72c3aab/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261211231500 +0000" stop="20261212005000 +0000">
     <title lang="en">Aftersun</title>
@@ -10192,11 +10104,6 @@
     <desc lang="en">Slick criminal Jack Carter returns to northern England to investigate his brother's death. Contains some strong language, sexual content and some violence. [1971]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/de045cc2-6c0b-4b5a-b9a7-88f40a4fb5f8/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261211210000 +0000" stop="20261211231500 +0000">
-    <title lang="en">Gladiator II</title>
-    <desc lang="en">A prisoner of war turned gladiator becomes embroiled in the corruption and scheming at the heart of the Roman Empire. Contains graphic violent scenes. [2024]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e089516-8e76-37ec-9a84-3b7fa72c3aab/cover"/>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261211231500 +0000" stop="20261212005000 +0000">
     <title lang="en">Aftersun</title>
     <desc lang="en">Sophie is beginning to remember a formative holiday she took as a child. Contains some strong language. [2022]</desc>
@@ -11242,13 +11149,6 @@
     <title lang="en">Get Carter</title>
     <desc lang="en">Slick criminal Jack Carter returns to northern England to investigate his brother's death. Contains some strong language, sexual content and some violence. [1971]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/de045cc2-6c0b-4b5a-b9a7-88f40a4fb5f8/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261211220000 +0000" stop="20261211230000 +0000">
-    <title lang="en">The Unxplained With William Shatner</title>
-    <desc lang="en">The Golden Age of Pirates: The exploits of pirates during the Golden Age of Piracy as they become infamous legends through heists and buried treasures still unfound. (S5, ep 1)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ba340639-661b-44e2-9172-5ca46aad2bb3/cover"/>
-    <episode-num system="xmltv_ns">6.0.0</episode-num>
-    <episode-num system="onscreen">S7E1</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261211230000 +0000" stop="20261212000000 +0000">
     <title lang="en">Proof Is Out There: Unexplained Edition</title>
@@ -12803,11 +12703,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/a41557f6-bb55-44cf-a74e-fdfefa786942/cover"/>
     <episode-num system="xmltv_ns">0.5.0</episode-num>
     <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261211220000 +0000" stop="20261211230000 +0000">
-    <title lang="en">Bloomberg: Balance of Power</title>
-    <desc lang="en">Bloomberg Balance of Power focuses on politics and policies on Capitol Hill, in President Trump's administration, the federal agencies and the courts.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b7bfc0a0-1bf4-4347-bb5c-c49325d8182d/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261211230000 +0000" stop="20261212000000 +0000">
     <title lang="en">Bloomberg Wall Street Week</title>
@@ -19279,16 +19174,6 @@
 <programme channel="CBeebies.uk" start="20261218185800 +0000" stop="20261219005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261211223832 +0000" stop="20261211230443 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2422864726_1_20261203T065948403Z_50_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261211230443 +0000" stop="20261211233046 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2422894349_1_20261203T065948403Z_100_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261211233046 +0000" stop="20261211235658 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -19519,11 +19404,6 @@
     <desc>Exploding baby toys threaten WOOHP, while Alex tries to help Glitterstar.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382639355_0_20251127T085646747Z_87_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261211211757 +0000" stop="20261211225835 +0000">
-    <title>Escape Plan 3</title>
-    <desc>(2019) Action sequel with Sylvester Stallone. Ray Breslin is back behind bars in a Latvian cell-ebration of chaos - because rescuing billionaires' daughters is just part of his daily breakout routine.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485348048_2_20231018T125756228Z_112.jpeg"/>
-  </programme>
 <programme channel="GBBC900007Q5" start="20261211225835 +0000" stop="20261212005403 +0000">
     <title>No Man's Land</title>
     <desc>(2020) Modern western with Jake Allyn and Andie MacDowell. After accidentally killing a Mexican boy close to the border, can a Texas rancher's son find redemption in the land he was taught to hate?</desc>
@@ -19604,11 +19484,6 @@
     <title>Christmas with a Prince: The Royal Baby</title>
     <desc>(2022) Festive sequel with Kaitlyn Leeb. The royal couple's holiday plans are snowed under when their baby finally arrives! They've defied tradition, but can they sleigh parenthood?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2434922530_0_20261207T182055924Z_71_imageprocessorclient-tvplus-linear-8768d9877-fp9kr.jpeg"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261211210000 +0000" stop="20261211230000 +0000">
-    <title lang="en">Patrick Christys Tonight</title>
-    <desc lang="en">Join Patrick for two hours of spirited debate and news making interviews. Top guests tackle the issues that matter, with a sharp take on every story.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/faf6a9c1-5597-4ef6-8348-5d8c6c857ff0/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261211230000 +0000" stop="20261212000000 +0000">
     <title lang="en">Patrick Christys Tonight Late Edition</title>
@@ -20034,26 +19909,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/88947351-fa08-4288-9693-93a1c933fbe3/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261211223000 +0000" stop="20261211230000 +0000">
-    <title lang="en">Asia Insight</title>
-    <desc lang="en">An in-depth look at the realities of Asia today - a dynamic region which faces political, economic, cultural, and technological change.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/672390fc-ac2e-408c-806e-a569aa641277/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261211230000 +0000" stop="20261211231000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9efc7c9a-e074-4643-be3f-9814d230ddf6/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261211231000 +0000" stop="20261211231500 +0000">
-    <title lang="en">Chatroom Japan</title>
-    <desc lang="en">A monk from Myanmar came to Japan to build a temple for the people of his country. He believes it's his mission to offer them a place of sanctuary and provide them with physical and mental comfort.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4f12164c-e1dc-3ef5-a01a-ec60f33e09f3/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261211231500 +0000" stop="20261211233000 +0000">
-    <title lang="en">Japan's Top Inventions</title>
-    <desc lang="en">Discover the stories behind renowned Japanese products alongside our reporter. This time: non-loosening bolts.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/18835c88-57f1-4746-9530-cb50917b5352/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261211233000 +0000" stop="20261212000000 +0000">
     <title lang="en">Japanology Plus</title>
@@ -22329,11 +22184,6 @@
     <title lang="en">Japanology Plus</title>
     <desc lang="en">Deep dives into cultural phenomena with Peter Barakan, a bilingual British broadcaster based in Japan since 1974. Each time, Peter himself discovers something new about Japan.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b85a381a-b1fa-4643-9b9f-f0c946ba8e23/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261211221000 +0000" stop="20261211231000 +0000">
-    <title lang="en">Cariad Heb Ffiniau: Poliamori a Fi</title>
-    <desc lang="en">Mae Naomi yn caru mwy nag un person ar y tro, yn agored ac yn onest, dyma poliamori. When a new partner joins the family, emotions run high. Can love without limits survive real life?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ef604b25-1fb5-43af-abb3-2ab75345e65e/cover"/>
   </programme>
 <programme channel="S4C.uk" start="20261211231000 +0000" stop="20261211234500 +0000">
     <title lang="en">Cartrefi Cymru</title>
@@ -24783,10 +24633,6 @@
     <episode-num system="xmltv_ns">2.3.0</episode-num>
     <episode-num system="onscreen">S3E4</episode-num>
   </programme>
-<programme channel="STVCentral.uk" start="20261211223000 +0000" stop="20261211224500 +0000">
-    <title lang="en">STV News; Weather</title>
-    <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/a49e822d-abf3-56bf-905b-c940ead1d15a.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261211224500 +0000" stop="20261211234500 +0000">
     <title lang="en">Accidental Tourist</title>
     <desc lang="en">Ant and Dec send Stephen Mulhern to far-flung locations to broaden his horizons. In the first challenge, the Catchphrase and Deal or No Deal host confronts his deep-rooted fear of animals in Bali, where wildlife, nature and the great outdoors are impossible to escape. The duo have curated a list designed to help Stephen face his fears, from extraordinary wildlife encounters on land and sea, to a nerve-shredding abseil through a waterfall, topped off with a night surrounded by the terrifying sounds of the rainforest</desc>
@@ -25587,16 +25433,6 @@
     <desc lang="en">Action adventure starring Harrison Ford, Mads Mikkelsen and Phoebe Waller-Bridge. New York, 1969: as the country celebrates the Apollo Moon landing, archaeologist Indiana Jones prepares to retire from his college post. But when his goddaughter Helena shows up to discuss a mysterious mathematical dial that her father and Indy had pursued at the end of the War, it puts him in the firing line of an old Nazi enemy.</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/a239a95e-c87f-5f88-bcc3-fa08b6444ead.jpg"/>
     <category lang="en">Movie</category>
-  </programme>
-<programme channel="SkyNews.uk" start="20261211223000 +0000" stop="20261211230000 +0000">
-    <title lang="en">The Wrap With Gillian Joseph</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d653e7ab-1bde-491e-91ac-5b73cd9b2ead/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261211230000 +0000" stop="20261211233000 +0000">
-    <title lang="en">The Wrap With Gillian Joseph</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cfa1d513-4541-4f40-80dc-959d44fe2def/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261211233000 +0000" stop="20261212000000 +0000">
     <title lang="en">The Wrap With Gillian Joseph</title>
@@ -27003,10 +26839,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/924918e1-908c-4ee4-b8e1-c68755e26b96/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261211223000 +0000" stop="20261211233000 +0000">
-    <title lang="en">Better Together</title>
-    <desc lang="en">Better Together is TBN's first daily original program made by women for women! We discuss faith, family, friends and so much more-no topic is off limits.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261211233000 +0000" stop="20261212000000 +0000">
     <title lang="en">Guy Stein Gospel Show</title>
     <desc lang="en">Join Guy Stein as he empowers viewers to live a life healed, sealed, saved, transformed, and empowered by encountering the power of the Gospel.</desc>
@@ -28170,13 +28002,6 @@
 <programme channel="TBN.uk" start="20261218233000 +0000" stop="20261219000000 +0000">
     <title lang="en">Guy Stein Gospel Show</title>
     <desc lang="en">Join Guy Stein as he empowers viewers to live a life healed, sealed, saved, transformed, and empowered by encountering the power of the Gospel.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261211220000 +0000" stop="20261211230000 +0000">
-    <title lang="en">Killers: Caught on Camera</title>
-    <desc lang="en">In the US, a sister tracks down her brother's killer by becoming an amateur sleuth. In the UK, CCTV is the main witness to identifying the killer of a mother of four. S1, Ep9</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/df8b3aa4-7aec-356d-8703-f3de8bdb9b32/cover"/>
-    <episode-num system="xmltv_ns">0.8.0</episode-num>
-    <episode-num system="onscreen">S1E9</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261211230000 +0000" stop="20261212000000 +0000">
     <title lang="en">Killers: Caught on Camera</title>
