@@ -104,32 +104,6 @@
     <display-name>Great! Christmas</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900008L9_20261207T104344SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261213165500 +0000" stop="20261213170500 +0000">
-    <title lang="en">Bing</title>
-    <desc lang="en">90/104. Tha Bing tùrsach oir chan eil e toilichte le Pando. Bing is unhappy as he isn't very pleased with Pando.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/594ff81b-da57-4544-9901-c344d925e5eb/cover"/>
-    <episode-num system="xmltv_ns">0.89.0</episode-num>
-    <episode-num system="onscreen">S1E90</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261213170500 +0000" stop="20261213171500 +0000">
-    <title lang="en">CBeebies Orain Nollaig</title>
-    <desc lang="en">Ruairidh le taghadh de dh'òrain Nollaig bho CBeebies Alba. Ruairidh presents a selection of Christmas songs from CBeebies Alba.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f36f608b-7030-486d-98de-fa799e1a6328/cover"/>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261213171500 +0000" stop="20261213174000 +0000">
-    <title lang="en">Hilda</title>
-    <desc lang="en">10/13. Tha stoirm a' tighinn - tha a h-uile seòrs' aimsir ann. An e Spioradan na Sìd' as coireach? There's a storm coming with all sorts of weather. Are the Weather Spirits to blame?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/db470a44-2597-4751-9aa5-01626f197717/cover"/>
-    <episode-num system="xmltv_ns">0.9.0</episode-num>
-    <episode-num system="onscreen">S1E10</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261213174000 +0000" stop="20261213174500 +0000">
-    <title lang="en">Geamaichean Gorach</title>
-    <desc lang="en">21/26. An e sin am Megantic Outlaw? Oh, chan e...Coinneach Clogaid uile 's a th' ann! Is that the Megantic Outlaw? Oh, no... it's just Coinneach Clogaid!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bd060bb3-0ef9-4d9c-a44d-3e1834bdcecf/cover"/>
-    <episode-num system="xmltv_ns">1.20.0</episode-num>
-    <episode-num system="onscreen">S2E21</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261213174500 +0000" stop="20261213180000 +0000">
     <title lang="en">A-null 's a-nall</title>
     <desc lang="en">5/6. Cloe yearns for family unity, but life's challenges threaten to separate them. Tha Cloe ag iarraidh a' teaghlach a' bhith còmhla, ach tha dùbhlain beatha airson an sgaradh.</desc>
@@ -1016,9 +990,6 @@
     <episode-num system="xmltv_ns">2025.0.0</episode-num>
     <episode-num system="onscreen">S2026E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261213113000 +0000" stop="20261213173000 +0000">
-    <title lang="en">..programmes start at 7.00pm</title>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261213173000 +0000" stop="20261213185800 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -1551,11 +1522,6 @@
     <title lang="en">What We Were Watching: Christmas 1985</title>
     <desc lang="en">Grace Dent takes a televisual trip back in time to 1985.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/18173979-0ebd-4c79-a545-dda990bf2492/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261213163000 +0000" stop="20261213170000 +0000">
-    <title lang="en">Global Eye</title>
-    <desc lang="en">A renewed Houthi campaign of attacks is testing Saudi Arabia's security.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b22cdc9d-adf5-4c87-b47f-1647aeae30df/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261213170000 +0000" stop="20261213180000 +0000">
     <title lang="en">BBC News</title>
@@ -3136,13 +3102,6 @@
     <desc lang="en">Examining the business stories and economic trends that are re-shaping our world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/73b6286a-5cba-4cfb-bd78-2b2065e517fa/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261213164500 +0000" stop="20261213174500 +0000">
-    <title lang="en">Countryfile</title>
-    <desc lang="en">Following the purchase of the 9,500-acre Rothbury Estate in Northumberland by the Wildlife Trusts, a look at what this change of ownership might mean for the wildlife and the locals.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7022b94e-41a2-4012-85b4-ebc528bf995a/cover"/>
-    <episode-num system="xmltv_ns">2025.77.0</episode-num>
-    <episode-num system="onscreen">S2026E78</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261213174500 +0000" stop="20261213191500 +0000">
     <title lang="en">Sports Personality of the Year 2026</title>
     <desc lang="en">Broadcast live from Salford, the iconic show reviewing and celebrating the past sporting year returns for its 73rd edition.</desc>
@@ -3997,13 +3956,6 @@
     <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261213164500 +0000" stop="20261213174500 +0000">
-    <title lang="en">Countryfile</title>
-    <desc lang="en">Following the purchase of the 9,500-acre Rothbury Estate in Northumberland by the Wildlife Trusts, a look at what this change of ownership might mean for the wildlife and the locals.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7022b94e-41a2-4012-85b4-ebc528bf995a/cover"/>
-    <episode-num system="xmltv_ns">2025.77.0</episode-num>
-    <episode-num system="onscreen">S2026E78</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261213174500 +0000" stop="20261213191500 +0000">
     <title lang="en">Sports Personality of the Year 2026</title>
     <desc lang="en">Broadcast live from Salford, the iconic show reviewing and celebrating the past sporting year returns for its 73rd edition.</desc>
@@ -4855,13 +4807,6 @@
     <title lang="en">I Am Legend</title>
     <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261213164500 +0000" stop="20261213174500 +0000">
-    <title lang="en">Countryfile</title>
-    <desc lang="en">Following the purchase of the 9,500-acre Rothbury Estate in Northumberland by the Wildlife Trusts, a look at what this change of ownership might mean for the wildlife and the locals.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7022b94e-41a2-4012-85b4-ebc528bf995a/cover"/>
-    <episode-num system="xmltv_ns">2025.77.0</episode-num>
-    <episode-num system="onscreen">S2026E78</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261213174500 +0000" stop="20261213191500 +0000">
     <title lang="en">Sports Personality of the Year 2026</title>
@@ -5742,13 +5687,6 @@
     <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
   </programme>
-<programme channel="BBCOneWest.uk" start="20261213164500 +0000" stop="20261213174500 +0000">
-    <title lang="en">Countryfile</title>
-    <desc lang="en">Following the purchase of the 9,500-acre Rothbury Estate in Northumberland by the Wildlife Trusts, a look at what this change of ownership might mean for the wildlife and the locals.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7022b94e-41a2-4012-85b4-ebc528bf995a/cover"/>
-    <episode-num system="xmltv_ns">2025.77.0</episode-num>
-    <episode-num system="onscreen">S2026E78</episode-num>
-  </programme>
 <programme channel="BBCOneWest.uk" start="20261213174500 +0000" stop="20261213191500 +0000">
     <title lang="en">Sports Personality of the Year 2026</title>
     <desc lang="en">Broadcast live from Salford, the iconic show reviewing and celebrating the past sporting year returns for its 73rd edition.</desc>
@@ -6601,11 +6539,6 @@
     <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261213162000 +0000" stop="20261213172000 +0000">
-    <title lang="en">Welsh First Minister's Questions</title>
-    <desc lang="en">Questions in the Senedd, the Welsh Parliament, to the first minister, Rhun ap Iorwerth, on Tuesday 8 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/912b23a9-3a29-401b-931d-e8d8fd9c2909/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261213172000 +0000" stop="20261213181000 +0000">
     <title lang="en">Northern Ireland Assembly -...</title>
     <desc lang="en">...Executive Office Questions. Questions in Stormont to the Northern Ireland executive, with the deputy first minister, Emma Little-Pengelly, on Monday 7 December.</desc>
@@ -7455,9 +7388,6 @@
     <episode-num system="xmltv_ns">0.1.0</episode-num>
     <episode-num system="onscreen">S1E2</episode-num>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261213113000 +0000" stop="20261213173000 +0000">
-    <title lang="en">..programmes start at 7.00pm</title>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261213173000 +0000" stop="20261213185800 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -8172,13 +8102,6 @@
     <title lang="en">Bluestone 42: Christmas Special</title>
     <desc lang="en">It's Christmas, and new team member Corporal House is thrown in at the deep end. Contains very strong language and adult humour</desc>
     <icon src="https://images.metadata.sky.com/pd-image/424e9f90-6384-4806-8525-464cf0ec32e1/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261213165000 +0000" stop="20261213175000 +0000">
-    <title lang="en">Celebrity Antiques Road Trip</title>
-    <desc lang="en">16/16. Simon Weston and Monty Panesar join Tim Medhurst and Roo Irvine for a jolly jaunt in south west Wales. The car of choice is a 1960 Morris Oxford.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1b99d1d8-de31-400e-9103-37c5e5afe2da/cover"/>
-    <episode-num system="xmltv_ns">12.15.0</episode-num>
-    <episode-num system="onscreen">S13E16</episode-num>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261213175000 +0000" stop="20261213200000 +0000">
     <title lang="en">Little Women</title>
@@ -9109,13 +9032,6 @@
     <title lang="en">Bonnie Tyler at the BBC</title>
     <desc lang="en">A celebration of the great Bonnie Tyler's incredible 50-year career, featuring such hits as Lost in France, Holding Out for a Hero, It's a Heartache and Total Eclipse of the Heart.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/72c7e30d-f25b-4398-aecc-c608a78e4854/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261213165000 +0000" stop="20261213175000 +0000">
-    <title lang="en">Celebrity Antiques Road Trip</title>
-    <desc lang="en">16/16. Simon Weston and Monty Panesar join Tim Medhurst and Roo Irvine for a jolly jaunt in south west Wales. The car of choice is a 1960 Morris Oxford.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1b99d1d8-de31-400e-9103-37c5e5afe2da/cover"/>
-    <episode-num system="xmltv_ns">12.15.0</episode-num>
-    <episode-num system="onscreen">S13E16</episode-num>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261213175000 +0000" stop="20261213200000 +0000">
     <title lang="en">Little Women</title>
@@ -11408,13 +11324,6 @@
     <episode-num system="xmltv_ns">2.6.0</episode-num>
     <episode-num system="onscreen">S3E7</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261213163000 +0000" stop="20261213170000 +0000">
-    <title lang="en">Bloomberg Chief Future Officer</title>
-    <desc lang="en">Nasdaq CFO Sarah Youngwood is guiding the transformation of the 55 year-old stock exchange into a diversified financial technology company that aims to be 'the trusted fabric of finance.' S6, Ep5</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a86ffe30-dd14-44e1-ace7-c78c63127110/cover"/>
-    <episode-num system="xmltv_ns">2025.4.0</episode-num>
-    <episode-num system="onscreen">S2026E5</episode-num>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261213170000 +0000" stop="20261213180000 +0000">
     <title lang="en">Bloomberg Wall Street Week</title>
     <desc lang="en">A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
@@ -12093,18 +12002,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/cf8076c9-61ad-4d46-816f-241bc4c8572d/cover"/>
     <episode-num system="xmltv_ns">0.62.0</episode-num>
     <episode-num system="onscreen">S1E63</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261213164000 +0000" stop="20261213170000 +0000">
-    <title lang="en">What's New Scooby-Doo?</title>
-    <desc lang="en">The Unnatural. The spectre of a famous ballplayer appears to stop a star from breaking his record.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a6f2f6e7-3360-4db3-8087-96927ca09324/cover"/>
-    <episode-num system="xmltv_ns">0.13.0</episode-num>
-    <episode-num system="onscreen">S1E14</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261213170000 +0000" stop="20261213175000 +0000">
-    <title lang="en">Miraculous World, Tokyo: Stellar Force</title>
-    <desc lang="en">Miraculous World, Tokyo: Stellar Force. Kagami drags Marinette to Tokyo to help the Stellars defeat a new supervillain.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/81fec56d-bb22-4f4b-a34e-fb995852a662/cover"/>
   </programme>
 <programme channel="CBBC.uk" start="20261213175000 +0000" stop="20261213181500 +0000">
     <title lang="en">Dragons: Gift of the Night Fury</title>
@@ -14048,34 +13945,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261219185800 +0000" stop="20261220005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261213165000 +0000" stop="20261213171500 +0000">
-    <title lang="en">Andy and the Band: Rock Star School</title>
-    <desc lang="en">Planet Pop. It's the day of the Big Music Project, and the kids and Odd Socks make one last daring attempt to rescue the music stars and save the day.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2f8583fb-d620-4320-96b3-a42251bf48ea/cover"/>
-    <episode-num system="xmltv_ns">1.9.0</episode-num>
-    <episode-num system="onscreen">S2E10</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261213171500 +0000" stop="20261213173000 +0000">
-    <title lang="en">JoJo &amp; Gran Gran</title>
-    <desc lang="en">It's Time to Make Music. JoJo discovers that Gran Gran used to be in a band with Grandad.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0b75722b-8549-4eeb-8dc0-6961be98774f/cover"/>
-    <episode-num system="xmltv_ns">0.27.0</episode-num>
-    <episode-num system="onscreen">S1E28</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261213173000 +0000" stop="20261213173500 +0000">
-    <title lang="en">Puffin Rock</title>
-    <desc lang="en">Bernie's Shell. Bernie needs a new shell. Oona and Silky find him the perfect replacement.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/094b5c50-d2f7-40c8-b22f-41869d42162b/cover"/>
-    <episode-num system="xmltv_ns">0.11.0</episode-num>
-    <episode-num system="onscreen">S1E12</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261213173500 +0000" stop="20261213174500 +0000">
-    <title lang="en">Charlie and Lola</title>
-    <desc lang="en">I Want to Play Music Too. Children's animation with the siblings. Charlie and Marv must present a piece about outer space in front of the school. Lola is desperate to join in.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9a64071c-314e-434a-96ca-f7ce7d80cc02/cover"/>
-    <episode-num system="xmltv_ns">0.21.0</episode-num>
-    <episode-num system="onscreen">S1E22</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261213174500 +0000" stop="20261213181000 +0000">
     <title lang="en">Moon and Me</title>
@@ -17100,16 +16969,6 @@
 <programme channel="CBeebies.uk" start="20261219185800 +0000" stop="20261220005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261213165311 +0000" stop="20261213171823 +0000">
-    <title>Almost Naked Animals</title>
-    <desc>When the hotel's rooftop banana goes missing, Howie and Octo set out on an island-wide adventure to find it. Then, Howie's old imaginary friend comes to visit and drives everyone crazy.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261213171823 +0000" stop="20261213174335 +0000">
-    <title>Almost Naked Animals</title>
-    <desc>Octo's scary dreams have him staining his bedsheets in the shape of his pals. Then, Howie challenges Bunny that she can't get through a day without losing her temper.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261213174335 +0000" stop="20261213180841 +0000">
     <title>Almost Naked Animals</title>
     <desc>Poodle tries to humiliate the staff at the Banana Cabana by posting embarrassing videos of them online. Then, Octo's unable to set a record in Cap'n Fizzy's Big Book of Unnecessary Accomplishments.</desc>
@@ -17295,6 +17154,26 @@
     <desc>The Dream World is under attack from the Nightmare King.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1096623732_0_20250730T054148331Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-kqq7k.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261214041454 +0000" stop="20261214044015 +0000">
+    <title>Lego DREAMZzz</title>
+    <desc>The Dream World is under attack from the Nightmare King.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_0_20250901T060515342Z_60_imageprocessorclient-tvplus-linear-5db7c6bc99-xsvxn.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261214044015 +0000" stop="20261214050534 +0000">
+    <title>Lego DREAMZzz</title>
+    <desc>The Dream World is under attack from the Nightmare King.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_1_20250901T060515477Z_155_imageprocessorclient-tvplus-linear-5db7c6bc99-2fhcs.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261214050534 +0000" stop="20261214051443 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261214051443 +0000" stop="20261214052352 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261213161655 +0000" stop="20261213175549 +0000">
     <title>Nowhere To Be Found</title>
     <desc>(2019) Thriller starring Kate Drummond. When her daughter goes missing shortly after they move to a new town, Claire realises the locals will do anything to keep their darkest secrets hidden...</desc>
@@ -17331,10 +17210,10 @@
     <desc>(2016) Tense western starring Chad Michael Murray and Luke Wilson. A pastor's family home provides the perfect hideout for three violent fugitives. A long night of cat and mouse games beckons...</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2439297287_0_20261209T120138059Z_1_imageprocessorclient-tvplus-linear-8768d9877-sv5np.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261213154431 +0000" stop="20261213172327 +0000">
-    <title>A Very Corgi Christmas</title>
-    <desc>(2019) Tail-wagging romance with Kelly Kruger. A busy mum is looking forward to some peace over Christmas, only to get tangled up with a single dad and a mischievous pup he's trying to keep a secret!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2434927035_0_20261207T182101969Z_47_imageprocessorclient-tvplus-linear-8768d9877-fp9kr.jpeg"/>
+<programme channel="GBBC900007Q5" start="20261214045348 +0000" stop="20261214063721 +0000">
+    <title>Bad Man's River</title>
+    <desc>(1971) Comedy western with Lee Van Cleef and James Mason. It's a wild ride of bank robbing, wife swapping and double crossing as two rivals team up to steal a million bucks from the government.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1158481197_0_20250829T093104030Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-ljxfj.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261213172327 +0000" stop="20261213185701 +0000">
     <title>A Storybook Christmas</title>
@@ -17370,6 +17249,11 @@
     <title>A Snowy Christmas</title>
     <desc>(2021) Romance starring Elysia Rotaru and Damon Runyan. When Kelly discovers her family's business is at risk, could a little festive magic deliver the perfect helper - and the perfect man?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2327861633_1_20261029T082121734Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.jpeg"/>
+  </programme>
+<programme channel="GBBC900008L9" start="20261214043403 +0000" stop="20261214060729 +0000">
+    <title>Christmas Under the Stars</title>
+    <desc>(2019) Luminary romance with Autumn Reeser. A recently-fired banker starts working at a Christmas tree lot, where he meets a beautiful astronomy student. Will he read what's written in the stars?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2434844413_1_20261207T182059362Z_144_imageprocessorclient-tvplus-linear-8768d9877-nxfpt.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261213150000 +0000" stop="20261213180000 +0000">
     <title lang="en">Nana Akua</title>
@@ -17755,31 +17639,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cb6b0d9e-51bd-49d4-9519-a214672ce060/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213161000 +0000" stop="20261213170000 +0000">
-    <title lang="en">Somewhere Street</title>
-    <desc lang="en">Built for the 1889 Paris World's Fair, the Eiffel Tower rose 300 meters above Paris, becoming the world's tallest structure. Today, nearly seven million people visit this iconic landmark every year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0161c0b7-de92-4c2c-885d-ac8728a85eb9/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213170000 +0000" stop="20261213171000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/add40527-8800-4a48-a348-1a2ce9d3b07f/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213171000 +0000" stop="20261213172500 +0000">
-    <title lang="en">Ekiben Japan</title>
-    <desc lang="en">Rice balls, or onigiri, are indispensable to Japanese food culture. Discover the story of a new kind of onigiri, packed with locally sourced ingredients, that's actually environmentally friendly.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a1b3a0f8-8d2c-4646-95ed-fce08db7d34a/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213172500 +0000" stop="20261213173000 +0000">
-    <title lang="en">Core Kyoto Mini</title>
-    <desc lang="en">Nishijin-ori, beauty synthesised in a Kyoto brocade. Dive deep into the beauty of the ancient capital, still innovative 1,200 years after its foundation.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6d43e815-f2ce-3bc6-895b-61103e910e0d/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213173000 +0000" stop="20261213174500 +0000">
-    <title lang="en">Easy Japanese for Work</title>
-    <desc lang="en">Putri-san, from Indonesia, works entirely in Japanese, but finds some katakana words difficult. By receiving guidance from experts, she'll learn how to politely ask someone to repeat something.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a004207d-a848-3d9e-8eed-99a6f4d690a3/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213174500 +0000" stop="20261213180000 +0000">
     <title lang="en">Zero Waste Life</title>
@@ -21985,11 +21844,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261213164500 +0000" stop="20261213174500 +0000">
-    <title lang="en">A Hever Castle Christmas</title>
-    <desc lang="en">Mel Giedroyc narrates a behind-the-scenes look at Hever Castle in Kent as staff transform Anne Boleyn's childhood home into a festive wonderland. With opening night approaching, they create an illuminated trail and a Santa's grotto and put up Tudor-inspired decorations, bringing together thousands of lights, towering trees, magical sets and live performances in a joyful celebration of the season. Mel Giedroyc narrates</desc>
-    <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/62056257-ea44-5135-b562-4e2b52239f20.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261213174500 +0000" stop="20261213180000 +0000">
     <title lang="en">ITV News and Weather</title>
     <desc lang="en">Round-up of the latest headlines</desc>
@@ -22697,16 +22551,6 @@
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the latest matches, including Southampton v Blackburn Rovers at St Mary's Stadium, Middlesbrough v Portsmouth at Riverside Stadium and Burnley v Stoke City at Turf Moor in the Championship</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/2155814c-6a23-5851-a901-a479fc1e4dba.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261213163000 +0000" stop="20261213170000 +0000">
-    <title lang="en">Sunday Morning Highlights</title>
-    <desc lang="en">Another chance to see the key interviews from Sunday Morning.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dc157fa7-66af-4a93-ba61-440ec5a4e40c/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261213170000 +0000" stop="20261213173000 +0000">
-    <title lang="en">News Hour with Jonathan Samuels</title>
-    <desc lang="en">A comprehensive round-up of the days biggest news stories, including analysis and insight from Sky News correspondents.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bb94e1a2-89a1-4bde-94c1-45d6d09cc0c3/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261213173000 +0000" stop="20261213180000 +0000">
     <title lang="en">News Hour with Jonathan Samuels</title>
@@ -23973,14 +23817,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/31f44eec-53e4-47f8-bad7-ca649edf4f18/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261213163000 +0000" stop="20261213170000 +0000">
-    <title lang="en">Turning Point</title>
-    <desc lang="en">Bible-based teaching is the foundation of Turning Point with Dr. David Jeremiah, with his goal of delivering the unchanging Word of God to an ever-changing world.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261213170000 +0000" stop="20261213173000 +0000">
-    <title lang="en">Joel Osteen</title>
-    <desc lang="en">Join Joel and Victoria Osteen as they share the message of unconditional love and unending hope from Lakewood Church.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261213173000 +0000" stop="20261213180000 +0000">
     <title lang="en">Faith Possibilities</title>
     <desc lang="en">Join Niyi Olujobi, Lead Pastor of Church of His Presence, UK. Bringing the Bible to life as he shares teaching on how to walk in victory everyday.</desc>
@@ -25016,20 +24852,6 @@
 <programme channel="TBN.uk" start="20261219223000 +0000" stop="20261220000000 +0000">
     <title lang="en">Make Room For Jesus</title>
     <desc lang="en">Matt and Laurie Crouch welcome worship leaders David and Nicole Binion along with pastors Mike and Kathy Hayes for an inspiring Christmas-themed program.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261213164500 +0000" stop="20261213171000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">Alleged death threats, restraining orders, and a pack of Chihuahuas come into play when family members sue each other for damages. S21, Ep231</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cb982669-da0f-42bb-b237-5caf0d993282/cover"/>
-    <episode-num system="xmltv_ns">20.230.0</episode-num>
-    <episode-num system="onscreen">S21E231</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261213171000 +0000" stop="20261213173500 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A struggling, single mother takes out renters' insurance only weeks before a mysterious fire damages her rental property; she collects 12K. S21, Ep232</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/591a5a53-e83e-4094-8971-1feb901c6d3a/cover"/>
-    <episode-num system="xmltv_ns">20.231.0</episode-num>
-    <episode-num system="onscreen">S21E232</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261213173500 +0000" stop="20261213180000 +0000">
     <title lang="en">Judge Judy</title>
