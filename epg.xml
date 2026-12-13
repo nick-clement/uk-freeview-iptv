@@ -104,10 +104,6 @@
     <display-name>Great! Christmas</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900008L9_20261207T104344SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261213060000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Alba Today</title>
-    <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261213130000 +0000" stop="20261213132000 +0000">
     <title lang="en">Somhairle Spins</title>
     <desc lang="en">4/5. Somhairle introduces Niamh to 'bikepacking', opting for a 'relaxed' three-days cycling the Speyside Way.</desc>
@@ -1623,16 +1619,6 @@
     <title lang="en">What We Were Watching: Christmas 1985</title>
     <desc lang="en">Grace Dent takes a televisual trip back in time to 1985.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/18173979-0ebd-4c79-a545-dda990bf2492/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261213120000 +0000" stop="20261213123000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a0038b96-9c59-49ec-9cc1-bdca656ab512/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261213123000 +0000" stop="20261213130000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0a8c8213-c6c2-4f96-97b5-68805124d8f2/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261213130000 +0000" stop="20261213133000 +0000">
     <title lang="en">BBC News</title>
@@ -3253,28 +3239,6 @@
     <desc lang="en">Examining the business stories and economic trends that are re-shaping our world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/73b6286a-5cba-4cfb-bd78-2b2065e517fa/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261213113000 +0000" stop="20261213123000 +0000">
-    <title lang="en">Mary Berry's Christmas Countdown</title>
-    <desc lang="en">Dame Mary Berry is joined by celebrity guests Miranda Hart, Greg James and Alexandra Burke to count down her top 15 festive dishes - the ones you choose to make your Christmas magical.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e6a2c727-e184-486f-8cf8-604a61dd79e4/cover"/>
-  </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261213123000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Bargain Hunt</title>
-    <desc lang="en">Natasha Raskin Sharp presents today's show, with experts Charles Hanson and Thomas Forrester assisting the reds and blues as they battle it out in Kingston upon Thames.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/640e016a-d7a0-3958-8724-3d900cb739f3/cover"/>
-    <episode-num system="xmltv_ns">64.12.0</episode-num>
-    <episode-num system="onscreen">S65E13</episode-num>
-  </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261213130000 +0000" stop="20261213131000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest national and international news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1030a7c4-1c2b-4ee3-8984-dba6107fbed3/cover"/>
-  </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261213131000 +0000" stop="20261213131500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e9c2ace5-1edb-4688-923f-b0e5d8837dc3/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261213131500 +0000" stop="20261213135000 +0000">
     <title lang="en">Songs of Praise: Christmas Traditions</title>
     <desc lang="en">For the third Sunday of Advent, Laura Wright visits Worcester Cathedral's Christmas Tree Festival to discover the meaning and faith behind our much-loved Christmas traditions.</desc>
@@ -4170,28 +4134,6 @@
     <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261213113000 +0000" stop="20261213123000 +0000">
-    <title lang="en">Mary Berry's Christmas Countdown</title>
-    <desc lang="en">Dame Mary Berry is joined by celebrity guests Miranda Hart, Greg James and Alexandra Burke to count down her top 15 festive dishes - the ones you choose to make your Christmas magical.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e6a2c727-e184-486f-8cf8-604a61dd79e4/cover"/>
-  </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261213123000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Bargain Hunt</title>
-    <desc lang="en">Natasha Raskin Sharp presents today's show, with experts Charles Hanson and Thomas Forrester assisting the reds and blues as they battle it out in Kingston upon Thames.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/640e016a-d7a0-3958-8724-3d900cb739f3/cover"/>
-    <episode-num system="xmltv_ns">64.12.0</episode-num>
-    <episode-num system="onscreen">S65E13</episode-num>
-  </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261213130000 +0000" stop="20261213131000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest national and international news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1030a7c4-1c2b-4ee3-8984-dba6107fbed3/cover"/>
-  </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261213131000 +0000" stop="20261213131500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e9c2ace5-1edb-4688-923f-b0e5d8837dc3/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261213131500 +0000" stop="20261213135000 +0000">
     <title lang="en">Songs of Praise: Christmas Traditions</title>
     <desc lang="en">For the third Sunday of Advent, Laura Wright visits Worcester Cathedral's Christmas Tree Festival to discover the meaning and faith behind our much-loved Christmas traditions.</desc>
@@ -5084,28 +5026,6 @@
     <title lang="en">I Am Legend</title>
     <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261213113000 +0000" stop="20261213123000 +0000">
-    <title lang="en">Mary Berry's Christmas Countdown</title>
-    <desc lang="en">Dame Mary Berry is joined by celebrity guests Miranda Hart, Greg James and Alexandra Burke to count down her top 15 festive dishes - the ones you choose to make your Christmas magical.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e6a2c727-e184-486f-8cf8-604a61dd79e4/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261213123000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Bargain Hunt</title>
-    <desc lang="en">Natasha Raskin Sharp presents today's show, with experts Charles Hanson and Thomas Forrester assisting the reds and blues as they battle it out in Kingston upon Thames.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/640e016a-d7a0-3958-8724-3d900cb739f3/cover"/>
-    <episode-num system="xmltv_ns">64.12.0</episode-num>
-    <episode-num system="onscreen">S65E13</episode-num>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261213130000 +0000" stop="20261213131000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest national and international news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1030a7c4-1c2b-4ee3-8984-dba6107fbed3/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261213131000 +0000" stop="20261213131500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e9c2ace5-1edb-4688-923f-b0e5d8837dc3/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261213131500 +0000" stop="20261213135000 +0000">
     <title lang="en">Songs of Praise: Christmas Traditions</title>
@@ -6031,28 +5951,6 @@
     <title lang="en">I Am Legend</title>
     <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261213113000 +0000" stop="20261213123000 +0000">
-    <title lang="en">Mary Berry's Christmas Countdown</title>
-    <desc lang="en">Dame Mary Berry is joined by celebrity guests Miranda Hart, Greg James and Alexandra Burke to count down her top 15 festive dishes - the ones you choose to make your Christmas magical.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e6a2c727-e184-486f-8cf8-604a61dd79e4/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261213123000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Bargain Hunt</title>
-    <desc lang="en">Natasha Raskin Sharp presents today's show, with experts Charles Hanson and Thomas Forrester assisting the reds and blues as they battle it out in Kingston upon Thames.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/640e016a-d7a0-3958-8724-3d900cb739f3/cover"/>
-    <episode-num system="xmltv_ns">64.12.0</episode-num>
-    <episode-num system="onscreen">S65E13</episode-num>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261213130000 +0000" stop="20261213131000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest national and international news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1030a7c4-1c2b-4ee3-8984-dba6107fbed3/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261213131000 +0000" stop="20261213131500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e9c2ace5-1edb-4688-923f-b0e5d8837dc3/cover"/>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261213131500 +0000" stop="20261213135000 +0000">
     <title lang="en">Songs of Praise: Christmas Traditions</title>
@@ -8539,11 +8437,6 @@
     <desc lang="en">It's Christmas, and new team member Corporal House is thrown in at the deep end. Contains very strong language and adult humour</desc>
     <icon src="https://images.metadata.sky.com/pd-image/424e9f90-6384-4806-8525-464cf0ec32e1/cover"/>
   </programme>
-<programme channel="BBCTwoHD.uk" start="20261213113000 +0000" stop="20261213125500 +0000">
-    <title lang="en">Crooks Anonymous</title>
-    <desc lang="en">A habitual thief wanting to go straight enters a reform programme, but temptations abound. [1962]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c1df5d6-4c63-4370-a4ac-3df789d15f4f/cover"/>
-  </programme>
 <programme channel="BBCTwoHD.uk" start="20261213125500 +0000" stop="20261213152000 +0000">
     <title lang="en">Sweet Charity</title>
     <desc lang="en">Musical comedy about the romantic ups and downs of a dance partner for hire at a seedy New York dance hall. She longs for true love but has bad luck with men. [1969]</desc>
@@ -9498,11 +9391,6 @@
     <desc lang="en">A celebration of the great Bonnie Tyler's incredible 50-year career, featuring such hits as Lost in France, Holding Out for a Hero, It's a Heartache and Total Eclipse of the Heart.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/72c7e30d-f25b-4398-aecc-c608a78e4854/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261213113000 +0000" stop="20261213125500 +0000">
-    <title lang="en">Crooks Anonymous</title>
-    <desc lang="en">A habitual thief wanting to go straight enters a reform programme, but temptations abound. [1962]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c1df5d6-4c63-4370-a4ac-3df789d15f4f/cover"/>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261213125500 +0000" stop="20261213152000 +0000">
     <title lang="en">Sweet Charity</title>
     <desc lang="en">Musical comedy about the romantic ups and downs of a dance partner for hire at a seedy New York dance hall. She longs for true love but has bad luck with men. [1969]</desc>
@@ -10452,20 +10340,6 @@
     <title lang="en">Bonnie Tyler at the BBC</title>
     <desc lang="en">A celebration of the great Bonnie Tyler's incredible 50-year career, featuring such hits as Lost in France, Holding Out for a Hero, It's a Heartache and Total Eclipse of the Heart.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/72c7e30d-f25b-4398-aecc-c608a78e4854/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261213120500 +0000" stop="20261213123500 +0000">
-    <title lang="en">Storage Wars</title>
-    <desc lang="en">Bunny Owns This Town: Eager not to let Dave distract them, Brandi and Jarrod set their sights on big profits. Ivy finds a treasure that promises adventure on the high seas. (S7, ep 3)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c4772181-00df-4679-967b-c46b5a95ecd3/cover"/>
-    <episode-num system="xmltv_ns">6.2.0</episode-num>
-    <episode-num system="onscreen">S7E3</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261213123500 +0000" stop="20261213130500 +0000">
-    <title lang="en">Storage Wars</title>
-    <desc lang="en">The Man In Black Is Back... In Black: Dave Hester shocks the others when he returns to the auctions with vengeance. But can he stop them from buying up the best units? (S7, ep 1)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b6a235b9-6675-4d44-9fa2-7ae3c6a49c15/cover"/>
-    <episode-num system="xmltv_ns">6.0.0</episode-num>
-    <episode-num system="onscreen">S7E1</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261213130500 +0000" stop="20261213133500 +0000">
     <title lang="en">Storage Wars</title>
@@ -12575,20 +12449,6 @@
     <episode-num system="xmltv_ns">0.62.0</episode-num>
     <episode-num system="onscreen">S1E63</episode-num>
   </programme>
-<programme channel="CBBC.uk" start="20261213115500 +0000" stop="20261213122500 +0000">
-    <title lang="en">Operation Ouch!</title>
-    <desc lang="en">Soaked to the Skin! Dr Chris gets a soaking in the lab, and picking a shade of purple leaves people gobsmacked in Mindbenders. And who will get snotted in Ouchology?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/00c0cb63-84e3-4014-a1b8-53cbcc9d7353/cover"/>
-    <episode-num system="xmltv_ns">12.14.0</episode-num>
-    <episode-num system="onscreen">S13E15</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261213122500 +0000" stop="20261213125500 +0000">
-    <title lang="en">Horrible Histories</title>
-    <desc lang="en">Fearsome Families. Fred Siriex welcomes Queen Victoria to historical first dates.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f42fadf8-9ce6-4382-9469-7dc26c30ae5e/cover"/>
-    <episode-num system="xmltv_ns">7.4.0</episode-num>
-    <episode-num system="onscreen">S8E5</episode-num>
-  </programme>
 <programme channel="CBBC.uk" start="20261213125500 +0000" stop="20261213132000 +0000">
     <title lang="en">Horrible Science</title>
     <desc lang="en">Sizzling Monks, Algorithms and Weather Frogs. Big Brain short circuits, 200 monks get shocked, and Marie Curie is wowed by a rocket man.</desc>
@@ -14655,34 +14515,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261219185800 +0000" stop="20261220005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261213122000 +0000" stop="20261213123500 +0000">
-    <title lang="en">Monster Makes</title>
-    <desc lang="en">Special Day. It's a special day in the attic. There's a yogurt pot bee, some snappy-mouthed plate animals and a cardboard box cake.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/86f74fb9-564f-47a9-a8a5-5c2122d6c593/cover"/>
-    <episode-num system="xmltv_ns">0.10.0</episode-num>
-    <episode-num system="onscreen">S1E11</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261213123500 +0000" stop="20261213125000 +0000">
-    <title lang="en">Balamory</title>
-    <desc lang="en">Sleepy Spot. An exhausted Dr Ollie searches for somewhere quiet, but not too quiet, for his nap.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/16dd5e29-43a3-4db3-b077-5be19883ff4d/cover"/>
-    <episode-num system="xmltv_ns">1.9.0</episode-num>
-    <episode-num system="onscreen">S2E10</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261213125000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Hey Duggee</title>
-    <desc lang="en">The Making Music Badge. Animated preschool series. When the Squirrels find Duggee playing the saxophone, they want to have a go, too.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2e40204f-2219-41b9-b47e-05be6e804c8a/cover"/>
-    <episode-num system="xmltv_ns">1.0.0</episode-num>
-    <episode-num system="onscreen">S2E1</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261213130000 +0000" stop="20261213131500 +0000">
-    <title lang="en">Octonauts</title>
-    <desc lang="en">Octonauts and Operation Cooperation. Preschool animation. After Shellington crashes the Gup-D, he and Kwazii team up with a moray eel and grouper fish to pick up the pieces.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4862efa4-8c69-468e-b5db-83e4fe407ce3/cover"/>
-    <episode-num system="xmltv_ns">3.15.0</episode-num>
-    <episode-num system="onscreen">S4E16</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261213131500 +0000" stop="20261213132500 +0000">
     <title lang="en">Vida the Vet</title>
@@ -17853,16 +17685,6 @@
 <programme channel="CBeebies.uk" start="20261219185800 +0000" stop="20261220005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261213120734 +0000" stop="20261213123347 +0000">
-    <title>Totally Spies</title>
-    <desc>The Spies look skyward when someone is messing with the moon.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382532301_0_20251127T085646748Z_24_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261213123347 +0000" stop="20261213125957 +0000">
-    <title>Totally Spies</title>
-    <desc>Woolly mammoths rampage, and Alex tries to upcycle Clover's wardrobe.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382606079_0_20251127T085634851Z_24_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261213125957 +0000" stop="20261213132607 +0000">
     <title>Totally Spies</title>
     <desc>Champion snowboarders go missing, and Alex's competitive edge is tested.</desc>
@@ -18033,10 +17855,15 @@
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420517424_2_20261202T084708088Z_92_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261213113431 +0000" stop="20261213130806 +0000">
-    <title>Fatal Justice</title>
-    <desc>(2012) Crime thriller with Cynthia Watros. After a robbery leaves her beloved niece in a coma and the cops have no leads, a woman goes from victim to vigilante and takes matters into her own hands.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1502882013_0_20260101T131835409Z_31_imageprocessorclient-tvplus-linear-85d7d49859-mtv42.jpeg"/>
+<programme channel="GBBC430000128" start="20261213234046 +0000" stop="20261214000658 +0000">
+    <title>Shasha and Milo</title>
+    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420423511_2_20261202T084708092Z_66_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261214000658 +0000" stop="20261214003310 +0000">
+    <title>Shasha and Milo</title>
+    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2422855001_2_20261203T065948816Z_120_imageprocessorclient-tvplus-linear-8768d9877-9jw6f.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261213130806 +0000" stop="20261213144244 +0000">
     <title>A Murderer Upstairs</title>
@@ -18074,11 +17901,6 @@
     <desc>(2023) Action adventure with Alec Baldwin. Drawn to danger, a young boy leaves home to follow the footsteps of his storm-chaser dad. But nature's power is more dangerous than he ever imagined...</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2421429319_0_20261202T163350532Z_69_imageprocessorclient-tvplus-linear-8768d9877-2shxm.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261213110638 +0000" stop="20261213123945 +0000">
-    <title>Snowbound For Christmas</title>
-    <desc>(2019) Festive romance starring Zarrin Darnell-Martin. When a snowstorm strands Rachel and her boss Adrian at a ski resort, their frosty relationship starts to melt with the warmth of Christmas love.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2434880136_1_20261207T182056315Z_140_imageprocessorclient-tvplus-linear-8768d9877-nxfpt.jpeg"/>
-  </programme>
 <programme channel="GBBC900008L9" start="20261213123945 +0000" stop="20261213141022 +0000">
     <title>My Christmas Guide</title>
     <desc></desc>
@@ -18114,10 +17936,10 @@
     <desc>(2022) Festive rom com with Alicia Leigh Willis. Years after they last dated, widowed Abby and ex gridiron star Ben reunite at the Greenbrier. Will their romance kick off again this Christmas season?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
   </programme>
-<programme channel="GBNews.uk" start="20261213110000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Sunday with Michael Portillo</title>
-    <desc lang="en">Join Michael Portillo and guests for a relaxed look at the world of politics, culture and the arts.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fcf9d231-12a1-4054-b793-9dd7d51268c5/cover"/>
+<programme channel="GBBC900008L9" start="20261213235232 +0000" stop="20261214012414 +0000">
+    <title>Christmas Wishes and Mistletoe Kisses</title>
+    <desc>(2019) Seasonal romance with Jill Wagner. A wealthy businessman hires an interior designer to add some festive spirit to his home, and soon finds his life touched by her cheerful presence.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2434890499_0_20261207T182103961Z_106_imageprocessorclient-tvplus-linear-8768d9877-fp9kr.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261213130000 +0000" stop="20261213150000 +0000">
     <title lang="en">The Weekend</title>
@@ -18508,21 +18330,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cb6b0d9e-51bd-49d4-9519-a214672ce060/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213121000 +0000" stop="20261213125500 +0000">
-    <title lang="en">Fujii Kaze: Now, in the World</title>
-    <desc lang="en">We follow Fujii Kaze as he records his first English album, shoots music videos, and performs worldwide. What inspires his creativity? How did his dream become reality, and what will he aim for next?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1438be2a-7eb0-47ef-b30d-bf5ede200389/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213125500 +0000" stop="20261213130000 +0000">
-    <title lang="en">Japan Delish 5min.</title>
-    <desc lang="en">Ever heard of an-pan?! From fruit sandwiches to curry-filled delights, Japanese bread is full of delicious surprises!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e6d82f01-11e5-4704-b549-dc8207865db9/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213130000 +0000" stop="20261213131000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ee11e986-c857-46d8-9a61-ddc6e3083877/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213131000 +0000" stop="20261213135500 +0000">
     <title lang="en">Backstage Japan</title>
@@ -20563,11 +20370,6 @@
     <title lang="en">Kabuki Kool</title>
     <desc lang="en">Actor Kataoka Ainosuke explores 'The Battles of Coxinga' by Chikamatsu Monzaemon. It's an epic tale with a Sino-Japanese hero taking up arms in China for the family his father once served.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c994e915-d9db-46b0-a78a-1f832c0a35e7/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261213120000 +0000" stop="20261213123000 +0000">
-    <title lang="en">Cerys Matthews: Y Goeden Faled</title>
-    <desc lang="en">Cystadlu a charu sy'n cael sylw Cerys Matthews wrth i ni drafod 'Oes Gafr Eto' a 'Titrwm Tatrwm'. Cerys Matthews looks at the stories behind the songs 'Oes Gafr Eto' and 'Titrwm Tatrwm'.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e2a4c7a4-b7cb-3002-bfb1-cffccc77ce09/cover"/>
   </programme>
 <programme channel="S4C.uk" start="20261213123000 +0000" stop="20261213133500 +0000">
     <title lang="en">Y Fets</title>
@@ -22850,25 +22652,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261213113000 +0000" stop="20261213123000 +0000">
-    <title lang="en">Fletchers' Family Farm</title>
-    <desc lang="en">It is all hands on deck as the Fletchers plant potatoes, while Liz is losing patience with her chickens as the stubborn hens refuse to play ball despite repeated attempts to coax them into a coop to brood over their eggs For Marnie, there is an emotional milestone as orphan lamb Hope grows big enough to join the rest of the flock</desc>
-    <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/8b4dc845-476c-583c-b590-bef56ca87dec.jpg"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261213123000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Talking Royals</title>
-    <desc lang="en">A round-up of royal news with expert analysis from ITV News Royal Editor Chris Ship, royal expert Lizzie Robinson and a host of guests</desc>
-    <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/d098ed75-b960-581e-949a-7c1305ba62d2.jpg"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261213130000 +0000" stop="20261213131400 +0000">
-    <title lang="en">ITV News and Weather</title>
-    <desc lang="en">Round-up of the latest headlines</desc>
-    <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/c9125b8f-d068-5fe7-a47f-30d3d8c5b232.jpg"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261213131400 +0000" stop="20261213131500 +0000">
-    <title lang="en">STV Weather Central</title>
-    <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/c9b1f194-3bf1-59cd-9508-c604a0ff3637.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261213131500 +0000" stop="20261213150500 +0000">
     <title lang="en">Mariah Carey: Merry Christmas to All</title>
     <desc lang="en">The singer ushers in the Christmas holidays with a festive extravaganza filmed at Madison Square Garden in New York City. She performs a repertoire of her Yuletide hits, including the chart-topping perennial favourite All I Want for Christmas Is You, alongside seasonal staples and a smattering of very special guests</desc>
@@ -23593,16 +23376,6 @@
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the latest matches, including Southampton v Blackburn Rovers at St Mary's Stadium, Middlesbrough v Portsmouth at Riverside Stadium and Burnley v Stoke City at Turf Moor in the Championship</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/2155814c-6a23-5851-a901-a479fc1e4dba.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261213120000 +0000" stop="20261213123000 +0000">
-    <title lang="en">Sky News Today With Matt Barbet</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/640ec8b6-f8e0-4144-b08a-71073d8a67a4/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261213123000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Sky News Today With Matt Barbet</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/47cd9c88-06ac-42e3-b3ae-5ec8d9528328/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261213130000 +0000" stop="20261213133000 +0000">
     <title lang="en">Sky News Today With Matt Barbet</title>
@@ -24914,14 +24687,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/31f44eec-53e4-47f8-bad7-ca649edf4f18/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261213120000 +0000" stop="20261213123000 +0000">
-    <title lang="en">Voice of Grace with Dr Emmanuel Ziga</title>
-    <desc lang="en">Join Dr Emmanuel Ziga for a dynamic, faith-filled program dedicated to transforming lives through the power of God's Word and the revelation of His grace.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261213123000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Kingdom Connection</title>
-    <desc lang="en">New York Times best-selling author Jentezen Franklin brings a powerful message of healing and hope through the truths found in the Word of God.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261213130000 +0000" stop="20261213133000 +0000">
     <title lang="en">TBN UK Music</title>
     <desc lang="en">Enjoy Praise and Worship songs from around the world.</desc>
@@ -25993,20 +25758,6 @@
 <programme channel="TBN.uk" start="20261219223000 +0000" stop="20261220000000 +0000">
     <title lang="en">Make Room For Jesus</title>
     <desc lang="en">Matt and Laurie Crouch welcome worship leaders David and Nicole Binion along with pastors Mike and Kathy Hayes for an inspiring Christmas-themed program.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261213120000 +0000" stop="20261213123000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A defendant with cancer is accused of cocaine use by her roommate, and two women change their minds about getting married and fight over their property. S17, Ep199</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/913362f0-c6ea-4d3a-a68d-16cfa56ac3cf/cover"/>
-    <episode-num system="xmltv_ns">16.203.0</episode-num>
-    <episode-num system="onscreen">S17E204</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261213123000 +0000" stop="20261213130000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">Tension escalates between two feuding litigants in a road rage case, and a woman claims her ex-boyfriend sold her car behind her back. S17, Ep200</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e358d506-5e91-4a1b-92fb-abf65d5f502f/cover"/>
-    <episode-num system="xmltv_ns">16.204.0</episode-num>
-    <episode-num system="onscreen">S17E205</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261213130000 +0000" stop="20261213133000 +0000">
     <title lang="en">Judge Judy</title>
