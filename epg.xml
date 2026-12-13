@@ -1092,10 +1092,6 @@
     <episode-num system="xmltv_ns">2025.0.0</episode-num>
     <episode-num system="onscreen">S2026E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261213034500 +0000" stop="20261213053000 +0000">
-    <title lang="en">This is BBC Four</title>
-    <desc lang="en">Programmes start at 7.00pm.</desc>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261213053000 +0000" stop="20261213113000 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -1637,11 +1633,6 @@
     <title lang="en">What We Were Watching: Christmas 1985</title>
     <desc lang="en">Grace Dent takes a televisual trip back in time to 1985.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/18173979-0ebd-4c79-a545-dda990bf2492/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261213050000 +0000" stop="20261213053000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/664a339a-6c31-4b4c-b139-105c90e83f6c/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261213053000 +0000" stop="20261213060000 +0000">
     <title lang="en">Talking Business</title>
@@ -7166,11 +7157,6 @@
     <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261213035500 +0000" stop="20261213051000 +0000">
-    <title lang="en">Treasury Questions</title>
-    <desc lang="en">Coverage of questions in the House of Commons to John Healey, the chancellor of the exchequer, and his team of ministers on Tuesday 8 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1b998dc8-9a0f-4f80-8132-7f81c7ec454a/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261213051000 +0000" stop="20261213062000 +0000">
     <title lang="en">Transport Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Heidi Alexander, the transport secretary, and her team of ministers on Thursday 10 December.</desc>
@@ -8062,10 +8048,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/304a5312-3606-4d24-80b8-ec6f92e2d60a/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
     <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261213040000 +0000" stop="20261213053000 +0000">
-    <title lang="en">This is BBC Three</title>
-    <desc lang="en">Programmes start at 7.00pm.</desc>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261213053000 +0000" stop="20261213113000 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
@@ -12290,11 +12272,6 @@
     <episode-num system="xmltv_ns">2.6.0</episode-num>
     <episode-num system="onscreen">S3E7</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261213050000 +0000" stop="20261213053000 +0000">
-    <title lang="en">Bloomberg Originals</title>
-    <desc lang="en">Exploring every angle of climate change, technology, finance, sports and beyond, Bloomberg Originals is business as you've never seen it.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/898cf394-437e-425c-a8bb-92a3f294985a/cover"/>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261213053000 +0000" stop="20261213060000 +0000">
     <title lang="en">Bloomberg Chief Future Officer</title>
     <desc lang="en">CFO Mandy Fields has helped lead the cosmetics company e.l.f. Beauty to 30 consecutive quarters of net sales growth. S6, Ep2</desc>
@@ -13060,9 +13037,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/cf8076c9-61ad-4d46-816f-241bc4c8572d/cover"/>
     <episode-num system="xmltv_ns">0.62.0</episode-num>
     <episode-num system="onscreen">S1E63</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261213005800 +0000" stop="20261213052959 +0000">
-    <title lang="en">.programmes start at 7.00am</title>
   </programme>
 <programme channel="CBBC.uk" start="20261213053000 +0000" stop="20261213070000 +0000">
     <title lang="en">This is CBBC!</title>
@@ -15281,9 +15255,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261219185800 +0000" stop="20261220005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261213005800 +0000" stop="20261213052959 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
 <programme channel="CBeebies.uk" start="20261213053000 +0000" stop="20261213060000 +0000">
     <title lang="en">This Is CBeebies</title>
@@ -18718,36 +18689,6 @@
 <programme channel="CBeebies.uk" start="20261219185800 +0000" stop="20261220005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261213043734 +0000" stop="20261213050252 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_0_20250901T060515342Z_81_imageprocessorclient-tvplus-linear-5db7c6bc99-xsvxn.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261213050252 +0000" stop="20261213051201 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261213051201 +0000" stop="20261213052110 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261213052110 +0000" stop="20261213053019 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261213053019 +0000" stop="20261213053928 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261213053928 +0000" stop="20261213054837 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261213054837 +0000" stop="20261213055746 +0000">
     <title>Grizzy And The Lemmings</title>
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
@@ -18958,6 +18899,21 @@
     <desc>A bossy Jellyfish sticks himself to Octo's head and starts to take over Octo's personality. Then, Howie gets the TV remote stuck to his head, and develops strange new powers!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261213162757 +0000" stop="20261213165311 +0000">
+    <title>Almost Naked Animals</title>
+    <desc>After several days of bad weather, Duck builds an artificial sun that never goes down. Then, Narwhal confesses his greatest secret ever... he never learned how to swim!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261213165311 +0000" stop="20261213171823 +0000">
+    <title>Almost Naked Animals</title>
+    <desc>When the hotel's rooftop banana goes missing, Howie and Octo set out on an island-wide adventure to find it. Then, Howie's old imaginary friend comes to visit and drives everyone crazy.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261213171823 +0000" stop="20261213174335 +0000">
+    <title>Almost Naked Animals</title>
+    <desc>Octo's scary dreams have him staining his bedsheets in the shape of his pals. Then, Howie challenges Bunny that she can't get through a day without losing her temper.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261213035815 +0000" stop="20261213060123 +0000">
     <title>Death Rides a Horse</title>
     <desc>(1967) Brutal western with Lee Van Cleef and John Phillip Law. Fifteen years after his family were massacred by bandits, a young boy is now a skilled gunslinger - and he's hell-bent on revenge...</desc>
@@ -18992,6 +18948,12 @@
     <title>Web Of Lies</title>
     <desc>(2009) Crime thriller starring Majandra Delfino. A computer security specialist is framed for bank fraud and must join forces with the FBI in a tense race to uncover the truth and clear her name.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1502770019_0_20260101T131836407Z_39_imageprocessorclient-tvplus-linear-85d7d49859-mtv42.jpeg"/>
+  </programme>
+<programme channel="GBBC900007Q5" start="20261213161655 +0000" stop="20261213175549 +0000">
+    <title>Nowhere To Be Found</title>
+    <desc>(2019) Thriller starring Kate Drummond. When her daughter goes missing shortly after they move to a new town, Claire realises the locals will do anything to keep their darkest secrets hidden...</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1549016449_0_20260114T173505248Z_1_imageprocessorclient-tvplus-linear-85d7d49859-s72h4.jpeg"/>
+    <episode-num system="onscreen">S07E02</episode-num>
   </programme>
 <programme channel="GBBC900008L9" start="20261213043132 +0000" stop="20261213060425 +0000">
     <title>A Christmas Love Story</title>
@@ -19442,26 +19404,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cb6b0d9e-51bd-49d4-9519-a214672ce060/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213050000 +0000" stop="20261213051000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/defb75c5-0328-4685-9435-99b438c5b34b/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213051000 +0000" stop="20261213052500 +0000">
-    <title lang="en">Ekiben Japan</title>
-    <desc lang="en">Rice balls, or onigiri, are indispensable to Japanese food culture. Discover the story of a new kind of onigiri, packed with locally sourced ingredients, that's actually environmentally friendly.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a1b3a0f8-8d2c-4646-95ed-fce08db7d34a/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213052500 +0000" stop="20261213053000 +0000">
-    <title lang="en">Core Kyoto Mini</title>
-    <desc lang="en">Nishijin-ori, beauty synthesised in a Kyoto brocade. Dive deep into the beauty of the ancient capital, still innovative 1,200 years after its foundation.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6d43e815-f2ce-3bc6-895b-61103e910e0d/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213053000 +0000" stop="20261213054500 +0000">
-    <title lang="en">Easy Japanese for Work</title>
-    <desc lang="en">Putri-san, from Indonesia, works entirely in Japanese, but finds some katakana words difficult. By receiving guidance from experts, she'll learn how to politely ask someone to repeat something.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a004207d-a848-3d9e-8eed-99a6f4d690a3/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261213054500 +0000" stop="20261213060000 +0000">
     <title lang="en">Zero Waste Life</title>
@@ -24052,11 +23994,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261213035000 +0000" stop="20261213050500 +0000">
-    <title lang="en">Unwind with STV</title>
-    <desc lang="en">Daily escape designed to calm the mind and encourage relaxation and reflection</desc>
-    <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/a7ceb8c0-e28b-5bd9-b35c-20300915b022.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261213050500 +0000" stop="20261213060000 +0000">
     <title lang="en">Fletchers' Family Farm</title>
     <desc lang="en">Kelvin and the boys tackle the feeding rounds, while Milo focuses on his female pigs, who need to gain a little more weight before they are ready for pregnancy. Meanwhile, Kelvin's new sheep-handling system promises to make gathering and managing the flock much easier, and the children have a mystery to solve as Milo's missing flip-flops are somewhere in the oat field</desc>
@@ -26201,10 +26138,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/31f44eec-53e4-47f8-bad7-ca649edf4f18/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261213050000 +0000" stop="20261213053000 +0000">
-    <title lang="en">TBN UK Music</title>
-    <desc lang="en">Enjoy Praise and Worship songs from around the world.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261213053000 +0000" stop="20261213060000 +0000">
     <title lang="en">The Prophetic Connection</title>
     <desc lang="en">Rev Dr John Tweedie makes prophetic connections between the Old and New Testaments, offering a biblical exploration of Israel's past, present and future.</desc>
@@ -27336,20 +27269,6 @@
 <programme channel="TBN.uk" start="20261219223000 +0000" stop="20261220000000 +0000">
     <title lang="en">Make Room For Jesus</title>
     <desc lang="en">Matt and Laurie Crouch welcome worship leaders David and Nicole Binion along with pastors Mike and Kathy Hayes for an inspiring Christmas-themed program.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261213045500 +0000" stop="20261213052000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A woman says she gave a complete stranger an SUV and signed the title over to her without receiving any money. S19, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8f41fc0e-0aa2-4d78-adcd-c389b7ac81a7/cover"/>
-    <episode-num system="xmltv_ns">18.4.0</episode-num>
-    <episode-num system="onscreen">S19E5</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261213052000 +0000" stop="20261213054500 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A two-week coma and alleged abuse come into play when unwed parents sue for attorney fees, overpayment of child support and slander. S19, Ep9</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bf7f29a9-8cbc-4d5c-beaa-5502b8476429/cover"/>
-    <episode-num system="xmltv_ns">18.18.0</episode-num>
-    <episode-num system="onscreen">S19E19</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261213054500 +0000" stop="20261213090000 +0000">
     <title lang="en">Teleshopping</title>
