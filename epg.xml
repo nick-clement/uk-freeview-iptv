@@ -104,20 +104,6 @@
     <display-name>Great! Christmas</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900008L9_20261207T104344SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261213223000 +0000" stop="20261213232500 +0000">
-    <title lang="en">An Cruinne...</title>
-    <desc lang="en">...Caochlaideach/Dynamic Planet. 3/4. As the world warms, oceans are changing, with far-reaching consequences for the life they contain and the people that rely upon them.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0323cc0e-bf53-48ff-9e54-7bf95901fa11/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261213232500 +0000" stop="20261214000000 +0000">
-    <title lang="en">Belladrum 2025 - Skipinnish</title>
-    <desc lang="en">13/30. Skipinnish le set beothail bho Àrd-Ùrlar Hot House aig Belladrum 2025. Skipinnish with an energetic set from the Hot House Stage at Belladrum.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9b5faec0-fc97-4125-beca-f0a8f84a1453/cover"/>
-    <episode-num system="xmltv_ns">2024.12.0</episode-num>
-    <episode-num system="onscreen">S2025E13</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261214000000 +0000" stop="20261214060000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -1598,16 +1584,6 @@
     <title lang="en">Alan Yentob Remembers... Ella Fitzgerald</title>
     <desc lang="en">Alan Yentob shares the fascinating story of how the 1974 broadcast of the great Ella Fitzgerald singing in Ronnie Scott's nightclub came about.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/289997c2-00a2-3974-af89-2b29b2723b95/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261213230000 +0000" stop="20261213233000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5e43e773-c2ee-4ee5-9af6-14dd72b83b18/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261213233000 +0000" stop="20261214000000 +0000">
-    <title lang="en">Global Eye</title>
-    <desc lang="en">A renewed Houthi campaign of attacks is testing Saudi Arabia's security.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b22cdc9d-adf5-4c87-b47f-1647aeae30df/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261214000000 +0000" stop="20261214003000 +0000">
     <title lang="en">BBC News</title>
@@ -3357,11 +3333,6 @@
     <desc lang="en">Feras Kilani reports from Syria as the country's new leaders seek to rebuild a nation fractured by conflict, two years after the fall of former president Bashar al-Assad.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/022201f6-37a7-482d-96cf-ddc962fff690/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261213223000 +0000" stop="20261213234000 +0000">
-    <title lang="en">Match of the Day</title>
-    <desc lang="en">Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ff037f55-2010-42fe-a91d-8662c3c5e2d2/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261213234000 +0000" stop="20261214011500 +0000">
     <title lang="en">Ben Is Back</title>
     <desc lang="en">A teenager in recovery unexpectedly returns to the family home for the holiday. Contains strong language and some upsetting scenes. [2018]</desc>
@@ -4313,11 +4284,6 @@
     <desc lang="en">A mother takes her daughter to a music festival and unexpectedly falls in love. Contains some strong language and some scenes of a sexual nature. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/738309d4-cdaa-36a9-9ddd-c6e1f560e491/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261213223000 +0000" stop="20261213234000 +0000">
-    <title lang="en">Match of the Day</title>
-    <desc lang="en">Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ff037f55-2010-42fe-a91d-8662c3c5e2d2/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261213234000 +0000" stop="20261214011500 +0000">
     <title lang="en">Ben Is Back</title>
     <desc lang="en">A teenager in recovery unexpectedly returns to the family home for the holiday. Contains strong language and some upsetting scenes. [2018]</desc>
@@ -5266,11 +5232,6 @@
     <title lang="en">The Idea of You</title>
     <desc lang="en">A mother takes her daughter to a music festival and unexpectedly falls in love. Contains some strong language and some scenes of a sexual nature. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/738309d4-cdaa-36a9-9ddd-c6e1f560e491/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261213223000 +0000" stop="20261213234000 +0000">
-    <title lang="en">Match of the Day</title>
-    <desc lang="en">Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ff037f55-2010-42fe-a91d-8662c3c5e2d2/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261213234000 +0000" stop="20261214011500 +0000">
     <title lang="en">Ben Is Back</title>
@@ -6261,11 +6222,6 @@
     <title lang="en">The Idea of You</title>
     <desc lang="en">A mother takes her daughter to a music festival and unexpectedly falls in love. Contains some strong language and some scenes of a sexual nature. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/738309d4-cdaa-36a9-9ddd-c6e1f560e491/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261213223000 +0000" stop="20261213234000 +0000">
-    <title lang="en">Match of the Day</title>
-    <desc lang="en">Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ff037f55-2010-42fe-a91d-8662c3c5e2d2/cover"/>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261213234000 +0000" stop="20261214011500 +0000">
     <title lang="en">Ben Is Back</title>
@@ -7686,20 +7642,6 @@
     <desc lang="en">Coverage of questions in the House of Commons to Lisa Nandy, the digital, culture, media and sport secretary, and her team of ministers on Thursday 17 December.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/177bf51c-6a70-41f5-a6fd-835862170642/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261213230000 +0000" stop="20261213233000 +0000">
-    <title lang="en">Burnistoun</title>
-    <desc lang="en">4/6. Sketches include martial arts superhero Doberman Man tracking down his nemesis. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8ebe733c-3880-3f7a-94f7-964dd4e53eed/cover"/>
-    <episode-num system="xmltv_ns">1.3.0</episode-num>
-    <episode-num system="onscreen">S2E4</episode-num>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261213233000 +0000" stop="20261214000000 +0000">
-    <title lang="en">The Sunday Show</title>
-    <desc lang="en">Gary Robertson brings you all the main issues from the world of politics and beyond. Big interviews, discussion and analysis of the stories that matter to Scotland.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/521c4544-e73c-438e-9553-ba994a44ebc9/cover"/>
-    <episode-num system="xmltv_ns">5.4.0</episode-num>
-    <episode-num system="onscreen">S6E5</episode-num>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261214000000 +0000" stop="20261214060000 +0000">
     <title lang="en">This is BBC Scotland</title>
     <desc lang="en">Highlights from the BBC Scotland channel.</desc>
@@ -8167,11 +8109,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/eeea3219-ef4d-3873-a161-df45f0366c78/cover"/>
     <episode-num system="xmltv_ns">1.4.0</episode-num>
     <episode-num system="onscreen">S2E5</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261213232000 +0000" stop="20261214000000 +0000">
-    <title lang="en">Outnumbered: Christmas Special 2016</title>
-    <desc lang="en">The Brockman family have to carry out a special mission for Grandad. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d31de222-c2bc-4bae-9af5-c8c30bf3196e/cover"/>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261214000000 +0000" stop="20261214003000 +0000">
     <title lang="en">Two Pints of Lager and a Packet of Crisps</title>
@@ -11003,11 +10940,6 @@
     <title lang="en">Stan &amp; Ollie</title>
     <desc lang="en">Stan Laurel and Oliver Hardy reunite for a variety hall tour of Britain in 1953 but are distracted by plans for a comeback film and a personal rift. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7662030e-8874-453a-af2e-edf4b5f4751c/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261213230000 +0000" stop="20261214000000 +0000">
-    <title lang="en">Cities Of The Underworld</title>
-    <desc lang="en">Secret Sin City, Las Vegas: Presenter Don Wildman uncovers the underground secret surveillance nerve centres and the latest technology that beats the cheaters in Las Vegas. (S3, ep 3)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/87da09f6-53cc-46e4-aa2d-fb3922db7f59/cover"/>
   </programme>
 <programme channel="Blaze.uk" start="20261214000000 +0000" stop="20261214010000 +0000">
     <title lang="en">Cities Of The Underworld</title>
@@ -18951,16 +18883,6 @@
 <programme channel="CBeebies.uk" start="20261220185800 +0000" stop="20261221005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261213231437 +0000" stop="20261213234046 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420517424_2_20261202T084708088Z_92_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261213234046 +0000" stop="20261214000658 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420423511_2_20261202T084708092Z_66_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261214000658 +0000" stop="20261214003310 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -19201,6 +19123,16 @@
     <desc>Who's worse? Supervillains or their minions? The Spies soon find out.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382649936_0_20251127T085639262Z_88_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261214102656 +0000" stop="20261214105309 +0000">
+    <title>Totally Spies</title>
+    <desc>Clover wants to impress Zerlina but can't stop her training from going haywire!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382566247_0_20251127T085646747Z_80_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261214105309 +0000" stop="20261214111918 +0000">
+    <title>Totally Spies</title>
+    <desc>Clover's plans for romance get derailed on the WOOHP Express</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382540262_0_20251127T085640243Z_1_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261213230457 +0000" stop="20261214005155 +0000">
     <title>Supercell</title>
     <desc>(2023) Action adventure with Alec Baldwin. Drawn to danger, a young boy leaves home to follow the footsteps of his storm-chaser dad. But nature's power is more dangerous than he ever imagined...</desc>
@@ -19235,11 +19167,6 @@
     <title>The Quick And The Dead</title>
     <desc>(1963) War drama starring Victor French and Majel Barrett. With the aid of local partisans, a group of American soldiers try to make it through enemy-occupied Italy to safety.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
-  </programme>
-<programme channel="GBBC900008L9" start="20261213221421 +0000" stop="20261213235232 +0000">
-    <title>Christmas At The Greenbrier</title>
-    <desc>(2022) Festive rom com with Alicia Leigh Willis. Years after they last dated, widowed Abby and ex gridiron star Ben reunite at the Greenbrier. Will their romance kick off again this Christmas season?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261213235232 +0000" stop="20261214012414 +0000">
     <title>Christmas Wishes and Mistletoe Kisses</title>
@@ -19276,10 +19203,10 @@
     <desc>(2019) Romance with Julianna Guill. After a stranded flight leaves them with no options, a pilot invites her charming rival to her parents' house, not realising she's booking a round trip to romance.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_486759163_2_20231207T142852098Z_74.jpeg"/>
   </programme>
-<programme channel="GBNews.uk" start="20261213230000 +0000" stop="20261214000000 +0000">
-    <title lang="en">Alex Armstrong Tonight Late Edition</title>
-    <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b67bb85c-f895-48ca-a3c5-39b012759b95/cover"/>
+<programme channel="GBBC900008L9" start="20261214105808 +0000" stop="20261214123518 +0000">
+    <title>The Perfect Christmas Village</title>
+    <desc>(2018) Festive fantasy with Caitlin Thompson. Christmas control freak Darcy is magically transported to her perfect festive village giving her a chance to rediscover the true meaning of the holidays.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2423241617_0_20261203T100909416Z_117_imageprocessorclient-tvplus-linear-8768d9877-nxfpt.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261214000000 +0000" stop="20261214030000 +0000">
     <title lang="en">The Late Show Live</title>
@@ -19700,21 +19627,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a3a4f4f9-9263-416e-b415-6786532f2ebf/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261213231000 +0000" stop="20261214000000 +0000">
-    <title lang="en">Somewhere Street</title>
-    <desc lang="en">Built for the 1889 Paris World's Fair, the Eiffel Tower rose 300 meters above Paris, becoming the world's tallest structure. Today, nearly seven million people visit this iconic landmark every year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0161c0b7-de92-4c2c-885d-ac8728a85eb9/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261214000000 +0000" stop="20261214001000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e329fcb8-34e5-4694-a65f-9c8c1be38b36/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261214001000 +0000" stop="20261214001500 +0000">
-    <title lang="en">Chatroom Japan</title>
-    <desc lang="en">A monk from Myanmar came to Japan to build a temple for the people of his country. He believes it's his mission to offer them a place of sanctuary and provide them with physical and mental comfort.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4f12164c-e1dc-3ef5-a01a-ec60f33e09f3/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214001500 +0000" stop="20261214002500 +0000">
     <title lang="en">Impacts: Climates Change the World</title>
@@ -21930,17 +21842,6 @@
     <title lang="en">Somewhere Street</title>
     <desc lang="en">A unique walking-eye view of cities around the globe! Chat to the locals and enjoy encounters that only strolling the streets can bring.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3175037a-5baf-43b3-8663-7faa70317a82/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261213230500 +0000" stop="20261213234000 +0000">
-    <title lang="en">Y Ci Perffaith</title>
-    <desc lang="en">Cyfres wedi'i chyflwyno gan Heledd Cynwal, yn helpu 4 teulu sy'n ysu am gi. Bydd y teulu'n treulio amser gyda phob ci dan olwg camerau cudd y ty. We help four families desperate for a dog.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e24881b1-bac0-47f1-9a12-fbcb308c22da/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261213234000 +0000" stop="20261214000000 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
-    <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
 <programme channel="S4C.uk" start="20261214000000 +0000" stop="20261214010000 +0000">
     <title lang="en">Teleshopping</title>
@@ -24363,11 +24264,6 @@
     <episode-num system="xmltv_ns">1.6.0</episode-num>
     <episode-num system="onscreen">S2E7</episode-num>
   </programme>
-<programme channel="STVCentral.uk" start="20261213231500 +0000" stop="20261214000000 +0000">
-    <title lang="en">Outlier: Battle of Bramall Lane</title>
-    <desc lang="en">In March 2002, a seemingly routine football match between Sheffield United and West Bromwich Albion descended into one of the most chaotic spectacles in English football history. With red cards, mounting injuries and just six Sheffield United players left on the pitch, the referee was forced to abandon the game. This documentary revisits the extraordinary events and simmering tensions behind the infamous match, uncovering how a game spiralled into complete chaos</desc>
-    <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/c5fd2921-3ce1-572f-96ad-c7166ec9a38c.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261214000000 +0000" stop="20261214005500 +0000">
     <title lang="en">Lioness</title>
     <desc lang="en">A congresswoman is kidnapped and her family murdered, sending shockwaves through the political corridors of power. US secretary of state Edwin Mullins demands a swift and forceful response to reassert American power, and Joe, Kyle and the QRF team embark on a rescue mission Return of the spy thriller, starring Zoe Saldaña</desc>
@@ -25137,16 +25033,6 @@
     <title lang="en">Mistletoe Murders</title>
     <desc lang="en">Emily goes undercover when she suspects foul play in the local choir.</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/4ea226a3-385e-5dd5-8b3c-1253895ef72b.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261213230000 +0000" stop="20261213233000 +0000">
-    <title lang="en">The Wrap With Gillian Joseph</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/455cafa3-3dd7-44eb-b142-f8ebe93638da/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261213233000 +0000" stop="20261214000000 +0000">
-    <title lang="en">The Wrap With Gillian Joseph</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ca7fee75-6744-4413-9b23-a2af41dddc13/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261214000000 +0000" stop="20261214010000 +0000">
     <title lang="en">Sky News</title>
@@ -26558,14 +26444,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/200cd6b4-f120-4932-8c21-d3a68ca77b41/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261213230000 +0000" stop="20261213233000 +0000">
-    <title lang="en">The Coming King</title>
-    <desc lang="en">Discover the transforming power Jesus, The Coming King, in this Christmas teaching series. Hillsong pastor Dan Watson talks about the transforming power of The Coming King In Our Hearts.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261213233000 +0000" stop="20261214000000 +0000">
-    <title lang="en">Voice of Healing</title>
-    <desc lang="en">Gery Malanda invites us to open every part of our lives to God's transforming power.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261214000000 +0000" stop="20261214010000 +0000">
     <title lang="en">Church Without Walls</title>
     <desc lang="en">Arabic language teaching and worship.</desc>
@@ -27725,11 +27603,6 @@
 <programme channel="TBN.uk" start="20261220233000 +0000" stop="20261221000000 +0000">
     <title lang="en">Voice of Healing</title>
     <desc lang="en">Gery Malanda invites us to open every part of our lives to God's transforming power.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261213230000 +0000" stop="20261214000000 +0000">
-    <title lang="en">UK Crime Files: No Honour Killing</title>
-    <desc lang="en">Simon Toyne, joins author Mark Billingham in South London to discover the 'honour' killing of Banaz Mahmod, a woman who fell in love, and was murdered by her family.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1126fe53-b58f-45b7-9289-650ba1e643cd/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261214000000 +0000" stop="20261214010000 +0000">
     <title lang="en">UK Crime Files: People Murder</title>
