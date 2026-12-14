@@ -1003,13 +1003,6 @@
     <episode-num system="xmltv_ns">2024.3.0</episode-num>
     <episode-num system="onscreen">S2025E4</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261214023000 +0000" stop="20261214033000 +0000">
-    <title lang="en">Operation Stonehenge: What Lies Beneath</title>
-    <desc lang="en">2/2. A closer look at the stone circle and the ancient civilisation that flourished around it.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c03f28a-d604-3a7c-aa80-c9c61266abce/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261214033000 +0000" stop="20261214053000 +0000">
     <title lang="en">This is BBC Four</title>
     <desc lang="en">Programmes start at 7.00pm.</desc>
@@ -1569,16 +1562,6 @@
     <title lang="en">Alan Yentob Remembers... Ella Fitzgerald</title>
     <desc lang="en">Alan Yentob shares the fascinating story of how the 1974 broadcast of the great Ella Fitzgerald singing in Ronnie Scott's nightclub came about.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/289997c2-00a2-3974-af89-2b29b2723b95/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261214030000 +0000" stop="20261214033000 +0000">
-    <title lang="en">Newsday</title>
-    <desc lang="en">Live from Singapore, the latest international news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e1a8540b-7263-46e4-a5f0-5188c27f23bf/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261214033000 +0000" stop="20261214034500 +0000">
-    <title lang="en">Business Today</title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from Singapore and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b8e0b828-bd6b-4f70-b80a-929f49bba6bb/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261214034500 +0000" stop="20261214040000 +0000">
     <title lang="en">BBC Sport</title>
@@ -7054,11 +7037,6 @@
     <desc lang="en">A mother takes her daughter to a music festival and unexpectedly falls in love. Contains some strong language and some scenes of a sexual nature. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/738309d4-cdaa-36a9-9ddd-c6e1f560e491/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261214024000 +0000" stop="20261214033500 +0000">
-    <title lang="en">Ukraine Statement</title>
-    <desc lang="en">Coverage of a statement in the House of Commons on the current situation in Ukraine, with the defence secretary, Wes Streeting, on Monday 7 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e6c304a-a605-44dc-af48-136751db512d/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261214033500 +0000" stop="20261214042000 +0000">
     <title lang="en">Prime Minister's Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 9 December.</desc>
@@ -7977,20 +7955,6 @@
     <episode-num system="xmltv_ns">1.4.0</episode-num>
     <episode-num system="onscreen">S2E5</episode-num>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261214025500 +0000" stop="20261214032500 +0000">
-    <title lang="en">Gavin &amp; Stacey</title>
-    <desc lang="en">6/7. While Smithy plans a boys' night out in Essex, Stacey goes to the bingo in Wales. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4d08e7cf-64a0-4093-add6-f5860abb35cf/cover"/>
-    <episode-num system="xmltv_ns">1.5.0</episode-num>
-    <episode-num system="onscreen">S2E6</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261214032500 +0000" stop="20261214035000 +0000">
-    <title lang="en">Gavin &amp; Stacey</title>
-    <desc lang="en">7/7. Stacey returns to Essex to sort out the situation with Gavin, but things don't look good. Contains language which some may find offensive.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2f2c8dda-ebd5-4279-8964-7bd46e458dc2/cover"/>
-    <episode-num system="xmltv_ns">1.6.0</episode-num>
-    <episode-num system="onscreen">S2E7</episode-num>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261214035000 +0000" stop="20261214053000 +0000">
     <title lang="en">This is BBC Three</title>
     <desc lang="en">Programmes start at 7.00pm.</desc>
@@ -8707,11 +8671,6 @@
     <title lang="en">The Departed</title>
     <desc lang="en">An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston. Contains very strong language and prolonged violent scenes. [2006]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d9e2d34f-c510-4278-9484-5b9cff999d14/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261214023500 +0000" stop="20261214033500 +0000">
-    <title lang="en">Mary Berry's Christmas Countdown</title>
-    <desc lang="en">Dame Mary Berry is joined by celebrity guests Miranda Hart, Greg James and Alexandra Burke to count down her top 15 festive dishes - the ones you choose to make your Christmas magical.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e6a2c727-e184-486f-8cf8-604a61dd79e4/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261214033500 +0000" stop="20261214060500 +0000">
     <title lang="en">This is BBC Two</title>
@@ -9720,11 +9679,6 @@
     <title lang="en">Stan &amp; Ollie</title>
     <desc lang="en">Stan Laurel and Oliver Hardy reunite for a variety hall tour of Britain in 1953 but are distracted by plans for a comeback film and a personal rift. [2018]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7662030e-8874-453a-af2e-edf4b5f4751c/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261214023500 +0000" stop="20261214033500 +0000">
-    <title lang="en">Mary Berry's Christmas Countdown</title>
-    <desc lang="en">Dame Mary Berry is joined by celebrity guests Miranda Hart, Greg James and Alexandra Burke to count down her top 15 festive dishes - the ones you choose to make your Christmas magical.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e6a2c727-e184-486f-8cf8-604a61dd79e4/cover"/>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261214033500 +0000" stop="20261214060500 +0000">
     <title lang="en">This is BBC Two</title>
@@ -18634,16 +18588,6 @@
 <programme channel="CBeebies.uk" start="20261220185800 +0000" stop="20261221005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261214025902 +0000" stop="20261214032422 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_947446894_3_20250604T152426969Z_81_imageprocessorclient-tvplus-linear-6fb5b47f79-xd9xm.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261214032422 +0000" stop="20261214034934 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_1_20250901T060515477Z_106_imageprocessorclient-tvplus-linear-5db7c6bc99-2fhcs.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261214034934 +0000" stop="20261214041454 +0000">
     <title>Lego DREAMZzz</title>
     <desc>The Dream World is under attack from the Nightmare King.</desc>
@@ -18869,6 +18813,16 @@
     <desc>Howie and the gang try to throw a surprise Mud Day party for a very suspicious Piggy. Then, Howie becomes a product tester for Dirk Danger's line of extremely hazardous merchandise.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261214142133 +0000" stop="20261214144645 +0000">
+    <title>Almost Naked Animals</title>
+    <desc>Howie needs to collect all of the puzzle pieces to win an exclusive, limited edition can of Cap'n Fizzy's Fuzzy Orange Soda. Then, Howie comes out of 'retirement' to avenge Piggy.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261214144645 +0000" stop="20261214151158 +0000">
+    <title>Almost Naked Animals</title>
+    <desc>Howie and Octo try to find out why Piggy's behaving so mysteriously. Then, Howie attempts to train Sloth to be a stunter so she can join the Dirk Danger fan club.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261214023932 +0000" stop="20261214045348 +0000">
     <title>Outlaws and Angels</title>
     <desc>(2016) Tense western starring Chad Michael Murray and Luke Wilson. A pastor's family home provides the perfect hideout for three violent fugitives. A long night of cat and mouse games beckons...</desc>
@@ -18904,6 +18858,11 @@
     <desc>(2009) Thriller starring Rebecca Mader. An art expert tries to unlock the mystery of an antique ring. But as she gets closer to the truth, is its hidden past about to become her deadly present?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_911388094_0_20250523T115057193Z_77_imageprocessorclient-tvplus-linear-6fb5b47f79-j48bz.jpeg"/>
   </programme>
+<programme channel="GBBC900007Q5" start="20261214144901 +0000" stop="20261214162508 +0000">
+    <title>Ties That Bind</title>
+    <desc>(2010) Tense thriller starring Kristanna Loken. A young woman is drawn into a web of deception when she arrives in New York to settle the affairs of her murdered best friend.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_911386539_0_20250523T115057362Z_119_imageprocessorclient-tvplus-linear-6fb5b47f79-j48bz.jpeg"/>
+  </programme>
 <programme channel="GBBC900008L9" start="20261214025846 +0000" stop="20261214043403 +0000">
     <title>A Snowy Christmas</title>
     <desc>(2021) Romance starring Elysia Rotaru and Damon Runyan. When Kelly discovers her family's business is at risk, could a little festive magic deliver the perfect helper - and the perfect man?</desc>
@@ -18938,6 +18897,11 @@
     <title>On The Twelfth Day Of Christmas</title>
     <desc>(2015) Christmas romance starring Brooke Nevin. Determined to reignite the magic of the season, a woman sets out to help her long-time crush rediscover his lost love for Christmas.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485930855_0_20231110T134508127Z_125.jpeg"/>
+  </programme>
+<programme channel="GBBC900008L9" start="20261214141401 +0000" stop="20261214154723 +0000">
+    <title>If Only We Had Christmas</title>
+    <desc>(2020) Festive romance starring Candace Cameron Bure. When a publicist teams up with a cynical VP to help a charity in need, will a surprise revelation put paid to their promising romance?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
   </programme>
 <programme channel="GBNews.uk" start="20261214030000 +0000" stop="20261214050000 +0000">
     <title lang="en">Alex Armstrong Tonight</title>
@@ -19353,11 +19317,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a3a4f4f9-9263-416e-b415-6786532f2ebf/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261214030000 +0000" stop="20261214033000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6ac8ad9c-1e94-4b19-bb7c-4cc1a6a4ce4d/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214033000 +0000" stop="20261214040000 +0000">
     <title lang="en">Biz Stream</title>
@@ -23921,11 +23880,6 @@
     <episode-num system="xmltv_ns">1.6.0</episode-num>
     <episode-num system="onscreen">S2E7</episode-num>
   </programme>
-<programme channel="STVCentral.uk" start="20261214030000 +0000" stop="20261214035000 +0000">
-    <title lang="en">Motorsport UK</title>
-    <desc lang="en">Richard John Neil presents MSUK from Silverstone with racing from the MINI Challenge and Porsche Sprint Challenge Great Britain.</desc>
-    <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/88ecd8d0-ef4c-5256-9d03-5f70c097bb73.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261214035000 +0000" stop="20261214050500 +0000">
     <title lang="en">Unwind with STV</title>
     <desc lang="en">Daily escape designed to calm the mind and encourage relaxation and reflection</desc>
@@ -26076,10 +26030,6 @@
     <title lang="en">The Wrap With Gillian Joseph</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/200cd6b4-f120-4932-8c21-d3a68ca77b41/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261214030000 +0000" stop="20261214033000 +0000">
-    <title lang="en">Enjoying Everyday Life</title>
-    <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
   </programme>
 <programme channel="TBN.uk" start="20261214033000 +0000" stop="20261214043000 +0000">
     <title lang="en">Better Together</title>
