@@ -104,18 +104,6 @@
     <display-name>Great! Christmas</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900008L9_20261207T104344SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261214210000 +0000" stop="20261214215500 +0000">
-    <title lang="en">Marmalade le Gregor</title>
-    <desc lang="en">Agus leis fhèin cho measail air marmalaid, tha Griogar a' rannsachadh sgeul a' bhidhe chlasaigeach seo. Marmalade fan Gregor Macleod explores the story of this classic preserve.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cecf3188-c8a6-4194-b028-8b5a3132d968/cover"/>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261214215500 +0000" stop="20261214220000 +0000">
-    <title lang="en">Nollaig Abigail</title>
-    <desc lang="en">1/12. Tha Abigail a' dèanamh Fleasg Nollaig le Pavlova. Abigail makes an inspired Christmas pavlova wreath.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4206d25f-4492-4a85-9656-69e7e5ac1f14/cover"/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">Cuirm aig Celtic 2026 | Sian</title>
     <desc lang="en">2/3. Ceòl is còmhradh bho cuirm shònraichte le Sian aig Celtic Connections. Music and conversation from a special concert by Sian at Celtic Connections.</desc>
@@ -1037,18 +1025,6 @@
     <episode-num system="xmltv_ns">1.2.0</episode-num>
     <episode-num system="onscreen">S2E3</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261214210000 +0000" stop="20261214213500 +0000">
-    <title lang="en">Mastermind: 1974 Final</title>
-    <desc lang="en">Magnus Magnusson presents the climax of the 1974 series from the University of Manchester, where four finalists meet to decide the title.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/05f46310-e2d4-4c01-8054-b14a774b3bc5/cover"/>
-  </programme>
-<programme channel="BBCFourHD.uk" start="20261214213500 +0000" stop="20261214220500 +0000">
-    <title lang="en">Call My Bluff</title>
-    <desc lang="en">Robert Robinson hosts as Arthur Marshall, Sheila Steafel and Ian McKellen take on Frank Muir, Lynsey de Paul and Huw Wheldon in the panel game of word definitions and deceptions.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a028f088-14d2-48a8-ac2d-f7636c190094/cover"/>
-    <episode-num system="xmltv_ns">19.5.0</episode-num>
-    <episode-num system="onscreen">S20E6</episode-num>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261214220500 +0000" stop="20261214224500 +0000">
     <title lang="en">The Signalman</title>
     <desc lang="en">Charles Dickens's ghost story in which a lonely signalman is haunted by a hooded figure who seems to warn of danger.</desc>
@@ -1648,16 +1624,6 @@
     <title lang="en">Alice in Wonderland</title>
     <desc lang="en">Adaptation of Lewis Carroll's classic novel Alice's Adventures in Wonderland. Starring Ann-Marie Mallik, Michael Redgrave and Peter Sellers. Directed by Jonathan Miller.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5db5fec2-3aec-3001-b2aa-e906891e56fb/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261214210000 +0000" stop="20261214213000 +0000">
-    <title lang="en">The Context</title>
-    <desc lang="en">A regular panel of guests from across the political spectrum discuss the biggest international stories of the day.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1e6fcea3-d208-4cd2-80d8-016a38523ddf/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261214213000 +0000" stop="20261214220000 +0000">
-    <title lang="en">The Context</title>
-    <desc lang="en">A regular panel of guests from across the political spectrum discuss the biggest international stories of the day.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c1137a0-b330-49ec-b575-6ee58f39212d/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">BBC News at Ten</title>
@@ -3422,13 +3388,6 @@
     <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4e4746b8-0e1a-4cca-93cf-2b54d7f3c12c/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">Strike: The Running Grave</title>
-    <desc lang="en">4/5. Strike and Robin race against time to uncover enough evidence of UHC wrongdoing. Contains some strong language and some upsetting scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3b8599de-9ffa-445c-8b42-91a9f76890a0/cover"/>
-    <episode-num system="xmltv_ns">6.3.0</episode-num>
-    <episode-num system="onscreen">S7E4</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">BBC News and Weather</title>
     <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
@@ -4383,13 +4342,6 @@
     <desc lang="en">Find out what happened after Nessa's marriage proposal to Smithy. Contains adult humour.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4ce39812-aeb3-4177-a621-16d198e11d45/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">Strike: The Running Grave</title>
-    <desc lang="en">4/5. Strike and Robin race against time to uncover enough evidence of UHC wrongdoing. Contains some strong language and some upsetting scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3b8599de-9ffa-445c-8b42-91a9f76890a0/cover"/>
-    <episode-num system="xmltv_ns">6.3.0</episode-num>
-    <episode-num system="onscreen">S7E4</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">BBC News and Weather</title>
     <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
@@ -5341,13 +5293,6 @@
     <title lang="en">Gavin &amp; Stacey: The Finale</title>
     <desc lang="en">Find out what happened after Nessa's marriage proposal to Smithy. Contains adult humour.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4ce39812-aeb3-4177-a621-16d198e11d45/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">Strike: The Running Grave</title>
-    <desc lang="en">4/5. Strike and Robin race against time to uncover enough evidence of UHC wrongdoing. Contains some strong language and some upsetting scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3b8599de-9ffa-445c-8b42-91a9f76890a0/cover"/>
-    <episode-num system="xmltv_ns">6.3.0</episode-num>
-    <episode-num system="onscreen">S7E4</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">BBC News and Weather</title>
@@ -6339,13 +6284,6 @@
     <title lang="en">Gavin &amp; Stacey: The Finale</title>
     <desc lang="en">Find out what happened after Nessa's marriage proposal to Smithy. Contains adult humour.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4ce39812-aeb3-4177-a621-16d198e11d45/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">Strike: The Running Grave</title>
-    <desc lang="en">4/5. Strike and Robin race against time to uncover enough evidence of UHC wrongdoing. Contains some strong language and some upsetting scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3b8599de-9ffa-445c-8b42-91a9f76890a0/cover"/>
-    <episode-num system="xmltv_ns">6.3.0</episode-num>
-    <episode-num system="onscreen">S7E4</episode-num>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">BBC News and Weather</title>
@@ -7788,13 +7726,6 @@
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">Selling Scotland</title>
-    <desc lang="en">Jack Docherty takes an entertaining look at Scotland's most memorable adverts. Joining him on this archive journey will be some of Scotland's funniest and best known faces.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4d462445-d608-4992-9856-1cdde80b2037/cover"/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">Two Doors Down</title>
     <desc lang="en">1/6. Sitcom. Cathy and Colin return from a luxury cruise strangely keen to persuade neighbours Eric and Beth to join them on their next trip. Contains some strong language.</desc>
@@ -8282,13 +8213,6 @@
     <title lang="en">Scotcast</title>
     <desc lang="en">Conversation about Scotland's biggest news stories, hosted by Martin Geissler.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c4badc40-8124-477f-93bf-ec721299605c/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">Top Gear</title>
-    <desc lang="en">6/6. Motoring show. Jeremy races the Jaguar XJ against something even bigger and more powerful: the Earth's rotation. Richard tests two 1980s icons: the Porsche 959 and Ferrari F40.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3f8a0750-e1f6-3f7c-b056-76f3926409e5/cover"/>
-    <episode-num system="xmltv_ns">15.5.0</episode-num>
-    <episode-num system="onscreen">S16E6</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261214220000 +0000" stop="20261214230000 +0000">
     <title lang="en">Silent Witness</title>
@@ -9027,13 +8951,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/3cb985ec-4e97-43cd-927e-296dd0a14007/cover"/>
     <episode-num system="xmltv_ns">20.9.0</episode-num>
     <episode-num system="onscreen">S21E10</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">Lucy Worsley's Keys to the Castle</title>
-    <desc lang="en">4/4. Lucy Worsley has the keys to Neuschwanstein Castle in Germany to reveal how a tragic king obsessed with fairy tales is connected to a secret stash of stolen art.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/59353fb9-3b51-4e1c-a5cc-5dd33e02b0b2/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">Peelers: The PSNI for Real</title>
@@ -10045,13 +9962,6 @@
     <title lang="en">The Godfather</title>
     <desc lang="en">Oscar-winning adaptation of Mario Puzo's epic bestseller. Contains prolonged violent scenes. [1972]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/31d3ae92-0a9a-4b6f-8bce-ff85c1a17170/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">Lucy Worsley's Keys to the Castle</title>
-    <desc lang="en">4/4. Lucy Worsley has the keys to Neuschwanstein Castle in Germany to reveal how a tragic king obsessed with fairy tales is connected to a secret stash of stolen art.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/59353fb9-3b51-4e1c-a5cc-5dd33e02b0b2/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">Peelers: The PSNI for Real</title>
@@ -11066,14 +10976,6 @@
     <title lang="en">The Godfather</title>
     <desc lang="en">Oscar-winning adaptation of Mario Puzo's epic bestseller. Contains prolonged violent scenes. [1972]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/31d3ae92-0a9a-4b6f-8bce-ff85c1a17170/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">New: The Curse Of Oak Island</title>
-    <desc lang="en">The Chosen: Join the team as they explore key locations on the island, hoping to uncover buried treasure and valuable artefacts from its past. (S12, ep 15)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b84b342e-52e7-47ac-bf9b-8b5d88a00d67/cover"/>
-    <premiere/>
-    <episode-num system="xmltv_ns">11.1.0</episode-num>
-    <episode-num system="onscreen">S12E2</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261214220000 +0000" stop="20261214230000 +0000">
     <title lang="en">New: History's Greatest Mysteries</title>
@@ -12620,11 +12522,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/2440c3ec-2aa2-40aa-b67f-0aa9c635cd2f/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
     <episode-num system="onscreen">S1E4</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261214200000 +0000" stop="20261214220000 +0000">
-    <title lang="en">Bloomberg The Close</title>
-    <desc lang="en">Romaine Bostick and Katie Greifeld break down the day's top market-moving stories and trading action around the closing bell.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/11fecc1a-05d1-4af3-b481-13358b25478c/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261214220000 +0000" stop="20261214230000 +0000">
     <title lang="en">Bloomberg: Balance of Power</title>
@@ -18872,21 +18769,6 @@
 <programme channel="CBeebies.uk" start="20261221185800 +0000" stop="20261222005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261214212010 +0000" stop="20261214213233 +0000">
-    <title>Total Dramarama</title>
-    <desc>Duncan tries to hide his newfound secret power: knitting.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2259069364_0_20261006T101046368Z_37_imageprocessorclient-tvplus-linear-b5879c6c6-tnmp9.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261214213233 +0000" stop="20261214214456 +0000">
-    <title>Total Dramarama</title>
-    <desc>Chef never booked the field trip he promised the kids!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2259067714_0_20261006T101046378Z_98_imageprocessorclient-tvplus-linear-b5879c6c6-tnmp9.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261214214456 +0000" stop="20261214215719 +0000">
-    <title>Total Dramarama</title>
-    <desc>When Noah is forced to wear a cone of shame, he feel left out of everything.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1096623732_0_20250730T054148331Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-kqq7k.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261214215719 +0000" stop="20261214222322 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -19152,11 +19034,6 @@
     <title>Rage at Dawn</title>
     <desc>(1955) Classic western with Randolph Scott and Forrest Tucker. When the notorious Reno Brothers start rampaging through the west, a special agent is sent to bring them to justice.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1013312446_0_20250627T181424671Z_63_imageprocessorclient-tvplus-linear-5db7c6bc99-lcsnd.jpeg"/>
-  </programme>
-<programme channel="GBBC900008L9" start="20261214203438 +0000" stop="20261214221138 +0000">
-    <title>Christmas in Evergreen: Bells Are Ringing</title>
-    <desc>(2020) Feel-good festivities with Holly Robinson Peete and Rukiya Bernard. From a wedding to a new museum, the folk of Evergreen have lots to celebrate - if they can win over one holiday humbug...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261214221138 +0000" stop="20261214234728 +0000">
     <title>Christmas Connection</title>
@@ -19622,26 +19499,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/67d7fd7e-539f-47bb-b8b7-6af6e5a46fb4/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261214210000 +0000" stop="20261214213000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/805e19f7-4ad4-448b-8808-473c6d1edbec/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261214213000 +0000" stop="20261214214500 +0000">
-    <title lang="en">Bosai: Science That Can Save Your Life</title>
-    <desc lang="en">Road collapses due to disasters can severely hinder rescue and recovery efforts. We'll look at ways to improve road foundations.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/16490f48-827e-4595-84ec-21bb0e26dbc6/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261214214500 +0000" stop="20261214215500 +0000">
-    <title lang="en">Impacts: Climates Change the World</title>
-    <desc lang="en">What happens to lake water when it no longer freezes in winter? Detailed records of a 'divine' freezing phenomenon of Lake Suwa in Japan have been kept for 580 years, but since 2018 it has not frozen.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/de4af7f6-fecd-42b0-993c-4b24f7510a19/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261214215500 +0000" stop="20261214220000 +0000">
-    <title lang="en">Tosa</title>
-    <desc lang="en">The world's thinnest washi (traditional paper) is just 0.03 mm thick but tough, and is used to restore cultural artifacts. See Tosa's natural landscape and washi artisans at work, in time-lapse.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a5995810-1c90-4201-81f9-08f350141ae9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -22022,12 +21879,6 @@
     <title lang="en">Hometown Stories</title>
     <desc lang="en">Stories about people, stories about life - intimate portraits of people from around Japan, each leading diverse lives while enriching the lives of others.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c3e59cd9-d40e-4d84-b297-05f14b2672af/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261214210000 +0000" stop="20261214213500 +0000">
-    <title lang="en">New: Ffermio</title>
-    <desc lang="en">Cyfres sy'n edrych ar y byd amaeth, yn cynnwys rai o bynciau llosg y diwydiant, gan holi ffermwyr ac arbenigwyr ar draws Cymru gyfan. Series exploring the world of agriculture across Wales.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dded18cf-6539-4b8d-9ec2-1503a6765d2b/cover"/>
-    <premiere/>
   </programme>
 <programme channel="S4C.uk" start="20261214213500 +0000" stop="20261214223500 +0000">
     <title lang="en">Y Llinell Las</title>
@@ -24470,11 +24321,6 @@
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
-<programme channel="STVCentral.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">Accidental Tourist</title>
-    <desc lang="en">Ant and Dec want to help Stephen Mulhern overcome another of his phobias by giving him the fearless backpacking trip he never had. Their destination is Vietnam, where generations of young travellers go to immerse themselves into the local culture and throw themselves into new experiences, which is exactly what Stephen has spent a lifetime avoiding. From living with locals to adrenaline-filled mountain adventures, the trip is packed with challenges designed to push him further than ever before</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/29b07c7a-8fa4-57a1-8099-df9f942c2687.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">ITV News at Ten; Weather</title>
     <desc lang="en">A fresh perspective on the major stories of the day, featuring national and international news, with reports and analysis from ITV's correspondents</desc>
@@ -25263,11 +25109,6 @@
     <title lang="en">Mistletoe Murders</title>
     <desc lang="en">Emily continues to solve the scavenger hunt and grapples with her past.</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/ec2fb476-a62f-55d1-a7a2-130e0496088b.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">The World with Yalda Hakim</title>
-    <desc lang="en">Eyewitness reports, interviews and analysis on the big stories around the world with Yalda Hakim.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2554f3f1-72a5-4942-be65-4c91f38720b6/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">The Wrap With Anna Botting</title>
@@ -26714,14 +26555,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/afbb681e-770b-4dee-aef0-39bdf8887d97/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261214210000 +0000" stop="20261214213000 +0000">
-    <title lang="en">Enjoying Everyday Life</title>
-    <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
-  </programme>
-<programme channel="TBN.uk" start="20261214213000 +0000" stop="20261214220000 +0000">
-    <title lang="en">God Came Near</title>
-    <desc lang="en">Based on Max Lucado's beloved book, God Came Near invites audiences to the beautiful Blockley Chapel in England to celebrate the true meaning of Christmas - the birth of Jesus.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">Joseph Prince</title>
     <desc lang="en">Paster Joseph Prince from New Creation Church in Singapore. Join him as he teaches about pure unadulterated grace, desiring to see people blessed by the Lord.</desc>
@@ -27893,10 +27726,6 @@
 <programme channel="TBN.uk" start="20261221233000 +0000" stop="20261222000000 +0000">
     <title lang="en">God Saw That It Was Good</title>
     <desc lang="en">Trees - Journeying across the planet of the trees, among whom we make our home.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261214210000 +0000" stop="20261214220000 +0000">
-    <title lang="en">UK Crime Files: Murdered By A False Friend</title>
-    <icon src="https://images.metadata.sky.com/pd-image/cb4b5db2-56ae-4446-9c7d-bf45d8cf1161/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261214220000 +0000" stop="20261214230000 +0000">
     <title lang="en">Killers: Caught on Camera</title>
