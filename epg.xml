@@ -1532,11 +1532,6 @@
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
-<programme channel="BBCNews.uk" start="20261217153000 +0000" stop="20261217160000 +0000">
-    <title lang="en">Verified Live</title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5c300f2d-9833-4e15-a1a5-e099e2605213/cover"/>
-  </programme>
 <programme channel="BBCNews.uk" start="20261217160000 +0000" stop="20261217163000 +0000">
     <title lang="en">Verified Live</title>
     <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
@@ -3112,13 +3107,6 @@
     <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/44274aa3-4306-4a99-9345-c6a8390e4b1d/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261217150000 +0000" stop="20261217154500 +0000">
-    <title lang="en">Escape to the Country</title>
-    <desc lang="en">1/50. Denise Nurse helps a couple return to Carmarthenshire to raise their child in the countryside and meets a family who have recently relocated and are loving life in their farmhouse.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eb5cd41f-73cf-43e3-8944-2cae06e3e178/cover"/>
-    <episode-num system="xmltv_ns">26.0.0</episode-num>
-    <episode-num system="onscreen">S27E1</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261217154500 +0000" stop="20261217163000 +0000">
     <title lang="en">The Marvellous Miniature Workshop</title>
     <desc lang="en">9/10. Sara Cox and miniaturist Esha recreate a century-old Worthing seaside kiosk packed with hundreds of tiny sweets, newspapers, ice creams and family memories.</desc>
@@ -3976,13 +3964,6 @@
     <desc lang="en">Eddy and Patsy are still living the high life, but a setback sees them going on the run. Contains strong language. [2016]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/927996d2-764d-429d-a1ca-e0bea65e5e74/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261217150000 +0000" stop="20261217154500 +0000">
-    <title lang="en">Escape to the Country</title>
-    <desc lang="en">1/50. Denise Nurse helps a couple return to Carmarthenshire to raise their child in the countryside and meets a family who have recently relocated and are loving life in their farmhouse.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eb5cd41f-73cf-43e3-8944-2cae06e3e178/cover"/>
-    <episode-num system="xmltv_ns">26.0.0</episode-num>
-    <episode-num system="onscreen">S27E1</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261217154500 +0000" stop="20261217163000 +0000">
     <title lang="en">The Marvellous Miniature Workshop</title>
     <desc lang="en">9/10. Sara Cox and miniaturist Esha recreate a century-old Worthing seaside kiosk packed with hundreds of tiny sweets, newspapers, ice creams and family memories.</desc>
@@ -4839,13 +4820,6 @@
     <title lang="en">Absolutely Fabulous: The Movie</title>
     <desc lang="en">Eddy and Patsy are still living the high life, but a setback sees them going on the run. Contains strong language. [2016]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/927996d2-764d-429d-a1ca-e0bea65e5e74/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261217150000 +0000" stop="20261217154500 +0000">
-    <title lang="en">Escape to the Country</title>
-    <desc lang="en">1/50. Denise Nurse helps a couple return to Carmarthenshire to raise their child in the countryside and meets a family who have recently relocated and are loving life in their farmhouse.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eb5cd41f-73cf-43e3-8944-2cae06e3e178/cover"/>
-    <episode-num system="xmltv_ns">26.0.0</episode-num>
-    <episode-num system="onscreen">S27E1</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261217154500 +0000" stop="20261217163000 +0000">
     <title lang="en">The Marvellous Miniature Workshop</title>
@@ -5751,13 +5725,6 @@
     <title lang="en">Absolutely Fabulous: The Movie</title>
     <desc lang="en">Eddy and Patsy are still living the high life, but a setback sees them going on the run. Contains strong language. [2016]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/927996d2-764d-429d-a1ca-e0bea65e5e74/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261217150000 +0000" stop="20261217154500 +0000">
-    <title lang="en">Escape to the Country</title>
-    <desc lang="en">1/50. Denise Nurse helps a couple return to Carmarthenshire to raise their child in the countryside and meets a family who have recently relocated and are loving life in their farmhouse.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eb5cd41f-73cf-43e3-8944-2cae06e3e178/cover"/>
-    <episode-num system="xmltv_ns">26.0.0</episode-num>
-    <episode-num system="onscreen">S27E1</episode-num>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261217154500 +0000" stop="20261217163000 +0000">
     <title lang="en">The Marvellous Miniature Workshop</title>
@@ -9839,20 +9806,6 @@
     <desc lang="en">Looking to leave a positive legacy, Michael Corleone instead faces violent rivalry. Contains strong language and some violent scenes. [1990]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/39436b24-33c6-4a16-903d-984ce3377c80/cover"/>
   </programme>
-<programme channel="Blaze.uk" start="20261217150500 +0000" stop="20261217153500 +0000">
-    <title lang="en">Storage Wars</title>
-    <desc lang="en">Up The Ante In El Monte: Big lockers mean big money in El Monte where Brandi and Jarrod try to play the other buyers. But what happens if their scheme backfires? (S7, ep 14)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a20a1d33-01b7-4ca0-99e9-08b5eef81129/cover"/>
-    <episode-num system="xmltv_ns">6.13.0</episode-num>
-    <episode-num system="onscreen">S7E14</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261217153500 +0000" stop="20261217160500 +0000">
-    <title lang="en">Storage Wars</title>
-    <desc lang="en">All Along The Swatchtower: Jarrod's antics push Brandi to her limits as the auctions move to Koreatown. With highend merchandise up for grabs, Dave intends to score big. (S7, ep 15)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1f3c4ad5-20bc-4e60-b1ba-c0ede8299cd1/cover"/>
-    <episode-num system="xmltv_ns">6.14.0</episode-num>
-    <episode-num system="onscreen">S7E15</episode-num>
-  </programme>
 <programme channel="Blaze.uk" start="20261217160500 +0000" stop="20261217170000 +0000">
     <title lang="en">Ancient Aliens</title>
     <desc lang="en">Hidden Pyramids: Experts investigate ancient man's apparent obsession with building pyramids, and whether extra-terrestrials may have helped with their construction. (S7, ep 11)</desc>
@@ -11162,11 +11115,6 @@
     <episode-num system="xmltv_ns">1.1.0</episode-num>
     <episode-num system="onscreen">S2E2</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261217140000 +0000" stop="20261217160000 +0000">
-    <title lang="en">Bloomberg Open Interest</title>
-    <desc lang="en">Bloomberg Open Interest with Matt Miller and Dani Burger - delivers the market-moving news you need to know to get a jump start on the US trading day.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7fe47589-d13e-44b5-a095-d6a3cbe7e51d/cover"/>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261217160000 +0000" stop="20261217170000 +0000">
     <title lang="en">Bloomberg Tech</title>
     <desc lang="en">The only daily live technology program with a focus on breaking news, market-moving reporting and analysis of global technology companies and stories.</desc>
@@ -11858,41 +11806,6 @@
     <title lang="en">Bloomberg The Asia Trade</title>
     <desc lang="en">Live from Tokyo and Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a92e8431-af89-411b-b8e8-8826b96ab8e3/cover"/>
-  </programme>
-<programme channel="CBBC.uk" start="20261217153000 +0000" stop="20261217154500 +0000">
-    <title lang="en">Super Happy Magic Forest</title>
-    <desc lang="en">Cower Before Zorgoth. When a slug shrinks them down to the size of ants and threatens the entire forest, the heroes must embark on a dangerous quest to warn the Council.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c34078e5-9d39-48d9-b88b-5b211935801b/cover"/>
-    <episode-num system="xmltv_ns">0.48.0</episode-num>
-    <episode-num system="onscreen">S1E49</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261217154500 +0000" stop="20261217155500 +0000">
-    <title lang="en">Boy Girl Dog Cat Mouse Cheese</title>
-    <desc lang="en">Staycation. Everyone is excited for the annual camping trip with Gramps, but when Cheese wins an invitation to a big movie premiere, she lies and says she has to stay home for charity work.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/29ae9d98-2aca-41af-b65d-2664b189bcad/cover"/>
-    <episode-num system="xmltv_ns">1.18.0</episode-num>
-    <episode-num system="onscreen">S2E19</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261217155500 +0000" stop="20261217160500 +0000">
-    <title lang="en">Grizzy and the Lemmings: World Tour</title>
-    <desc lang="en">A Love for Fridges. The Lemmings activate the air conditioner's AI, causing it to fall in love with the fridge.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3ff28842-a642-3177-a5c4-a4aad6be087b/cover"/>
-    <episode-num system="xmltv_ns">3.45.0</episode-num>
-    <episode-num system="onscreen">S4E46</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261217160500 +0000" stop="20261217161000 +0000">
-    <title lang="en">Duck and Frog</title>
-    <desc lang="en">Estate Agent. Duck and Frog become estate agents and dream of making lots of cash. However, in trying to sell the perfect house, they end up accidentally trashing the place!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/be6bc377-c19b-4b09-b5e0-ad85f74e07c1/cover"/>
-    <episode-num system="xmltv_ns">0.27.0</episode-num>
-    <episode-num system="onscreen">S1E28</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261217161000 +0000" stop="20261217162000 +0000">
-    <title lang="en">Duck and Frog</title>
-    <desc lang="en">Ball Boy. Duck is a ball boy at an important tennis match, but Frog causes chaos by accidentally filling the automatic ball launcher with oranges that splat the crowd!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7ec8d0ad-981d-4767-9b9b-fbf92b61f5d8/cover"/>
-    <episode-num system="xmltv_ns">0.28.0</episode-num>
-    <episode-num system="onscreen">S1E29</episode-num>
   </programme>
 <programme channel="CBBC.uk" start="20261217162000 +0000" stop="20261217164500 +0000">
     <title lang="en">Angel Pavement by Quentin Blake</title>
@@ -13425,41 +13338,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261223185800 +0000" stop="20261224005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261217153000 +0000" stop="20261217154000 +0000">
-    <title lang="en">Peter Rabbit</title>
-    <desc lang="en">The Tale of the Broken Bed. Animated series. When Peter breaks the bed his father made for him, he finds that fixing it leads to an unexpected adventure.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0eeef4a1-b6d9-4089-845d-88a166452289/cover"/>
-    <episode-num system="xmltv_ns">0.23.0</episode-num>
-    <episode-num system="onscreen">S1E24</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261217154000 +0000" stop="20261217155000 +0000">
-    <title lang="en">Hey Duggee</title>
-    <desc lang="en">The Christmas Badge. The Squirrels try to inspire Duggee's friend Clarence, who has lost his Christmas cheer.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/42330a52-0f57-42d1-a932-22c2b0fab6b5/cover"/>
-    <episode-num system="xmltv_ns">2.31.0</episode-num>
-    <episode-num system="onscreen">S3E32</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261217155000 +0000" stop="20261217160500 +0000">
-    <title lang="en">Piripenguins</title>
-    <desc lang="en">It's Berg Day! The Piris celebrate Berg Day, but plans for Pancake's special dinner quickly unravel. Can his friends help save the day?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/34e50716-5d48-4072-b6a4-bf87a1e07f90/cover"/>
-    <episode-num system="xmltv_ns">0.51.0</episode-num>
-    <episode-num system="onscreen">S1E52</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261217160500 +0000" stop="20261217161000 +0000">
-    <title lang="en">Supertato</title>
-    <desc lang="en">Tato Tower Sleepover. Supertato invites Evil Pea to his sleepover, but Carrot is suspicious and vows to stay up all night to make sure she can't unleash any of her evil plans.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/16b08818-d914-3cfb-8e44-ce806787fa79/cover"/>
-    <episode-num system="xmltv_ns">2.5.0</episode-num>
-    <episode-num system="onscreen">S3E6</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261217161000 +0000" stop="20261217162500 +0000">
-    <title lang="en">Mojo Swoptops</title>
-    <desc lang="en">Pow Tao. Tao asks Mojo and Bo to help him film an action-packed snowboarding video, but Mojo is not so steady on the slopes. Which top can they swap to grab the white-hot snow shots?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2111b370-4ebe-4c64-bcfd-ed237ab6c9ad/cover"/>
-    <episode-num system="xmltv_ns">0.15.0</episode-num>
-    <episode-num system="onscreen">S1E16</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261217162500 +0000" stop="20261217163000 +0000">
     <title lang="en">Bluey</title>
@@ -16410,21 +16288,6 @@
 <programme channel="CBeebies.uk" start="20261223185800 +0000" stop="20261224005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261217150828 +0000" stop="20261217153434 +0000">
-    <title>Almost Naked Animals</title>
-    <desc>Duck finds an egg. Thinking it must be his, he excitedly prepares for fatherhood. Then, when Dirk Danger gives up stunting to become a chef, Piggy is chosen to be the next big action movie star.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1096623732_0_20250730T054148331Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-kqq7k.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261217153434 +0000" stop="20261217160040 +0000">
-    <title>Almost Naked Animals</title>
-    <desc>Howie and the gang get trapped in the basement during the biggest party of the year. Then, the Banana Cabana needs to get one star from a reviewer or Howie will lose the hotel.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261217160040 +0000" stop="20261217162647 +0000">
-    <title>Almost Naked Animals</title>
-    <desc>Howie auditions to become Dirk Danger's new movie sidekick - but Octo gets the job! Then, Howie finds a lost toy that - when you add water to it - becomes a monster truck!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261217162647 +0000" stop="20261217165252 +0000">
     <title>Almost Naked Animals</title>
     <desc>Howie must be extra nice to his pals so that the Ear Wax Elf will leave him a gift for his latest blob of wax. Then, Howie quits the hotel biz to try to lure his hero Dirk Danger out of retirement.</desc>
@@ -16609,11 +16472,6 @@
     <title>Lego DREAMZzz</title>
     <desc>The Dream World is under attack from the Nightmare King.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_947438844_10_20250604T152427488Z_3_imageprocessorclient-tvplus-linear-6fb5b47f79-bpfqr.jpeg"/>
-  </programme>
-<programme channel="GBBC900007Q5" start="20261217145449 +0000" stop="20261217162814 +0000">
-    <title>Forget and Forgive</title>
-    <desc>(2014) Intense thriller starring Elisabeth Röhm. After waking up with amnesia, Anna starts to piece together her life, uncovering disturbing secrets about herself that some would kill to keep hidden..</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2331226142_0_20261030T093500299Z_18_imageprocessorclient-tvplus-linear-b5879c6c6-msrd2.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261217162814 +0000" stop="20261217180504 +0000">
     <title>Second Chances</title>
@@ -17074,11 +16932,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/476e6e28-8bc5-4af2-b02a-ca387953546d/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261217153000 +0000" stop="20261217160000 +0000">
-    <title lang="en">Today's Close-Up</title>
-    <desc lang="en">Dig deeper into current affairs. Cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/815b423e-16c8-461f-adef-7f947a21d6d1/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261217160000 +0000" stop="20261217163000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -19535,34 +19388,6 @@
     <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/88861072-4c28-4220-aec0-971f8f9db4ff/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261217150500 +0000" stop="20261217160000 +0000">
-    <title lang="en">Cynefin</title>
-    <desc lang="en">Bydd Heledd Cynwal, Iestyn Jones a Siôn Tomos Owen yn crwydro ardal Abergwyngregyn, rhwng y Carneddau a'r Fenai. The crew explore Abergwyngregyn, between the Carneddau and the Menai Straits.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/442ef54f-871b-4a4e-9efa-4b783a5e4960/cover"/>
-    <episode-num system="xmltv_ns">1.4.0</episode-num>
-    <episode-num system="onscreen">S2E5</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261217160000 +0000" stop="20261217160500 +0000">
-    <title lang="en">Pum Munud o Lonydd</title>
-    <desc lang="en">Cyfle i'r gwylwyr iau ymlacio a thawelu ynghanol byd natur. Y thema y tro hwn yw 'ar lan y môr'. A peaceful and mindful experience for the young audience to enjoy, surrounded by nature.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/07dd555d-b70c-4567-a95b-7936fea8b870/cover"/>
-    <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261217160500 +0000" stop="20261217161500 +0000">
-    <title lang="en">Anifeiliaid Bach y Byd</title>
-    <desc lang="en">Dewch ar antur gyda ni i gwrdd ag anifeiliaid bach y byd. Yn y rhaglen hon yr Estrys a'r Mochyn fferm fydd yn cael y sylw. In this programme, it's the Ostrich and Pig that feature.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8b18e0f3-bc10-45fe-942b-fc708fbea58a/cover"/>
-    <episode-num system="xmltv_ns">0.42.0</episode-num>
-    <episode-num system="onscreen">S1E43</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261217161500 +0000" stop="20261217162500 +0000">
-    <title lang="en">Ein Byd Bach Ni</title>
-    <desc lang="en">Heddiw byddwn ni'n teithio i gyfandir Ewrop er mwyn dweud "Olá" wrth wlad Portiwgal. We're off to Portugal to learn more about Pastel De Nata, the Portuguese language and Fado music.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/90fb57fd-56af-42e4-b68a-7c087cb4ff0f/cover"/>
-    <episode-num system="xmltv_ns">0.26.0</episode-num>
-    <episode-num system="onscreen">S1E27</episode-num>
-  </programme>
 <programme channel="S4C.uk" start="20261217162500 +0000" stop="20261217164000 +0000">
     <title lang="en">Ger a Gu</title>
     <desc lang="en">Mae un o dai llygod pêl tenis Bobi ar goll! Ond pwy fyddai'n cymryd cartref llygoden fedi? One of Brody's tennis ball mouse houses is missing! But who'd take the home of a harvest mouse?</desc>
@@ -21667,15 +21492,6 @@
     <desc lang="en">Glitz a razzmatazz gydag Owain Williams a Celyn Cartwright yn cyflwyno sêr y sioeau cerdd. Glitz and razzmatazz as Owain Williams and Celyn Cartwright present stars of the musicals.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/990b76e9-1d73-4947-81f1-f210e5a5aeb8/cover"/>
   </programme>
-<programme channel="STVCentral.uk" start="20261217153000 +0000" stop="20261217155900 +0000">
-    <title lang="en">Celebrity Lingo</title>
-    <desc lang="en">Quiz in which famous faces use their powers of deduction to work out words that appear in the Lingo grids and Puzzlewords</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/678b8785-ba06-5676-b65e-69404537a2dc.jpg"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261217155900 +0000" stop="20261217160000 +0000">
-    <title lang="en">STV Weather Central</title>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/c9b1f194-3bf1-59cd-9508-c604a0ff3637.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261217160000 +0000" stop="20261217170000 +0000">
     <title lang="en">Tipping Point</title>
     <desc lang="en">Ben Shephard hosts the quiz in which contestants answer questions to win turns on an arcade-style machine. Dropping tokens down a choice of four chutes, they hope to knock piles of them off a moving shelf - and the more they collect, the greater the prize fund. The player who has won the least amount is then eliminated, and the last one standing competes for a £10,000 jackpot</desc>
@@ -22378,11 +22194,6 @@
     <desc lang="en">Action comedy starring Ryan Gosling and Emily Blunt. After a shocking on-set accident, stuntman Colt Seavers is taking some time out from the movie game. But when the lead actor vanishes from a film being directed by his old flame Jody Moreno, Seavers is persuaded to help track down the missing star and finds himself drawn into a disturbing conspiracy.</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/2227c588-8a7d-5211-83fc-317a241c4644.jpg"/>
     <category lang="en">Movie</category>
-  </programme>
-<programme channel="SkyNews.uk" start="20261217153000 +0000" stop="20261217160000 +0000">
-    <title lang="en">Sky News Today with Jayne Secker</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/83749c65-6f16-4aae-a115-5127c6c7e36d/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261217160000 +0000" stop="20261217163000 +0000">
     <title lang="en">Sky News Today with Jayne Secker</title>
@@ -23709,10 +23520,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/760a3a49-ed97-4290-8152-17221b7d4235/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261217153000 +0000" stop="20261217160000 +0000">
-    <title lang="en">Nejat TV</title>
-    <desc lang="en">The latest from TBN Nejat TV, the most watched Christian television network in the Middle East.</desc>
-  </programme>
 <programme channel="TBN.uk" start="20261217160000 +0000" stop="20261217163000 +0000">
     <title lang="en">Pahappahooey Island</title>
     <desc lang="en">After rescuing the Island of Pahappahooey from a terrible storm Ali and her island friends embark on a series of wacky new adventures.</desc>
@@ -24760,20 +24567,6 @@
 <programme channel="TBN.uk" start="20261223233000 +0000" stop="20261224000000 +0000">
     <title lang="en">House on the Rock</title>
     <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261217153000 +0000" stop="20261217155500 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A man, fighting for custody of his daughter, sues his former attorney for the return of his retainer fee; he says he didn't receive the representation he paid for. S19, Ep40</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eb15e745-b0fc-48c7-b8b4-d7fd9426e58e/cover"/>
-    <episode-num system="xmltv_ns">18.33.0</episode-num>
-    <episode-num system="onscreen">S19E34</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261217155500 +0000" stop="20261217162000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A teenager requires stitches in her arm and leg after being attacked by a Pit Bull; the dog's owner accuses her of taunting his beloved pet. S19, Ep41</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/07bfd3ad-6ea7-4423-8422-68b46cbb4422/cover"/>
-    <episode-num system="xmltv_ns">18.34.0</episode-num>
-    <episode-num system="onscreen">S19E35</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261217162000 +0000" stop="20261217164500 +0000">
     <title lang="en">Judge Judy</title>
