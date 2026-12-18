@@ -104,13 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261217222500 +0000" stop="20261218000000 +0000">
-    <title lang="en">Hoolie 2026</title>
-    <desc lang="en">1/2. Scotland's biggest night of traditional music, Hoolie 2026, celebrates local heroes. Featuring a star-studded line-up of top bands in the country plus special guests.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/da3c0b71-ecf8-45ec-86cb-2ca681d8aeca/cover"/>
-    <episode-num system="xmltv_ns">2025.0.0</episode-num>
-    <episode-num system="onscreen">S2026E1</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261218000000 +0000" stop="20261218060000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -1558,16 +1551,6 @@
     <title lang="en">Harry Belafonte: Christmas 1958</title>
     <desc lang="en">Harry Belafonte stars in programme of music and song specially chosen for Christmas night. First broadcast in December 1958.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f00353e9-6d42-431b-a370-cb7d4f80919b/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261217230000 +0000" stop="20261218000000 +0000">
-    <title lang="en">BBC World News America</title>
-    <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9c0408df-e016-46bf-82e7-4b79afc27ee7/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261218000000 +0000" stop="20261218003000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/277fc3e9-b285-48d3-b3f9-e8f7e01661b4/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261218003000 +0000" stop="20261218010000 +0000">
     <title lang="en">John Simpson - 60 Years at the BBC</title>
@@ -7476,13 +7459,6 @@
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261217233000 +0000" stop="20261218000000 +0000">
-    <title lang="en">City Lights</title>
-    <desc lang="en">4/6. Willie's plans for a weekend away from it all take him further than he anticipated.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/826aec4d-fd9e-46d1-8c66-489937c2c22a/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261218000000 +0000" stop="20261218060000 +0000">
     <title lang="en">This is BBC Scotland</title>
     <desc lang="en">Highlights from the BBC Scotland channel.</desc>
@@ -7937,13 +7913,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/6a904f26-e93f-406d-a185-d60a79c473e2/cover"/>
     <episode-num system="xmltv_ns">4.0.0</episode-num>
     <episode-num system="onscreen">S5E1</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261217234000 +0000" stop="20261218002500 +0000">
-    <title lang="en">Confessions of a Teenage Fraudster</title>
-    <desc lang="en">3/3. Elliot leaves prison in Canada determined to remain at large, but the net is closing in around him. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1a3147a3-f0d4-3675-b39c-6da2694723ec/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261218002500 +0000" stop="20261218005500 +0000">
     <title lang="en">Confessions of a Steroid Gang</title>
@@ -10489,13 +10458,6 @@
     <title lang="en">Nosferatu</title>
     <desc lang="en">Gothic horror remake of the silent classic and Bram Stoker's Dracula. Contains sexual content, prolonged violence and upsetting scenes. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a103e429-ce63-4cbf-8631-401d3d4efd95/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261217230000 +0000" stop="20261218000000 +0000">
-    <title lang="en">MonsterQuest</title>
-    <desc lang="en">Isle Of The Lost Tiger: The Tasmanian tiger was thought to have become extinct 80 years ago, but rumours swirl that the creature could be making a comeback. (S3, ep 13)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3527ef3a-d73f-42da-b1a0-06bdeb031baf/cover"/>
-    <episode-num system="xmltv_ns">2.12.0</episode-num>
-    <episode-num system="onscreen">S3E13</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261218000000 +0000" stop="20261218010000 +0000">
     <title lang="en">Curse Of Skinwalker Ranch</title>
@@ -17743,16 +17705,6 @@
 <programme channel="CBeebies.uk" start="20261224185800 +0000" stop="20261225005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261217234214 +0000" stop="20261218000828 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426864304_2_20261204T152448676Z_54_imageprocessorclient-tvplus-linear-8768d9877-g6w9b.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261218000828 +0000" stop="20261218003441 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426899065_1_20261204T152448615Z_39_imageprocessorclient-tvplus-linear-8768d9877-b5lz4.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261218003441 +0000" stop="20261218010049 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -17998,6 +17950,16 @@
     <desc>Is it game over for the Spies when they are framed and sent to Space Jail?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382542183_0_20251127T085639243Z_55_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261218114140 +0000" stop="20261218120750 +0000">
+    <title>Totally Spies</title>
+    <desc>The ultimate villain rises up to take down the Spies once and for all.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382608599_0_20251127T085646747Z_69_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261218120750 +0000" stop="20261218123401 +0000">
+    <title>Totally Spies</title>
+    <desc>A giant panda unleashes frozen terror on the streets of Singapore!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382564566_0_20251127T085646749Z_72_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261217231545 +0000" stop="20261218011152 +0000">
     <title>Hot Summer Nights</title>
     <desc></desc>
@@ -18038,6 +18000,16 @@
     <desc>Fly with the pilots and intensive care paramedics of The Westpac Lifesaver Rescue Helicopter Service who provide emergency medical treatment and assistance to those in life-threatening situations.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1246135786_0_20251009T114405785Z_40_imageprocessorclient-tvplus-linear-5db7c6bc99-cj6j4.jpeg"/>
   </programme>
+<programme channel="GBBC900007Q5" start="20261218114551 +0000" stop="20261218121920 +0000">
+    <title>Air Rescue</title>
+    <desc>Fly with the pilots and intensive care paramedics of The Westpac Lifesaver Rescue Helicopter Service who provide emergency medical treatment and assistance to those in life-threatening situations.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1246135786_0_20251009T114405785Z_40_imageprocessorclient-tvplus-linear-5db7c6bc99-cj6j4.jpeg"/>
+  </programme>
+<programme channel="GBBC900007Q5" start="20261218121920 +0000" stop="20261218135320 +0000">
+    <title>Labor, Lies And Murder</title>
+    <desc>(2022) Thriller with Brooke Burfitt. A pregnant woman hires a doula to help with her home birth. But as delivery day approaches and shocking secrets emerge, who can she really trust?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1742262910_0_20260401T121243409Z_1_imageprocessorclient-tvplus-linear-74d4c47476-lnxhz.jpeg"/>
+  </programme>
 <programme channel="GBBC900008L9" start="20261217230944 +0000" stop="20261218004739 +0000">
     <title>The Christmas Chalet</title>
     <desc>(2019) Festive rom-com starring Erica Durance. Sparks fly when a Christmas loving woman and a man who hates it double-book a chalet. But can the magic of Christmas thaw even the frostiest of hearts?</desc>
@@ -18072,11 +18044,6 @@
     <title>The Mistletoe Promise</title>
     <desc>(2016) Romance starring Jaime King. Two Christmas haters agree to navigate the season together - but with the magic of the season beginning to take hold, will love also be on the cards?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485264703_0_20231015T125635002Z_28.jpeg"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261217230000 +0000" stop="20261218000000 +0000">
-    <title lang="en">Patrick Christys Tonight Late Edition</title>
-    <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4cdc2ae2-3973-45a1-aff9-ae333294b031/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261218000000 +0000" stop="20261218030000 +0000">
     <title lang="en">The Late Show Live</title>
@@ -18487,16 +18454,6 @@
     <title lang="en">The Night Before Christmas LIVE</title>
     <desc lang="en">The perfect start to Christmas as the country prepares to celebrate the big day.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e3c78f81-49b6-424b-80b2-5268fb7c9a03/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261217233000 +0000" stop="20261218000000 +0000">
-    <title lang="en">Backstage Japan</title>
-    <desc lang="en">Sediment layers from a lake in western Japan provide scientists around the world with a window into the distant past. Discover the secrets behind this one-of-a-kind time machine.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/884de27a-25a6-4095-a28b-84e7fbed57a6/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261218000000 +0000" stop="20261218003000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cb43229d-7691-4489-bfa6-8ec422206ec8/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261218003000 +0000" stop="20261218010000 +0000">
     <title lang="en">Today's Close-Up</title>
@@ -21258,13 +21215,6 @@
     <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/51377e54-44cc-4e0d-9ca1-da4a2820d38d/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261217233500 +0000" stop="20261218001000 +0000">
-    <title lang="en">Codi Hwyl: Yr Alban</title>
-    <desc lang="en">Mae Dilwyn a John yn gorfod llogi cwch arall i barhau â'r antur hwylio. Ond a fydd John yn gallu ymdopi â chwch mwy? Dilwyn and John charter a boat to continue their journey in Scotland.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e099a7a4-515b-4842-9910-e00ac0d077d3/cover"/>
-    <episode-num system="xmltv_ns">5.0.0</episode-num>
-    <episode-num system="onscreen">S6E1</episode-num>
-  </programme>
 <programme channel="S4C.uk" start="20261218001000 +0000" stop="20261218011000 +0000">
     <title lang="en">Teleshopping</title>
     <desc lang="en">Home Shopping.</desc>
@@ -23607,11 +23557,6 @@
     <episode-num system="xmltv_ns">0.5.0</episode-num>
     <episode-num system="onscreen">S1E6</episode-num>
   </programme>
-<programme channel="STVCentral.uk" start="20261217231500 +0000" stop="20261218001000 +0000">
-    <title lang="en">Accidental Tourist</title>
-    <desc lang="en">Ant and Dec want to help Stephen Mulhern overcome another of his phobias by giving him the fearless backpacking trip he never had. Their destination is Vietnam, where generations of young travellers go to immerse themselves into the local culture and throw themselves into new experiences, which is exactly what Stephen has spent a lifetime avoiding. From living with locals to adrenaline-filled mountain adventures, the trip is packed with challenges designed to push him further than ever before</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/29b07c7a-8fa4-57a1-8099-df9f942c2687.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261218001000 +0000" stop="20261218030000 +0000">
     <title lang="en">Shop on TV</title>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/aac68f56-48b3-5869-a5fd-7e0462b7c6d7.jpg"/>
@@ -24371,11 +24316,6 @@
     <desc lang="en">Ensemble romantic comedy featuring Hugh Grant, Emma Thompson, Alan Rickman, Keira Knightley and Bill Nighy. In London, during the weeks leading up to Christmas, people from various walks of life - among them adult film performers, a washed-up rock star and the British Prime Minister - suffer the emotional highs and lows of being in love.</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/9912a42a-f619-57d6-aed2-105d11fd85eb.jpg"/>
     <category lang="en">Movie</category>
-  </programme>
-<programme channel="SkyNews.uk" start="20261217233000 +0000" stop="20261218000000 +0000">
-    <title lang="en">The Wrap With Anna Botting</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/931b7ed2-1d28-4824-a922-eadcf9643986/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261218000000 +0000" stop="20261218010000 +0000">
     <title lang="en">Sky News</title>
@@ -25842,16 +25782,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/80ae8ce9-579b-497b-bbb1-92fb65e39964/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261217233000 +0000" stop="20261218000000 +0000">
-    <title lang="en">True North</title>
-    <desc lang="en">A community that gathers to minister to the heart of God. Our desire is to create spontaneous moments of worship and teaching that invites His manifest presence into the homes of people.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5d07c7bc-952f-409f-bb4c-aee834604528/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261218000000 +0000" stop="20261218003000 +0000">
-    <title lang="en">Remember The Music</title>
-    <desc lang="en">Remember the Music highlights the friendships legendary CCM artists have maintained over the years, their faith and journey in music.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/82613d70-dc1a-476c-949c-26636bdef360/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261218003000 +0000" stop="20261218010000 +0000">
     <title lang="en">Winning Walk</title>
     <desc lang="en">The Winning Walk proclaims the proven truth of God's Word to give men and women the world over a winning way to live life.</desc>
@@ -27291,13 +27221,6 @@
     <title lang="en">Christmas Music</title>
     <desc lang="en">Enjoy Christmas Worship songs from around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a82775b8-eb6d-4e41-ba73-b26bdb055aaf/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261217230000 +0000" stop="20261218000000 +0000">
-    <title lang="en">Killers: Caught on Camera</title>
-    <desc lang="en">In Florida, the body of a teen girl is discovered. The police turn to the neighbourhood cameras. In Colorado, the last man to see a missing woman professes his innocence. S2, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/21f65068-256e-388a-9ed7-3ead4376f293/cover"/>
-    <episode-num system="xmltv_ns">1.7.0</episode-num>
-    <episode-num system="onscreen">S2E8</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261218000000 +0000" stop="20261218010000 +0000">
     <title lang="en">UK Crime Files: Murder In Mumbles</title>
