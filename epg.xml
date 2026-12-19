@@ -954,18 +954,6 @@
     <episode-num system="xmltv_ns">2025.4.0</episode-num>
     <episode-num system="onscreen">S2026E5</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261219014500 +0000" stop="20261219024500 +0000">
-    <title lang="en">TOTP: Christmas 1989</title>
-    <desc lang="en">Jakki Brambles, Bruno Brookes and Gary Davies present the pop chart programme, first broadcast on 25 December 1989 and featuring Bros, The Beautiful South and Jason Donovan.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1b21df8e-5d92-4191-8d59-2cb5145c4a1e/cover"/>
-    <episode-num system="xmltv_ns">1988.30.0</episode-num>
-    <episode-num system="onscreen">S1989E31</episode-num>
-  </programme>
-<programme channel="BBCFourHD.uk" start="20261219024500 +0000" stop="20261219032000 +0000">
-    <title lang="en">TOTP: 1984</title>
-    <desc lang="en">Simon Bates and Janice Long present the pop chart programme. With Roy Wood, Paul McCartney &amp; The Frog Chorus, Bronski Beat, The Council Collective, Thompson Twins and Band Aid.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/be1c67fc-da53-4b45-ac6b-274613fb0837/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261219032000 +0000" stop="20261219035000 +0000">
     <title lang="en">TOTP: 2000</title>
     <desc lang="en">Richard Blackwood presents the pop chart programme, first broadcast on 13 October 2000 and featuring Architechs &amp; Nana, Texas, Spice Girls, Baha Men, Stephen Gately, Vengaboys and All Saints.</desc>
@@ -1493,21 +1481,6 @@
     <title lang="en">Nigel Kennedy at the BBC</title>
     <desc lang="en">Performances and appearances by Nigel Kennedy from the BBC archive, demonstrating a versatility of styles from classical to experimental to a jazz duet with Stephane Grappelli.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/962de90b-ff93-401b-8c48-fc565632416e/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261219020000 +0000" stop="20261219023000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/987dc3cf-9513-4830-9fae-61c85bf39900/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261219023000 +0000" stop="20261219024500 +0000">
-    <title lang="en">Africa Enterprise</title>
-    <desc lang="en">How Nigeria's film, fashion and art sectors plan to expand at both home and abroad.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/26935d9f-db4e-404f-862b-a48bfe8ba498/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261219024500 +0000" stop="20261219030000 +0000">
-    <title lang="en">Tech Now</title>
-    <desc lang="en">Laura Cress explores how Grand Theft Auto became a global gaming phenomenon and Alasdair Keane heads behind the scenes of the Pokémon World Championships in San Francisco.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5cea805f-0deb-4e18-ac04-0b2e08aa411e/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261219030000 +0000" stop="20261219033000 +0000">
     <title lang="en">BBC News</title>
@@ -6891,11 +6864,6 @@
     <desc lang="en">In the run-up to the Second World War, a young couple's relationship falls foul of class prejudice. Deals with adult themes. [2004]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0b5321d2-8485-4b21-b8b9-371ad513ce6e/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261219021500 +0000" stop="20261219030500 +0000">
-    <title lang="en">Senedd Cymru - International Strategy for Wales</title>
-    <desc lang="en">Coverage of the statement in the Senedd, the Welsh Parliament, by the first minister on the international strategy for Wales, from Tuesday 15 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/feb5bbac-8310-408d-94af-59af8a7b7788/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261219030500 +0000" stop="20261219035500 +0000">
     <title lang="en">Senedd Cymru - Carbon Budget 3 Plan</title>
     <desc lang="en">The statement by Llyr Gruffydd on the Carbon Budget 3 plan, from Tuesday 15 December.</desc>
@@ -7683,20 +7651,6 @@
     <title lang="en">Short Stuff Christmas Special</title>
     <desc lang="en">Sanjeev Kohli hosts a special festive compilation of online comedy hits. Contains some strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f2cef3e3-480c-4b86-bf68-12b8955ead9b/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261219020500 +0000" stop="20261219023500 +0000">
-    <title lang="en">Ideal</title>
-    <desc lang="en">5/8. Moz's attempts to enjoy a nice, warm bath are continually thwarted. Contains some strong language, adult humour and some violent scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/677d9eed-fabd-3972-af2c-7514f14df962/cover"/>
-    <episode-num system="xmltv_ns">2.4.0</episode-num>
-    <episode-num system="onscreen">S3E5</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261219023500 +0000" stop="20261219030500 +0000">
-    <title lang="en">Ideal</title>
-    <desc lang="en">6/8. Moz reluctantly agrees to help the police constable to set up Stemroach. Contains some strong language and adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ef50e03b-658d-3302-8103-58f550c31afb/cover"/>
-    <episode-num system="xmltv_ns">2.5.0</episode-num>
-    <episode-num system="onscreen">S3E6</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261219030500 +0000" stop="20261219033000 +0000">
     <title lang="en">Ideal</title>
@@ -10194,20 +10148,6 @@
     <desc lang="en">Ensemble comedy drama directed by Dustin Hoffman. With Maggie Smith and Tom Courtenay. Contains some strong language. [2012]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f28a4485-35bb-42a7-ac65-0e38b3a30493/cover"/>
   </programme>
-<programme channel="Blaze.uk" start="20261219020000 +0000" stop="20261219023000 +0000">
-    <title lang="en">Cops Uncensored</title>
-    <desc lang="en">Police launch a pursuit of a 15-year-old with an outstanding warrant driving a car. (S1, ep 19)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1fed6004-1318-3875-b31c-09de2702c8d1/cover"/>
-    <episode-num system="xmltv_ns">0.18.0</episode-num>
-    <episode-num system="onscreen">S1E19</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261219023000 +0000" stop="20261219030000 +0000">
-    <title lang="en">Cops Uncensored</title>
-    <desc lang="en">An uncooperative driver is supported by her family when the police attempt to tow her vehicle away. (S1, ep 20)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b994a52b-86ff-3c17-9aee-9fc3bcd65e93/cover"/>
-    <episode-num system="xmltv_ns">0.19.0</episode-num>
-    <episode-num system="onscreen">S1E20</episode-num>
-  </programme>
 <programme channel="Blaze.uk" start="20261219030000 +0000" stop="20261219032500 +0000">
     <title lang="en">Storage Wars Texas</title>
     <desc lang="en">Hands Off Embroidery: Fort Worth witnesses a showdown when Cowboy Matt begins throwing his weight around. Jenny wins a locker containing a very strange item. (S5, ep 11)</desc>
@@ -11590,18 +11530,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/a8d616c4-a4c6-4524-92c0-e1ca37575e4d/cover"/>
     <episode-num system="xmltv_ns">1.9.0</episode-num>
     <episode-num system="onscreen">S2E10</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261219020000 +0000" stop="20261219023000 +0000">
-    <title lang="en">The David Rubenstein Show</title>
-    <desc lang="en">Ross Perot Jr. Chairman, The Perot Companies and Hillwood. Philanthropist and financier David Rubenstein uncovers inside stories from the most influential minds in business. S12, Ep10</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/64173097-723d-432f-babd-2fd387914318/cover"/>
-    <episode-num system="xmltv_ns">11.9.0</episode-num>
-    <episode-num system="onscreen">S12E10</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261219023000 +0000" stop="20261219030000 +0000">
-    <title lang="en">Bloomberg Originals</title>
-    <desc lang="en">Exploring every angle of climate change, technology, finance, sports and beyond, Bloomberg Originals is business as you've never seen it.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ef9d464d-5526-4ef6-92d0-fb301acedf2a/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261219030000 +0000" stop="20261219040000 +0000">
     <title lang="en">Bloomberg Wall Street Week</title>
@@ -17366,16 +17294,6 @@
 <programme channel="CBeebies.uk" start="20261225185800 +0000" stop="20261226005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261219020925 +0000" stop="20261219023445 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_0_20250901T060515343Z_100_imageprocessorclient-tvplus-linear-5db7c6bc99-xsvxn.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261219023445 +0000" stop="20261219030005 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485855835_0_20231108T135615060Z_37.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261219030005 +0000" stop="20261219032523 +0000">
     <title>Lego DREAMZzz</title>
     <desc>The Dream World is under attack from the Nightmare King.</desc>
@@ -17646,11 +17564,6 @@
     <desc>(2016) Psychological thriller starring Haylie Duff. A radio host takes in her estranged sister's teenage twins, only to discover one of them harbours a dangerous dark side...</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261219011343 +0000" stop="20261219030331 +0000">
-    <title>12 Toys of Christmas</title>
-    <desc>Toy designer Olive travels to her grandma in Hungary and discovers the joy of handmade toys, festive markets and cherished traditions.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2423772978_2_20261203T133842196Z_1_imageprocessorclient-tvplus-linear-8768d9877-6f8ns.jpeg"/>
-  </programme>
 <programme channel="GBBC900008L9" start="20261219030331 +0000" stop="20261219044236 +0000">
     <title>Snowed in for Christmas</title>
     <desc>(2021) Wintry romance starring Kayla Wallace and Jeremy Guilbaut. A blizzard derails au pair Kaley's plans to go home for the holidays. But will a charming uncle warm her heart this Christmas?</desc>
@@ -17690,11 +17603,6 @@
     <title>Royal Christmas Crush</title>
     <desc>(2023) Regal festive romance starring Katie Cassidy. When Eva started at the Royal Ice Hotel she didn't plan on meeting VIP guest, the dashing Prince Henry, let alone fall in love with him!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2434906546_1_20261207T182057361Z_28_imageprocessorclient-tvplus-linear-8768d9877-nxfpt.jpeg"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261219000000 +0000" stop="20261219030000 +0000">
-    <title lang="en">The Late Show Live</title>
-    <desc lang="en">Live from Washington DC, Tom Harwood and Ben Leo bring you the latest from the US and what it means for Britain.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1891e514-84f2-4078-a30a-6dd7f452f000/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261219030000 +0000" stop="20261219050000 +0000">
     <title lang="en">Patrick Christys Tonight</title>
@@ -18110,16 +18018,6 @@
     <title lang="en">GBN Christmas Night</title>
     <desc lang="en">Round off your Christmas Day in the company of GB News. Join us for a special evening of festive conversation, reflection and celebration as we embrace the magic of Christmas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/173c9cc8-6822-4287-9afb-291ef52cc628/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261219021000 +0000" stop="20261219030000 +0000">
-    <title lang="en">Cycle Around Japan</title>
-    <desc lang="en">Come ride with us! Bicycle through the scenery of Japan, stay with locals and discover hidden traditions in a Japan you didn't know existed.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e0df32f4-d256-4762-9f2b-f712cf217bce/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261219030000 +0000" stop="20261219031000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8d5a43b9-55d8-4cc1-970a-50c0a24c89bd/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261219031000 +0000" stop="20261219034000 +0000">
     <title lang="en">Design X Stories</title>
@@ -23259,10 +23157,6 @@
     <desc lang="en">Ffilm. Wrth grito'r hewl liw nos, mae Les, Pete a Mince yn gweld golau disglair yn yr awyr! Whilst gritting the road at night, Les, Pete and Mince suddenly see a great light in the sky!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e19c8d99-a232-40ab-ba07-af886ba7ff68/cover"/>
   </programme>
-<programme channel="STVCentral.uk" start="20261219011000 +0000" stop="20261219030000 +0000">
-    <title lang="en">Shop on TV</title>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/aac68f56-48b3-5869-a5fd-7e0462b7c6d7.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261219030000 +0000" stop="20261219035500 +0000">
     <title lang="en">The Last to Disappear</title>
     <desc lang="en">Alex and Agatha delve deeper into Kittila's troubled past, investigating the mysterious disappearances of several women over the previous two decades. As they question locals and revisit old evidence, disturbing connections begin to emerge</desc>
@@ -24003,11 +23897,6 @@
     <title lang="en">Christmas with Delta Goodrem</title>
     <desc lang="en">Australian singer Delta Goodrem brings her festive special to the UK for the first time! Craig David, Gary Barlow and others join her for epic performances to mark Christmas.</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/6e7758e4-d7ab-5200-a169-8b300a83e08b.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261219020000 +0000" stop="20261219030000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3993dd15-c10a-4c00-90b4-3d0ced5357f5/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261219030000 +0000" stop="20261219040000 +0000">
     <title lang="en">Sky News</title>
@@ -25459,11 +25348,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bf1432ba-619f-49bb-a5c9-4e19239e3b87/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261219020000 +0000" stop="20261219023000 +0000">
-    <title lang="en">Drive Thru History - Jesus is Born</title>
-    <desc lang="en">The story explores the biblical events surrounding Jesus' birth, the historical significance of Bethlehem and how these events influenced the Christmas celebrations we know today.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1b3c6fe2-b667-4a04-9b3e-12b2557a5f63/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261219023000 +0000" stop="20261219033000 +0000">
     <title lang="en">Matthew West- Come Home For Christmas</title>
     <desc lang="en">Award-winning Christian music veteran, singer, songwriter, and author Matthew West, brings Come Home For Christmas: The Concert to The Fisher Center on December 2, 2023.</desc>
@@ -26863,13 +26747,6 @@
     <title lang="en">Guy Stein Gospel Show</title>
     <desc lang="en">Join Guy Stein as he empowers viewers to live a life healed, sealed, saved, transformed, and empowered by encountering the power of the Gospel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7b9529e6-3f0c-4d9d-9ad9-4555b9329c8c/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261219020000 +0000" stop="20261219030000 +0000">
-    <title lang="en">Killers: Caught on Camera</title>
-    <desc lang="en">In the UK, a woman is found murdered after reporting stalking. In Texas, a woman is found shot dead outside her home. S2, Ep9</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c7704e0f-7685-31c8-af83-0a3b00f8b9ae/cover"/>
-    <episode-num system="xmltv_ns">1.8.0</episode-num>
-    <episode-num system="onscreen">S2E9</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261219030000 +0000" stop="20261219040000 +0000">
     <title lang="en">Killers: Caught on Camera</title>
