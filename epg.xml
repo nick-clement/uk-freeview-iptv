@@ -104,25 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261218190000 +0000" stop="20261218192500 +0000">
-    <title lang="en">An Là</title>
-    <desc lang="en">Naidheachdan ionadail, nàiseanta is eadar-nàiseanta gach là cuide ri fiosrachadh coimhearsnachd bho BBC ALBA. Local, national and international news and information from BBC ALBA.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/615edf24-8d46-4223-9a09-09dcc7adfdb3/cover"/>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261218192500 +0000" stop="20261218193000 +0000">
-    <title lang="en">Nollaig Abigail</title>
-    <desc lang="en">5/12. Reasabaidh airson Biscotti an-diugh, fìor trèat aig àm na Nollaig. Biscotti is today's recipe - a real festive treat.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a25e5fbb-43be-4cd3-af7a-26909ed577cb/cover"/>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261218193000 +0000" stop="20261218200000 +0000">
-    <title lang="en">Orain Oir</title>
-    <desc lang="en">3/4. Taghadh às na tasglainn - seinneadairean Gàidhlig tro na bliadhnaichean. Archive performances of Gaelic song through the decades.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2990efc2-ab91-3f37-8964-7d9f0d1762bb/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261218200000 +0000" stop="20261218203000 +0000">
     <title lang="en">Bill agus an Spitfire</title>
     <desc lang="en">Bill Innes aims to fulfil a lifelong ambition to fly a Spitfire. Bill Innes gu bhith 90, le mòr-mhiann sgèith ann an Spitfire.</desc>
@@ -1004,20 +985,6 @@
     <episode-num system="xmltv_ns">2025.4.0</episode-num>
     <episode-num system="onscreen">S2026E5</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261218190000 +0000" stop="20261218193000 +0000">
-    <title lang="en">TOTP: 2000</title>
-    <desc lang="en">Josie d'Arby presents the pop chart programme, featuring Robbie Williams &amp; Kylie Minogue, Anastacia, Architechs &amp; Nana, Zombie Nation, Melanie B, Placebo, U2 and Mariah Carey.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/200958e9-28f0-4da7-bf7c-18adb902b136/cover"/>
-    <episode-num system="xmltv_ns">1999.43.0</episode-num>
-    <episode-num system="onscreen">S2000E44</episode-num>
-  </programme>
-<programme channel="BBCFourHD.uk" start="20261218193000 +0000" stop="20261218200000 +0000">
-    <title lang="en">TOTP: 2000</title>
-    <desc lang="en">Richard Blackwood presents the pop chart programme, first broadcast on 13 October 2000 and featuring Architechs &amp; Nana, Texas, Spice Girls, Baha Men, Stephen Gately, Vengaboys and All Saints.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/476c6686-cf2d-4a5c-947e-525e7bf3ddc5/cover"/>
-    <episode-num system="xmltv_ns">1999.44.0</episode-num>
-    <episode-num system="onscreen">S2000E45</episode-num>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261218200000 +0000" stop="20261218203500 +0000">
     <title lang="en">TOTP: 1984</title>
     <desc lang="en">Simon Bates and Janice Long present the pop chart programme. With Roy Wood, Paul McCartney &amp; The Frog Chorus, Bronski Beat, The Council Collective, Thompson Twins and Band Aid.</desc>
@@ -1598,16 +1565,6 @@
     <title lang="en">Nigel Kennedy at the BBC</title>
     <desc lang="en">Performances and appearances by Nigel Kennedy from the BBC archive, demonstrating a versatility of styles from classical to experimental to a jazz duet with Stephane Grappelli.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/962de90b-ff93-401b-8c48-fc565632416e/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261218190000 +0000" stop="20261218193000 +0000">
-    <title lang="en">The World Today with Maryam Moshiri</title>
-    <desc lang="en">Watch the best of the BBC's journalism from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3e744b17-8ab7-4b92-8ee4-08ea04efc8ce/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261218193000 +0000" stop="20261218200000 +0000">
-    <title lang="en">The World Today with Maryam Moshiri</title>
-    <desc lang="en">Watch the best of the BBC's journalism from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/76f1ff98-d7c8-4d5f-b7c3-d3f50233a7ae/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261218200000 +0000" stop="20261218203000 +0000">
     <title lang="en">The Context USA</title>
@@ -3412,16 +3369,6 @@
     <desc lang="en">A look back at the first six months of 2026 as President Trump continues his second term in office.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4e78e243-f9b8-4d26-84a2-75fb132d3621/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261218190000 +0000" stop="20261218193000 +0000">
-    <title lang="en">The One Show</title>
-    <desc lang="en">Greg Davies, Julianne Moore and Katherine Jenkins join Alex and Roman on the sofa for the final One Show of the year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/83295bbb-c56e-4a76-a579-c372ccb1590e/cover"/>
-  </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261218193000 +0000" stop="20261218200000 +0000">
-    <title lang="en">Would I Lie to You? At Christmas</title>
-    <desc lang="en">Rob Brydon hosts a festive edition of the award-winning comedy panel show, with Lee Mack and David Mitchell joined by Jimmy Carr, Laura Smyth, Rustie Lee and Lenny Rush.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bdc211eb-2c78-45a8-bd7f-a9e8afba6f17/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261218200000 +0000" stop="20261218210000 +0000">
     <title lang="en">MasterChef: The Professionals Final</title>
     <desc lang="en">21/21. After weeks of relentless pressure, just three exceptional chefs remain.</desc>
@@ -4372,16 +4319,6 @@
     <desc lang="en">In the run-up to the Second World War, a young couple's relationship falls foul of class prejudice. Deals with adult themes. [2004]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0b5321d2-8485-4b21-b8b9-371ad513ce6e/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261218190000 +0000" stop="20261218193000 +0000">
-    <title lang="en">The One Show</title>
-    <desc lang="en">Greg Davies, Julianne Moore and Katherine Jenkins join Alex and Roman on the sofa for the final One Show of the year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/83295bbb-c56e-4a76-a579-c372ccb1590e/cover"/>
-  </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261218193000 +0000" stop="20261218200000 +0000">
-    <title lang="en">Would I Lie to You? At Christmas</title>
-    <desc lang="en">Rob Brydon hosts a festive edition of the award-winning comedy panel show, with Lee Mack and David Mitchell joined by Jimmy Carr, Laura Smyth, Rustie Lee and Lenny Rush.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bdc211eb-2c78-45a8-bd7f-a9e8afba6f17/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261218200000 +0000" stop="20261218210000 +0000">
     <title lang="en">MasterChef: The Professionals Final</title>
     <desc lang="en">21/21. After weeks of relentless pressure, just three exceptional chefs remain.</desc>
@@ -5331,18 +5268,6 @@
     <title lang="en">The Notebook</title>
     <desc lang="en">In the run-up to the Second World War, a young couple's relationship falls foul of class prejudice. Deals with adult themes. [2004]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0b5321d2-8485-4b21-b8b9-371ad513ce6e/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261218190000 +0000" stop="20261218193000 +0000">
-    <title lang="en">The One Show</title>
-    <desc lang="en">Greg Davies, Julianne Moore and Katherine Jenkins join Alex and Roman on the sofa for the final One Show of the year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/83295bbb-c56e-4a76-a579-c372ccb1590e/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261218193000 +0000" stop="20261218200000 +0000">
-    <title lang="en">Dashcam Justice</title>
-    <desc lang="en">11/12. A delivery boss gets a crash alert but can't reach his driver. A roundabout collision leaves a baby crying, and a cyclist's camera captures a terrifying left turn.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/85568ef4-f9e6-4322-ab6e-aa68ba4bbf64/cover"/>
-    <episode-num system="xmltv_ns">0.10.0</episode-num>
-    <episode-num system="onscreen">S1E11</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261218200000 +0000" stop="20261218210000 +0000">
     <title lang="en">MasterChef: The Professionals Final</title>
@@ -6339,16 +6264,6 @@
     <title lang="en">The Notebook</title>
     <desc lang="en">In the run-up to the Second World War, a young couple's relationship falls foul of class prejudice. Deals with adult themes. [2004]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0b5321d2-8485-4b21-b8b9-371ad513ce6e/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261218190000 +0000" stop="20261218193000 +0000">
-    <title lang="en">The One Show</title>
-    <desc lang="en">Greg Davies, Julianne Moore and Katherine Jenkins join Alex and Roman on the sofa for the final One Show of the year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/83295bbb-c56e-4a76-a579-c372ccb1590e/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261218193000 +0000" stop="20261218200000 +0000">
-    <title lang="en">Would I Lie to You? At Christmas</title>
-    <desc lang="en">Rob Brydon hosts a festive edition of the award-winning comedy panel show, with Lee Mack and David Mitchell joined by Jimmy Carr, Laura Smyth, Rustie Lee and Lenny Rush.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bdc211eb-2c78-45a8-bd7f-a9e8afba6f17/cover"/>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261218200000 +0000" stop="20261218210000 +0000">
     <title lang="en">MasterChef: The Professionals Final</title>
@@ -7670,11 +7585,6 @@
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261218190000 +0000" stop="20261218192500 +0000">
-    <title lang="en">Reporting Scotland: News at Seven</title>
-    <desc lang="en">More from the day's top stories and communities across Scotland.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/df50b4bb-8e10-400a-a260-ba89ec3f1043/cover"/>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261218192500 +0000" stop="20261218213000 +0000">
     <title lang="en">Sportscene: Championship Live</title>
     <desc lang="en">Live football coverage as Queen's Park host Raith Rovers in the Scottish Championship.</desc>
@@ -8163,16 +8073,6 @@
     <title lang="en">Short Stuff Christmas Special</title>
     <desc lang="en">Sanjeev Kohli hosts a special festive compilation of online comedy hits. Contains some strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f2cef3e3-480c-4b86-bf68-12b8955ead9b/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261218190500 +0000" stop="20261218193500 +0000">
-    <title lang="en">Wallace &amp; Gromit: A Close Shave</title>
-    <desc lang="en">Oscar-winning animated comedy thriller. While Wallace is distracted by a romance with the local wool shop owner, Gromit is framed for sheep rustling in a fiendish criminal plot. [1995]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dcc11ba3-1e32-47be-bd4c-3bb0a58587cc/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261218193500 +0000" stop="20261218200000 +0000">
-    <title lang="en">Wallace &amp; Gromit: A Grand Day Out</title>
-    <desc lang="en">The first of Nick Park's award-winning claymations. Inventor Wallace and his dog Gromit blast off in a homemade rocket to find out if the moon is really made of cheese. [1992]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/521f7bd3-ba9b-4dd2-8a6f-6a23b4558ca9/cover"/>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261218200000 +0000" stop="20261218200500 +0000">
     <title lang="en">They</title>
@@ -8814,18 +8714,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/a8ca5556-68c2-4418-b5d5-04c54c145345/cover"/>
     <episode-num system="xmltv_ns">2024.0.0</episode-num>
     <episode-num system="onscreen">S2025E1</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261218183000 +0000" stop="20261218193000 +0000">
-    <title lang="en">Strictly - It Takes Two</title>
-    <desc lang="en">60/60. Ellie Taylor presents a one-hour Strictly special ahead of the grand final. The last couples standing give all the backstage gossip before the biggest night of their lives.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/975fcb63-9442-4040-aeff-6bac20bb6175/cover"/>
-    <episode-num system="xmltv_ns">23.59.0</episode-num>
-    <episode-num system="onscreen">S24E60</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261218193000 +0000" stop="20261218200000 +0000">
-    <title lang="en">Newsnight</title>
-    <desc lang="en">Insights and global interviews on the crucial news stories of the day. With Matt Chorley.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d97dae15-e9bb-4192-982e-a4552cf60e4b/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261218200000 +0000" stop="20261218210000 +0000">
     <title lang="en">Gardeners' World Winter Specials</title>
@@ -9805,18 +9693,6 @@
     <title lang="en">Quartet</title>
     <desc lang="en">Ensemble comedy drama directed by Dustin Hoffman. With Maggie Smith and Tom Courtenay. Contains some strong language. [2012]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f28a4485-35bb-42a7-ac65-0e38b3a30493/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261218183000 +0000" stop="20261218193000 +0000">
-    <title lang="en">Strictly - It Takes Two</title>
-    <desc lang="en">60/60. Ellie Taylor presents a one-hour Strictly special ahead of the grand final. The last couples standing give all the backstage gossip before the biggest night of their lives.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/975fcb63-9442-4040-aeff-6bac20bb6175/cover"/>
-    <episode-num system="xmltv_ns">23.59.0</episode-num>
-    <episode-num system="onscreen">S24E60</episode-num>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261218193000 +0000" stop="20261218200000 +0000">
-    <title lang="en">Newsnight</title>
-    <desc lang="en">Insights and global interviews on the crucial news stories of the day. With Matt Chorley.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d97dae15-e9bb-4192-982e-a4552cf60e4b/cover"/>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261218200000 +0000" stop="20261218210000 +0000">
     <title lang="en">Gardeners' World Winter Specials</title>
@@ -10810,13 +10686,6 @@
     <title lang="en">Quartet</title>
     <desc lang="en">Ensemble comedy drama directed by Dustin Hoffman. With Maggie Smith and Tom Courtenay. Contains some strong language. [2012]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f28a4485-35bb-42a7-ac65-0e38b3a30493/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261218190000 +0000" stop="20261218200000 +0000">
-    <title lang="en">American Pickers</title>
-    <desc lang="en">Guys and Dollhouses: Mike and Frank visit Tom, whose amazing hoard includes rare opera house relics. Later, they enter into a heated negotiation over a Victorian dollhouse. (S5, ep 10)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5b0b5421-bf3e-4f57-953b-e2d4b301c7c9/cover"/>
-    <episode-num system="xmltv_ns">6.3.0</episode-num>
-    <episode-num system="onscreen">S7E4</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261218200000 +0000" stop="20261218210000 +0000">
     <title lang="en">Dickinson's Real Deal</title>
@@ -12256,11 +12125,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/a8d616c4-a4c6-4524-92c0-e1ca37575e4d/cover"/>
     <episode-num system="xmltv_ns">1.9.0</episode-num>
     <episode-num system="onscreen">S2E10</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261218190000 +0000" stop="20261218200000 +0000">
-    <title lang="en">Bloomberg Businessweek Daily</title>
-    <desc lang="en">Carol Massar and Tim Stenovec bring you reporting from the magazine that helps global leaders stay ahead, plus insight on the people, companies and trends shaping today's complex economy.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4d3324b6-4560-4287-9c49-ac2ceaae9d9c/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261218200000 +0000" stop="20261218220000 +0000">
     <title lang="en">Bloomberg The Close</title>
@@ -18080,26 +17944,6 @@
 <programme channel="CBeebies.uk" start="20261225185800 +0000" stop="20261226005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261218190134 +0000" stop="20261218191420 +0000">
-    <title>Total Dramarama</title>
-    <desc>A skunk comes seeking its annual revenge on Chef.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846771745_1_20250430T233610377Z_1_imageprocessorclient-tvplus-linear-6fb5b47f79-hkn9j.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261218191420 +0000" stop="20261218192655 +0000">
-    <title>Total Dramarama</title>
-    <desc>A substitute teacher fills in for Chef.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485373116_4_20231018T143808166Z_75.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261218192655 +0000" stop="20261218193941 +0000">
-    <title>Total Dramarama</title>
-    <desc>Owen's newly found gloves make him great at everything.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485373358_1_20231018T143804715Z_130.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261218193941 +0000" stop="20261218195227 +0000">
-    <title>Total Dramarama</title>
-    <desc>Gwen helps Beth out of a nightmare event.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485370347_1_20231018T143805176Z_66.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261218195227 +0000" stop="20261218200447 +0000">
     <title>Total Dramarama</title>
     <desc>Owen pretends to be Izzy's pet dinosaur.</desc>
@@ -18295,6 +18139,36 @@
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261219062901 +0000" stop="20261219063810 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261219063810 +0000" stop="20261219064719 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261219064719 +0000" stop="20261219065628 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261219065628 +0000" stop="20261219070537 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261219070537 +0000" stop="20261219071446 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261219071446 +0000" stop="20261219072355 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261218185107 +0000" stop="20261218203218 +0000">
     <title>The Bad Twin</title>
     <desc>(2016) Psychological thriller starring Haylie Duff. A radio host takes in her estranged sister's teenage twins, only to discover one of them harbours a dangerous dark side...</desc>
@@ -18329,6 +18203,11 @@
     <title>Abilene Town</title>
     <desc>(1946) Western with Randolph Scott, Edgar Buchanan and Lloyd Bridges. As tensions build between unruly cattlemen and determined homesteaders in post-Civil War Kansas, can one man keep the peace?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1013295154_0_20250627T181424671Z_83_imageprocessorclient-tvplus-linear-5db7c6bc99-lcsnd.jpeg"/>
+  </programme>
+<programme channel="GBBC900007Q5" start="20261219070505 +0000" stop="20261219092047 +0000">
+    <title>McLintock!</title>
+    <desc>(1963) Western starring John Wayne, Maureen O'Hara and Patrick Wayne. A wealthy rancher must navigate warring factions in the Wild West while also fighting to save his troubled marriage.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1130303516_0_20250815T180759679Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-d5mt6.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261218185008 +0000" stop="20261218202428 +0000">
     <title>The Christmas Setup</title>
@@ -18370,11 +18249,6 @@
     <title>The Christmas CEO</title>
     <desc>(2021) Yuletide romcom with Marisol Nichols. Play becomes serious business when a toy company CEO gets an offer to merge with a mega toy firm. But is her ex-business partner ready to seal the deal?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261218190000 +0000" stop="20261218200000 +0000">
-    <title lang="en">Lee Anderson's Real World</title>
-    <desc lang="en">Lee Anderson brings the Real World to the Great British public, as the silent majority finally have their voices heard.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9f69aa85-a8c3-4c3c-beca-b1ceb7c0df00/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261218200000 +0000" stop="20261218210000 +0000">
     <title lang="en">Friday Night with Matt Goodwin</title>
@@ -18810,21 +18684,6 @@
     <title lang="en">GBN Christmas Night</title>
     <desc lang="en">Round off your Christmas Day in the company of GB News. Join us for a special evening of festive conversation, reflection and celebration as we embrace the magic of Christmas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/173c9cc8-6822-4287-9afb-291ef52cc628/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261218190000 +0000" stop="20261218193000 +0000">
-    <title lang="en">Medical Frontiers</title>
-    <desc lang="en">Faecal microbiota transplantation transfers gut bacteria from a healthy donor's stool into a patient's colon. It is being explored as a treatment for ulcerative colitis, Parkinson's disease and ADHD.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f3b1574c-a3ce-4bf8-92e2-7c744cb20682/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261218193000 +0000" stop="20261218195500 +0000">
-    <title lang="en">Spiritual Explorers</title>
-    <desc lang="en">The Shikoku Pilgrimage traces the path taken by the great Buddhist monk Kukai, a path that highlights the significance of the process over the outcome and our connections with others.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/989f8b07-630a-4127-99e1-c078bec79c72/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261218195500 +0000" stop="20261218200000 +0000">
-    <title lang="en">National Parks of Japan</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ac4445ed-1a98-4285-afad-fdb452f54c9e/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261218200000 +0000" stop="20261218203000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21846,11 +21705,6 @@
     <desc lang="en">NHK World-Japan presents Grand Sumo Review, looking back at an action-packed 2026 season. Who was the year's most outstanding wrestler? And who will be at the centre of the championship race in 2027?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8afc9c3f-b8c0-42be-896f-caf7c77416c7/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261218190000 +0000" stop="20261218193000 +0000">
-    <title lang="en">Newyddion S4C</title>
-    <desc lang="en">Newyddion S4C a'r Tywydd. S4C News &amp; Weather.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3a0fc85a-2cda-4b1a-bda1-ab2d4ee38549/cover"/>
-  </programme>
 <programme channel="S4C.uk" start="20261218193000 +0000" stop="20261218215500 +0000">
     <title lang="en">Clwb Rygbi URC: Munster v Scarlets</title>
     <desc lang="en">Gêm fyw o'r Bencampwriaeth Rygbi Unedig rhwng Munster a'r Scarlets. Virgin Media Park, Cork. C/G 19:45. Live United Rugby Championship game: Munster v Scarlets. K/O 19:45.</desc>
@@ -24080,16 +23934,6 @@
     <desc lang="en">Ffilm. Wrth grito'r hewl liw nos, mae Les, Pete a Mince yn gweld golau disglair yn yr awyr! Whilst gritting the road at night, Les, Pete and Mince suddenly see a great light in the sky!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e19c8d99-a232-40ab-ba07-af886ba7ff68/cover"/>
   </programme>
-<programme channel="STVCentral.uk" start="20261218190000 +0000" stop="20261218193000 +0000">
-    <title lang="en">The STV Radio Football Takeover</title>
-    <desc lang="en">Ewen Cameron, Ronnie Charters and Callum Bell tackle the biggest talking points in Scottish football with plenty of laughs, heated arguments and passionate opinions</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/62ca0aba-97f4-58e4-af49-0b22febb6266.jpg"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261218193000 +0000" stop="20261218200000 +0000">
-    <title lang="en">What's on Scotland at Christmas</title>
-    <desc lang="en">Celebrity interviews and the latest film and TV releases, as well as guides to culture, music and the arts</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/aa423246-a7b0-5140-a0a2-356cbb497d03.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261218200000 +0000" stop="20261218203000 +0000">
     <title lang="en">Emmerdale</title>
     <desc lang="en">Ruby makes an offer, while Jai gets the go-ahead and Robert pairs up Kev and Ross for a job</desc>
@@ -24864,16 +24708,6 @@
     <title lang="en">Christmas with Delta Goodrem</title>
     <desc lang="en">Australian singer Delta Goodrem brings her festive special to the UK for the first time! Craig David, Gary Barlow and others join her for epic performances to mark Christmas.</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/6e7758e4-d7ab-5200-a169-8b300a83e08b.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261218190000 +0000" stop="20261218193000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9183df47-0fc6-465e-a5b9-5df57010923d/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261218193000 +0000" stop="20261218200000 +0000">
-    <title lang="en">Backstory With Cathy Newman</title>
-    <desc lang="en">Cathy interviews people at the heart of some of the most defining stories of recent history, to examine what happened and why it mattered.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f7146dc2-b443-4772-bbc6-38147aeb47eb/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261218200000 +0000" stop="20261218203000 +0000">
     <title lang="en">Sky News</title>
@@ -27839,13 +27673,6 @@
     <title lang="en">Guy Stein Gospel Show</title>
     <desc lang="en">Join Guy Stein as he empowers viewers to live a life healed, sealed, saved, transformed, and empowered by encountering the power of the Gospel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7b9529e6-3f0c-4d9d-9ad9-4555b9329c8c/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261218190000 +0000" stop="20261218200000 +0000">
-    <title lang="en">Britain's Almost Perfect Murders</title>
-    <desc lang="en">The story of what happened when five people died at White House Farm in Essex in 1985. Jeremy Bamber framed his sister for the murders, but silencer forensics were his undoing. S1, Ep10</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/42336acb-e386-4a4f-81bc-6c2ce40dbfee/cover"/>
-    <episode-num system="xmltv_ns">0.9.0</episode-num>
-    <episode-num system="onscreen">S1E10</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261218200000 +0000" stop="20261218210000 +0000">
     <title lang="en">UK Crime Files: Catching Your Child's Killer</title>
