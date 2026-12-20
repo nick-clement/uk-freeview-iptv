@@ -104,13 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261220000000 +0000" stop="20261220010000 +0000">
-    <title lang="en">An Cruinne...</title>
-    <desc lang="en">...Caochlaideach/Dynamic Planet. 4/4. As Earth's climate changes, the once-stable natural systems that we rely upon are being thrown into chaos.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2f8a0564-f24f-4ef0-aedb-2446ccb64b2a/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261220010000 +0000" stop="20261220060000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -892,16 +885,6 @@
     <episode-num system="xmltv_ns">2025.0.0</episode-num>
     <episode-num system="onscreen">S2026E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261219235000 +0000" stop="20261220004500 +0000">
-    <title lang="en">What We Were Watching: Christmas 1985</title>
-    <desc lang="en">Grace Dent takes a televisual trip back in time to 1985.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/18173979-0ebd-4c79-a545-dda990bf2492/cover"/>
-  </programme>
-<programme channel="BBCFourHD.uk" start="20261220004500 +0000" stop="20261220011500 +0000">
-    <title lang="en">Keeping Up Appearances</title>
-    <desc lang="en">Seasonal special of the sitcom. Hyacinth decides that Richard should help distribute gifts to the old folk at the church hall dressed as Father Christmas.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9477375f-3027-4ce5-b24b-167cbd7062a8/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261220011500 +0000" stop="20261220014500 +0000">
     <title lang="en">Waiting for God</title>
     <desc lang="en">11/11. Diana is tricked into directing a Nativity play for the elderly of the parish, and Harvey suffers a concussion and undergoes a personality change.</desc>
@@ -1425,16 +1408,6 @@
     <title lang="en">Hamlet</title>
     <desc lang="en">David Tennant and Patrick Stewart star in a film of the Royal Shakespeare Company's critically lauded, award-winning modern-dress production of Shakespeare's great play.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b164d19e-22f2-4888-8a93-679d542cd413/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261220000000 +0000" stop="20261220003000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1dca4b3a-ae91-40d6-805f-218aed0482fb/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261220003000 +0000" stop="20261220010000 +0000">
-    <title lang="en">The President's Path</title>
-    <desc lang="en">Sumi Somaskanda, Caitriona Perry and Bernd Debusmann discuss the recent G20 summit in Florida and what's next for President Trump and US Secretary of State Marco Rubio.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5f4f974a-8735-4ef4-95e6-20f64eb55d77/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261220010000 +0000" stop="20261220013000 +0000">
     <title lang="en">BBC News</title>
@@ -3188,16 +3161,6 @@
     <desc lang="en">Record sums are being spent on sports teams. Sal Galatioto explains why the prices keep on climbing, and Daniel Cohen talks of the impact this is having on how we watch and how much we pay.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e0b5f1f8-cbdb-41f5-af9f-955362cb8259/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261219233500 +0000" stop="20261220011000 +0000">
-    <title lang="en">I Am Legend</title>
-    <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
-  </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261220011000 +0000" stop="20261220011500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a4500d1e-c9c9-4228-8509-f5d554ee6435/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261220011500 +0000" stop="20261220060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
@@ -4099,16 +4062,6 @@
     <desc lang="en">It's a bumper Boxing Day programme, with highlights from seven Premier League games.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c8b03cb2-899f-4dde-a90a-363a47886270/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261219233500 +0000" stop="20261220011000 +0000">
-    <title lang="en">I Am Legend</title>
-    <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
-  </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261220011000 +0000" stop="20261220011500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a4500d1e-c9c9-4228-8509-f5d554ee6435/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261220011500 +0000" stop="20261220060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
@@ -5009,16 +4962,6 @@
     <title lang="en">Match of the Day</title>
     <desc lang="en">It's a bumper Boxing Day programme, with highlights from seven Premier League games.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c8b03cb2-899f-4dde-a90a-363a47886270/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261219233500 +0000" stop="20261220011000 +0000">
-    <title lang="en">I Am Legend</title>
-    <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261220011000 +0000" stop="20261220011500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a4500d1e-c9c9-4228-8509-f5d554ee6435/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261220011500 +0000" stop="20261220060000 +0000">
     <title lang="en">BBC News</title>
@@ -5967,16 +5910,6 @@
     <desc lang="en">It's a bumper Boxing Day programme, with highlights from seven Premier League games.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c8b03cb2-899f-4dde-a90a-363a47886270/cover"/>
   </programme>
-<programme channel="BBCOneWest.uk" start="20261219233500 +0000" stop="20261220011000 +0000">
-    <title lang="en">I Am Legend</title>
-    <desc lang="en">A man who survived a deadly virus outbreak must search for a cure while avoiding the zombie-like monsters that pursue him. Contains some violent scenes. [2007]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c4cdb0e7-9bd2-4882-81d7-08c216e1986e/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261220011000 +0000" stop="20261220011500 +0000">
-    <title lang="en">Weather for the Week Ahead</title>
-    <desc lang="en">Detailed weather forecast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a4500d1e-c9c9-4228-8509-f5d554ee6435/cover"/>
-  </programme>
 <programme channel="BBCOneWest.uk" start="20261220011500 +0000" stop="20261220060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
@@ -6878,11 +6811,6 @@
     <desc lang="en">It's a bumper Boxing Day programme, with highlights from seven Premier League games.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c8b03cb2-899f-4dde-a90a-363a47886270/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261220002500 +0000" stop="20261220010500 +0000">
-    <title lang="en">Scottish First Minister's Questions</title>
-    <desc lang="en">Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 17 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2ca65b51-fab4-4afd-a013-d3553cf17d47/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261220010500 +0000" stop="20261220020500 +0000">
     <title lang="en">Welsh First Minister's Questions</title>
     <desc lang="en">Questions in the Senedd, the Welsh Parliament, to the first minister, Rhun ap Iorwerth, on Tuesday 15 December.</desc>
@@ -7593,20 +7521,6 @@
     <title lang="en">This is BBC Scotland</title>
     <desc lang="en">Highlights from the BBC Scotland channel.</desc>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261220001000 +0000" stop="20261220004000 +0000">
-    <title lang="en">Two Pints of Lager and a Packet of Crisps</title>
-    <desc lang="en">8/14. Five months after Jonny and Janet got married, Donna and Gaz are still not talking. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8849b770-f9a7-4d61-814d-a503f46bd74e/cover"/>
-    <episode-num system="xmltv_ns">4.7.0</episode-num>
-    <episode-num system="onscreen">S5E8</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261220004000 +0000" stop="20261220011000 +0000">
-    <title lang="en">Two Pints of Lager and a Packet of Crisps</title>
-    <desc lang="en">9/14. Janet shows off at the pub quiz. Gaz spanks his monkey. Donna tries to impress Gaz. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aa1a4c8c-764d-4ae7-85ab-a8d9b30c22ba/cover"/>
-    <episode-num system="xmltv_ns">4.8.0</episode-num>
-    <episode-num system="onscreen">S5E9</episode-num>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261220011000 +0000" stop="20261220014000 +0000">
     <title lang="en">Two Pints of Lager and a Packet of Crisps</title>
     <desc lang="en">10/14. Janet is rushed to hospital, helped by Louise. Gaz lets slip that the baby might be his. Contains adult humour.</desc>
@@ -8156,11 +8070,6 @@
     <title lang="en">Kung Fu Panda 4</title>
     <desc lang="en">Po must find and train a new Dragon Warrior before facing off against shape-shifting sorceress the Chameleon, who wants to steal the powers of past villains. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/323cdc2e-a63d-33ac-93c3-acb20dd266b5/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261219235000 +0000" stop="20261220005000 +0000">
-    <title lang="en">Bonnie Tyler at the BBC</title>
-    <desc lang="en">A celebration of the great Bonnie Tyler's incredible 50-year career, featuring such hits as Lost in France, Holding Out for a Hero, It's a Heartache and Total Eclipse of the Heart.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/72c7e30d-f25b-4398-aecc-c608a78e4854/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261220005000 +0000" stop="20261220025500 +0000">
     <title lang="en">La Chimera</title>
@@ -9132,11 +9041,6 @@
     <title lang="en">The Invisible Woman</title>
     <desc lang="en">At the peak of his career, Charles Dickens meets a young actress who becomes his muse. Contains some scenes of a sexual nature. [2013]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/097bfbb7-e0c7-453d-825d-93b03464bf53/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261219235000 +0000" stop="20261220005000 +0000">
-    <title lang="en">Bonnie Tyler at the BBC</title>
-    <desc lang="en">A celebration of the great Bonnie Tyler's incredible 50-year career, featuring such hits as Lost in France, Holding Out for a Hero, It's a Heartache and Total Eclipse of the Heart.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/72c7e30d-f25b-4398-aecc-c608a78e4854/cover"/>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261220005000 +0000" stop="20261220025500 +0000">
     <title lang="en">La Chimera</title>
@@ -10115,13 +10019,6 @@
     <title lang="en">The Invisible Woman</title>
     <desc lang="en">At the peak of his career, Charles Dickens meets a young actress who becomes his muse. Contains some scenes of a sexual nature. [2013]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/097bfbb7-e0c7-453d-825d-93b03464bf53/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261220000500 +0000" stop="20261220010000 +0000">
-    <title lang="en">The Proof Is Out There</title>
-    <desc lang="en">Hook Island Monster, Skydivers' Plane Stall, and Somalia Freighter Phantom: The team explore possible proof of a sea monster, a tale of a skydive gone wrong, and a ghostly image. (S3, ep 8)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a6c32432-a632-31ff-a161-f4970c6b4f68/cover"/>
-    <episode-num system="xmltv_ns">2.7.0</episode-num>
-    <episode-num system="onscreen">S3E8</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261220010000 +0000" stop="20261220020000 +0000">
     <title lang="en">The Proof Is Out There</title>
@@ -11506,13 +11403,6 @@
     <episode-num system="xmltv_ns">2.3.0</episode-num>
     <episode-num system="onscreen">S3E4</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261220000000 +0000" stop="20261220010000 +0000">
-    <title lang="en">Post Credits</title>
-    <desc lang="en">Ian Schafer sits down with McPherson to trace his path from the MLB Fan Cave and MTV to Jomboy Media and New York sports radio. S1, Ep11</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0f848f6e-4d68-4572-ab1d-0cab32907333/cover"/>
-    <episode-num system="xmltv_ns">2025.15.0</episode-num>
-    <episode-num system="onscreen">S2026E16</episode-num>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261220010000 +0000" stop="20261220013000 +0000">
     <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
     <desc lang="en">Alex and Jason talk with the sports broadcaster Taylor Rooks about the art of the interview. S4, Ep9</desc>
@@ -12380,9 +12270,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/52d85730-309b-4b7c-a4fb-f13409a90634/cover"/>
     <episode-num system="xmltv_ns">0.56.0</episode-num>
     <episode-num system="onscreen">S1E57</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261219185800 +0000" stop="20261220005800 +0000">
-    <title lang="en">.programmes start at 7.00am</title>
   </programme>
 <programme channel="CBBC.uk" start="20261220005800 +0000" stop="20261220052959 +0000">
     <title lang="en">.programmes start at 7.00am</title>
@@ -13967,9 +13854,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261226185800 +0000" stop="20261227005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261219185800 +0000" stop="20261220005800 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
 <programme channel="CBeebies.uk" start="20261220005800 +0000" stop="20261220052959 +0000">
     <title lang="en">..programmes start at 6.00am</title>
@@ -17258,21 +17142,6 @@
 <programme channel="CBeebies.uk" start="20261226185800 +0000" stop="20261227005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261220000440 +0000" stop="20261220003043 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2422894349_1_20261203T065948403Z_100_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261220003043 +0000" stop="20261220005655 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2422844163_2_20261203T065948816Z_36_imageprocessorclient-tvplus-linear-8768d9877-9jw6f.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261220005655 +0000" stop="20261220012306 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2422783261_2_20261203T065948816Z_41_imageprocessorclient-tvplus-linear-8768d9877-9jw6f.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261220012306 +0000" stop="20261220014914 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -17508,10 +17377,30 @@
     <desc>The Spies must stop a pungent horde of living durians on the rampage.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382657810_0_20251127T085636247Z_41_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261219225417 +0000" stop="20261220005034 +0000">
-    <title>The Duel</title>
-    <desc>(2016) Contemporary western starring Woody Harrelson and Liam Hemsworth. A Texas Ranger investigates murders in a mysterious frontier town, only to clash with its sinister leader.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426077617_3_20261204T093156475Z_83_imageprocessorclient-tvplus-linear-8768d9877-pcz7t.jpeg"/>
+<programme channel="GBBC430000128" start="20261220111641 +0000" stop="20261220114252 +0000">
+    <title>Totally Spies</title>
+    <desc>The Spies are shocked when the ghosts of Halloween get TOTALLY real!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382658865_0_20251127T085646746Z_90_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261220114252 +0000" stop="20261220120902 +0000">
+    <title>Totally Spies</title>
+    <desc>A gateway opens to an underwater world, threatening all of Singapore.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382606872_0_20251127T085634858Z_90_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261220120902 +0000" stop="20261220123512 +0000">
+    <title>Totally Spies</title>
+    <desc>Romance is on the rocks as wedding couples get turned to stone!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382609570_0_20251127T085646749Z_29_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261220123512 +0000" stop="20261220130123 +0000">
+    <title>Totally Spies</title>
+    <desc>Exploding baby toys threaten WOOHP, while Alex tries to help Glitterstar.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382639355_0_20251127T085646747Z_87_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261220130123 +0000" stop="20261220132734 +0000">
+    <title>Totally Spies</title>
+    <desc>The Spies get stuck in Mandy's alternate universe and it's totally scary.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382653199_0_20251127T085646747Z_41_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261220005034 +0000" stop="20261220023937 +0000">
     <title>Jack Hunter And The Star Of Heaven</title>
@@ -17550,10 +17439,15 @@
     <desc>Fly with the pilots and intensive care paramedics of The Westpac Lifesaver Rescue Helicopter Service who provide emergency medical treatment and assistance to those in life-threatening situations.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1246135786_0_20251009T114405785Z_40_imageprocessorclient-tvplus-linear-5db7c6bc99-cj6j4.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261219232845 +0000" stop="20261220010701 +0000">
-    <title>Our Christmas Wedding</title>
-    <desc>(2023) Festive romcom sequel with Holly Deveaux and Drew Seeley. Nicole planned her boss Kim's wedding, so now Kim is returning the favour - but will pulling it all together drive them all apart?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2335427030_0_20261031T160814465Z_102_imageprocessorclient-tvplus-linear-b5879c6c6-ln68x.jpeg"/>
+<programme channel="GBBC900007Q5" start="20261220111608 +0000" stop="20261220124856 +0000">
+    <title>Mistaken</title>
+    <desc>(2008) Suspenseful thriller with Lana Parrilla. Destitute divorcee Nellie is at rock bottom when she has her identity stolen. Can a potential lover help her track down the thief and restore her life?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1654674476_0_20260225T161837403Z_107_imageprocessorclient-tvplus-linear-85d7d49859-rclz9.jpeg"/>
+  </programme>
+<programme channel="GBBC900007Q5" start="20261220124856 +0000" stop="20261220142525 +0000">
+    <title>Deadly Misconduct</title>
+    <desc>(2021) Thriller with Anna Marie Dobbins. When a prosecutor wakes up beside her murdered rival defence attorney with no memory of the night before, she must navigate a web of deceit to clear her name.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2170110754_0_20260906T132104924Z_132_imageprocessorclient-tvplus-linear-b5879c6c6-pjh7n.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261220010701 +0000" stop="20261220024028 +0000">
     <title>Christmas at the Plaza</title>
@@ -17589,6 +17483,11 @@
     <title>On The Twelfth Day Of Christmas</title>
     <desc>(2015) Christmas romance starring Brooke Nevin. Determined to reignite the magic of the season, a woman sets out to help her long-time crush rediscover his lost love for Christmas.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485930855_0_20231110T134508127Z_125.jpeg"/>
+  </programme>
+<programme channel="GBBC900008L9" start="20261220120911 +0000" stop="20261220134905 +0000">
+    <title>Love Always Santa</title>
+    <desc>A struggling writer finds inspiration, and possibly romance, when he finds a letter to Santa from a woman asking for her lonely mother to find love again. Stars Marguerite Moreau, Mike Faiola (2016)</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485490659_0_20231024T181720639Z_24.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261220000000 +0000" stop="20261220030000 +0000">
     <title lang="en">The Late Show Live</title>
@@ -18019,16 +17918,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1026a0c4-cd42-46a2-ac8f-6866ef751158/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261220000000 +0000" stop="20261220010000 +0000">
-    <title lang="en">Documentary 360</title>
-    <desc lang="en">NHK World-Japan's flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1ea8c762-8c90-4ac3-8c45-8247b1d87add/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261220010000 +0000" stop="20261220011000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2940f3ab-8d23-4d5d-a225-44ae3c97f4db/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261220011000 +0000" stop="20261220020000 +0000">
     <title lang="en">Masterpieces Performed by NSO</title>
@@ -21020,10 +20909,6 @@
     <desc lang="en">Actor Kataoka Ainosuke explores the sometimes tragic and occasionally comical relationships between married couples in kabuki. Explore these dramatic tales of fidelity and romance.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f109009b-fa07-37ed-b65d-dd0c1a2a8586/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261220000000 +0000" stop="20261220010000 +0000">
-    <title lang="en">Teleshopping</title>
-    <desc lang="en">Home Shopping.</desc>
-  </programme>
 <programme channel="S4C.uk" start="20261220010000 +0000" stop="20261220060000 +0000">
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
@@ -23960,11 +23845,6 @@
     <desc lang="en">Action from the Boxing Day matches, including Bolton Wanderers v Burnley at Toughsheet Community Stadium, Sheffield United v Middlesbrough at Bramall Lane and Wolverhampton Wanderers v Swansea City at Molineux in the Championship</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/17f985d2-01e2-5976-b563-c8232edab9d2.jpg"/>
   </programme>
-<programme channel="SkyNews.uk" start="20261220000000 +0000" stop="20261220010000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4f59ef84-e98d-4ea5-a0f0-35dc3e523b11/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261220010000 +0000" stop="20261220020000 +0000">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
@@ -26834,11 +26714,6 @@
     <title lang="en">Jesus The Game Changer</title>
     <desc lang="en">To The Ends Of The Earth. Thirteen episode documentary series looks at how Christianity has reached across the centuries and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5ce74157-63e0-4cce-8d38-65e4311c81ff/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261220000000 +0000" stop="20261220010000 +0000">
-    <title lang="en">UK Crime Files: DNA Cold Case Solved</title>
-    <desc lang="en">Donal MacIntyre meets former Detective Chief Inspector Howard Groves to discover how he put John Sweeney behind bars for the murders of Melissa Halstead and Paula Fields.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1612dad4-f9f0-4e71-8bfc-b45321cf76ef/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261220010000 +0000" stop="20261220020000 +0000">
     <title lang="en">To Catch A Killer</title>
