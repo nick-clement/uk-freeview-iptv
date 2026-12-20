@@ -104,13 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261219203000 +0000" stop="20261219210000 +0000">
-    <title lang="en">Greim-Bìdh le Gregor</title>
-    <desc lang="en">4/6. Gregor MacLeod visits a local estate for ingredients to make a duck wellington, and the deli has everything he needs for a stromboli.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3a2a1402-660f-47ff-9b88-fa1d0fa9e5e0/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261219210000 +0000" stop="20261219222500 +0000">
     <title lang="en">Niteworks - Solas na Maidne beò aig an O2 Academy</title>
     <desc lang="en">2/2. Niteworks bid an emotional farewell at Glasgow's sold-out O2 Academy, joined by SIAN and Beth Malcolm for their final live performance.</desc>
@@ -927,11 +920,6 @@
     <episode-num system="xmltv_ns">2025.0.0</episode-num>
     <episode-num system="onscreen">S2026E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261219201000 +0000" stop="20261219211000 +0000">
-    <title lang="en">Michael Sheen: A Stage for Wales</title>
-    <desc lang="en">Michael Sheen launches a new Welsh theatre company with big dreams and bold ambitions. Filmed over two years, this film goes behind the curtain as they prepare for an epic show.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9c338ed0-4587-4333-b2d3-9cc0e1b1e34b/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261219211000 +0000" stop="20261219220500 +0000">
     <title lang="en">Miss Marple: A Murder Is Announced</title>
     <desc lang="en">3/3. Inspector Craddock is alarmed to find that Miss Marple has gone missing - has she become another victim of the murderer?</desc>
@@ -1486,11 +1474,6 @@
     <title lang="en">Hamlet</title>
     <desc lang="en">David Tennant and Patrick Stewart star in a film of the Royal Shakespeare Company's critically lauded, award-winning modern-dress production of Shakespeare's great play.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b164d19e-22f2-4888-8a93-679d542cd413/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261219203000 +0000" stop="20261219210000 +0000">
-    <title lang="en">Global Eye</title>
-    <desc lang="en">Feras Kilani reports from Syria as the country's new leaders seek to rebuild a nation fractured by conflict, two years after the fall of former president Bashar al-Assad.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/022201f6-37a7-482d-96cf-ddc962fff690/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261219210000 +0000" stop="20261219220000 +0000">
     <title lang="en">BBC News</title>
@@ -3274,13 +3257,6 @@
     <desc lang="en">Record sums are being spent on sports teams. Sal Galatioto explains why the prices keep on climbing, and Daniel Cohen talks of the impact this is having on how we watch and how much we pay.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e0b5f1f8-cbdb-41f5-af9f-955362cb8259/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261219184500 +0000" stop="20261219211000 +0000">
-    <title lang="en">Strictly Come Dancing: The Final</title>
-    <desc lang="en">After 13 weeks of competition, Emma, Josh and Jojo host the biggest night in the Strictly ballroom -  the grand final. Contains scenes of flashing images.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e5784ec7-c258-4156-a483-c8e9d1e88e6b/cover"/>
-    <episode-num system="xmltv_ns">23.24.0</episode-num>
-    <episode-num system="onscreen">S24E25</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261219211000 +0000" stop="20261219221000 +0000">
     <title lang="en">Michael McIntyre's The Wheel</title>
     <desc lang="en">6/14. Michael McIntyre hosts his hit game show. The celebrity experts are Zoe Ball, George Clarke, Roisin Conaty, Alan Davies, Si King, Big Narstie and Helen Skelton.</desc>
@@ -4209,13 +4185,6 @@
     <desc lang="en">It's a bumper Boxing Day programme, with highlights from seven Premier League games.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c8b03cb2-899f-4dde-a90a-363a47886270/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261219184500 +0000" stop="20261219211000 +0000">
-    <title lang="en">Strictly Come Dancing: The Final</title>
-    <desc lang="en">After 13 weeks of competition, Emma, Josh and Jojo host the biggest night in the Strictly ballroom -  the grand final. Contains scenes of flashing images.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e5784ec7-c258-4156-a483-c8e9d1e88e6b/cover"/>
-    <episode-num system="xmltv_ns">23.24.0</episode-num>
-    <episode-num system="onscreen">S24E25</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261219211000 +0000" stop="20261219221000 +0000">
     <title lang="en">Michael McIntyre's The Wheel</title>
     <desc lang="en">6/14. Michael McIntyre hosts his hit game show. The celebrity experts are Zoe Ball, George Clarke, Roisin Conaty, Alan Davies, Si King, Big Narstie and Helen Skelton.</desc>
@@ -5143,13 +5112,6 @@
     <title lang="en">Match of the Day</title>
     <desc lang="en">It's a bumper Boxing Day programme, with highlights from seven Premier League games.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c8b03cb2-899f-4dde-a90a-363a47886270/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261219184500 +0000" stop="20261219211000 +0000">
-    <title lang="en">Strictly Come Dancing: The Final</title>
-    <desc lang="en">After 13 weeks of competition, Emma, Josh and Jojo host the biggest night in the Strictly ballroom -  the grand final. Contains scenes of flashing images.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e5784ec7-c258-4156-a483-c8e9d1e88e6b/cover"/>
-    <episode-num system="xmltv_ns">23.24.0</episode-num>
-    <episode-num system="onscreen">S24E25</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261219211000 +0000" stop="20261219221000 +0000">
     <title lang="en">Michael McIntyre's The Wheel</title>
@@ -6124,13 +6086,6 @@
     <title lang="en">Match of the Day</title>
     <desc lang="en">It's a bumper Boxing Day programme, with highlights from seven Premier League games.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c8b03cb2-899f-4dde-a90a-363a47886270/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261219184500 +0000" stop="20261219211000 +0000">
-    <title lang="en">Strictly Come Dancing: The Final</title>
-    <desc lang="en">After 13 weeks of competition, Emma, Josh and Jojo host the biggest night in the Strictly ballroom -  the grand final. Contains scenes of flashing images.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e5784ec7-c258-4156-a483-c8e9d1e88e6b/cover"/>
-    <episode-num system="xmltv_ns">23.24.0</episode-num>
-    <episode-num system="onscreen">S24E25</episode-num>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261219211000 +0000" stop="20261219221000 +0000">
     <title lang="en">Michael McIntyre's The Wheel</title>
@@ -7340,13 +7295,6 @@
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261219201500 +0000" stop="20261219211500 +0000">
-    <title lang="en">Scotland from the Sky</title>
-    <desc lang="en">How powered flight and photography changed how the world is understood. This episode explores how aerial photography has revealed Scotland's hidden ancient past.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bc118187-4271-4eea-9bda-4c9db2cf6961/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261219211500 +0000" stop="20261219221500 +0000">
     <title lang="en">Selling Scotland</title>
     <desc lang="en">Jack Docherty takes an entertaining look at Scotland's most memorable adverts. Joining him on this archive journey will be some of Scotland's funniest and best-known faces.</desc>
@@ -7827,20 +7775,6 @@
 <programme channel="BBCScotland.uk" start="20261226235000 +0000" stop="20261227000000 +0000">
     <title lang="en">This is BBC Scotland</title>
     <desc lang="en">Highlights from the BBC Scotland channel.</desc>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261219204000 +0000" stop="20261219211000 +0000">
-    <title lang="en">Gavin &amp; Stacey</title>
-    <desc lang="en">2/6. Stacey tries for a new job, and Dave is not a happy bunny when Nessa takes Neil to Essex. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/214d0d0f-514e-4ef6-96e4-f9179224d811/cover"/>
-    <episode-num system="xmltv_ns">2.1.0</episode-num>
-    <episode-num system="onscreen">S3E2</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261219211000 +0000" stop="20261219214000 +0000">
-    <title lang="en">Gavin &amp; Stacey</title>
-    <desc lang="en">3/6. Pam and Mick are having second thoughts about the conservatory, while Bryn is in his element as he awaits the arrival of his house guests - all the Essex boys. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6f112afc-dd98-4405-b1af-5cf954af70d2/cover"/>
-    <episode-num system="xmltv_ns">2.2.0</episode-num>
-    <episode-num system="onscreen">S3E3</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261219214000 +0000" stop="20261219221000 +0000">
     <title lang="en">Gavin &amp; Stacey</title>
@@ -8438,11 +8372,6 @@
     <title lang="en">Kung Fu Panda 4</title>
     <desc lang="en">Po must find and train a new Dragon Warrior before facing off against shape-shifting sorceress the Chameleon, who wants to steal the powers of past villains. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/323cdc2e-a63d-33ac-93c3-acb20dd266b5/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261219194000 +0000" stop="20261219211000 +0000">
-    <title lang="en">Porridge</title>
-    <desc lang="en">Screen version of the classic television comedy about habitual prison inmate Norman Stanley Fletcher and his cellmate Lennie Godber. [1979]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/45733646-0c16-4375-a9d6-d99b2d11d115/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261219211000 +0000" stop="20261219235000 +0000">
     <title lang="en">40 Power Ballads at the BBC</title>
@@ -9424,11 +9353,6 @@
     <title lang="en">The Invisible Woman</title>
     <desc lang="en">At the peak of his career, Charles Dickens meets a young actress who becomes his muse. Contains some scenes of a sexual nature. [2013]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/097bfbb7-e0c7-453d-825d-93b03464bf53/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261219201000 +0000" stop="20261219211000 +0000">
-    <title lang="en">Michael Sheen: A Stage for Wales</title>
-    <desc lang="en">Michael Sheen launches a new Welsh theatre company with big dreams and bold ambitions. Filmed over two years, this film goes behind the curtain as they prepare for an epic show.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9c338ed0-4587-4333-b2d3-9cc0e1b1e34b/cover"/>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261219211000 +0000" stop="20261219235000 +0000">
     <title lang="en">40 Power Ballads at the BBC</title>
@@ -10417,13 +10341,6 @@
     <title lang="en">The Invisible Woman</title>
     <desc lang="en">At the peak of his career, Charles Dickens meets a young actress who becomes his muse. Contains some scenes of a sexual nature. [2013]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/097bfbb7-e0c7-453d-825d-93b03464bf53/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261219200000 +0000" stop="20261219210000 +0000">
-    <title lang="en">Mysteries Of The Ancient Dead</title>
-    <desc lang="en">Chachapoya, Celts, Carthage: Discover mummies from an ancient civilisation and visit the Tophet of Carthage. Was this simply a children's cemetery or a place of sacrifice? (S1, ep 4)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1ae4485f-20a9-3d80-8aec-5d41d99611c7/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261219210000 +0000" stop="20261219220000 +0000">
     <title lang="en">New: Hunting History with Steven Rinella</title>
@@ -11837,18 +11754,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/0c1f9130-4fcc-34d6-8b03-2a311779f013/cover"/>
     <episode-num system="xmltv_ns">2.3.0</episode-num>
     <episode-num system="onscreen">S3E4</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261219200000 +0000" stop="20261219210000 +0000">
-    <title lang="en">Post Credits</title>
-    <desc lang="en">Hollywood needed its biggest stars. Does YouTube? Reza Izad joins Ian Schafer on Post Credits to explore who holds the power as the creator economy and Hollywood converge. S1, Ep10</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9be17b0d-753b-45f2-9cca-50d3a0b12dc8/cover"/>
-    <episode-num system="xmltv_ns">2025.14.0</episode-num>
-    <episode-num system="onscreen">S2026E15</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261219210000 +0000" stop="20261219213000 +0000">
-    <title lang="en">The Circuit</title>
-    <desc lang="en">Emily travels to Paris, Seoul and Los Angeles to explore Netflix's next chapter in the entertainment world. S6, Ep4</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7a2af11e-bcc9-42af-a5bf-a293aaacb29c/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261219213000 +0000" stop="20261219220000 +0000">
     <title lang="en">The Circuit</title>
@@ -17631,31 +17536,6 @@
 <programme channel="CBeebies.uk" start="20261226185800 +0000" stop="20261227005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261219204009 +0000" stop="20261219205256 +0000">
-    <title>Total Dramarama</title>
-    <desc>Duncan accidentally summons Terry Spice, King of the Underworld!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485368597_0_20231018T143813424Z_104.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261219205256 +0000" stop="20261219210436 +0000">
-    <title>Total Dramarama</title>
-    <desc>The class tries to help Chef achieve his dream of joining the world's most famous Tuba Band!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485369829_1_20231018T143810128Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261219210436 +0000" stop="20261219211659 +0000">
-    <title>Total Dramarama</title>
-    <desc>Chef uses an old cheat code that brings a dangerous avatar to life.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485369146_2_20231018T143804916Z_38.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261219211659 +0000" stop="20261219212918 +0000">
-    <title>Total Dramarama</title>
-    <desc>Courtney must deliberately lose a challenge or let the entire world go back in time.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485374023_1_20231018T143812576Z_47.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261219212918 +0000" stop="20261219214142 +0000">
-    <title>Total Dramarama</title>
-    <desc>When Chef gets locked outside in a storm, the kids mistakenly assume he's a robber!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485373575_3_20231018T143806893Z_91.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261219214142 +0000" stop="20261219215405 +0000">
     <title>Total Dramarama</title>
     <desc>Gwen is frustrated by Beth's silly belief that cartoons are real!</desc>
@@ -17871,10 +17751,35 @@
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261219193619 +0000" stop="20261219211309 +0000">
-    <title>Second Chances</title>
-    <desc>After wrongly supporting a man who later turned out to be a serial killer, journalist Kate Fisher rebuilds her career but is stalked by someone from her past. Melissa George stars. (2010)</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_859943993_0_20250505T131934810Z_43_imageprocessorclient-tvplus-linear-6fb5b47f79-zlxtx.jpeg"/>
+<programme channel="GBBC430000128" start="20261220082452 +0000" stop="20261220083401 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261220083401 +0000" stop="20261220084310 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261220084310 +0000" stop="20261220085219 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261220085219 +0000" stop="20261220090128 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261220090128 +0000" stop="20261220091100 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261220091100 +0000" stop="20261220092032 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261219211309 +0000" stop="20261219225417 +0000">
     <title>Escape Plan 3</title>
@@ -17911,6 +17816,11 @@
     <title>Johnson County War</title>
     <sub-title>Part 2</sub-title>
     <desc>(2002) Contemporary western with Tom Berenger, Luke Perry and Burt Reynolds. Three brothers are pulled into a fiery conflict between old cowboys and new homesteaders. (2/2)</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
+  </programme>
+<programme channel="GBBC900007Q5" start="20261220091412 +0000" stop="20261220104323 +0000">
+    <title>Kentucky Rifle</title>
+    <desc>(1955) Suspenseful western with Chill Wills, Lance Fuller and Cathy Downs. When a gun-filled wagon breaks down in enemy territory, will its occupants surrender their cargo or fight for their lives?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261219202449 +0000" stop="20261219215409 +0000">
@@ -17953,10 +17863,10 @@
     <desc>(2019) Christmas romance with Ali Liebert. When event planner Celeste calls in help to give her niece the perfect Christmas, will the nanny agency's unexpected choice be perfect for her too?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487399555_1_20240102T165739181Z_45.jpeg"/>
   </programme>
-<programme channel="GBNews.uk" start="20261219200000 +0000" stop="20261219210000 +0000">
-    <title lang="en">The Saturday Five Extra</title>
-    <desc lang="en">Join our provocative panel to discuss and debate the spikiest stories and craziest controversies of the week.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/71f9d57e-eea1-417b-b41e-4f03740fa385/cover"/>
+<programme channel="GBBC900008L9" start="20261220085502 +0000" stop="20261220103029 +0000">
+    <title>Miss Christmas</title>
+    <desc>(2017) Warming romance with Brooke D'Orsay. A Christmas enthusiast puts out a desperate plea to find the perfect tree for her town square - but the tree isn't all she'll be gifted with this season.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_510227970_0_20241102T142615254Z_93_imageprocessorclient-tvplus-linear-7cd5d896cc-h7ljq.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261219210000 +0000" stop="20261219230000 +0000">
     <title lang="en">Alex Armstrong Tonight</title>
@@ -18397,21 +18307,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1026a0c4-cd42-46a2-ac8f-6866ef751158/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261219204000 +0000" stop="20261219205000 +0000">
-    <title lang="en">Story Land in Classical Japanese</title>
-    <desc lang="en">This programme presents masterpieces of classical Japanese literature in both their original forms and modern translations, with easy-to-understand imagery that conveys the worldview of ancient Japan.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/48e78d9b-d2c1-3714-9afa-da1f42663879/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261219205000 +0000" stop="20261219210000 +0000">
-    <title lang="en">Mitateru-phose</title>
-    <desc lang="en">This programme employs 'mitateru,' a Japanese technique, to inspire children's imagination by encouraging them to view objects differently and develop their unique perspectives and creativity. (#9)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/55f12e79-81c5-44b6-a5f9-c6c039e682b4/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261219210000 +0000" stop="20261219211000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ae64a68c-a6bc-4d79-816f-dad4e81a580b/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261219211000 +0000" stop="20261219220000 +0000">
     <title lang="en">Cycle Around Japan</title>
@@ -21453,11 +21348,6 @@
     <desc lang="en">Actor Kataoka Ainosuke explores the sometimes tragic and occasionally comical relationships between married couples in kabuki. Explore these dramatic tales of fidelity and romance.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f109009b-fa07-37ed-b65d-dd0c1a2a8586/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261219203000 +0000" stop="20261219213000 +0000">
-    <title lang="en">C'mon Midffîld</title>
-    <desc lang="en">Wedi buddugoliaeth gofiadwy ar y cae, mae Tecs a Wali'n gweld Mr Picton yn rhoi arian i'r heddwas. The team are caught having a lock-in after a memorable victory on the field.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c152ac27-f8c6-4baa-a9a2-b6c388367fbb/cover"/>
-  </programme>
 <programme channel="S4C.uk" start="20261219213000 +0000" stop="20261219220000 +0000">
     <title lang="en">Grito'r Hewl i Fethlehem</title>
     <desc lang="en">Drama ddychanol o Stori'r Nadolig sy'n dilyn taith tri 'gritter' Cyngor Dyfed wrth iddynt raeanu'r heol i Gapel Bethlehem yng Nghrymych. A modern twist on the traditional Christmas story.</desc>
@@ -23682,11 +23572,6 @@
     <desc lang="en">Rhaglen gomedi `pry-ar-y-wal` Nadoligaidd, gyda doniau dynwaredol Geraint Rhys Edwards. A `fly-on-the-wall` Christmas comedy, featuring the talented impressionist Geraint Rhys Edwards.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ac8308df-c68e-40cf-a0dc-ba3d51fc41a7/cover"/>
   </programme>
-<programme channel="STVCentral.uk" start="20261219200500 +0000" stop="20261219211000 +0000">
-    <title lang="en">Celebrity Win Win</title>
-    <desc lang="en">Mel Giedroyc and Sue Perkins host a special edition as 10 famous faces go head to head for the chance to win a guaranteed £1 million for a charity close to their hearts. The star-studded line-up is pop singer Jesy Nelson, actress Sally Lindsay, football pundit Harry Redknapp, Love Island's Tasha Ghouri, TV presenter AJ Odudu, Cold Feet star Fay Ripley, comedian Asim Chaudhry, actor Stephen Mangan, broadcaster Melvin Odoom and Emmerdale's Lisa Riley</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/949a11bb-22cb-57f6-a038-97f5da32d748.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261219211000 +0000" stop="20261219220500 +0000">
     <title lang="en">Mistletoe Murders</title>
     <desc lang="en">Part one of two. Christmas boutique owner Emily Lane reveals she has unique talents to help solve murders that affect people in her new life. As she crosses paths with Detective Sam Wilner, she starts to make a connection with him until he comes to learn that there is more to Emily than meets the eye. Mystery drama, starring Sarah Drew and Peter Mooney</desc>
@@ -24438,16 +24323,6 @@
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the Boxing Day matches, including Bolton Wanderers v Burnley at Toughsheet Community Stadium, Sheffield United v Middlesbrough at Bramall Lane and Wolverhampton Wanderers v Swansea City at Molineux in the Championship</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/17f985d2-01e2-5976-b563-c8232edab9d2.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261219203000 +0000" stop="20261219210000 +0000">
-    <title lang="en">UK Tonight Highlights</title>
-    <desc lang="en">Another chance to see the big interviews this week on UK Tonight with Sarah-Jane Mee.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6088c77c-a7b9-46f0-8753-1e46e305e820/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261219210000 +0000" stop="20261219213000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/87bb0952-fb22-4604-be2b-cb44fd484ae7/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261219213000 +0000" stop="20261219220000 +0000">
     <title lang="en">The World with Yalda Hakim</title>
@@ -27363,11 +27238,6 @@
     <title lang="en">Jesus The Game Changer</title>
     <desc lang="en">To The Ends Of The Earth. Thirteen episode documentary series looks at how Christianity has reached across the centuries and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5ce74157-63e0-4cce-8d38-65e4311c81ff/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261219200000 +0000" stop="20261219210000 +0000">
-    <title lang="en">UK Crime Files: Killer Commodore</title>
-    <desc lang="en">Paul Longworth murdered his wife Tina in Southport in 1997, staging it as a suicide. As a result, he received a life sentence.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/53417937-c232-4965-b07c-7cca0e9943c1/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261219210000 +0000" stop="20261219220000 +0000">
     <title lang="en">UK Crime Files: Body Parts In The Loch</title>
