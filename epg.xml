@@ -885,10 +885,6 @@
     <episode-num system="xmltv_ns">2025.0.0</episode-num>
     <episode-num system="onscreen">S2026E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261220033000 +0000" stop="20261220053000 +0000">
-    <title lang="en">This is BBC Four</title>
-    <desc lang="en">Programmes start at 7.00pm.</desc>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261220053000 +0000" stop="20261220113000 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -1387,11 +1383,6 @@
     <title lang="en">Hamlet</title>
     <desc lang="en">David Tennant and Patrick Stewart star in a film of the Royal Shakespeare Company's critically lauded, award-winning modern-dress production of Shakespeare's great play.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b164d19e-22f2-4888-8a93-679d542cd413/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261220050000 +0000" stop="20261220053000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/70b8b266-7654-4537-9f3f-c1707469ea35/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261220053000 +0000" stop="20261220060000 +0000">
     <title lang="en">Talking Business</title>
@@ -7438,10 +7429,6 @@
     <title lang="en">This is BBC Scotland</title>
     <desc lang="en">Highlights from the BBC Scotland channel.</desc>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261220040500 +0000" stop="20261220053000 +0000">
-    <title lang="en">This is BBC Three</title>
-    <desc lang="en">Programmes start at 7.00pm.</desc>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261220053000 +0000" stop="20261220113000 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -7945,13 +7932,6 @@
     <title lang="en">Kung Fu Panda 4</title>
     <desc lang="en">Po must find and train a new Dragon Warrior before facing off against shape-shifting sorceress the Chameleon, who wants to steal the powers of past villains. [2024]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/323cdc2e-a63d-33ac-93c3-acb20dd266b5/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261220042000 +0000" stop="20261220052000 +0000">
-    <title lang="en">Stacey &amp; Joe</title>
-    <desc lang="en">4/4. Stacey and Joe race to finish the lake before saying goodbye to Pickle Cottage.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bd2dc82e-4ac9-4ab4-8f4e-78963f5bd392/cover"/>
-    <episode-num system="xmltv_ns">2.3.0</episode-num>
-    <episode-num system="onscreen">S3E4</episode-num>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261220052000 +0000" stop="20261220063500 +0000">
     <title lang="en">This is BBC Two</title>
@@ -8897,13 +8877,6 @@
     <title lang="en">The Invisible Woman</title>
     <desc lang="en">At the peak of his career, Charles Dickens meets a young actress who becomes his muse. Contains some scenes of a sexual nature. [2013]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/097bfbb7-e0c7-453d-825d-93b03464bf53/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261220042000 +0000" stop="20261220052000 +0000">
-    <title lang="en">Stacey &amp; Joe</title>
-    <desc lang="en">4/4. Stacey and Joe race to finish the lake before saying goodbye to Pickle Cottage.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bd2dc82e-4ac9-4ab4-8f4e-78963f5bd392/cover"/>
-    <episode-num system="xmltv_ns">2.3.0</episode-num>
-    <episode-num system="onscreen">S3E4</episode-num>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261220052000 +0000" stop="20261220063500 +0000">
     <title lang="en">This is BBC Two</title>
@@ -11205,11 +11178,6 @@
     <episode-num system="xmltv_ns">2.3.0</episode-num>
     <episode-num system="onscreen">S3E4</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261220050000 +0000" stop="20261220053000 +0000">
-    <title lang="en">Bloomberg Originals</title>
-    <desc lang="en">Exploring every angle of climate change, technology, finance, sports and beyond, Bloomberg Originals is business as you've never seen it.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1bf75120-cf89-4d35-a07a-f9c558109174/cover"/>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261220053000 +0000" stop="20261220060000 +0000">
     <title lang="en">Bloomberg Screentime</title>
     <desc lang="en">Bloomberg Screentime brings together Hollywood's biggest names to explore how streaming, creators, consolidation and AI are reshaping the entertainment industry.</desc>
@@ -12033,9 +12001,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/52d85730-309b-4b7c-a4fb-f13409a90634/cover"/>
     <episode-num system="xmltv_ns">0.56.0</episode-num>
     <episode-num system="onscreen">S1E57</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261220005800 +0000" stop="20261220052959 +0000">
-    <title lang="en">.programmes start at 7.00am</title>
   </programme>
 <programme channel="CBBC.uk" start="20261220053000 +0000" stop="20261220070000 +0000">
     <title lang="en">This is CBBC!</title>
@@ -13617,9 +13582,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261226185800 +0000" stop="20261227005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261220005800 +0000" stop="20261220052959 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
 <programme channel="CBeebies.uk" start="20261220053000 +0000" stop="20261220060000 +0000">
     <title lang="en">This Is CBeebies</title>
@@ -16905,36 +16867,6 @@
 <programme channel="CBeebies.uk" start="20261226185800 +0000" stop="20261227005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261220050335 +0000" stop="20261220051244 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261220051244 +0000" stop="20261220052153 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261220052153 +0000" stop="20261220053102 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261220053102 +0000" stop="20261220054011 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261220054011 +0000" stop="20261220054920 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261220054920 +0000" stop="20261220055829 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261220055829 +0000" stop="20261220060738 +0000">
     <title>Grizzy And The Lemmings</title>
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
@@ -17140,6 +17072,16 @@
     <desc>Howie decides that Sloth needs a personal assistant, so it's up to Howie to find her one. Then, Howie goes on a much-needed vacation - at the Banana Cabana!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2428640414_1_20261205T091247403Z_26_imageprocessorclient-tvplus-linear-8768d9877-b5lz4.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261220162924 +0000" stop="20261220165531 +0000">
+    <title>Almost Naked Animals</title>
+    <desc>While writing his detective novel, Octo uncovers a genuine mystery in the Banana Cabana - the case of the missing spit sock! Then, Howie tries to prove that he's Dirk Danger's number one fan.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2428727568_1_20261205T091247411Z_61_imageprocessorclient-tvplus-linear-8768d9877-b5lz4.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261220165531 +0000" stop="20261220172140 +0000">
+    <title>Almost Naked Animals</title>
+    <desc>Sloth hypnotises Howie to be 'romantic' and discovers she likes the regular Howie better. Then, Howie tries to help Piggy woo a repulsive warthog.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2428696401_1_20261205T091247406Z_19_imageprocessorclient-tvplus-linear-8768d9877-b5lz4.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261220043108 +0000" stop="20261220060448 +0000">
     <title>Hellgate</title>
     <desc>(1952) Western starring Sterling Hayden. After the Civil War a rancher is wrongfully imprisoned in a notorious desert prison. When a deadly plague threatens to overwhelm the jail, can he help stop it?</desc>
@@ -17187,11 +17129,6 @@
     <desc>(2016) Psychological thriller starring Haylie Duff. A radio host takes in her estranged sister's teenage twins, only to discover one of them harbours a dangerous dark side...</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261220041350 +0000" stop="20261220054812 +0000">
-    <title>Good Morning Christmas!</title>
-    <desc>(2020) Charming romcom starring Alison Sweeney and Marc Blucas. Will lips be locking this holiday season when clashing co-hosts Melissa and Brian are sent to the magical town of Mistletoe?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
-  </programme>
 <programme channel="GBBC900008L9" start="20261220054812 +0000" stop="20261220072128 +0000">
     <title>A Christmas Duet</title>
     <desc>(2019) Joyful romance with Chaley Rose. While prepping her inn for the annual Yuletide festival, Averie has an unexpected reunion with her old musical partner. Can they strike the right note together?</desc>
@@ -17226,6 +17163,11 @@
     <title>Puppy Love For Christmas</title>
     <desc>(2021) Christmas romance with Georgia Flood. To save the local animal shelter Annie must team up with local vet and her old nemesis Dylan. Together, can they find the animals new homes and true love?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2450308574_0_20261213T132104249Z_21_imageprocessorclient-tvplus-linear-8768d9877-stmxd.jpeg"/>
+  </programme>
+<programme channel="GBBC900008L9" start="20261220170657 +0000" stop="20261220184355 +0000">
+    <title>Christmas Tail</title>
+    <desc>(2014) Tail-wagging romance with Chandra West. After a single mum's puppy gets lost and is adopted by a single dad, they argue over who gets to keep him. Will they realise love is a four-legged word?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2450327852_0_20261213T132104249Z_36_imageprocessorclient-tvplus-linear-8768d9877-stmxd.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261220050000 +0000" stop="20261220060000 +0000">
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
@@ -17646,26 +17588,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1026a0c4-cd42-46a2-ac8f-6866ef751158/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261220050000 +0000" stop="20261220051000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b2f05141-ad51-4d74-b9cf-57ea2f1f6d27/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261220051000 +0000" stop="20261220052500 +0000">
-    <title lang="en">On the Wings</title>
-    <desc lang="en">Amid Okinawa's beautiful tropical skies, follow young trainees pursuing their dreams of becoming copilots.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/67168acc-ae30-44ac-b1e5-713b96019f44/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261220052500 +0000" stop="20261220053000 +0000">
-    <title lang="en">Core Kyoto Mini</title>
-    <desc lang="en">Kyoto Confections, experience Kyoto culture through all your senses. Dive deep into the ancient capital, still innovative 1,200 years after its foundation.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e6d58855-e6ab-3a0e-b7fd-f7c93e2727e7/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261220053000 +0000" stop="20261220054500 +0000">
-    <title lang="en">Easy Japanese for Work</title>
-    <desc lang="en">Tomanik, from Poland, can explain himself in meetings in Japanese just fine, but tends to make very long explanations. By role-playing, he'll learn how to express himself more directly.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6339056a-bbb9-34d3-bd08-f0bec2a1508f/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261220054500 +0000" stop="20261220060000 +0000">
     <title lang="en">Zero Waste Life</title>
@@ -24939,11 +24861,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d133bfd8-3433-4958-8225-a6647b28cb04/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261220050000 +0000" stop="20261220053000 +0000">
-    <title lang="en">TBN UK Music</title>
-    <desc lang="en">Enjoy Praise and Worship songs from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/da7fed54-97b8-4586-9633-1128cc588b96/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261220053000 +0000" stop="20261220060000 +0000">
     <title lang="en">The Prophetic Connection</title>
     <desc lang="en">Rev Dr John Tweedie makes prophetic connections between the Old and New Testaments, offering a biblical exploration of Israel's past, present and future.</desc>
@@ -26323,20 +26240,6 @@
     <title lang="en">Jesus The Game Changer</title>
     <desc lang="en">To The Ends Of The Earth. Thirteen episode documentary series looks at how Christianity has reached across the centuries and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5ce74157-63e0-4cce-8d38-65e4311c81ff/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261220045500 +0000" stop="20261220052000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A young man claims the room he was renting from his sister had a cement floor and smelled of cat urine; she claims he broke the lease for no good reason. S19, Ep53</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/496b7a2e-946a-4bcd-a9ec-bc54b3dd2abe/cover"/>
-    <episode-num system="xmltv_ns">18.41.0</episode-num>
-    <episode-num system="onscreen">S19E42</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261220052000 +0000" stop="20261220054500 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A man admits he flushed his son's freshwater, pet fish down the toilet and is sued for damages caused during an alleged drunken rage. S19, Ep54</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/693817fc-58cf-4c31-a8df-d78c3c22b982/cover"/>
-    <episode-num system="xmltv_ns">18.37.0</episode-num>
-    <episode-num system="onscreen">S19E38</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261220054500 +0000" stop="20261220090000 +0000">
     <title lang="en">Teleshopping</title>
