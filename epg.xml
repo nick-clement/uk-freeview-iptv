@@ -104,13 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261220203000 +0000" stop="20261220210000 +0000">
-    <title lang="en">Immigration Tracks - Canada, le Anne NicAilpein</title>
-    <desc lang="en">3/7. We meet world renowned Gaelic singer Cathy Anne MacPhee, and friends in Dartmouth. Join Anne McAlpine on a cultural voyage of discovery.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/57e5ad4f-0ec8-3ac9-a5f1-bedec9eca7f1/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261220210000 +0000" stop="20261220214500 +0000">
     <title lang="en">Cùram (Care)</title>
     <desc lang="en">3/3. How illness or injury can lead to a person having sudden or unexpected care needs.</desc>
@@ -940,11 +933,6 @@
     <desc lang="en">Filmed at the Barrowland Ballroom, let Scotland's ultimate ceilidh band get you on your feet. Hosted by Joy Dunlop.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f607e3c9-3b68-42b2-b822-7572c47dc75a/cover"/>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261220200000 +0000" stop="20261220211000 +0000">
-    <title lang="en">Alan Yentob: A Life at the BBC</title>
-    <desc lang="en">Hosted by Armando Iannucci and Joanna Lumley, a celebration of the career of Alan Yentob - programme maker, commissioner, media executive and broadcaster.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/14183e90-7898-48d9-b74c-22bc08b9fdc5/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261220211000 +0000" stop="20261220221000 +0000">
     <title lang="en">David Gilmour: Whatever It Takes</title>
     <desc lang="en">This intimate portrait traces David's journey from his early beginnings with an acoustic guitar, through his defining years with Pink Floyd, to his celebrated solo career.</desc>
@@ -1481,11 +1469,6 @@
     <title lang="en">Kiss Me, Kate</title>
     <desc lang="en">Line of Duty's Adrian Dunbar and Broadway royalty Stephanie J Block lead a stellar cast in a sizzling production of Cole Porter's legendary musical comedy.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/00ad62e2-40f5-4bfd-a13d-669ec4e4ff2f/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261220203000 +0000" stop="20261220210000 +0000">
-    <title lang="en">The President's Path</title>
-    <desc lang="en">Sumi Somaskanda, Caitriona Perry and Bernd Debusmann discuss the recent G20 summit in Florida and what's next for President Trump and US Secretary of State Marco Rubio.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5f4f974a-8735-4ef4-95e6-20f64eb55d77/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="en">BBC News</title>
@@ -3275,13 +3258,6 @@
     <episode-num system="xmltv_ns">2025.1.0</episode-num>
     <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261220203000 +0000" stop="20261220210000 +0000">
-    <title lang="en">The Other Bennet Sister: Becoming Mrs Hayward</title>
-    <desc lang="en">2/3. As the Hayward household begins to settle in the wake of Caroline's arrival, Tom makes an announcement that threatens to change everything.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0baba437-d63d-47f3-9020-9447dec227fd/cover"/>
-    <episode-num system="xmltv_ns">0.11.0</episode-num>
-    <episode-num system="onscreen">S1E12</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261220210000 +0000" stop="20261220223000 +0000">
     <title lang="en">Death in Paradise: Christmas Special</title>
     <desc lang="en">A department store tycoon is murdered on his family's luxurious private island off the coast of Saint Marie in a case with strange echoes of the past.</desc>
@@ -4211,13 +4187,6 @@
     <desc lang="en">Comedy. Local radio DJ and former talk show presenter Alan Partridge ends up in a siege when a disgruntled colleague decides to take the staff hostage. Contains strong language. [2013]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b6b4c882-3ca4-4ecb-a622-c3365f11645d/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261220203000 +0000" stop="20261220210000 +0000">
-    <title lang="en">The Other Bennet Sister: Becoming Mrs Hayward</title>
-    <desc lang="en">2/3. As the Hayward household begins to settle in the wake of Caroline's arrival, Tom makes an announcement that threatens to change everything.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0baba437-d63d-47f3-9020-9447dec227fd/cover"/>
-    <episode-num system="xmltv_ns">0.11.0</episode-num>
-    <episode-num system="onscreen">S1E12</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261220210000 +0000" stop="20261220223000 +0000">
     <title lang="en">Death in Paradise: Christmas Special</title>
     <desc lang="en">A department store tycoon is murdered on his family's luxurious private island off the coast of Saint Marie in a case with strange echoes of the past.</desc>
@@ -5146,13 +5115,6 @@
     <title lang="en">Alan Partridge: Alpha Papa</title>
     <desc lang="en">Comedy. Local radio DJ and former talk show presenter Alan Partridge ends up in a siege when a disgruntled colleague decides to take the staff hostage. Contains strong language. [2013]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b6b4c882-3ca4-4ecb-a622-c3365f11645d/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261220203000 +0000" stop="20261220210000 +0000">
-    <title lang="en">The Other Bennet Sister: Becoming Mrs Hayward</title>
-    <desc lang="en">2/3. As the Hayward household begins to settle in the wake of Caroline's arrival, Tom makes an announcement that threatens to change everything.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0baba437-d63d-47f3-9020-9447dec227fd/cover"/>
-    <episode-num system="xmltv_ns">0.11.0</episode-num>
-    <episode-num system="onscreen">S1E12</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261220210000 +0000" stop="20261220223000 +0000">
     <title lang="en">Death in Paradise: Christmas Special</title>
@@ -6128,13 +6090,6 @@
     <title lang="en">Alan Partridge: Alpha Papa</title>
     <desc lang="en">Comedy. Local radio DJ and former talk show presenter Alan Partridge ends up in a siege when a disgruntled colleague decides to take the staff hostage. Contains strong language. [2013]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b6b4c882-3ca4-4ecb-a622-c3365f11645d/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261220203000 +0000" stop="20261220210000 +0000">
-    <title lang="en">The Other Bennet Sister: Becoming Mrs Hayward</title>
-    <desc lang="en">2/3. As the Hayward household begins to settle in the wake of Caroline's arrival, Tom makes an announcement that threatens to change everything.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0baba437-d63d-47f3-9020-9447dec227fd/cover"/>
-    <episode-num system="xmltv_ns">0.11.0</episode-num>
-    <episode-num system="onscreen">S1E12</episode-num>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261220210000 +0000" stop="20261220223000 +0000">
     <title lang="en">Death in Paradise: Christmas Special</title>
@@ -7260,18 +7215,6 @@
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261220203000 +0000" stop="20261220210000 +0000">
-    <title lang="en">My Kind of Guide Dog</title>
-    <desc lang="en">Ian Hamilton has spent 43 years with a guide dog at his side. Now, as he prepares for his latest dog, Major, to retire, what will be the impact of being without one?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/751a7fef-90b3-4ae9-8c9b-4709c495149c/cover"/>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261220210000 +0000" stop="20261220213000 +0000">
-    <title lang="en">Still Game</title>
-    <desc lang="en">3/6. Scottish sitcom. It's Victor's 75th birthday and Jack wants to celebrate it in style. He organises a trip of a lifetime: a voyage down the local river in a dinghy. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/40e3445d-c72a-418e-9f09-eb35027888ce/cover"/>
-    <episode-num system="xmltv_ns">4.2.0</episode-num>
-    <episode-num system="onscreen">S5E3</episode-num>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261220213000 +0000" stop="20261220220000 +0000">
     <title lang="en">Two Doors Down - Christmas Special</title>
     <desc lang="en">The quiet Christmas that Beth and Eric have been planning proves to be anything but. Contains strong language.</desc>
@@ -7739,13 +7682,6 @@
     <title lang="en">Karen Dunbar Live from Ayr</title>
     <desc lang="en">Karen Dunbar, one of Scotland's most recognisable comedians, performs a homecoming stand-up gig at Ayr Town Hall. Contains strong language and adult humour.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/42c7a142-afbb-4dcf-bc4d-7b3314f7a7e8/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261220203000 +0000" stop="20261220210000 +0000">
-    <title lang="en">EastEnders Omnibus</title>
-    <desc lang="en">The fallout from a decision leaves a family divided. The Brannings and Beales throw Oscar a surprise birthday party.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5f1b40c6-f978-4790-bfe1-2b07314a9963/cover"/>
-    <episode-num system="xmltv_ns">2025.200.0</episode-num>
-    <episode-num system="onscreen">S2026E201</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="en">Harry Potter: A History of Magic</title>
@@ -8325,16 +8261,6 @@
     <title lang="en">Amandaland: The Ghost of Christmas Past</title>
     <desc lang="en">Amanda bumps into an old school friend and organises a Christmas Eve party to impress her. Contains some strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/efce7804-1800-431e-a2f6-bb445cf1001d/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261220190000 +0000" stop="20261220210500 +0000">
-    <title lang="en">The Holiday</title>
-    <desc lang="en">Two women from different countries swap homes for the holidays to get away from their relationship issues. [2006]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d5b260e7-eb89-42f6-b6c5-ab81a14e387d/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261220210500 +0000" stop="20261220213000 +0000">
-    <title lang="en">The Mandy Who Knew Too Much</title>
-    <desc lang="en">Mandy rarely dabbles in global diplomacy, but when she does, she makes a real difference. Contains strong language and adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/357abb87-b6eb-4e0c-88de-1eefa7d7f48b/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261220213000 +0000" stop="20261220220000 +0000">
     <title lang="en">QI</title>
@@ -9318,16 +9244,6 @@
     <title lang="en">The Elephant Man</title>
     <desc lang="en">An ambitious surgeon encounters a disfigured sideshow freak and takes him under his wing. Contains some scenes which some viewers may find upsetting. [1980]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a6b4264a-a26f-4519-b09b-b9a710650eca/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261220190000 +0000" stop="20261220210500 +0000">
-    <title lang="en">The Holiday</title>
-    <desc lang="en">Two women from different countries swap homes for the holidays to get away from their relationship issues. [2006]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d5b260e7-eb89-42f6-b6c5-ab81a14e387d/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261220210500 +0000" stop="20261220213000 +0000">
-    <title lang="en">The Mandy Who Knew Too Much</title>
-    <desc lang="en">Mandy rarely dabbles in global diplomacy, but when she does, she makes a real difference. Contains strong language and adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/357abb87-b6eb-4e0c-88de-1eefa7d7f48b/cover"/>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261220213000 +0000" stop="20261220220000 +0000">
     <title lang="en">QI</title>
@@ -10318,13 +10234,6 @@
     <title lang="en">The Elephant Man</title>
     <desc lang="en">An ambitious surgeon encounters a disfigured sideshow freak and takes him under his wing. Contains some scenes which some viewers may find upsetting. [1980]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a6b4264a-a26f-4519-b09b-b9a710650eca/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261220200000 +0000" stop="20261220210000 +0000">
-    <title lang="en">History's Greatest Mysteries</title>
-    <desc lang="en">The Assassination of RFK: Five years after John F Kennedy is killed by gunshot, his brother Robert meets the same fate - and the clues are riddled with inconsistencies. (S5, ep 13)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/06c388a0-5734-3a91-930c-40f2c4df16c5/cover"/>
-    <episode-num system="xmltv_ns">4.13.0</episode-num>
-    <episode-num system="onscreen">S5E14</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="en">Royal Autopsy</title>
@@ -11715,20 +11624,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/60ed96b9-0cf6-4c3d-9018-b0630d85ec5c/cover"/>
     <episode-num system="xmltv_ns">2.7.0</episode-num>
     <episode-num system="onscreen">S3E8</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261220203000 +0000" stop="20261220210000 +0000">
-    <title lang="en">The Mishal Husain Show</title>
-    <desc lang="en">George Yeo and Kishore Mahbubani in conversation with Mishal Husain in Singapore. S1, Ep61</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cf8076c9-61ad-4d46-816f-241bc4c8572d/cover"/>
-    <episode-num system="xmltv_ns">0.62.0</episode-num>
-    <episode-num system="onscreen">S1E63</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261220210000 +0000" stop="20261220213000 +0000">
-    <title lang="en">The Mishal Husain Show</title>
-    <desc lang="en">Mishal Husain brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons. Today, Margaret MacMillan. S1, Ep62</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1bce5ab3-750a-44aa-9201-7729ef07cf2d/cover"/>
-    <episode-num system="xmltv_ns">0.61.0</episode-num>
-    <episode-num system="onscreen">S1E62</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261220213000 +0000" stop="20261220220000 +0000">
     <title lang="en">Businessweek Convenes: A Frank...</title>
@@ -17551,26 +17446,6 @@
 <programme channel="CBeebies.uk" start="20261227185800 +0000" stop="20261228005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261220203346 +0000" stop="20261220204632 +0000">
-    <title>Total Dramarama</title>
-    <desc>Courtney becomes infatuated with a new gold sticker incentive program that Chef introduces to the cl</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485368892_2_20231018T143805382Z_65.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261220204632 +0000" stop="20261220205925 +0000">
-    <title>Total Dramarama</title>
-    <desc>Chef introduces the kids to agriculture by teaching them how to grow plants from seeds.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485368388_1_20231018T143812276Z_46.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261220205925 +0000" stop="20261220211148 +0000">
-    <title>Total Dramarama</title>
-    <desc>Leshawna achieves every little girl's dream and transforms into a mermaid!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485368388_1_20231018T143812276Z_46.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261220211148 +0000" stop="20261220212412 +0000">
-    <title>Total Dramarama</title>
-    <desc>With most of the class already gone for spring break, a nefarious villain infiltrates the school.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485369743_4_20231018T143809301Z_50.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261220212412 +0000" stop="20261220213635 +0000">
     <title>Total Dramarama</title>
     <desc>Duncan realizes Chef is getting kids to tattle on him in return for chocolate milk.</desc>
@@ -17786,12 +17661,6 @@
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261220192422 +0000" stop="20261220210316 +0000">
-    <title>Nowhere To Be Found</title>
-    <desc>(2019) Thriller starring Kate Drummond. When her daughter goes missing shortly after they move to a new town, Claire realises the locals will do anything to keep their darkest secrets hidden...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1549016449_0_20260114T173505248Z_1_imageprocessorclient-tvplus-linear-85d7d49859-s72h4.jpeg"/>
-    <episode-num system="onscreen">S07E02</episode-num>
-  </programme>
 <programme channel="GBBC900007Q5" start="20261220210316 +0000" stop="20261220224120 +0000">
     <title>Bandidas</title>
     <desc>A poor farm girl and the daughter of a wealthy landowner have to team up to get revenge on baron who is trying to take their land. Starring Penelope Cruz and Selma Hayek (2006).</desc>
@@ -17866,11 +17735,6 @@
     <title>Finding Santa</title>
     <desc>Grace faces a crisis organising this year's Christmas Parade when the town's Santa is injured. Can she convince Ben, who dislikes Christmas, to be her substitute Santa? Stars Jodie Sweetin. (2017)</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_507254125_0_20241004T142512451Z_132_imageprocessorclient-tvplus-linear-7cd5d896cc-mw6n8.jpeg"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261220190000 +0000" stop="20261220210000 +0000">
-    <title lang="en">Free Speech Nation</title>
-    <desc lang="en">Where journalism and comedy meet - round up of the most infuriating stories of the moment, including a comedy take on the week.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/441fd76a-0147-4af2-88ec-e36f98a832c5/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261220210000 +0000" stop="20261220230000 +0000">
     <title lang="en">Alex Armstrong Tonight</title>
@@ -18306,16 +18170,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e965bc28-27ce-49e8-95a6-054c046a5b92/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261220204000 +0000" stop="20261220210000 +0000">
-    <title lang="en">The Wakey Show</title>
-    <desc lang="en">This episode features 'Wakey's Door' on popular YouTuber ISSEI, a music performance, 'Happy Video Maker,' and 'Unstoppable People' introducing a rope access technician. It energises kids.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/287ef889-477b-4154-ba9f-1091274d9910/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261220210000 +0000" stop="20261220211000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bbf8e400-5900-433c-b42c-38d3358dbc31/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261220211000 +0000" stop="20261220214000 +0000">
     <title lang="en">J-Melo</title>
@@ -21417,12 +21271,6 @@
     <desc lang="en">A unique walking-eye view of cities around the globe! Chat to the locals and enjoy encounters that only strolling the streets can bring.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9b1a0cac-ac0f-4cb4-9320-82cd7ad84d0c/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261220200000 +0000" stop="20261220210000 +0000">
-    <title lang="en">New: Dechrau Canu Dechrau Canmol</title>
-    <desc lang="en">Nia Roberts sydd yng Nghadeirlan Llanelwy yn dathlu'r Nadolig. Cawn gyd-ganu carolau o dan arweiniad Ioan Wynne Rees. Nia Roberts is at St Asaph Cathedral celebrating Christmas.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/acd2555d-44eb-42d8-b829-5fe51a70ed85/cover"/>
-    <premiere/>
-  </programme>
 <programme channel="S4C.uk" start="20261220210000 +0000" stop="20261220220500 +0000">
     <title lang="en">New: Y Streic Fawr</title>
     <desc lang="en">Diwrnod y tribiwnlys, a fydd y gweithwyr yn llwyddo yn eu brwydr am hawliau? Tribunal day - will the workers succeed in their fight for their rights?</desc>
@@ -23622,20 +23470,6 @@
     <episode-num system="xmltv_ns">1994.0.0</episode-num>
     <episode-num system="onscreen">S1995E1</episode-num>
   </programme>
-<programme channel="STVCentral.uk" start="20261220183000 +0000" stop="20261220211000 +0000">
-    <title lang="en">The Royal Variety Performance 2026</title>
-    <desc lang="en">Jason Manford hosts with an exclusive of The Greatest Showman, plus James Blunt, Andrea Bocelli, Idina Menzel and this year's BGT winners.</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/9b54c373-fea9-5d95-8b9f-2a29ad7b66f1.jpg"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261220211000 +0000" stop="20261220212400 +0000">
-    <title lang="en">ITV News and Weather</title>
-    <desc lang="en">Round-up of the latest headlines</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/365e9efa-64bd-517b-8bcc-5e2c47362bcc.jpg"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261220212400 +0000" stop="20261220212500 +0000">
-    <title lang="en">STV Weather Central</title>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/c9b1f194-3bf1-59cd-9508-c604a0ff3637.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261220212500 +0000" stop="20261220234500 +0000">
     <title lang="en">The Fall Guy</title>
     <desc lang="en">Action comedy starring Ryan Gosling and Emily Blunt. After a shocking on-set accident, stuntman Colt Seavers is taking some time out from the movie game. But when the lead actor vanishes from a film being directed by his old flame Jody Moreno, Seavers is persuaded to help track down the missing star and finds himself drawn into a disturbing conspiracy.</desc>
@@ -24378,16 +24212,6 @@
     <title lang="en">Barry Humphries: The Last Laugh</title>
     <desc lang="en">A profile of the comedy writer and performer, taking an upbeat and honest look back at the life and work of the trailblazer behind Dame Edna Everage and Sir Les Patterson. Barry's friends including Nick Cave, Jason Donovan, Jonathan Ross, Sharon Osbourne and Alison Hammond pay tribute to a man who proved as complex as he was funny</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/e7e540cd-98a4-5e40-8244-8698f7a0bb75.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261220203000 +0000" stop="20261220210000 +0000">
-    <title lang="en">UK Tonight Highlights</title>
-    <desc lang="en">Another chance to see the big interviews this week on UK Tonight with Sarah-Jane Mee.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cad008f8-0222-4943-865f-5f4f309585a4/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261220210000 +0000" stop="20261220213000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8a2331c2-6259-4a81-b9aa-e69cbb1e0bc6/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261220213000 +0000" stop="20261220220000 +0000">
     <title lang="en">The World with Yalda Hakim</title>
@@ -25869,16 +25693,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c7a6a5af-6267-4d74-ae92-781ea8245ae5/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261220200000 +0000" stop="20261220210000 +0000">
-    <title lang="en">Festive Kitchen</title>
-    <desc lang="en">Emily visits Hastings to meet Caleb Joseph, Head Chef, owner of Colombo 16 a Sri Lankan restaurant in the heart of Hastings. Caleb shares a meal not just with Emily, but with Larissa and Graham.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/76a5e710-4a63-477f-83cf-79e400329c19/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261220210000 +0000" stop="20261220213000 +0000">
-    <title lang="en">A Celtic Christmas</title>
-    <desc lang="en">Filmed in Glasgow, Celtic Worship leads an intimate session of traditional carols with a Scottish lilt and Christmas readings from scripture in this special 5-part series.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/368e5655-2e65-43a1-a5d3-5a8512031524/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261220213000 +0000" stop="20261220220000 +0000">
     <title lang="en">Drive Thru History - Jesus is Born</title>
     <desc lang="en">The story explores the biblical events surrounding Jesus' birth, the historical significance of Bethlehem and how these events influenced the Christmas celebrations we know today.</desc>
@@ -27318,11 +27132,6 @@
     <title lang="en">Voice of Healing</title>
     <desc lang="en">Gery Malanda invites us to open every part of our lives to God's transforming power.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/72ee5331-96dd-4dc7-9e97-4da1120384c1/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261220200000 +0000" stop="20261220210000 +0000">
-    <title lang="en">UK Crime Files: Justice For My Brother</title>
-    <desc lang="en">Geoffrey Wansell explores the case of Stuart Diamond, who murdered a homeless teenager in Blackpool in 1997, before fleeing to Ireland.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/50ae4297-4bf4-4db3-ae91-ea6b19e2849c/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="en">UK Crime Files: The Calculated Killer</title>
