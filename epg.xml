@@ -104,10 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261222000000 +0000" stop="20261222060000 +0000">
-    <title lang="en">Alba Today</title>
-    <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261222060000 +0000" stop="20261222170000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -1305,16 +1301,6 @@
     <title lang="en">David Hockney: A Life in Art - The Interview</title>
     <desc lang="en">In a programme first published in 2025, ahead of the opening of his biggest-ever show, David Hockney talks to Katie Razzall about why painting still makes him happy at 87.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a0352804-5464-46bc-9b16-ec297b3ba2fd/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261222053000 +0000" stop="20261222060000 +0000">
-    <title lang="en">Business Today</title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f4bb7be4-5827-4381-90a3-c46c20e11e40/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261222060000 +0000" stop="20261222063000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5b0911f9-34d7-4465-94df-fa103d10c960/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261222063000 +0000" stop="20261222070000 +0000">
     <title lang="en">Business Today</title>
@@ -2996,11 +2982,6 @@
     <episode-num system="xmltv_ns">2024.3.0</episode-num>
     <episode-num system="onscreen">S2025E4</episode-num>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261222005000 +0000" stop="20261222060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0cce1b37-e889-4e53-9390-deedbf50a6d9/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261222060000 +0000" stop="20261222093000 +0000">
     <title lang="en">Breakfast</title>
     <desc lang="en">The latest news, sport, business and weather from the BBC's Breakfast team.</desc>
@@ -3901,11 +3882,6 @@
     <episode-num system="xmltv_ns">19.0.0</episode-num>
     <episode-num system="onscreen">S20E1</episode-num>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261222005000 +0000" stop="20261222060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0cce1b37-e889-4e53-9390-deedbf50a6d9/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261222060000 +0000" stop="20261222093000 +0000">
     <title lang="en">Breakfast</title>
     <desc lang="en">The latest news, sport, business and weather from the BBC's Breakfast team.</desc>
@@ -4805,11 +4781,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/f3239fe3-2520-4fde-abfc-d464d6ad3604/cover"/>
     <episode-num system="xmltv_ns">19.0.0</episode-num>
     <episode-num system="onscreen">S20E1</episode-num>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261222005000 +0000" stop="20261222060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0cce1b37-e889-4e53-9390-deedbf50a6d9/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261222060000 +0000" stop="20261222093000 +0000">
     <title lang="en">Breakfast</title>
@@ -5751,11 +5722,6 @@
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
   </programme>
-<programme channel="BBCOneWest.uk" start="20261222005000 +0000" stop="20261222060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC One joins the BBC's rolling news channel for a night of news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0cce1b37-e889-4e53-9390-deedbf50a6d9/cover"/>
-  </programme>
 <programme channel="BBCOneWest.uk" start="20261222060000 +0000" stop="20261222093000 +0000">
     <title lang="en">Breakfast</title>
     <desc lang="en">The latest news, sport, business and weather from the BBC's Breakfast team.</desc>
@@ -6656,11 +6622,6 @@
     <episode-num system="xmltv_ns">19.0.0</episode-num>
     <episode-num system="onscreen">S20E1</episode-num>
   </programme>
-<programme channel="BBCParliament.uk" start="20261222000000 +0000" stop="20261222060000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261222060000 +0000" stop="20261222120000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
@@ -6795,10 +6756,6 @@
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261222000000 +0000" stop="20261222060000 +0000">
-    <title lang="en">This is BBC Scotland</title>
-    <desc lang="en">Highlights from the BBC Scotland channel.</desc>
   </programme>
 <programme channel="BBCScotland.uk" start="20261222060000 +0000" stop="20261222120000 +0000">
     <title lang="en">This is BBC Scotland</title>
@@ -7826,10 +7783,6 @@
     <episode-num system="xmltv_ns">11.5.0</episode-num>
     <episode-num system="onscreen">S12E6</episode-num>
   </programme>
-<programme channel="BBCTwoHD.uk" start="20261222045500 +0000" stop="20261222061500 +0000">
-    <title lang="en">This is BBC Two</title>
-    <desc lang="en">Highlights of programmes on BBC Two.</desc>
-  </programme>
 <programme channel="BBCTwoHD.uk" start="20261222061500 +0000" stop="20261222070000 +0000">
     <title lang="en">Animal Park Christmas Special</title>
     <desc lang="en">2/5. Down in tiger territory, keepers have a big challenge on their hands. If they get it right, it could result in joy to the world. Will there be cubs for Christmas?</desc>
@@ -8741,10 +8694,6 @@
     <desc lang="en">As America celebrates 250 years of Independence, we celebrate 50 of the biggest names in modern American music and their performances over the years at the BBC. Contains very strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a2e04097-ea39-4f50-b86b-81fecd208597/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261222045500 +0000" stop="20261222061500 +0000">
-    <title lang="en">This is BBC Two</title>
-    <desc lang="en">Highlights of programmes on BBC Two.</desc>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261222061500 +0000" stop="20261222070000 +0000">
     <title lang="en">Animal Park Christmas Special</title>
     <desc lang="en">2/5. Down in tiger territory, keepers have a big challenge on their hands. If they get it right, it could result in joy to the world. Will there be cubs for Christmas?</desc>
@@ -9655,13 +9604,6 @@
     <title lang="en">50 American Music Icons at the BBC</title>
     <desc lang="en">As America celebrates 250 years of Independence, we celebrate 50 of the biggest names in modern American music and their performances over the years at the BBC. Contains very strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a2e04097-ea39-4f50-b86b-81fecd208597/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261222050000 +0000" stop="20261222060000 +0000">
-    <title lang="en">Dickinson's Real Deal</title>
-    <desc lang="en">Join antiques expert and presenter David Dickinson as more collectors try to sell their items to dealers. Will they strike a deal or take a chance at auction instead? (S9, ep 76)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7efdf85f-0ed8-4aaa-9ed3-329436241b2c/cover"/>
-    <episode-num system="xmltv_ns">8.75.0</episode-num>
-    <episode-num system="onscreen">S9E76</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261222060000 +0000" stop="20261222064500 +0000">
     <title lang="en">Dickinson's Real Deal</title>
@@ -10977,11 +10919,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/0a02ca6e-b9f2-4401-a1de-2eb0a1d902ef/cover"/>
     <episode-num system="xmltv_ns">0.6.0</episode-num>
     <episode-num system="onscreen">S1E7</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261222050000 +0000" stop="20261222060000 +0000">
-    <title lang="en">Bloomberg Horizons Middle East &amp; Africa</title>
-    <desc lang="en">Linking the market drivers from overnight in the US and across Asia into the region's trading day, with deep dive analysis of the top business, energy and geopolitical stories.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ce63a725-53ef-4e2b-bec6-72a6e6669ccf/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261222060000 +0000" stop="20261222070000 +0000">
     <title lang="en">Bloomberg Daybreak: Europe</title>
@@ -13650,45 +13587,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261228185800 +0000" stop="20261229005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261222053000 +0000" stop="20261222060000 +0000">
-    <title lang="en">This Is CBeebies</title>
-    <desc lang="en">This Is CBeebies. Programmes start at 6.00am.</desc>
-  </programme>
-<programme channel="CBeebies.uk" start="20261222060000 +0000" stop="20261222060500 +0000">
-    <title lang="en">Tiny Wonders</title>
-    <desc lang="en">Dew. It's time for school. The Nogglins find a tiny moon. Itty plays a trick that scares Fidd, who makes a discovery that amazes the Nogglins.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5d981d4b-ef78-46d2-b6d1-6c1a1888d2d6/cover"/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261222060500 +0000" stop="20261222061000 +0000">
-    <title lang="en">Roots and Fruits</title>
-    <desc lang="en">Pak Choi. Live from the Roots and Fruits theatre, it's your favourite show host Pak Choi, who might be known by many names but sings about how she's Always Pak Choi to You!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1559b259-2530-3ff7-aa07-970aff7c65dc/cover"/>
-    <episode-num system="xmltv_ns">1.20.0</episode-num>
-    <episode-num system="onscreen">S2E21</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261222061000 +0000" stop="20261222062000 +0000">
-    <title lang="en">Bing</title>
-    <desc lang="en">Bake. Bing and Flop are making ginger bunny biscuits for Charlie and Coco. Nobody hears the chickie timer ring to tell them that the biscuits are cooked.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8b342013-87bf-4295-9ea6-08873095369e/cover"/>
-    <episode-num system="xmltv_ns">0.15.0</episode-num>
-    <episode-num system="onscreen">S1E16</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261222062000 +0000" stop="20261222063500 +0000">
-    <title lang="en">Teletubbies</title>
-    <desc lang="en">Knock Knock. Preschool series. Tinky Winky knocks on a door and is welcomed by Dipsy, Laa-Laa and Po. The children in Tummy Tales knock on their neighbours' doors.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1ee04255-a347-4e5d-b3d8-b1c1779df30d/cover"/>
-    <episode-num system="xmltv_ns">0.42.0</episode-num>
-    <episode-num system="onscreen">S1E43</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261222063500 +0000" stop="20261222064000 +0000">
-    <title lang="en">Tee and Mo</title>
-    <desc lang="en">Come on, Mo! Tee and Mo go around the Super Adventure Jungle Gym together and find it's more difficult than it looks.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/97666c4f-ff94-4fdb-922c-875728663796/cover"/>
-    <episode-num system="xmltv_ns">1.17.0</episode-num>
-    <episode-num system="onscreen">S2E18</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261222064000 +0000" stop="20261222064500 +0000">
     <title lang="en">Colourblocks</title>
@@ -16988,36 +16886,6 @@
 <programme channel="CBeebies.uk" start="20261228185800 +0000" stop="20261229005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261222053647 +0000" stop="20261222054556 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261222054556 +0000" stop="20261222055504 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261222055504 +0000" stop="20261222060413 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261222060413 +0000" stop="20261222061322 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261222061322 +0000" stop="20261222062231 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261222062231 +0000" stop="20261222063140 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261222063140 +0000" stop="20261222064049 +0000">
     <title>Grizzy And The Lemmings</title>
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
@@ -17218,11 +17086,6 @@
     <desc>Howie and the gang try to throw a surprise Mud Day party for a very suspicious Piggy. Then, Howie becomes a product tester for Dirk Danger's line of extremely hazardous merchandise.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420378367_2_20261202T084708088Z_60_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261222043331 +0000" stop="20261222060242 +0000">
-    <title>Kentucky Rifle</title>
-    <desc>(1955) Suspenseful western with Chill Wills, Lance Fuller and Cathy Downs. When a gun-filled wagon breaks down in enemy territory, will its occupants surrender their cargo or fight for their lives?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
-  </programme>
 <programme channel="GBBC900007Q5" start="20261222060242 +0000" stop="20261222073917 +0000">
     <title>Panhandle</title>
     <desc>(1948) Western starring Rod Cameron. A former Texas marshal is determined to prove a powerful casino owner is behind his brother's murder.</desc>
@@ -17302,11 +17165,6 @@
     <title>A Christmas Exchange</title>
     <desc>Molly agrees to exchange her home in America for Patrick's apartment in London for Christmas. But will their developing friendship take a romantic turn? Starring Laura Vandervoort. (2020)</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2437083993_1_20261208T144652066Z_1_imageprocessorclient-tvplus-linear-8768d9877-j4v28.jpeg"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261222050000 +0000" stop="20261222060000 +0000">
-    <title lang="en">Patrick Christys Tonight Late...</title>
-    <desc lang="en">Edition. Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/10195b78-b19e-41fc-b321-68d79d7b988a/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261222060000 +0000" stop="20261222093000 +0000">
     <title lang="en">Breakfast with Alex and Ellie</title>
@@ -17722,21 +17580,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/03c0bc22-c20d-4209-abc9-22ccac7658aa/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261222053000 +0000" stop="20261222060000 +0000">
-    <title lang="en">Journeys in Japan</title>
-    <desc lang="en">Chiara Terzuolo follows the route taken by 19th-century British explorer Isabella Bird from Akita to Aomori.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/98b02826-c0a1-4d90-b166-4701f4c66bc3/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261222060000 +0000" stop="20261222061500 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c99cc614-63c2-450e-8d70-8cd46bd8d012/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261222061500 +0000" stop="20261222063000 +0000">
-    <title lang="en">Somewhere Street: A Short Stroll</title>
-    <desc lang="en">A 15-minute spin-off of the 'Somewhere Street' series, 'A Short Stroll' explores cities around the world. This time we visit Faro, the southernmost city in Portugal.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/162109f4-0fce-4020-aaac-aa60d4ba60c9/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261222063000 +0000" stop="20261222070000 +0000">
     <title lang="en">Dining with the Chef</title>
@@ -20668,32 +20511,6 @@
     <desc lang="en">Stories about people, stories about life - intimate portraits of people from around Japan, each leading diverse lives while enriching the lives of others.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4d0d67bc-d80d-4212-a61b-0e980e908aac/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261222010500 +0000" stop="20261222060000 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
-    <desc lang="en">..programmes start at 6.00am</desc>
-  </programme>
-<programme channel="S4C.uk" start="20261222060000 +0000" stop="20261222061000 +0000">
-    <title lang="en">Caru Canu a Stori</title>
-    <desc lang="en">Mae Rwdolff, Taran a Mellten, ceirw Siôn Corn yn poeni: mae clychau hudol car llusg Siôn Corn ar goll. Ddawn nhw o hyd iddyn nhw cyn y noson fawr? Santa's magical sleigh bells are missing.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b98c8434-950a-49b5-a169-0f23729feecc/cover"/>
-    <episode-num system="xmltv_ns">1.8.0</episode-num>
-    <episode-num system="onscreen">S2E9</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261222061000 +0000" stop="20261222062500 +0000">
-    <title lang="en">Jen a Jim Pob Dim</title>
-    <desc lang="en">Mae'n bwrw eira, ac yn hynod o oer ar y fferm heddiw. Mae Sebra wedi dod i aros ond yn anffodus, mae'n gwrthod dod allan i chwarae. Zebra refuses to go out to play on a cold, snowy day.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/59e020f7-7b5a-4cd2-ae8b-96d247f3e68d/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
-<programme channel="S4C.uk" start="20261222062500 +0000" stop="20261222063000 +0000">
-    <title lang="en">New: Blociau Cwestiynu</title>
-    <desc lang="en">Mae Celf yn benderfynol o greu gwaith celf perffaith gyda phatrymau o staeniau ar gyfer Llyffant. Arty is determined to create a perfect splatty-pattern artwork for Toad.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6b9478c8-17ad-4393-a700-bb7e821c67a6/cover"/>
-    <premiere/>
-    <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
-  </programme>
 <programme channel="S4C.uk" start="20261222063000 +0000" stop="20261222064500 +0000">
     <title lang="en">Guto Gwningen</title>
     <desc lang="en">Mae'r cwningod yn trio dod o hyd i'r ffordd orau o gludo llysiau o ardd Mr Puw yn eu sled. The rabbits are trying to find a way to transport vegetables from Mr Puw's garden in their sled.</desc>
@@ -22827,11 +22644,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261222050500 +0000" stop="20261222060000 +0000">
-    <title lang="en">Mistletoe Murders</title>
-    <desc lang="en">Emily continues to investigate the tree farm murder, drawing Sam's attention.</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/32e31354-e4de-570c-9708-945241730196.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261222060000 +0000" stop="20261222100000 +0000">
     <title lang="en">Good Morning Britain</title>
     <desc lang="en">Morning magazine featuring a lively mix of news and current affairs, plus health, entertainment and lifestyle features</desc>
@@ -23526,16 +23338,6 @@
     <desc lang="en">Ensemble romantic comedy featuring Hugh Grant, Emma Thompson, Alan Rickman, Keira Knightley and Bill Nighy. In London, during the weeks leading up to Christmas, people from various walks of life - among them adult film performers, a washed-up rock star and the British Prime Minister - suffer the emotional highs and lows of being in love.</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/9912a42a-f619-57d6-aed2-105d11fd85eb.jpg"/>
     <category lang="en">Movie</category>
-  </programme>
-<programme channel="SkyNews.uk" start="20261222050000 +0000" stop="20261222060000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/72a821f5-a715-4f27-8135-a58edccfe949/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261222060000 +0000" stop="20261222063000 +0000">
-    <title lang="en">Mornings</title>
-    <desc lang="en">All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/acb421c5-aa0d-469f-b99f-e0977a2fe2fd/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261222063000 +0000" stop="20261222070000 +0000">
     <title lang="en">Mornings</title>
@@ -24951,16 +24753,6 @@
     <title lang="en">The Wrap</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d01d5481-b985-4d6e-a527-235e376a3953/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261222053000 +0000" stop="20261222060000 +0000">
-    <title lang="en">Enjoying Everyday Life</title>
-    <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b4a451cd-efde-43c2-b91d-0b85aee23f78/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261222060000 +0000" stop="20261222063000 +0000">
-    <title lang="en">Turning Point</title>
-    <desc lang="en">Bible-based teaching is the foundation of Turning Point with Dr. David Jeremiah, with his goal of delivering the unchanging Word of God to an ever-changing world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/26374c74-fd3a-400d-848c-77303f184f77/cover"/>
   </programme>
 <programme channel="TBN.uk" start="20261222063000 +0000" stop="20261222070000 +0000">
     <title lang="en">John Hagee</title>
