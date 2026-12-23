@@ -801,10 +801,6 @@
     <episode-num system="xmltv_ns">2025.1.0</episode-num>
     <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261223034000 +0000" stop="20261223053000 +0000">
-    <title lang="en">This is BBC Four</title>
-    <desc lang="en">Programmes start at 7.00pm.</desc>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261223053000 +0000" stop="20261223113000 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -1244,21 +1240,6 @@
     <title lang="en">The Italian Job</title>
     <desc lang="en">Classic comedy caper starring Michael Caine. Cockney criminal Charlie Croker and his gang take on an audacious plan to steal a cache of gold bullion in Turin, Italy. [1969]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9630e45e-df4d-496e-adf1-e186b6fb2ffb/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261223043000 +0000" stop="20261223044500 +0000">
-    <title lang="en">Business Today</title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from Singapore and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/89ffe5ec-6843-4cfd-aca1-a6f848d4f59d/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261223044500 +0000" stop="20261223050000 +0000">
-    <title lang="en">Asia Specific: Does Military...</title>
-    <desc lang="en">...Service Prepare Conscripts to Fight?. Does Taiwan's year-long military service help prepare its soldiers if China makes a move?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c30b8076-97ee-42b6-9020-7be86266c930/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261223050000 +0000" stop="20261223053000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/acdd443d-cd58-491b-9bd8-80fbe4c2ed19/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261223053000 +0000" stop="20261223060000 +0000">
     <title lang="en">Business Today</title>
@@ -7191,10 +7172,6 @@
     <desc lang="en">Quick, fresh and funny stuff from Scotland. Contains very strong language and adult humour</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4b80dd94-dd8f-3338-bff1-5af6b9df32c2/cover"/>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261223041000 +0000" stop="20261223053000 +0000">
-    <title lang="en">This is BBC Three</title>
-    <desc lang="en">Programmes start at 7.00pm.</desc>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261223053000 +0000" stop="20261223113000 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -7817,13 +7794,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/83a95c1c-83d8-4a7c-b19d-5c15fcd91e18/cover"/>
     <episode-num system="xmltv_ns">2014.1.0</episode-num>
     <episode-num system="onscreen">S2015E2</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261223041000 +0000" stop="20261223050000 +0000">
-    <title lang="en">The Great House Revival</title>
-    <desc lang="en">8/8. Kieran takes on the ambitious challenge of renovating his grandmother's old farm cottage. But with almost no budget or building experience, has he bitten off more than he can chew?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8720ae42-8f3f-4c5e-96c3-e9bd2fb59338/cover"/>
-    <episode-num system="xmltv_ns">4.7.0</episode-num>
-    <episode-num system="onscreen">S5E8</episode-num>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261223050000 +0000" stop="20261223062500 +0000">
     <title lang="en">This is BBC Two</title>
@@ -8729,13 +8699,6 @@
     <desc lang="en">A two-bit crook feigns mental illness to be sentenced to a psychiatric hospital. Contains very strong language and upsetting scenes. [1975]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/53a4d4c0-5664-4c6b-a930-1e1f590e6550/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261223041000 +0000" stop="20261223050000 +0000">
-    <title lang="en">The Great House Revival</title>
-    <desc lang="en">8/8. Kieran takes on the ambitious challenge of renovating his grandmother's old farm cottage. But with almost no budget or building experience, has he bitten off more than he can chew?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8720ae42-8f3f-4c5e-96c3-e9bd2fb59338/cover"/>
-    <episode-num system="xmltv_ns">4.7.0</episode-num>
-    <episode-num system="onscreen">S5E8</episode-num>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261223050000 +0000" stop="20261223062500 +0000">
     <title lang="en">This is BBC Two</title>
     <desc lang="en">Highlights of programmes on BBC Two.</desc>
@@ -9639,13 +9602,6 @@
     <title lang="en">One Flew Over the Cuckoo's Nest</title>
     <desc lang="en">A two-bit crook feigns mental illness to be sentenced to a psychiatric hospital. Contains very strong language and upsetting scenes. [1975]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/53a4d4c0-5664-4c6b-a930-1e1f590e6550/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261223043500 +0000" stop="20261223050000 +0000">
-    <title lang="en">Hardcore Pawn</title>
-    <desc lang="en">Bad Blood: After they land a storage facility worth of goods, the Golds must figure out if they've got a windfall or trash pile. (S3, ep 6)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a65439e0-ae89-4709-8ee4-46857ae36bcc/cover"/>
-    <episode-num system="xmltv_ns">2.5.0</episode-num>
-    <episode-num system="onscreen">S3E6</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261223050000 +0000" stop="20261223060000 +0000">
     <title lang="en">Dickinson's Real Deal</title>
@@ -10976,11 +10932,6 @@
     <episode-num system="xmltv_ns">0.7.0</episode-num>
     <episode-num system="onscreen">S1E8</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261223030000 +0000" stop="20261223050000 +0000">
-    <title lang="en">Insight with Haslinda Amin</title>
-    <desc lang="en">The definitive guide for global news audiences to get the complete picture on the biggest story of the day, through probing interviews and nuanced conversations.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7e0d1237-9ad7-40e4-9414-5b6cc4c42b22/cover"/>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261223050000 +0000" stop="20261223060000 +0000">
     <title lang="en">Bloomberg Horizons Middle East &amp; Africa</title>
     <desc lang="en">Linking the market drivers from overnight in the US and across Asia into the region's trading day, with deep dive analysis of the top business, energy and geopolitical stories.</desc>
@@ -12039,9 +11990,6 @@
     <title lang="en">Best of Bloomberg Women, Money &amp; Power Event 2026</title>
     <desc lang="en">Bloomberg's Women, Money and Power returns to London for a third year, bringing together some of the most influential female leaders in business and finance.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4e116ccb-d77f-46d0-b633-1446aac08ba8/cover"/>
-  </programme>
-<programme channel="CBBC.uk" start="20261223005800 +0000" stop="20261223052959 +0000">
-    <title lang="en">.programmes start at 7.00am</title>
   </programme>
 <programme channel="CBBC.uk" start="20261223053000 +0000" stop="20261223070000 +0000">
     <title lang="en">This is CBBC!</title>
@@ -13861,9 +13809,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261229185800 +0000" stop="20261230005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261223005800 +0000" stop="20261223052959 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
 <programme channel="CBeebies.uk" start="20261223053000 +0000" stop="20261223060000 +0000">
     <title lang="en">This Is CBeebies</title>
@@ -17222,46 +17167,6 @@
 <programme channel="CBeebies.uk" start="20261229185800 +0000" stop="20261230005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261223044041 +0000" stop="20261223044456 +0000">
-    <title>Shasha and Milo: Shorts</title>
-    <desc>Milo getting to school on time no matter what!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2428578393_0_20261205T091249551Z_43_imageprocessorclient-tvplus-linear-8768d9877-nxfpt.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261223044456 +0000" stop="20261223044912 +0000">
-    <title>Shasha and Milo: Shorts</title>
-    <desc>Izzy explains what superhero-ing is all about.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2433447422_1_20261207T075358843Z_100_imageprocessorclient-tvplus-linear-8768d9877-llk8k.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261223044912 +0000" stop="20261223045327 +0000">
-    <title>Shasha and Milo: Shorts</title>
-    <desc>The Minions struggle to complete a mission for Luca.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2433488441_1_20261207T075358844Z_93_imageprocessorclient-tvplus-linear-8768d9877-llk8k.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261223045327 +0000" stop="20261223050000 +0000">
-    <title>Shasha and Milo: Shorts</title>
-    <desc>An energetic Bong Bong intrudes on Shasha's sleep.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2437332467_0_20261208T170658822Z_46_imageprocessorclient-tvplus-linear-8768d9877-4hk5l.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261223050000 +0000" stop="20261223050652 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261223050652 +0000" stop="20261223051601 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261223051601 +0000" stop="20261223052510 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261223052510 +0000" stop="20261223053419 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261223053419 +0000" stop="20261223054328 +0000">
     <title>Grizzy And The Lemmings</title>
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
@@ -17482,6 +17387,16 @@
     <desc>When Narwhal loses his horn, the source of his musical mojo, he switches jobs with Duck. Then, Howie discovers there's a night shift at the Banana Cabana, who have even more fun than the day shift!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426961536_2_20261204T152448676Z_27_imageprocessorclient-tvplus-linear-8768d9877-g6w9b.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261223164345 +0000" stop="20261223170950 +0000">
+    <title>Almost Naked Animals</title>
+    <desc>Howie attempts to 'go green'... but goes too far. Then, when garbage starts falling out of thin air, Howie and the gang try to figure out why!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426876693_0_20261204T152448483Z_15_imageprocessorclient-tvplus-linear-8768d9877-mrqkd.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261223170950 +0000" stop="20261223173557 +0000">
+    <title>Almost Naked Animals</title>
+    <desc>Bunny challenges irresponsible Howie to take care of a pineapple for a single afternoon. Then, Howie concocts a potion that turns him into an obnoxious (and hairy!) party animal.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426923645_2_20261204T152448676Z_112_imageprocessorclient-tvplus-linear-8768d9877-g6w9b.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261223041834 +0000" stop="20261223055718 +0000">
     <title>The Quick And The Dead</title>
     <desc>(1963) War drama starring Victor French and Majel Barrett. With the aid of local partisans, a group of American soldiers try to make it through enemy-occupied Italy to safety.</desc>
@@ -17523,10 +17438,10 @@
     <desc>(2020) Thriller starring Aubrey Reynolds. Meeting the parents becomes more of an ordeal than normal when a woman is thrown into drama surrounding the death of a family member.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1601803560_0_20260205T130249714Z_63_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261223033929 +0000" stop="20261223051245 +0000">
-    <title>The Christmas Promise</title>
-    <desc>(2021) Moving romance starring Torrey DeVitto, Dylan Bruce and Patrick Duffy. Heartbroken after losing her fiancé, can Nicole find a way to rebuild her life and take a second chance on love?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
+<programme channel="GBBC900007Q5" start="20261223163230 +0000" stop="20261223180859 +0000">
+    <title>Deadly Misconduct</title>
+    <desc>(2021) Thriller with Anna Marie Dobbins. When a prosecutor wakes up beside her murdered rival defence attorney with no memory of the night before, she must navigate a web of deceit to clear her name.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2170110754_0_20260906T132104924Z_132_imageprocessorclient-tvplus-linear-b5879c6c6-pjh7n.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261223051245 +0000" stop="20261223064345 +0000">
     <title>Belgian Chocolate Christmas</title>
@@ -17567,11 +17482,6 @@
     <title>Christmas On Holly Lane</title>
     <desc>(2018) Feel-good drama with Sarah Lancaster. Three lifelong friends reunite in a house filled with years of memories and make a plan to save the place that was so special to them through childhood.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2439537113_0_20261209T133500319Z_26_imageprocessorclient-tvplus-linear-8768d9877-mrqkd.jpeg"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261223030000 +0000" stop="20261223050000 +0000">
-    <title lang="en">Patrick Christys Tonight</title>
-    <desc lang="en">Join Patrick for two hours of spirited debate and news making interviews. Top guests tackle the issues that matter, with a sharp take on every story.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ec3bd6e5-4b6d-47d6-99d1-6df516f2fb06/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261223050000 +0000" stop="20261223060000 +0000">
     <title lang="en">Patrick Christys Tonight Late...</title>
@@ -18002,21 +17912,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9995cf84-f09e-4412-ac93-17a1a119b87e/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261223043000 +0000" stop="20261223050000 +0000">
-    <title lang="en">Japan Delish</title>
-    <desc lang="en">Moist, fluffy sponge! Discover the origins of Japanese 'shortcake' and savour sweets that evolved uniquely in Japan!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a95e87f9-dc40-4542-aece-90e69d894d77/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261223050000 +0000" stop="20261223051500 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/39cd2d7c-4772-4641-9ca1-2a3324db1c49/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261223051500 +0000" stop="20261223053000 +0000">
-    <title lang="en">Cinematic Journey</title>
-    <desc lang="en">Join our explorers as they pursue the cinematic beauty of Japan. Kyle Card hikes the newly designated long trail around majestic Mt. Fuji and discovers its secrets.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6356b251-a793-30a7-a2d1-555a44505868/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261223053000 +0000" stop="20261223060000 +0000">
     <title lang="en">Dive in Sapporo</title>
@@ -23039,11 +22934,6 @@
     <episode-num system="xmltv_ns">7.4.0</episode-num>
     <episode-num system="onscreen">S8E5</episode-num>
   </programme>
-<programme channel="STVCentral.uk" start="20261223041500 +0000" stop="20261223050500 +0000">
-    <title lang="en">Mistletoe Murders</title>
-    <desc lang="en">Emily goes undercover when she suspects foul play in the local choir.</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/4ea226a3-385e-5dd5-8b3c-1253895ef72b.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261223050500 +0000" stop="20261223060000 +0000">
     <title lang="en">Mistletoe Murders</title>
     <desc lang="en">Emily and Sam work together to find the choir killer.</desc>
@@ -23735,11 +23625,6 @@
     <title lang="en">70 Up</title>
     <desc lang="en">Oscar-winning film-maker Asif Kapadia takes over from the original director Michael Apted for the first of a two-part final instalment of the documentary first broadcast in 1964 that revisits subjects every seven years. Having first featured on the programme as seven-year-olds, they reflect on their lives having now reached the age of 70, while the programme asks what the series has revealed about British society</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/8db2ea71-9086-5a0a-81ce-f977440105b0.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261223040000 +0000" stop="20261223050000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bc34a093-eca0-47b3-8895-483add5f1128/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261223050000 +0000" stop="20261223060000 +0000">
     <title lang="en">Sky News</title>
@@ -25161,16 +25046,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f203aa69-c2b8-4a82-966c-d2a4e9ed7a0e/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261223043000 +0000" stop="20261223050000 +0000">
-    <title lang="en">Daniel Mateola</title>
-    <desc lang="en">Join Pastor Daniel Mateola of Kingdom Faith Ministries Int. for another life impacting teaching of the gospel of the kingdom of God. Be restored to your predestined kingdom inheritance and purpose</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/20cf88a3-82f5-4fa6-aed8-8dd594267ad1/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261223050000 +0000" stop="20261223053000 +0000">
-    <title lang="en">TBN UK Music</title>
-    <desc lang="en">Enjoy Praise and Worship songs from around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d2bd964e-c1a8-403a-92ea-942a9d37a69c/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261223053000 +0000" stop="20261223060000 +0000">
     <title lang="en">Enjoying Everyday Life</title>
     <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
@@ -26540,20 +26415,6 @@
     <title lang="en">Inherit Life Church</title>
     <desc lang="en">Inherit Life Church with Pastors Lisa and Andrew: Don't just live, inherit life! Discover your amazing inheritance in Jesus and live in the fullness and freedom that God has for you!.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ec11acb8-7a24-4468-bb18-a0dc520cc38b/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261223040000 +0000" stop="20261223045000 +0000">
-    <title lang="en">Bloodline Detectives</title>
-    <desc lang="en">April, 1980. When Robin Brooks fails to show up for work, they go to her Sacramento apartment to check on her and are horrified to find her laying dead. S4, Ep4</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/433cba0c-2bb9-3d44-a7c7-20532a9343fc/cover"/>
-    <episode-num system="xmltv_ns">3.3.0</episode-num>
-    <episode-num system="onscreen">S4E4</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261223045000 +0000" stop="20261223051500 +0000">
-    <title lang="en">Close Calls: On Camera</title>
-    <desc lang="en">The story of what happened when a worker in a remote location got trapped under his dumper truck when it toppled and rolled on top of him. S4, Ep18/20</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e0527c15-28d2-3fde-8b92-a5d5f4a762a4/cover"/>
-    <episode-num system="xmltv_ns">3.17.0</episode-num>
-    <episode-num system="onscreen">S4E18</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261223051500 +0000" stop="20261223054500 +0000">
     <title lang="en">Close Calls: On Camera</title>
