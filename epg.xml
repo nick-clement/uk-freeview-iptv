@@ -104,11 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261222210000 +0000" stop="20261222220000 +0000">
-    <title lang="en">Wild West Sweeny</title>
-    <desc lang="en">Sweeny follows in the footsteps of Gaels who transformed America's Wild West. Sweeny a' leantainn Ghàidheil a dh'atharraich Iar-Fhiadhaich nan Stàitean.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/67911fe3-fabf-4df7-b672-c2de9c623dc5/cover"/>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261222220000 +0000" stop="20261222230000 +0000">
     <title lang="en">Sar-sgeoil: The Lewis Trilogy</title>
     <desc lang="en">Cathy MacDonald explores the locations, and meets the real life characters, who inspired Peter May in his writing of The Lewis Trilogy novels. Contains language which some may find offensive.</desc>
@@ -825,18 +820,6 @@
     <episode-num system="xmltv_ns">2025.1.0</episode-num>
     <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261222205000 +0000" stop="20261222214000 +0000">
-    <title lang="en">Victoria Wood's All Day Breakfast</title>
-    <desc lang="en">Victoria Wood's 1992 Christmas special parodying breakfast and daytime television.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1dac5e73-b3b1-46c6-bf5d-29b866506c75/cover"/>
-  </programme>
-<programme channel="BBCFourHD.uk" start="20261222214000 +0000" stop="20261222221500 +0000">
-    <title lang="en">dinnerladies: Christmas</title>
-    <desc lang="en">6/10. It's nearly Christmas, and all is not well in the canteen. Bren thinks she has blown it with Tony, and Petula's hopes of a family Christmas are thwarted.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/37ce9577-f2cb-4848-bc22-f9448f315675/cover"/>
-    <episode-num system="xmltv_ns">1.5.0</episode-num>
-    <episode-num system="onscreen">S2E6</episode-num>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261222221500 +0000" stop="20261222223000 +0000">
     <title lang="en">Duncan Preston Remembers... Pat and Margaret</title>
     <desc lang="en">Actor Duncan Preston introduces Victoria Wood's comedy drama about two ill-matched sisters. Contains adult humour.</desc>
@@ -1314,16 +1297,6 @@
     <title lang="en">The Italian Job</title>
     <desc lang="en">Classic comedy caper starring Michael Caine. Cockney criminal Charlie Croker and his gang take on an audacious plan to steal a cache of gold bullion in Turin, Italy. [1969]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9630e45e-df4d-496e-adf1-e186b6fb2ffb/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261222210000 +0000" stop="20261222213000 +0000">
-    <title lang="en">The Context</title>
-    <desc lang="en">A regular panel of guests from across the political spectrum discuss the biggest international stories of the day.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/942b4a54-1b26-4af8-8965-539d3b993875/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261222213000 +0000" stop="20261222220000 +0000">
-    <title lang="en">The Context</title>
-    <desc lang="en">A regular panel of guests from across the political spectrum discuss the biggest international stories of the day.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/52584589-7222-440e-ac40-82aa6f4639a3/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261222220000 +0000" stop="20261222223000 +0000">
     <title lang="en">BBC World News America</title>
@@ -3092,11 +3065,6 @@
     <episode-num system="xmltv_ns">2025.3.0</episode-num>
     <episode-num system="onscreen">S2026E4</episode-num>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261222210000 +0000" stop="20261222220000 +0000">
-    <title lang="en">The Cleaner: Death in the Dolomites</title>
-    <desc lang="en">Wicky joins his girlfriend on a Dolomites hiking holiday. Contains some scenes which some viewers may find upsetting.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ca7a3944-3745-4fff-a74b-3691ba07f99a/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261222220000 +0000" stop="20261222223500 +0000">
     <title lang="en">BBC News and Weather</title>
     <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
@@ -4034,11 +4002,6 @@
     <episode-num system="xmltv_ns">6.6.0</episode-num>
     <episode-num system="onscreen">S7E7</episode-num>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261222210000 +0000" stop="20261222220000 +0000">
-    <title lang="en">The Cleaner: Death in the Dolomites</title>
-    <desc lang="en">Wicky joins his girlfriend on a Dolomites hiking holiday. Contains some scenes which some viewers may find upsetting.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ca7a3944-3745-4fff-a74b-3691ba07f99a/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261222220000 +0000" stop="20261222223500 +0000">
     <title lang="en">BBC News and Weather</title>
     <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
@@ -4975,11 +4938,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/23115a6a-c42e-49c3-a834-2e7c84f3dd37/cover"/>
     <episode-num system="xmltv_ns">6.6.0</episode-num>
     <episode-num system="onscreen">S7E7</episode-num>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261222210000 +0000" stop="20261222220000 +0000">
-    <title lang="en">The Cleaner: Death in the Dolomites</title>
-    <desc lang="en">Wicky joins his girlfriend on a Dolomites hiking holiday. Contains some scenes which some viewers may find upsetting.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ca7a3944-3745-4fff-a74b-3691ba07f99a/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261222220000 +0000" stop="20261222223500 +0000">
     <title lang="en">BBC News and Weather</title>
@@ -5957,11 +5915,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/2b88dc69-6801-49f1-8ff6-88664ab4955c/cover"/>
     <episode-num system="xmltv_ns">3.1.0</episode-num>
     <episode-num system="onscreen">S4E2</episode-num>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261222210000 +0000" stop="20261222220000 +0000">
-    <title lang="en">The Cleaner: Death in the Dolomites</title>
-    <desc lang="en">Wicky joins his girlfriend on a Dolomites hiking holiday. Contains some scenes which some viewers may find upsetting.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ca7a3944-3745-4fff-a74b-3691ba07f99a/cover"/>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261222220000 +0000" stop="20261222223500 +0000">
     <title lang="en">BBC News and Weather</title>
@@ -7045,16 +6998,6 @@
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261222210000 +0000" stop="20261222213000 +0000">
-    <title lang="en">Still Game Christmas Special</title>
-    <desc lang="en">It's Christmas in Craiglang, and Winston's stolen turkey is far from oven-ready. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5598f424-04b2-4390-be32-0467efe26b43/cover"/>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261222213000 +0000" stop="20261222220000 +0000">
-    <title lang="en">Two Doors Down: Christmas Special</title>
-    <desc lang="en">A vulnerable Christine leaves Michelle struggling to keep her Christmas party on track. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f0ffa418-365c-47d5-a648-2bedc992a997/cover"/>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261222220000 +0000" stop="20261222223000 +0000">
     <title lang="en">Scot Squad</title>
     <desc lang="en">Chief opens up his Radgevent calendar and celebrates every celebration in Scotland. Contains adult humour.</desc>
@@ -7498,11 +7441,6 @@
     <title lang="en">Short Stuff</title>
     <desc lang="en">Quick, fresh and funny stuff from Scotland. Contains very strong language and adult humour</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4b80dd94-dd8f-3338-bff1-5af6b9df32c2/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261222200500 +0000" stop="20261222220000 +0000">
-    <title lang="en">Ghostbusters: Afterlife</title>
-    <desc lang="en">A mother and her kids learn they have a connection to the original Ghostbusters. Contains language which some may find offensive. [2021]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/eefe7bee-e66a-4d83-ab45-f19087a0a51f/cover"/>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261222220000 +0000" stop="20261222234500 +0000">
     <title lang="en">Ghostbusters: Frozen Empire</title>
@@ -10047,13 +9985,6 @@
     <desc lang="en">A two-bit crook feigns mental illness to be sentenced to a psychiatric hospital. Contains very strong language and upsetting scenes. [1975]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/53a4d4c0-5664-4c6b-a930-1e1f590e6550/cover"/>
   </programme>
-<programme channel="Blaze.uk" start="20261222210000 +0000" stop="20261222220000 +0000">
-    <title lang="en">Junk &amp; Disorderly</title>
-    <desc lang="en">...Henry and Sam's Wreck-trospective. Vintage restorers Henry and Sam are back as they visit an emporium. (S1, ep 6)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/204f0c5e-a983-4f22-bfeb-d912de6a5ab6/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
 <programme channel="Blaze.uk" start="20261222220000 +0000" stop="20261222230000 +0000">
     <title lang="en">Junk &amp; Disorderly</title>
     <desc lang="en">...Henry and Sam's Wreck-trospective. Henry Cole and Sam Lovegrove experience mixed results at the Stafford Show. (S1, ep 7)</desc>
@@ -11452,11 +11383,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/19dfdbad-8355-40d2-9304-f786a8d1cd82/cover"/>
     <episode-num system="xmltv_ns">0.7.0</episode-num>
     <episode-num system="onscreen">S1E8</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261222140000 +0000" stop="20261222220000 +0000">
-    <title lang="en">Bloomberg Markets</title>
-    <desc lang="en">Bloomberg Markets is focused on bringing you the most important global business and breaking markets news and information as it happens.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/684aaae2-d0de-4c6e-826b-2b97ba2b1ed4/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261222220000 +0000" stop="20261222230000 +0000">
     <title lang="en">Post Credits</title>
@@ -17727,26 +17653,6 @@
 <programme channel="CBeebies.uk" start="20261229185800 +0000" stop="20261230005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261222211810 +0000" stop="20261222213034 +0000">
-    <title>Total Dramarama</title>
-    <desc>Owen and Beth try to save an ant hill.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846773269_0_20250430T233618447Z_48_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261222213034 +0000" stop="20261222214259 +0000">
-    <title>Total Dramarama</title>
-    <desc>Owen and Noah unwittingly become cookie moguls.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846773452_0_20250430T233610115Z_1_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261222214259 +0000" stop="20261222215524 +0000">
-    <title>Total Dramarama</title>
-    <desc>Izzy wants to play a superhero game.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846777075_0_20250430T233618450Z_131_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261222215524 +0000" stop="20261222220748 +0000">
-    <title>Total Dramarama</title>
-    <desc>Gwen faces pressure when choosing an ice cream flavour.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846772071_1_20250430T233610437Z_107_imageprocessorclient-tvplus-linear-6fb5b47f79-hkn9j.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261222220748 +0000" stop="20261222222013 +0000">
     <title>Total Dramarama</title>
     <desc>Duncan goes on a mission to scare Courtney.</desc>
@@ -17982,6 +17888,36 @@
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261223082646 +0000" stop="20261223083555 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261223083555 +0000" stop="20261223084504 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261223084504 +0000" stop="20261223085413 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261223085413 +0000" stop="20261223090345 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261223090345 +0000" stop="20261223091317 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261223091317 +0000" stop="20261223092249 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261222210209 +0000" stop="20261222230413 +0000">
     <title>Last Knights</title>
     <desc>(2015) Action adventure with Clive Owen and Morgan Freeman. A medieval warrior emerges from exile to seek vengeance for his noble master, igniting a battle that will decide the fate of the kingdom.</desc>
@@ -18034,10 +17970,10 @@
     <desc>(2008) Gutsy western starring Lou Diamond Phillips. A decorated soldier returning home after the American Civil War finds that an evil land owner has taken over the town.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2421519054_0_20261202T163350534Z_115_imageprocessorclient-tvplus-linear-8768d9877-2shxm.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261222194951 +0000" stop="20261222212626 +0000">
-    <title>Christmas at Plumhill Manor</title>
-    <desc>Margot Stone, a rising architect in New York, discovers a magical Christmas secret in an English countryside manor she unexpectedly inherits. Starring Maria Menounos and Kyle Pryor (2024)</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2455455810_3_20261215T132904727Z_1_imageprocessorclient-tvplus-linear-7955546f8d-vmc85.jpeg"/>
+<programme channel="GBBC900007Q5" start="20261223091819 +0000" stop="20261223112312 +0000">
+    <title>Monte Walsh</title>
+    <desc>(2003) Western with Tom Selleck and Isabella Rossellini. Times are a-changing in the Wild West as the 20th century rushes in - but is it the end of the rope for quintessential cowboy Monte Walsh?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2443057153_0_20261210T193634425Z_30_imageprocessorclient-tvplus-linear-8768d9877-xszrx.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261222212626 +0000" stop="20261222230239 +0000">
     <title>USS Christmas</title>
@@ -18528,21 +18464,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9995cf84-f09e-4412-ac93-17a1a119b87e/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261222211500 +0000" stop="20261222213000 +0000">
-    <title lang="en">Cinematic Journey</title>
-    <desc lang="en">Daniel Moore takes a cinematic journey through Nagano. In springtime he hits the south, experiencing the breathtaking cherry blossoms, and in winter gets lost in magical winter landscapes up north.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3f1c3b42-c5b5-4eb6-9a12-db4700be3697/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261222213000 +0000" stop="20261222220000 +0000">
-    <title lang="en">Journeys in Japan</title>
-    <desc lang="en">Chiara Terzuolo follows the route taken by 19th-century British explorer Isabella Bird from Akita to Aomori.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/98b02826-c0a1-4d90-b166-4701f4c66bc3/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261222220000 +0000" stop="20261222221500 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5720c3e9-391d-4aea-9d69-cc0744f3e26f/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261222221500 +0000" stop="20261222223000 +0000">
     <title lang="en">Biz Stream Special Edition</title>
@@ -21661,12 +21582,6 @@
     <desc lang="en">Traditional techniques and resourceful recipes in just five minutes as Chefs Saito and Rika present their unique approaches to cooking delicious Japanese food!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/eab96f1a-e373-44a2-a9a2-e768b99c1f32/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261222210000 +0000" stop="20261222220000 +0000">
-    <title lang="en">New: Cegin Nadolig Bryn Williams</title>
-    <desc lang="en">Rhaglen Nadolig gyda Bryn Williams yn paratoi gwledd sy'n dathlu cynhyrchwyr bwyd lleol. Bryn Williams celebrates local food producers by cooking up a delicious festive feast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7d36a0d2-ac78-4df7-baf4-dc01e3aab9e4/cover"/>
-    <premiere/>
-  </programme>
 <programme channel="S4C.uk" start="20261222220000 +0000" stop="20261222223000 +0000">
     <title lang="en">New: Clwb Rygbi: Super Rygbi Cymru</title>
     <desc lang="en">Uchafbwyntiau gemau Super Rygbi Cymru. Highlights of Super Rygbi Cymru fixtures.</desc>
@@ -24450,16 +24365,6 @@
     <desc lang="en">Oscar-winning film-maker Asif Kapadia takes over from the original director Michael Apted for the first of a two-part final instalment of the documentary first broadcast in 1964 that revisits subjects every seven years. Having first featured on the programme as seven-year-olds, they reflect on their lives having now reached the age of 70, while the programme asks what the series has revealed about British society</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/8db2ea71-9086-5a0a-81ce-f977440105b0.jpg"/>
   </programme>
-<programme channel="SkyNews.uk" start="20261222210000 +0000" stop="20261222213000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e04db0a-3611-450b-92c5-09d98c4460e9/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261222213000 +0000" stop="20261222220000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/237ed0dc-baae-4bcf-9deb-102da8c852f4/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261222220000 +0000" stop="20261222223000 +0000">
     <title lang="en">The Wrap</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
@@ -25925,16 +25830,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f203aa69-c2b8-4a82-966c-d2a4e9ed7a0e/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261222210000 +0000" stop="20261222213000 +0000">
-    <title lang="en">Enjoying Everyday Life</title>
-    <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/41812b52-920e-4993-89d3-8d56c9d6ba8d/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261222213000 +0000" stop="20261222220000 +0000">
-    <title lang="en">Word And Spirit</title>
-    <desc lang="en">R.T. Kendall, author and pastor of Westminster Chapel for over 25 years, presents some of his favourite messages from his many years in ministry.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/50734897-d52c-4ad1-b2f3-50e97ea1ed59/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261222220000 +0000" stop="20261222223000 +0000">
     <title lang="en">Joseph Prince</title>
     <desc lang="en">Paster Joseph Prince from New Creation Church in Singapore. Join him as he teaches about pure unadulterated grace, desiring to see people blessed by the Lord.</desc>
@@ -27364,13 +27259,6 @@
     <title lang="en">Inherit Life Church</title>
     <desc lang="en">Inherit Life Church with Pastors Lisa and Andrew: Don't just live, inherit life! Discover your amazing inheritance in Jesus and live in the fullness and freedom that God has for you!.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ec11acb8-7a24-4468-bb18-a0dc520cc38b/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261222210000 +0000" stop="20261222220000 +0000">
-    <title lang="en">Bloodline Detectives</title>
-    <desc lang="en">Investigative genetic genealogy reveals the killer of a young mother murdered in her own home 34 years prior. S4, Ep13</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d26458f8-af90-30aa-ae40-b67be1934464/cover"/>
-    <episode-num system="xmltv_ns">3.17.0</episode-num>
-    <episode-num system="onscreen">S4E18</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261222220000 +0000" stop="20261222230000 +0000">
     <title lang="en">Bloodline Detectives</title>
