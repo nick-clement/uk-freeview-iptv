@@ -104,20 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261222230000 +0000" stop="20261222233000 +0000">
-    <title lang="en">Orain Oir</title>
-    <desc lang="en">4/4. Taghadh às na tasglainn - seinneadairean Gàidhlig tro na bliadhnaichean. Archive performances of Gaelic song through the decades.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0d4e1339-ec35-40ce-9c80-bfb9ac77c845/cover"/>
-    <episode-num system="xmltv_ns">0.3.0</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261222233000 +0000" stop="20261223000000 +0000">
-    <title lang="en">Alleluia!/Spiritual Music &amp; Verse</title>
-    <desc lang="en">15/25. Calum Martin sings 'An t-Àite bh' aig Eoin', Calum Alex MacMillan performs Psalm 116 and Ruairidh MacLean gives a personal account on the role that religion plays in his life.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4ac18942-75ed-4784-8ca9-fb0a2695210a/cover"/>
-    <episode-num system="xmltv_ns">0.14.0</episode-num>
-    <episode-num system="onscreen">S1E15</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261223000000 +0000" stop="20261223060000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -815,11 +801,6 @@
     <episode-num system="xmltv_ns">2025.1.0</episode-num>
     <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261222223000 +0000" stop="20261222235500 +0000">
-    <title lang="en">Pat and Margaret</title>
-    <desc lang="en">A Lancashire-born American soap star is reunited on live television with her sister. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/90fb1268-6fd9-375a-aa5c-e5e161fde2db/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261222235500 +0000" stop="20261223010000 +0000">
     <title lang="en">Victoria Wood: A Bafta Tribute</title>
     <desc lang="en">Bafta and the BBC join forces to celebrate one of Britain's best-loved entertainers with a special gala event. Celebrities pay tribute, and there is a look back over her career.</desc>
@@ -1287,11 +1268,6 @@
     <title lang="en">The Italian Job</title>
     <desc lang="en">Classic comedy caper starring Michael Caine. Cockney criminal Charlie Croker and his gang take on an audacious plan to steal a cache of gold bullion in Turin, Italy. [1969]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9630e45e-df4d-496e-adf1-e186b6fb2ffb/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261222230000 +0000" stop="20261223000000 +0000">
-    <title lang="en">BBC World News America</title>
-    <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bb00c2e7-0315-475f-987d-d63dc5eb81d8/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261223000000 +0000" stop="20261223003000 +0000">
     <title lang="en">BBC News</title>
@@ -6793,11 +6769,6 @@
     <episode-num system="xmltv_ns">6.6.0</episode-num>
     <episode-num system="onscreen">S7E7</episode-num>
   </programme>
-<programme channel="BBCParliament.uk" start="20261222180000 +0000" stop="20261223000000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261223000000 +0000" stop="20261223060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
@@ -6937,11 +6908,6 @@
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261222230000 +0000" stop="20261223000000 +0000">
-    <title lang="en">Christmas at the Quay</title>
-    <desc lang="en">Texas, Nati and Terra Kin join Roddy Hart for a special festive show.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3daf5f83-e521-3118-b96c-89af29ffef9a/cover"/>
   </programme>
 <programme channel="BBCScotland.uk" start="20261223000000 +0000" stop="20261223060000 +0000">
     <title lang="en">This is BBC Scotland</title>
@@ -7371,18 +7337,6 @@
     <title lang="en">Short Stuff</title>
     <desc lang="en">Quick, fresh and funny stuff from Scotland. Contains very strong language and adult humour</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4b80dd94-dd8f-3338-bff1-5af6b9df32c2/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261222220000 +0000" stop="20261222234500 +0000">
-    <title lang="en">Ghostbusters: Frozen Empire</title>
-    <desc lang="en">The Spenglers move to the Ghostbusters fire station and need all the help they can get to defeat a new threat. Contains language which some may find offensive. [2024]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f0384a8a-187f-3a3e-b157-6919e03b415e/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261222234500 +0000" stop="20261223000500 +0000">
-    <title lang="en">Ghosts US: A Very Arondekar Christmas Part 1</title>
-    <desc lang="en">8/22. A leaky water heater mishap threatens to ruin holiday plans as Sam and Jay prepare to host Jay's hard-to-please dad, difficult-to-impress mum and sister Bela.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a4fe9f75-3bf2-4df8-8efb-af3e47a9ad3c/cover"/>
-    <episode-num system="xmltv_ns">3.7.0</episode-num>
-    <episode-num system="onscreen">S4E8</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261223000500 +0000" stop="20261223003000 +0000">
     <title lang="en">Ghosts US: A Very Arondekar Christmas Part 2</title>
@@ -9904,13 +9858,6 @@
     <title lang="en">One Flew Over the Cuckoo's Nest</title>
     <desc lang="en">A two-bit crook feigns mental illness to be sentenced to a psychiatric hospital. Contains very strong language and upsetting scenes. [1975]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/53a4d4c0-5664-4c6b-a930-1e1f590e6550/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261222230000 +0000" stop="20261223000000 +0000">
-    <title lang="en">Junk &amp; Disorderly</title>
-    <desc lang="en">...Henry and Sam's Wreck-trospective. Henry and Sam head to an automotive show in Chippenham. (S1, ep 8)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/40cffdaf-c85c-4f99-b83e-bc08f7264690/cover"/>
-    <episode-num system="xmltv_ns">0.7.0</episode-num>
-    <episode-num system="onscreen">S1E8</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261223000000 +0000" stop="20261223010000 +0000">
     <title lang="en">The UnBelievable With Dan Aykroyd</title>
@@ -17559,26 +17506,6 @@
 <programme channel="CBeebies.uk" start="20261229185800 +0000" stop="20261230005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261222230952 +0000" stop="20261222232044 +0000">
-    <title>Total Dramarama</title>
-    <desc>Courtney must earn Gwen's friendship.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846772758_0_20250430T233610116Z_62_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261222232044 +0000" stop="20261222233309 +0000">
-    <title>Total Dramarama</title>
-    <desc>Owen wants everyone to love his new snowsuit.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846778298_1_20250430T233610813Z_54_imageprocessorclient-tvplus-linear-6fb5b47f79-hkn9j.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261222233309 +0000" stop="20261222234427 +0000">
-    <title>Total Dramarama</title>
-    <desc>Duncan wants to oust Courtney as class firefighter.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846771567_0_20250430T233610115Z_121_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261222234427 +0000" stop="20261222235641 +0000">
-    <title>Total Dramarama</title>
-    <desc>Courtney becomes a toy tester.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846771675_0_20250430T233610130Z_111_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261222235641 +0000" stop="20261223002250 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -17824,6 +17751,16 @@
     <desc>The Spies must stop a pungent horde of living durians on the rampage.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382657810_0_20251127T085636247Z_41_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261223104353 +0000" stop="20261223111004 +0000">
+    <title>Totally Spies</title>
+    <desc>The Spies are shocked when the ghosts of Halloween get TOTALLY real!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382658865_0_20251127T085646746Z_90_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261223111004 +0000" stop="20261223113614 +0000">
+    <title>Totally Spies</title>
+    <desc>A gateway opens to an underwater world, threatening all of Singapore.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382606872_0_20251127T085634858Z_90_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261222230413 +0000" stop="20261223010011 +0000">
     <title>No Man's Land</title>
     <desc>(2020) Modern western with Jake Allyn and Andie MacDowell. After accidentally killing a Mexican boy close to the border, can a Texas rancher's son find redemption in the land he was taught to hate?</desc>
@@ -17915,11 +17852,6 @@
     <title>Next Stop, Christmas</title>
     <desc>(2021) Magical romance starring Lyndsy Fonseca, Chandler Massey, Christopher Lloyd and Lea Thompson. All aboard the second-chance express as Angie heads back in time to relive a pivotal Christmas...</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261222230000 +0000" stop="20261223000000 +0000">
-    <title lang="en">Patrick Christys Tonight Late Edition</title>
-    <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/356ed74f-d7c0-443f-956b-622f3bea08c3/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261223000000 +0000" stop="20261223030000 +0000">
     <title lang="en">The Late Show Live</title>
@@ -18360,31 +18292,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9995cf84-f09e-4412-ac93-17a1a119b87e/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261222230000 +0000" stop="20261222231500 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/81e0786d-11f3-418a-bdd4-ea79da9dc3a3/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261222231500 +0000" stop="20261222233000 +0000">
-    <title lang="en">Somewhere Street: A Short Stroll</title>
-    <desc lang="en">A 15-minute spin-off of the 'Somewhere Street' series, 'A Short Stroll' explores cities around the world. This time we visit Faro, the southernmost city in Portugal.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/162109f4-0fce-4020-aaac-aa60d4ba60c9/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261222233000 +0000" stop="20261222234500 +0000">
-    <title lang="en">Activate Your Japanese!</title>
-    <desc lang="en">Learn how to make the most of your Japanese skills. Watch our drama that features useful communication strategies, our snappy videos about onomatopoeia, and our documentaries on 'senpai' in Japan.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/091d8385-8aa7-379d-b88c-825b3a020513/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261222234500 +0000" stop="20261222235500 +0000">
-    <title lang="en">Dig More Japan!</title>
-    <desc lang="en">Dance, dance, dance! From age-old local traditions to brand-new styles, dig a little deeper into the world of dance in Japan, meeting folks who put their hearts into every step.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e0884fd8-f26c-48dc-9902-486be9e46e0e/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261222235500 +0000" stop="20261223000000 +0000">
-    <title lang="en">Dining with the Chef mini</title>
-    <desc lang="en">Featured recipes: (1) Crispy Pork Stir-fry with Myoga and Green Beans (2) Stir-fried Eggplant and Shishito with Miso Sauce. Learn about Japanese home cooking with Chef Saito in five minutes!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aac0b9e7-0189-4f4c-b45a-82713ed1cabe/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261223000000 +0000" stop="20261223001500 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21468,15 +21375,6 @@
     <desc lang="en">Traditional techniques and resourceful recipes in just five minutes as Chefs Saito and Rika present their unique approaches to cooking delicious Japanese food!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/eab96f1a-e373-44a2-a9a2-e768b99c1f32/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261222223000 +0000" stop="20261222233500 +0000">
-    <title lang="en">Goreuon Ryan a Ronnie</title>
-    <desc lang="en">Tudur Owen sy'n cyflwyno rhai o berfformiadau mwyaf cofiadwy arwyr comedi Cymru - Ryan a Ronnie. Tudur Owen presents some of the most memorable performances from two of our comedy heroes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2903fae3-df9a-408d-8290-b3859c616bbe/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261222233500 +0000" stop="20261223000000 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
-    <desc lang="en">..programmes start at 6.00am</desc>
-  </programme>
 <programme channel="S4C.uk" start="20261223000000 +0000" stop="20261223010000 +0000">
     <title lang="en">Teleshopping</title>
     <desc lang="en">Home Shopping.</desc>
@@ -23515,11 +23413,6 @@
     <episode-num system="xmltv_ns">7.4.0</episode-num>
     <episode-num system="onscreen">S8E5</episode-num>
   </programme>
-<programme channel="STVCentral.uk" start="20261222224500 +0000" stop="20261222234500 +0000">
-    <title lang="en">Inside M&amp;S at Christmas</title>
-    <desc lang="en">With exclusive access to Marks &amp; Spencer's headquarters, its development kitchens, stores and factories, this edition sees the company prepare for the all-important festive season. With competition for the Christmas pound fiercer than ever, M&amp;S are launching hundreds of innovative new products to stand out from rivals, including a risky reinvention of the classic mince pie aimed at Gen-Z customers, a new spin on prawn toast and a turkey crown stuffed with an Italian citrus twist</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/575aa8ca-d37d-5536-ac66-4d109ad1b764.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261222234500 +0000" stop="20261223001000 +0000">
     <title lang="en">Sorry, I Didn't Know</title>
     <desc lang="en">Shazia Mirza, Lucy Porter, Curtis Walker and Tyler West join team leaders Chizzy Akudolu and Eddie Kadi to answer questions about black history. Jimmy Akingbola hosts</desc>
@@ -24230,16 +24123,6 @@
     <title lang="en">70 Up</title>
     <desc lang="en">Oscar-winning film-maker Asif Kapadia takes over from the original director Michael Apted for the first of a two-part final instalment of the documentary first broadcast in 1964 that revisits subjects every seven years. Having first featured on the programme as seven-year-olds, they reflect on their lives having now reached the age of 70, while the programme asks what the series has revealed about British society</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/8db2ea71-9086-5a0a-81ce-f977440105b0.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261222230000 +0000" stop="20261222233000 +0000">
-    <title lang="en">The Wrap</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1245bbb0-1e62-47c2-8163-1743b2d8e403/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261222233000 +0000" stop="20261223000000 +0000">
-    <title lang="en">The Wrap</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fbeaf15f-5e3a-460f-89e0-9c47425afe54/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261223000000 +0000" stop="20261223010000 +0000">
     <title lang="en">Sky News</title>
@@ -25686,16 +25569,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f203aa69-c2b8-4a82-966c-d2a4e9ed7a0e/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261222223000 +0000" stop="20261222233000 +0000">
-    <title lang="en">Better Together</title>
-    <desc lang="en">Better Together is TBN's first daily original program made by women for women! We discuss faith, family, friends and so much more-no topic is off limits.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9431dd4f-aeae-454b-ac22-ca6a7ec12d9f/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261222233000 +0000" stop="20261223000000 +0000">
-    <title lang="en">Inherit Life Church</title>
-    <desc lang="en">Inherit Life Church with Pastors Lisa and Andrew: Don't just live, inherit life! Discover your amazing inheritance in Jesus and live in the fullness and freedom that God has for you!.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/811866eb-7858-4527-8bb5-ae4134962024/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261223000000 +0000" stop="20261223003000 +0000">
     <title lang="en">Winning Ways</title>
     <desc lang="en">Be inspired by practical Bible based teachings from Matthew Ashimolowo, the senior pastor of KICC.</desc>
@@ -27110,13 +26983,6 @@
     <title lang="en">Inherit Life Church</title>
     <desc lang="en">Inherit Life Church with Pastors Lisa and Andrew: Don't just live, inherit life! Discover your amazing inheritance in Jesus and live in the fullness and freedom that God has for you!.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ec11acb8-7a24-4468-bb18-a0dc520cc38b/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261222230000 +0000" stop="20261223000000 +0000">
-    <title lang="en">Bloodline Detectives</title>
-    <desc lang="en">In Snohomish County in 1972, a young woman is discovered covered in blood by the road. She is taken to hospital where she passes away a short time later. S4, Ep16</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/28ff3ea4-385f-3bfb-8354-b902416457a9/cover"/>
-    <episode-num system="xmltv_ns">3.15.0</episode-num>
-    <episode-num system="onscreen">S4E16</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261223000000 +0000" stop="20261223010000 +0000">
     <title lang="en">Bloodline Detectives</title>
