@@ -104,20 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261223222500 +0000" stop="20261223235000 +0000">
-    <title lang="en">Niteworks - Solas na Maidne beò aig an O2 Academy</title>
-    <desc lang="en">2/2. Niteworks bid an emotional farewell at Glasgow's sold-out O2 Academy, joined by SIAN and Beth Malcolm for their final live performance.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1553281d-be7e-4afe-a356-0ef82afd1bc2/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261223235000 +0000" stop="20261224000000 +0000">
-    <title lang="en">Nollaig Abigail</title>
-    <desc lang="en">11/12. Tha Abigail a' dèanamh Flaming Cocktail, mìorbhaileach airson àm na Nollaig. Abigail makes a flaming cocktail, ideal for the festive season.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/258ff805-f0f5-4c09-888c-788142035186/cover"/>
-    <episode-num system="xmltv_ns">0.10.0</episode-num>
-    <episode-num system="onscreen">S1E11</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261224000000 +0000" stop="20261224060000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -762,13 +748,6 @@
     <desc lang="en">Music documentary charting the life of one of Gaeldom's great characters - the revered singer, piper, storyteller and teacher Rona Lightfoot.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fa8fec7b-94c6-4ae1-a5bb-76f4a09b3ea8/cover"/>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261223225500 +0000" stop="20261223235000 +0000">
-    <title lang="en">Martin Chuzzlewit</title>
-    <desc lang="en">6/6. Jonas is forced to take extreme measures, and at a family meeting, old pretences fall away and the fate of the inheritance and young Martin and Mary's future is decided.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4c726d96-fb18-431a-9550-612ab2726093/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261223235000 +0000" stop="20261224002000 +0000">
     <title lang="en">The Secret Life of Books: Great Expectations</title>
     <desc lang="en">Series which uncovers the story behind the creation of six classic books. Tony Jordan brings his writer's insight to Charles Dickens's Great Expectations.</desc>
@@ -1219,11 +1198,6 @@
     <title lang="en">Hattie</title>
     <desc lang="en">How actress Hattie Jacques's home life was blown apart by a secret sexual liaison. Contains some strong language and some scenes of a sexual nature.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4d4ffa9c-cf99-4652-9fb9-4e04c05eb598/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261223230000 +0000" stop="20261224000000 +0000">
-    <title lang="en">BBC World News America</title>
-    <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/44274aa3-4306-4a99-9345-c6a8390e4b1d/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261224000000 +0000" stop="20261224003000 +0000">
     <title lang="en">BBC News</title>
@@ -2975,11 +2949,6 @@
     <episode-num system="xmltv_ns">2025.0.0</episode-num>
     <episode-num system="onscreen">S2026E1</episode-num>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261223224000 +0000" stop="20261223231500 +0000">
-    <title lang="en">Amandaland: Christmas Special 2025</title>
-    <desc lang="en">Amanda and family head to Aunt Joan's country house, but plans change when Mal and Anne tag along, and she struggles to recreate the magical Christmases she spent there as a child.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cedd627b-6bba-473d-86f9-b4f8de78aa07/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261223231500 +0000" stop="20261224004000 +0000">
     <title lang="en">Absolutely Fabulous: The Movie</title>
     <desc lang="en">Eddy and Patsy are still living the high life, but a setback sees them going on the run. Contains strong language. [2016]</desc>
@@ -3897,11 +3866,6 @@
     <desc lang="en">All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal's visit to Fulham and Manchester United at home to Sunderland.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7fd35837-691c-4ad7-825c-85e7dd0f9884/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261223224000 +0000" stop="20261223231500 +0000">
-    <title lang="en">Amandaland: Christmas Special 2025</title>
-    <desc lang="en">Amanda and family head to Aunt Joan's country house, but plans change when Mal and Anne tag along, and she struggles to recreate the magical Christmases she spent there as a child.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cedd627b-6bba-473d-86f9-b4f8de78aa07/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261223231500 +0000" stop="20261224004000 +0000">
     <title lang="en">Absolutely Fabulous: The Movie</title>
     <desc lang="en">Eddy and Patsy are still living the high life, but a setback sees them going on the run. Contains strong language. [2016]</desc>
@@ -4818,11 +4782,6 @@
     <title lang="en">Match of the Day</title>
     <desc lang="en">All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal's visit to Fulham and Manchester United at home to Sunderland.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7fd35837-691c-4ad7-825c-85e7dd0f9884/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261223224000 +0000" stop="20261223231500 +0000">
-    <title lang="en">Amandaland: Christmas Special 2025</title>
-    <desc lang="en">Amanda and family head to Aunt Joan's country house, but plans change when Mal and Anne tag along, and she struggles to recreate the magical Christmases she spent there as a child.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cedd627b-6bba-473d-86f9-b4f8de78aa07/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261223231500 +0000" stop="20261224004000 +0000">
     <title lang="en">Absolutely Fabulous: The Movie</title>
@@ -5779,11 +5738,6 @@
     <desc lang="en">All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal's visit to Fulham and Manchester United at home to Sunderland.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7fd35837-691c-4ad7-825c-85e7dd0f9884/cover"/>
   </programme>
-<programme channel="BBCOneWest.uk" start="20261223224000 +0000" stop="20261223231500 +0000">
-    <title lang="en">Amandaland: Christmas Special 2025</title>
-    <desc lang="en">Amanda and family head to Aunt Joan's country house, but plans change when Mal and Anne tag along, and she struggles to recreate the magical Christmases she spent there as a child.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cedd627b-6bba-473d-86f9-b4f8de78aa07/cover"/>
-  </programme>
 <programme channel="BBCOneWest.uk" start="20261223231500 +0000" stop="20261224004000 +0000">
     <title lang="en">Absolutely Fabulous: The Movie</title>
     <desc lang="en">Eddy and Patsy are still living the high life, but a setback sees them going on the run. Contains strong language. [2016]</desc>
@@ -6701,11 +6655,6 @@
     <desc lang="en">All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal's visit to Fulham and Manchester United at home to Sunderland.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7fd35837-691c-4ad7-825c-85e7dd0f9884/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261223180000 +0000" stop="20261224000000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261224000000 +0000" stop="20261224060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
@@ -6845,11 +6794,6 @@
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261223230000 +0000" stop="20261224000000 +0000">
-    <title lang="en">Susie McCabe: Best Behaviour</title>
-    <desc lang="en">Susie McCabe tackles surviving a heart attack and cardiac rehab with sharp Glaswegian wit. Contains strong language and adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e3582cf9-5f46-4a8f-9a20-d36528779d17/cover"/>
   </programme>
 <programme channel="BBCScotland.uk" start="20261224000000 +0000" stop="20261224060000 +0000">
     <title lang="en">This is BBC Scotland</title>
@@ -7311,11 +7255,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/096fe1b2-14f5-467b-8b76-ece2f35eaa61/cover"/>
     <episode-num system="xmltv_ns">2025.5.0</episode-num>
     <episode-num system="onscreen">S2026E6</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261223210000 +0000" stop="20261223231000 +0000">
-    <title lang="en">Terminator 2: Judgment Day</title>
-    <desc lang="en">The Terminator is back, this time to save John Connor from an even greater threat. Contains very strong language and graphic violent scenes. [1991]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9fd19413-a097-37e5-82be-2c5409e1414c/cover"/>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261223231000 +0000" stop="20261224004000 +0000">
     <title lang="en">I Am Legend</title>
@@ -9893,13 +9832,6 @@
     <title lang="en">Respect</title>
     <desc lang="en">A biographical drama about the life and rise to fame of American soul singer Aretha Franklin. Contains some strong language and some upsetting scenes. [2021]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3628af71-a81a-4f7d-9ec1-ff5805780e3e/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261223230000 +0000" stop="20261224000000 +0000">
-    <title lang="en">Junk &amp; Disorderly</title>
-    <desc lang="en">Henry Cole chances his arm at a high class auction of vintage petroliana. (S2, ep 2)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a8900567-4c2a-493c-82c6-bfb97fafbe26/cover"/>
-    <episode-num system="xmltv_ns">1.1.0</episode-num>
-    <episode-num system="onscreen">S2E2</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261224000000 +0000" stop="20261224010000 +0000">
     <title lang="en">The UnBelievable With Dan Aykroyd</title>
@@ -17743,26 +17675,6 @@
 <programme channel="CBeebies.uk" start="20261230185800 +0000" stop="20261231005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261223230452 +0000" stop="20261223231715 +0000">
-    <title>Total Dramarama</title>
-    <desc>Duncan breaks back into school to get his pacifier.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846771864_0_20250430T233610130Z_38_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261223231715 +0000" stop="20261223232939 +0000">
-    <title>Total Dramarama</title>
-    <desc>Harold accidentally hypnotises Owen.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846772039_0_20250430T233610562Z_58_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261223232939 +0000" stop="20261223234202 +0000">
-    <title>Total Dramarama</title>
-    <desc>Izzy loves the game Simon Says.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846771748_1_20250430T233616583Z_127_imageprocessorclient-tvplus-linear-6fb5b47f79-hkn9j.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261223234202 +0000" stop="20261223235421 +0000">
-    <title>Total Dramarama</title>
-    <desc>The kids mess with a clock after seeing Chef move it.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846773491_0_20250430T233610298Z_133_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261223235421 +0000" stop="20261224002033 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -18013,10 +17925,15 @@
     <desc>Is it game over for the Spies when they are framed and sent to Space Jail?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382542183_0_20251127T085639243Z_55_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261223211638 +0000" stop="20261223230755 +0000">
-    <title>The Expatriate</title>
-    <desc>An ex-CIA agent has to go on the run with his estranged daughter when his new employers erase all evidence of his existence. Starring Aaron Eckhart (2012).</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2443080460_0_20261210T193634425Z_27_imageprocessorclient-tvplus-linear-8768d9877-xszrx.jpeg"/>
+<programme channel="GBBC430000128" start="20261224104323 +0000" stop="20261224110933 +0000">
+    <title>Totally Spies</title>
+    <desc>The ultimate villain rises up to take down the Spies once and for all.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382608599_0_20251127T085646747Z_69_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261224110933 +0000" stop="20261224113544 +0000">
+    <title>Totally Spies</title>
+    <desc>A giant panda unleashes frozen terror on the streets of Singapore!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382564566_0_20251127T085646749Z_72_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261223230755 +0000" stop="20261224011029 +0000">
     <title>The Vault</title>
@@ -18063,10 +17980,10 @@
     <desc>(1963) Western starring John Wayne, Maureen O'Hara and Patrick Wayne. A wealthy rancher must navigate warring factions in the Wild West while also fighting to save his troubled marriage.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1130303516_0_20250815T180759679Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-d5mt6.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261223221945 +0000" stop="20261223235703 +0000">
-    <title>A Christmas Masquerade</title>
-    <desc>(2022) Romantic ruse with Erin Agostino and David Lafontaine. As a case of mistaken identity snowballs out of control for PR assistant Julieanne, will she find real love in a festive fairy tale?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
+<programme channel="GBBC900007Q5" start="20261224111910 +0000" stop="20261224125637 +0000">
+    <title>The Wrong Babysitter</title>
+    <desc>A mother must revisit her husband's death in order to rescue her daughter who was kidnapped by her neighbour. Starring Daphne Zuniga (2017)</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2466165458_0_20261219T145613683Z_30_imageprocessorclient-tvplus-linear-7955546f8d-2vbh7.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261223235703 +0000" stop="20261224013347 +0000">
     <title>Tangled Up in Christmas</title>
@@ -18103,10 +18020,10 @@
     <desc>(2019) Festive romance starring Zarrin Darnell-Martin. When a snowstorm strands Rachel and her boss Adrian at a ski resort, their frosty relationship starts to melt with the warmth of Christmas love.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2434880136_1_20261207T182056315Z_140_imageprocessorclient-tvplus-linear-8768d9877-nxfpt.jpeg"/>
   </programme>
-<programme channel="GBNews.uk" start="20261223230000 +0000" stop="20261224000000 +0000">
-    <title lang="en">Patrick Christys Tonight Late Edition</title>
-    <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/476e6e28-8bc5-4af2-b02a-ca387953546d/cover"/>
+<programme channel="GBBC900008L9" start="20261224110146 +0000" stop="20261224123654 +0000">
+    <title>Christmas Getaway</title>
+    <desc>(2017) Holiday romance with Bridget Regan. A jet-setting travel writer decides to take some time off for Christmas, only to discover her cabin was double-booked by a single father and his daughter.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_510173251_0_20241102T012142961Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261224000000 +0000" stop="20261224030000 +0000">
     <title lang="en">The Late Show Live</title>
@@ -18557,21 +18474,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ce4b4b8d-6b7f-4494-bb47-3c402b70ab38/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261223230000 +0000" stop="20261223231500 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7235a837-bb2d-4c14-ad8f-7203ff070500/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261223231500 +0000" stop="20261223233000 +0000">
-    <title lang="en">Somewhere Street: A Short Stroll</title>
-    <desc lang="en">A 15-minute spin-off of the 'Somewhere Street' series, 'A Short Stroll' explores cities through a traveller's eyes. Today, we visit Johor Bahru, Malaysia.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b4c5647d-e79c-439d-9e7d-4cb47bd8af1a/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261223233000 +0000" stop="20261224000000 +0000">
-    <title lang="en">Japan Delish</title>
-    <desc lang="en">Moist, fluffy sponge! Discover the origins of Japanese 'shortcake' and savour sweets that evolved uniquely in Japan!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a95e87f9-dc40-4542-aece-90e69d894d77/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261224000000 +0000" stop="20261224001500 +0000">
     <title lang="en">NHK Newsline</title>
@@ -21689,13 +21591,6 @@
     <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/345a7d23-81f6-4503-bf76-2ac879a0b331/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261223220000 +0000" stop="20261223231000 +0000">
-    <title lang="en">Y Streic Fawr</title>
-    <desc lang="en">Diwrnod y tribiwnlys, a fydd y gweithwyr yn llwyddo yn eu brwydr am hawliau? Tribunal day - will the workers succeed in their fight for their rights?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c7810819-9f5e-4cc3-9528-ae21b8a2f7d0/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
 <programme channel="S4C.uk" start="20261223231000 +0000" stop="20261224001500 +0000">
     <title lang="en">Noson Lawen</title>
     <desc lang="en">Glitz a razzmatazz gydag Owain Williams a Celyn Cartwright yn cyflwyno sêr y sioeau cerdd. Glitz and razzmatazz as Owain Williams and Celyn Cartwright present stars of the musicals.</desc>
@@ -24578,16 +24473,6 @@
     <desc lang="en">The final part of the documentary series brings the participants together for one last reckoning with their extraordinary lives - and with the series that has followed them since childhood. Sue, Bruce, Jackie, Suzy, Peter, John and Andrew each revisit the hopes and expectations captured on film throughout their lives, with their stories having become a collective portrait of Britain across seven decades, and of the forces of class, education, wealth and opportunity that have shaped them</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/9a3ec06f-14dd-53ad-af37-52a895ae0aa8.jpg"/>
   </programme>
-<programme channel="SkyNews.uk" start="20261223230000 +0000" stop="20261223233000 +0000">
-    <title lang="en">The Wrap</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7d623351-0b00-4dd1-b598-38747637355b/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261223233000 +0000" stop="20261224000000 +0000">
-    <title lang="en">The Wrap</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/760a3a49-ed97-4290-8152-17221b7d4235/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261224000000 +0000" stop="20261224010000 +0000">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
@@ -26028,16 +25913,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/79348dbd-0bd3-450e-8b5f-2f13d497569e/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261223223000 +0000" stop="20261223233000 +0000">
-    <title lang="en">Better Together</title>
-    <desc lang="en">Better Together is TBN's first daily original program made by women for women! We discuss faith, family, friends and so much more-no topic is off limits.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8e0376a8-4140-47de-8963-2b7a3105b94c/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261223233000 +0000" stop="20261224000000 +0000">
-    <title lang="en">House on the Rock</title>
-    <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ec9236b0-3fd6-45e0-907c-949a74f2a1a4/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261224000000 +0000" stop="20261224010000 +0000">
     <title lang="en">Takeaways with Kirk Cameron</title>
     <desc lang="en">Join Kirk Cameron to discuss pressing issues Christians are facing with compassionate, well-informed guests, and together, find actionable takeaways that we can use to bring more of Heaven to Earth.</desc>
@@ -27447,10 +27322,6 @@
     <title lang="en">House on the Rock</title>
     <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/318786e8-b041-4bbb-9a99-4ae564223247/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261223230000 +0000" stop="20261224000000 +0000">
-    <title lang="en">UK Crime Files: Killer - The Black Panther</title>
-    <icon src="https://images.metadata.sky.com/pd-image/97ab0c5a-a3b8-4c74-a07d-96bb044c068b/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261224000000 +0000" stop="20261224010000 +0000">
     <title lang="en">UK Crime Files: The Family Annihilator</title>
