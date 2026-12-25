@@ -104,18 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261224200000 +0000" stop="20261224203000 +0000">
-    <title lang="en">Mas Fhior - Christmas Special!</title>
-    <desc lang="en">2/4. A special Christmas edition with Cathy MacDonald and John Carmichael taking on Darren Maclean and Iain Beggs.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6fb4e12b-a903-4a16-b7e2-ff7d28226033/cover"/>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261224203000 +0000" stop="20261224210000 +0000">
-    <title lang="en">Port An Obain</title>
-    <desc lang="en">6/6. In Oban, Duncan MacNeil runs a kids book-bug session, while the local Mod brings many school pupils to the stage.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ff1436e0-91df-4f40-be02-4b54d9300bc4/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261224210000 +0000" stop="20261224220000 +0000">
     <title lang="en">Camanachd Nam Ban/Shinty Girls</title>
     <desc lang="en">5/5. Documentary following the growth of women's shinty across Scotland.</desc>
@@ -1218,16 +1206,6 @@
     <title lang="en">Scotch and Wry</title>
     <desc lang="en">Hogmanay comedy from Rikki Fulton and his team - Gregor Fisher, Juliet Cadzow, Tony Roper, Annette Staines and Barbara Dickson. Contains adult humour.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a2dffdbe-8222-33f4-9997-c3825f4638a7/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261224200000 +0000" stop="20261224203000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f9f83262-e59b-4412-8838-95b0ae09c0ab/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261224203000 +0000" stop="20261224210000 +0000">
-    <title lang="en">The President's Path</title>
-    <desc lang="en">Sumi, Caitriona and Bernd look back on the first half of 2026, with the capture of Nicolás Maduro, the war with Iran and protests on the streets of Minneapolis over ICE raids.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4e78e243-f9b8-4d26-84a2-75fb132d3621/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261224210000 +0000" stop="20261224213000 +0000">
     <title lang="en">BBC News</title>
@@ -3029,11 +3007,6 @@
     <desc lang="en">Join BBC News to see in 2027 with full coverage of the world famous London fireworks and Hogmanay festivities in Edinburgh along with the best of the New Year celebrations from around world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/13cbd683-6c33-4969-aae8-cf45c1065883/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261224200000 +0000" stop="20261224210000 +0000">
-    <title lang="en">MasterChef Christmas: Celebrity Chef Showdown</title>
-    <desc lang="en">1/2. Celebrity chefs Aldo Zilli, Sabrina Ghayour, Seema Pankhania, Tony Singh and Rachel Allen go head-to-head in a festive battle for the coveted MasterChef trophy.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a93eaf76-56dd-4de4-a7d5-bb121e786cf0/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261224210000 +0000" stop="20261224213000 +0000">
     <title lang="en">Would I Lie to You? At Christmas</title>
     <desc lang="en">Rob Brydon hosts a festive edition of the award-winning comedy panel show, with Lee Mack and David Mitchell joined by Julian Clary, Jordan Banjo, Su Pollard and Jessie Roux.</desc>
@@ -3991,11 +3964,6 @@
     <desc lang="en">Join pop legends Steps and Blue as they see out 2026 and welcome 2027 in spectacular style!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/86f7345d-7b65-4fa4-992f-a02683a5f523/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261224200000 +0000" stop="20261224210000 +0000">
-    <title lang="en">MasterChef Christmas: Celebrity Chef Showdown</title>
-    <desc lang="en">1/2. Celebrity chefs Aldo Zilli, Sabrina Ghayour, Seema Pankhania, Tony Singh and Rachel Allen go head-to-head in a festive battle for the coveted MasterChef trophy.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a93eaf76-56dd-4de4-a7d5-bb121e786cf0/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261224210000 +0000" stop="20261224213000 +0000">
     <title lang="en">Would I Lie to You? At Christmas</title>
     <desc lang="en">Rob Brydon hosts a festive edition of the award-winning comedy panel show, with Lee Mack and David Mitchell joined by Julian Clary, Jordan Banjo, Su Pollard and Jessie Roux.</desc>
@@ -4952,11 +4920,6 @@
     <title lang="en">The Big NYE Party with Steps &amp; Blue</title>
     <desc lang="en">Join pop legends Steps and Blue as they see out 2026 and welcome 2027 in spectacular style!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/86f7345d-7b65-4fa4-992f-a02683a5f523/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261224200000 +0000" stop="20261224210000 +0000">
-    <title lang="en">MasterChef Christmas: Celebrity Chef Showdown</title>
-    <desc lang="en">1/2. Celebrity chefs Aldo Zilli, Sabrina Ghayour, Seema Pankhania, Tony Singh and Rachel Allen go head-to-head in a festive battle for the coveted MasterChef trophy.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a93eaf76-56dd-4de4-a7d5-bb121e786cf0/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261224210000 +0000" stop="20261224213000 +0000">
     <title lang="en">Would I Lie to You? At Christmas</title>
@@ -5947,11 +5910,6 @@
     <title lang="en">The Big NYE Party with Steps &amp; Blue</title>
     <desc lang="en">Join pop legends Steps and Blue as they see out 2026 and welcome 2027 in spectacular style!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/86f7345d-7b65-4fa4-992f-a02683a5f523/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261224200000 +0000" stop="20261224210000 +0000">
-    <title lang="en">MasterChef Christmas: Celebrity Chef Showdown</title>
-    <desc lang="en">1/2. Celebrity chefs Aldo Zilli, Sabrina Ghayour, Seema Pankhania, Tony Singh and Rachel Allen go head-to-head in a festive battle for the coveted MasterChef trophy.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a93eaf76-56dd-4de4-a7d5-bb121e786cf0/cover"/>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261224210000 +0000" stop="20261224213000 +0000">
     <title lang="en">Would I Lie to You? At Christmas</title>
@@ -7054,11 +7012,6 @@
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261224200000 +0000" stop="20261224210000 +0000">
-    <title lang="en">Scotland's Christmas Home of the Year</title>
-    <desc lang="en">In this seasonal special, the judges search the country for Scotland's most festive home.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/796cedcf-088d-4b29-9bcd-d4bfd85b71cb/cover"/>
   </programme>
 <programme channel="BBCScotland.uk" start="20261224210000 +0000" stop="20261224220000 +0000">
     <title lang="en">Ooh the Banter</title>
@@ -8335,20 +8288,6 @@
     <episode-num system="xmltv_ns">2021.1.0</episode-num>
     <episode-num system="onscreen">S2022E2</episode-num>
   </programme>
-<programme channel="BBCTwoHD.uk" start="20261224200000 +0000" stop="20261224203000 +0000">
-    <title lang="en">Only Connect: A Christmas Special</title>
-    <desc lang="en">4/4. And it came to pass that there went out a decree from the Only Connect office that two teams from long ago should travel to Cardiff, by donkey if necessary, for a festive quiz.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c326c500-0960-4b36-a43f-1036e6589e6c/cover"/>
-    <episode-num system="xmltv_ns">2025.3.0</episode-num>
-    <episode-num system="onscreen">S2026E4</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261224203000 +0000" stop="20261224210000 +0000">
-    <title lang="en">University Challenge Christmas</title>
-    <desc lang="en">4/10. In another of the Christmas series heats, a team of Sheffield alumni led by Glenn Moore face a team of De Montfort graduates led by Sarah Keyworth. Amol Rajan asks the questions.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6f394bca-6e82-4e0a-b348-f74d637d00d4/cover"/>
-    <episode-num system="xmltv_ns">2025.3.0</episode-num>
-    <episode-num system="onscreen">S2026E4</episode-num>
-  </programme>
 <programme channel="BBCTwoHD.uk" start="20261224210000 +0000" stop="20261224220000 +0000">
     <title lang="en">Mortimer &amp; Whitehouse: Gone Christmas Fishing</title>
     <desc lang="en">Paul and Bob travel to Norfolk, where they are joined by Steve Coogan and Sam Fender.</desc>
@@ -9285,20 +9224,6 @@
     <desc lang="en">Joining Jools and his Rhythm and Blues Orchestra are Simply Red, Jessie Ware, Texas, Andrew Roachford, Eve, Paul Heaton, James Emmanuel, Jamie Miller, Kingfishr and Ruby Turner.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/80d539d6-1105-4114-90cf-b1ec24c642f6/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261224200000 +0000" stop="20261224203000 +0000">
-    <title lang="en">Only Connect: A Christmas Special</title>
-    <desc lang="en">4/4. And it came to pass that there went out a decree from the Only Connect office that two teams from long ago should travel to Cardiff, by donkey if necessary, for a festive quiz.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c326c500-0960-4b36-a43f-1036e6589e6c/cover"/>
-    <episode-num system="xmltv_ns">2025.3.0</episode-num>
-    <episode-num system="onscreen">S2026E4</episode-num>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261224203000 +0000" stop="20261224210000 +0000">
-    <title lang="en">University Challenge Christmas</title>
-    <desc lang="en">4/10. In another of the Christmas series heats, a team of Sheffield alumni led by Glenn Moore face a team of De Montfort graduates led by Sarah Keyworth. Amol Rajan asks the questions.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6f394bca-6e82-4e0a-b348-f74d637d00d4/cover"/>
-    <episode-num system="xmltv_ns">2025.3.0</episode-num>
-    <episode-num system="onscreen">S2026E4</episode-num>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261224210000 +0000" stop="20261224220000 +0000">
     <title lang="en">Mortimer &amp; Whitehouse: Gone Christmas Fishing</title>
     <desc lang="en">Paul and Bob travel to Norfolk, where they are joined by Steve Coogan and Sam Fender.</desc>
@@ -10234,13 +10159,6 @@
     <title lang="en">Jools' Annual Hootenanny</title>
     <desc lang="en">Joining Jools and his Rhythm and Blues Orchestra are Simply Red, Jessie Ware, Texas, Andrew Roachford, Eve, Paul Heaton, James Emmanuel, Jamie Miller, Kingfishr and Ruby Turner.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/80d539d6-1105-4114-90cf-b1ec24c642f6/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261224200000 +0000" stop="20261224210000 +0000">
-    <title lang="en">Junk &amp; Disorderly</title>
-    <desc lang="en">Henry Cole and his fellow Junketeers go all rural when they buy a tractor at an agricultural auction. (S2, ep 3)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9b48e0b4-7fe9-4c9c-8c8a-8568a24e23cf/cover"/>
-    <episode-num system="xmltv_ns">1.2.0</episode-num>
-    <episode-num system="onscreen">S2E3</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261224210000 +0000" stop="20261224220000 +0000">
     <title lang="en">Junk &amp; Disorderly</title>
@@ -11631,20 +11549,6 @@
     <title lang="en">Junk &amp; Disorderly:...</title>
     <desc lang="en">...Henry's Wreck-trospective. Sam Stratford Wreck-Trospective: Dive headfirst into the archives to celebrate the very best bits from the hit series Junk &amp; Disorderly. (S1, ep 10)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/eea32282-8d61-4983-b687-f86b8fae43d2/cover"/>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261224200000 +0000" stop="20261224203000 +0000">
-    <title lang="en">Bloomberg Chief Future Officer</title>
-    <desc lang="en">This episode profiles Chevron CFO Eimear Bonner, who has helped lead the US energy giant to several of the most profitable quarters in its history. S6, Ep4</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c47441b4-3b15-43e3-b1b5-d6c8e2c3e68e/cover"/>
-    <episode-num system="xmltv_ns">2025.3.0</episode-num>
-    <episode-num system="onscreen">S2026E4</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261224203000 +0000" stop="20261224210000 +0000">
-    <title lang="en">Bloomberg Chief Future Officer</title>
-    <desc lang="en">A profile of Valterra Platinum CFO Sayurie Naidoo, who leads the world's largest company producing platinum group metals. S6, Ep3</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cda56a66-7bee-47cc-aec7-21882400b613/cover"/>
-    <episode-num system="xmltv_ns">2025.2.0</episode-num>
-    <episode-num system="onscreen">S2026E3</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261224210000 +0000" stop="20261224213000 +0000">
     <title lang="en">Bloomberg Chief Future Officer</title>
@@ -18325,36 +18229,6 @@
 <programme channel="CBeebies.uk" start="20261231185800 +0000" stop="20270101005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261224201005 +0000" stop="20261224201937 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261224201937 +0000" stop="20261224202909 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261224202909 +0000" stop="20261224203848 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261224203848 +0000" stop="20261224204757 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261224204757 +0000" stop="20261224205706 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261224205706 +0000" stop="20261224210615 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261224210615 +0000" stop="20261224211838 +0000">
     <title>Total Dramarama</title>
     <desc>A class camping trip turns into a treasure hunt.</desc>
@@ -18580,10 +18454,35 @@
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261224192435 +0000" stop="20261224210546 +0000">
-    <title>The Bad Twin</title>
-    <desc>(2016) Psychological thriller starring Haylie Duff. A radio host takes in her estranged sister's teenage twins, only to discover one of them harbours a dangerous dark side...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
+<programme channel="GBBC430000128" start="20261225072638 +0000" stop="20261225073547 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261225073547 +0000" stop="20261225074456 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261225074456 +0000" stop="20261225075405 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261225075405 +0000" stop="20261225080314 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261225080314 +0000" stop="20261225081223 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261225081223 +0000" stop="20261225082132 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261224210546 +0000" stop="20261224225345 +0000">
     <title>Redemption Day</title>
@@ -18620,10 +18519,10 @@
     <desc>(1955) Suspenseful western with Chill Wills, Lance Fuller and Cathy Downs. When a gun-filled wagon breaks down in enemy territory, will its occupants surrender their cargo or fight for their lives?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261224184218 +0000" stop="20261224201736 +0000">
-    <title>Christmas at Holly Lodge</title>
-    <desc>Sophie is the proud owner of the perfect Christmas getaway destination. Will her blossoming relationship with a guest end when she discovers his ulterior motive for staying at Holly Lodge? (2017)</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_510227686_0_20241102T142615164Z_121_imageprocessorclient-tvplus-linear-7cd5d896cc-h7ljq.jpeg"/>
+<programme channel="GBBC900007Q5" start="20261225073344 +0000" stop="20261225091513 +0000">
+    <title>Abilene Town</title>
+    <desc>(1946) Western with Randolph Scott, Edgar Buchanan and Lloyd Bridges. As tensions build between unruly cattlemen and determined homesteaders in post-Civil War Kansas, can one man keep the peace?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1013295154_0_20250627T181424671Z_83_imageprocessorclient-tvplus-linear-5db7c6bc99-lcsnd.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261224201736 +0000" stop="20261224215604 +0000">
     <title>Six Degrees of Santa</title>
@@ -18660,10 +18559,10 @@
     <desc>(2021) Romance starring Brittany Bristow and Olivier Renaud. 'Christmas Queen' Ashley meets her match when festive fan Ben arrives in town. But can they team up to both get their Christmas wishes?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2442610113_1_20261210T144239688Z_31_imageprocessorclient-tvplus-linear-8768d9877-px84m.jpeg"/>
   </programme>
-<programme channel="GBNews.uk" start="20261224200000 +0000" stop="20261224210000 +0000">
-    <title lang="en">Christmas at the Rees-Mogg's</title>
-    <desc lang="en">Sir Jacob and friends get in the festive spirit with a show that gets to the heart of the true meaning of Christmas.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fd96dd76-4e2a-4cf0-95f8-d45bba34b908/cover"/>
+<programme channel="GBBC900008L9" start="20261225072945 +0000" stop="20261225104311 +0000">
+    <title>Miss Christmas</title>
+    <desc>(2017) Warming romance with Brooke D'Orsay. A Christmas enthusiast puts out a desperate plea to find the perfect tree for her town square - but the tree isn't all she'll be gifted with this season.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_510227970_0_20241102T142615254Z_93_imageprocessorclient-tvplus-linear-7cd5d896cc-h7ljq.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261224210000 +0000" stop="20261225000000 +0000">
     <title lang="en">The Night Before Christmas LIVE</title>
@@ -19129,26 +19028,6 @@
     <title lang="en">New Year's Eve Live</title>
     <desc lang="en">Join the GB News family to welcome 2027 in style with a celebratory New Year's special.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4f062d27-497c-4c95-a934-e8e27f8f5765/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261224200000 +0000" stop="20261224201500 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c95161e-14d2-498a-9559-8134d269320a/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261224201500 +0000" stop="20261224202500 +0000">
-    <title lang="en">Matsuri: The Heartbeat of Japan</title>
-    <desc lang="en">A week into the new year, giant torches are lit in a shrine precinct. The shadows they create enable a demon-oni-to go to a river and cleanse people of troubles. This is Oniyo: the night of the oni.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e147ffa9-a245-33b3-b692-110a3c63685c/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261224202500 +0000" stop="20261224203000 +0000">
-    <title lang="en">1/2: People Who Don't Drink</title>
-    <desc lang="en">1 in 2 don't drink in Japan, where intense social drinking is normal. Through interviews of drinkers and non-drinkers we hear both sides, including a couple who went sober and opened a no-alcohol bar.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b3b8d1e5-f5ab-4ab6-922a-ceb6215bc72a/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261224203000 +0000" stop="20261224210000 +0000">
-    <title lang="en">Japan Railway Journal</title>
-    <desc lang="en">Despite a declining local population, Hitachinaka Seaside Railway's ridership is on the rise, with a line extension now in the works. See the reforms and community-driven initiatives behind its rise.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/27948c4e-8b50-4680-8090-55e4cc901a8c/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261224210000 +0000" stop="20261224211500 +0000">
     <title lang="en">NHK Newsline</title>
@@ -22360,12 +22239,6 @@
     <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0249f50b-ba96-4675-8b91-c715afa32bd8/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261224200000 +0000" stop="20261224210000 +0000">
-    <title lang="en">New: Pobol y Cwm</title>
-    <desc lang="en">Mae hi'n ddiwrnod Nadolig yng Nghwmderi ond er ymdrech Indeg i godi calon Griffiths, mae pethau'n troi'n flêr. It's Christmas day in Cwmderi and things take a turn for the worse.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/57ff8b20-de6d-4987-acf7-bd439b7a39cb/cover"/>
-    <premiere/>
-  </programme>
 <programme channel="S4C.uk" start="20261224210000 +0000" stop="20261224220000 +0000">
     <title lang="en">New: Noson Lawen</title>
     <desc lang="en">Eleri Siôn sy'n dathlu'r Wyl mewn steil, yng nghwmni sêr byd y pantomeim Cymraeg. Eleri Siôn celebrates the festive season with the stars of Welsh panto.</desc>
@@ -24552,16 +24425,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/39298f7e-a973-4897-ba18-5959cf2b8ec6/cover"/>
     <premiere/>
   </programme>
-<programme channel="STVCentral.uk" start="20261224192500 +0000" stop="20261224203000 +0000">
-    <title lang="en">Royal Carols: Together at Christmas 2026</title>
-    <desc lang="en">HRH The Princess of Wales welcomes guests to Westminster Abbey for a special Christmas carol service featuring musical performances, inspiring readings and poignant films</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/b01ea9fd-de91-527d-b685-18178a233bfd.jpg"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261224203000 +0000" stop="20261224210000 +0000">
-    <title lang="en">Emmerdale</title>
-    <desc lang="en">Cain attends his final radiotherapy session, while Nicola invites Kev, Lewis and Ross for Christmas lunch and Paddy is left feeling confused</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/b2296fdb-6c40-5813-b533-5754b6ec0654.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261224210000 +0000" stop="20261224213500 +0000">
     <title lang="en">Coronation Street</title>
     <desc lang="en">Kevin and Carl find Abi's discarded phone in the precinct, Tim begs Lucy to acknowledge Richie's manipulation, and Underworld's ex-staff get an unexpected bonus</desc>
@@ -25278,16 +25141,6 @@
 <programme channel="STVCentral.uk" start="20261231231500 +0000" stop="20270101001000 +0000">
     <title lang="en">Bringing in the Bells</title>
     <desc lang="en">A look back at the big moments of the past 12 months</desc>
-  </programme>
-<programme channel="SkyNews.uk" start="20261224200000 +0000" stop="20261224203000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d1e30bb4-21db-4249-a2e9-8e2c6cf94fb4/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261224203000 +0000" stop="20261224210000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c261f93e-30ec-45fd-995a-433172e4afc0/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261224210000 +0000" stop="20261224220000 +0000">
     <title lang="en">Banished: The Taliban's War On Women</title>
@@ -26754,11 +26607,6 @@
     <desc lang="en">Happy New Year! See off 2026 in style with live coverage of London's spectacular fireworks.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6aa73307-1dfa-469d-9c2f-c9cd37fb9bcf/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261224200000 +0000" stop="20261224210000 +0000">
-    <title lang="en">A Night of Christmas Worship</title>
-    <desc lang="en">..With Paul Baloche. Songwriter and worship leader Paul Baloche leads a night of worship to celebrate the birth of Christ.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e36bbad-85c7-456f-8b13-bf0e55cf4672/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261224210000 +0000" stop="20261224213000 +0000">
     <title lang="en">Enjoying Everyday Life</title>
     <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
@@ -28183,13 +28031,6 @@
     <title lang="en">True North</title>
     <desc lang="en">A community that gathers to minister to the heart of God. Our desire is to create spontaneous moments of worship and teaching that invites His manifest presence into the homes of people.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b07dc3be-33f3-469e-8d97-e5f5fd9f194a/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261224200000 +0000" stop="20261224210000 +0000">
-    <title lang="en">Deadly Destinations</title>
-    <desc lang="en">An Estonian social worker living in London disappears. A homicide team takes over the case, and clues point to a massive inner-city park where she is known to run. S1, Ep2</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aee8f163-c33f-4b86-b2f0-8ef3969761b7/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261224210000 +0000" stop="20261224220000 +0000">
     <title lang="en">Deadly Destinations</title>
