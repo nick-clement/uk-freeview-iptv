@@ -104,17 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261225060000 +0000" stop="20261225170000 +0000">
-    <title lang="en">Alba Today</title>
-    <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261225170000 +0000" stop="20261225171000 +0000">
-    <title lang="en">Bing - Preusantan</title>
-    <desc lang="en">103/104. Tha Latha na Nollaig ann agus tha preusantan ann rim fosgladh. It's Christmas Day and there are presents to open.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b323b287-b603-4fcf-9328-fdd8fa9b76f9/cover"/>
-    <episode-num system="xmltv_ns">0.102.0</episode-num>
-    <episode-num system="onscreen">S1E103</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261225171000 +0000" stop="20261225172000 +0000">
     <title lang="en">Linda &amp; Dodge</title>
     <desc lang="en">Tha Linda a' toirt Dodge air turas dhachaigh a dh'Uibhist a Tuath. Linda takes Dodge on a trip to her home Island of North Uist.</desc>
@@ -1136,16 +1125,6 @@
     <title lang="en">Scotch and Wry</title>
     <desc lang="en">Hogmanay comedy from Rikki Fulton and his team - Gregor Fisher, Juliet Cadzow, Tony Roper, Annette Staines and Barbara Dickson. Contains adult humour.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a2dffdbe-8222-33f4-9997-c3825f4638a7/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261225161000 +0000" stop="20261225163000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/10edb9f1-1138-426d-9e28-a0f4d34025c4/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261225163000 +0000" stop="20261225170000 +0000">
-    <title lang="en">Talking Movies</title>
-    <desc lang="en">Talking Movies looks back at the year's cinematic trends and assesses how the industry has responded to the challenges of artificial intelligence and increased studio consolidation.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/25daff78-e01a-4065-9c5a-f976cbff510b/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261225170000 +0000" stop="20261225173000 +0000">
     <title lang="en">BBC News</title>
@@ -2727,11 +2706,6 @@
     <desc lang="en">Join BBC News to see in 2027 with full coverage of the world famous London fireworks and Hogmanay festivities in Edinburgh along with the best of the New Year celebrations from around world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/13cbd683-6c33-4969-aae8-cf45c1065883/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261225153500 +0000" stop="20261225163500 +0000">
-    <title lang="en">Love Naturally</title>
-    <desc lang="en">Richard Curtis brings the romcom to the natural world, following the animal kingdom's wildest romantics, from awkward first dates to lifelong devotion.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/785e30bb-b261-4aec-9544-97bdc3c1b056/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261225163500 +0000" stop="20261225172000 +0000">
     <title lang="en">The Weakest Link: Christmas Special</title>
     <desc lang="en">1/11. Romesh Ranganathan brings his festive cheer to a star-studded Christmas special.</desc>
@@ -3578,11 +3552,6 @@
     <desc lang="en">Join pop legends Steps and Blue as they see out 2026 and welcome 2027 in spectacular style!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/86f7345d-7b65-4fa4-992f-a02683a5f523/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261225153500 +0000" stop="20261225163500 +0000">
-    <title lang="en">Love Naturally</title>
-    <desc lang="en">Richard Curtis brings the romcom to the natural world, following the animal kingdom's wildest romantics, from awkward first dates to lifelong devotion.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/785e30bb-b261-4aec-9544-97bdc3c1b056/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261225163500 +0000" stop="20261225172000 +0000">
     <title lang="en">The Weakest Link: Christmas Special</title>
     <desc lang="en">1/11. Romesh Ranganathan brings his festive cheer to a star-studded Christmas special.</desc>
@@ -4428,11 +4397,6 @@
     <title lang="en">The Big NYE Party with Steps &amp; Blue</title>
     <desc lang="en">Join pop legends Steps and Blue as they see out 2026 and welcome 2027 in spectacular style!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/86f7345d-7b65-4fa4-992f-a02683a5f523/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261225153500 +0000" stop="20261225163500 +0000">
-    <title lang="en">Love Naturally</title>
-    <desc lang="en">Richard Curtis brings the romcom to the natural world, following the animal kingdom's wildest romantics, from awkward first dates to lifelong devotion.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/785e30bb-b261-4aec-9544-97bdc3c1b056/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261225163500 +0000" stop="20261225172000 +0000">
     <title lang="en">The Weakest Link: Christmas Special</title>
@@ -5312,11 +5276,6 @@
     <title lang="en">The Big NYE Party with Steps &amp; Blue</title>
     <desc lang="en">Join pop legends Steps and Blue as they see out 2026 and welcome 2027 in spectacular style!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/86f7345d-7b65-4fa4-992f-a02683a5f523/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261225153500 +0000" stop="20261225163500 +0000">
-    <title lang="en">Love Naturally</title>
-    <desc lang="en">Richard Curtis brings the romcom to the natural world, following the animal kingdom's wildest romantics, from awkward first dates to lifelong devotion.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/785e30bb-b261-4aec-9544-97bdc3c1b056/cover"/>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261225163500 +0000" stop="20261225172000 +0000">
     <title lang="en">The Weakest Link: Christmas Special</title>
@@ -7468,11 +7427,6 @@
     <episode-num system="xmltv_ns">2021.1.0</episode-num>
     <episode-num system="onscreen">S2022E2</episode-num>
   </programme>
-<programme channel="BBCTwoHD.uk" start="20261225151000 +0000" stop="20261225165000 +0000">
-    <title lang="en">The Italian Job</title>
-    <desc lang="en">Classic comedy caper starring Michael Caine. Cockney criminal Charlie Croker and his gang take on an audacious plan to steal a cache of gold bullion in Turin, Italy. [1969]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9630e45e-df4d-496e-adf1-e186b6fb2ffb/cover"/>
-  </programme>
 <programme channel="BBCTwoHD.uk" start="20261225165000 +0000" stop="20261225172000 +0000">
     <title lang="en">Dad's Army: Turkey Dinner</title>
     <desc lang="en">6/6. Classic wartime sitcom. Mainwaring's Home Guard platoon decides to give a turkey dinner to the old-age pensioners of Walmington-on-Sea.</desc>
@@ -8303,11 +8257,6 @@
     <desc lang="en">Joining Jools and his Rhythm and Blues Orchestra are Simply Red, Jessie Ware, Texas, Andrew Roachford, Eve, Paul Heaton, James Emmanuel, Jamie Miller, Kingfishr and Ruby Turner.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/80d539d6-1105-4114-90cf-b1ec24c642f6/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261225151000 +0000" stop="20261225165000 +0000">
-    <title lang="en">The Italian Job</title>
-    <desc lang="en">Classic comedy caper starring Michael Caine. Cockney criminal Charlie Croker and his gang take on an audacious plan to steal a cache of gold bullion in Turin, Italy. [1969]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9630e45e-df4d-496e-adf1-e186b6fb2ffb/cover"/>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261225165000 +0000" stop="20261225172000 +0000">
     <title lang="en">Dad's Army: Turkey Dinner</title>
     <desc lang="en">6/6. Classic wartime sitcom. Mainwaring's Home Guard platoon decides to give a turkey dinner to the old-age pensioners of Walmington-on-Sea.</desc>
@@ -9137,13 +9086,6 @@
     <title lang="en">Jools' Annual Hootenanny</title>
     <desc lang="en">Joining Jools and his Rhythm and Blues Orchestra are Simply Red, Jessie Ware, Texas, Andrew Roachford, Eve, Paul Heaton, James Emmanuel, Jamie Miller, Kingfishr and Ruby Turner.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/80d539d6-1105-4114-90cf-b1ec24c642f6/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261225160500 +0000" stop="20261225170000 +0000">
-    <title lang="en">The UnXplained:...</title>
-    <desc lang="en">...Mysteries of the Universe. Dangers From Space: From massive asteroids and bursts of radiation, are we prepared for the calamity that may be coming our way? (S1, ep 5)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7ba11789-6e35-3d91-b894-d485dafdee28/cover"/>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261225170000 +0000" stop="20261225180000 +0000">
     <title lang="en">The UnXplained: of the Universe</title>
@@ -10385,16 +10327,6 @@
     <desc lang="en">...Henry's Wreck-trospective. Sam Stratford Wreck-Trospective: Dive headfirst into the archives to celebrate the very best bits from the hit series Junk &amp; Disorderly. (S1, ep 10)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/eea32282-8d61-4983-b687-f86b8fae43d2/cover"/>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261225160000 +0000" stop="20261225163000 +0000">
-    <title lang="en">The Circuit</title>
-    <desc lang="en">Anthropic Co-Founders Dario and Daniela Amodei (Part 1). Emily meets Anthropic co-founders Dario and Daniela Amodei for a rare, in-depth discussion of the startup's origin story. S5, Ep3</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/594c47e5-a405-42b1-8bbc-3e866337b707/cover"/>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261225163000 +0000" stop="20261225170000 +0000">
-    <title lang="en">The Circuit</title>
-    <desc lang="en">Anthropic Co-Founders Dario and Daniela Amodei (Part 2). Emily meets Anthropic co-founders Dario and Daniela Amodei for a rare, in-depth discussion of the startup's origin story. S5, Ep4</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ad69b8a6-ab20-4426-a3c5-3febc4d94f8c/cover"/>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261225170000 +0000" stop="20261225173000 +0000">
     <title lang="en">Bloomberg Tech: Decoding the Future</title>
     <desc lang="en">The content, capital and connectivity powering Tech's most groundbreaking ideas, from industrial robots and consumer electronics to the race to reach artificial general intelligence.</desc>
@@ -11464,34 +11396,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/37ad6d88-5d3f-43df-86a3-c5dda4cba2a1/cover"/>
     <episode-num system="xmltv_ns">2025.12.0</episode-num>
     <episode-num system="onscreen">S2026E13</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261225161500 +0000" stop="20261225163000 +0000">
-    <title lang="en">Counterfeit Cat</title>
-    <desc lang="en">Merry Christmax. Max is on a mission to get the Christmas present he always wanted from Santa himself.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c9dfcab8-3ed6-47d8-b9c6-5d91bb77034b/cover"/>
-    <episode-num system="xmltv_ns">0.30.0</episode-num>
-    <episode-num system="onscreen">S1E31</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261225163000 +0000" stop="20261225164000 +0000">
-    <title lang="en">Total Dramarama</title>
-    <desc lang="en">Snow Way Out. Owen is excited to have a new snowsuit but annoys his friends when he puts it to the test.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/831cc49e-11d2-42bb-934e-686ee21442fa/cover"/>
-    <episode-num system="xmltv_ns">0.27.0</episode-num>
-    <episode-num system="onscreen">S1E28</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261225164000 +0000" stop="20261225165500 +0000">
-    <title lang="en">Monster Loving Maniacs</title>
-    <desc lang="en">A Christmas Miracle. Three intergalactic Christmas demons known as the Three Wise Men drop by.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b68b7d09-e1c6-30b4-b9dc-3051bf5a67ba/cover"/>
-    <episode-num system="xmltv_ns">0.28.0</episode-num>
-    <episode-num system="onscreen">S1E29</episode-num>
-  </programme>
-<programme channel="CBBC.uk" start="20261225165500 +0000" stop="20261225170500 +0000">
-    <title lang="en">Monster Loving Maniacs</title>
-    <desc lang="en">The Headless Christmas Bummer. The legendary Headless Horseman comes to Gruselbrook, and a certain fruit comes in handy.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ae286383-09f2-4533-8c19-a69aa2a06b19/cover"/>
-    <episode-num system="xmltv_ns">1.26.0</episode-num>
-    <episode-num system="onscreen">S2E27</episode-num>
   </programme>
 <programme channel="CBBC.uk" start="20261225170500 +0000" stop="20261225172000 +0000">
     <title lang="en">Bro's in Control</title>
@@ -13306,18 +13210,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20261231185800 +0000" stop="20270101005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261225155500 +0000" stop="20261225163000 +0000">
-    <title lang="en">Dog Squad: Woofy Christmas</title>
-    <desc lang="en">Mission: Dog Squad Woofy Christmas. Wuf-a-ruf! Can Dog Squad guide Santa to Woofton in time to get the party started?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d61668ae-cecf-4ffd-a6ed-df7e08a06d33/cover"/>
-    <episode-num system="xmltv_ns">2.20.0</episode-num>
-    <episode-num system="onscreen">S3E21</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261225163000 +0000" stop="20261225171500 +0000">
-    <title lang="en">Bluey's Christmas Bundle</title>
-    <desc lang="en">Bluey's Christmas Bundle. Festive fun with Bluey and her family: a collection of fun and heartwarming episodes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/19e6f79b-a60e-4555-91ca-0565871c8e5f/cover"/>
   </programme>
 <programme channel="CBeebies.uk" start="20261225171500 +0000" stop="20261225173500 +0000">
     <title lang="en">Something Special: We're All Friends</title>
@@ -16347,16 +16239,6 @@
 <programme channel="CBeebies.uk" start="20261231185800 +0000" stop="20270101005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261225153036 +0000" stop="20261225164533 +0000">
-    <title>Numb Chucks</title>
-    <desc>Dilweed and Fungus attack and injure an intruder - who just happens to be Santa Claus! Then, in order to stoke some Christmas cheer, Dilweed and Fungus go tree shopping.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2468395420_0_20261220T094215050Z_112_imageprocessorclient-tvplus-linear-7955546f8d-dtpv9.png"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261225164533 +0000" stop="20261225171038 +0000">
-    <title>Almost Naked Animals</title>
-    <desc>Piggy reluctantly helps Howie and Octo finally win a role-playing game of Dirks and Dragons. Then, Batty invokes the Penguin Clause and tries to take over the hotel.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1096623732_0_20250730T054148331Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-kqq7k.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261225171038 +0000" stop="20261225172325 +0000">
     <title>Total Dramarama</title>
     <desc>The kids accidentally destroy Chef's decorated Christmas tree!</desc>
@@ -16567,10 +16449,15 @@
     <desc>The Dream World is under attack from the Nightmare King.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_0_20250901T060515343Z_100_imageprocessorclient-tvplus-linear-5db7c6bc99-xsvxn.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261225145430 +0000" stop="20261225163159 +0000">
-    <title>Disaster Zone: Volcano in New York</title>
-    <desc>(2006) Fiery drama with Michael Ironside. Things heat up when an underground experiment blows the lid off Manhattan - literally. With lava in the streets, a construction crew must plug the meltdown.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_505299902_0_20240916T153937929Z_104_imageprocessorclient-tvplus-linear-7cd5d896cc-bwxh8.jpeg"/>
+<programme channel="GBBC430000128" start="20261226034512 +0000" stop="20261226041032 +0000">
+    <title>Lego DREAMZzz</title>
+    <desc>The Dream World is under attack from the Nightmare King.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485855835_0_20231108T135615060Z_37.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261226041032 +0000" stop="20261226043550 +0000">
+    <title>Lego DREAMZzz</title>
+    <desc>The Dream World is under attack from the Nightmare King.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_0_20250901T060515342Z_91_imageprocessorclient-tvplus-linear-5db7c6bc99-xsvxn.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261225163159 +0000" stop="20261225180743 +0000">
     <title>Super Eruption</title>
@@ -16607,10 +16494,10 @@
     <desc>(1974) Drama starring Rod Taylor and Adam West. Tensions build as partisans in Yugoslavia clash with Germans who invaded their homeland until the climactic battle at Hell River.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1322679438_0_20251111T103338728Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-cdtzx.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261225153315 +0000" stop="20261225170851 +0000">
-    <title>Christmas in Evergreen</title>
-    <desc>Allie is from the magical small-town of Evergreen. Will her wish for a romantic Christmas come true after a series of events seemingly transpire against her? Starring Ashley Williams. (2017)</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2434862183_0_20261207T182055994Z_32_imageprocessorclient-tvplus-linear-8768d9877-fp9kr.jpeg"/>
+<programme channel="GBBC900007Q5" start="20261226035713 +0000" stop="20261226061255 +0000">
+    <title>McLintock!</title>
+    <desc>(1963) Western starring John Wayne, Maureen O'Hara and Patrick Wayne. A wealthy rancher must navigate warring factions in the Wild West while also fighting to save his troubled marriage.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1130303516_0_20250815T180759679Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-d5mt6.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261225170851 +0000" stop="20261225184518 +0000">
     <title>A Bride For Christmas</title>
@@ -16646,6 +16533,11 @@
     <title>The Holiday Proposal Plan</title>
     <desc>(2023) Second-chance romance with Tatyana Ali and Jesse Kove. Sonny and her ex reluctantly team up to get their best friends back together. But will more than one flame be rekindled this Christmas?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2335463991_0_20261031T160814465Z_21_imageprocessorclient-tvplus-linear-b5879c6c6-ln68x.jpeg"/>
+  </programme>
+<programme channel="GBBC900008L9" start="20261226041307 +0000" stop="20261226060057 +0000">
+    <title>Christmas Overtime</title>
+    <desc>(2024) Romance with Megan Carrasquillo. A workaholic ad executive hires a charming actress to help him convince his team to finish a project on Christmas Eve, but soon finds himself falling for her.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2423162577_2_20261203T100911828Z_40_imageprocessorclient-tvplus-linear-8768d9877-4hk5l.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261225150000 +0000" stop="20261225180000 +0000">
     <title lang="en">Merry Christmas Britain</title>
@@ -17061,21 +16953,6 @@
     <title lang="en">New Year's Eve Live</title>
     <desc lang="en">Join the GB News family to welcome 2027 in style with a celebratory New Year's special.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4f062d27-497c-4c95-a934-e8e27f8f5765/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261225161500 +0000" stop="20261225163000 +0000">
-    <title lang="en">Cinematic Journey</title>
-    <desc lang="en">Join our explorers as they pursue the cinematic beauty of Japan. Kyle Card hikes the newly designated long trail around majestic Mt. Fuji and discovers its secrets.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5ac28b27-3c46-36bc-9bdb-75f8d5fd7456/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261225163000 +0000" stop="20261225170000 +0000">
-    <title lang="en">Grand Sumo Review</title>
-    <desc lang="en">NHK World-Japan presents Grand Sumo Review, looking back at an action-packed 2026 season. Who was the year's most outstanding wrestler? And who will be at the centre of the championship race in 2027?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8afc9c3f-b8c0-42be-896f-caf7c77416c7/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261225170000 +0000" stop="20261225171500 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/21938316-791f-4653-9f85-b50e19096790/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261225171500 +0000" stop="20261225172500 +0000">
     <title lang="en">Gourmet in the Park</title>
@@ -19937,18 +19814,6 @@
     <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0249f50b-ba96-4675-8b91-c715afa32bd8/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261225150000 +0000" stop="20261225162500 +0000">
-    <title lang="en">Y Grinch</title>
-    <desc lang="en">Ffilm am greadur surblyd, blewog a gwyrdd, sy'n casáu'r Nadolig a'n cynllwynio i'w ddwyn oddi ar dref Whoville. Film about a cynical, green grouch who hates Christmas and creates some havoc.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/78aa6d66-c724-499c-8a7e-00fe421596aa/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261225162500 +0000" stop="20261225170000 +0000">
-    <title lang="en">Deian a Loli a Gêm y Nadolig</title>
-    <desc lang="en">Mae'r efeilliaid yn sleifio i agor anrheg ond maen nhw'n cael eu llusgo ar antur hudolus a pheryglus! The twins sneak to open a gift but they're whisked on a magical, dangerous adventure!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/25b6bb75-2c42-4664-9503-fd67fad6abbd/cover"/>
-    <episode-num system="xmltv_ns">5.9.0</episode-num>
-    <episode-num system="onscreen">S6E10</episode-num>
-  </programme>
 <programme channel="S4C.uk" start="20261225170000 +0000" stop="20261225191000 +0000">
     <title lang="en">New: Star Wars: Gobaith Newydd</title>
     <desc lang="en">Ffilm ffantasi. Mae Luke Skywalker yn cael ei daflu i alaeth o antur pan mae'n rhyng-gipio galwad gofidus gan y Dywysoges Leia. Luke Skywalker intercepts a distress call from Princess Leia.</desc>
@@ -22552,16 +22417,6 @@
     <title lang="en">Bringing in the Bells</title>
     <desc lang="en">A look back at the big moments of the past 12 months</desc>
   </programme>
-<programme channel="SkyNews.uk" start="20261225160000 +0000" stop="20261225163000 +0000">
-    <title lang="en">Sky News Today</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1e025e90-b0a7-43a0-b04b-be4ecc76c459/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261225163000 +0000" stop="20261225170000 +0000">
-    <title lang="en">The King's Christmas Broadcast</title>
-    <desc lang="en">King Charles III delivers his Christmas message to the country and the Commonwealth</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a97b6714-ada8-4204-83d5-1e5d5d8f764a/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261225170000 +0000" stop="20261225173000 +0000">
     <title lang="en">The News Hour</title>
     <desc lang="en">A comprehensive round-up of the days biggest news stories, including analysis and insight from Sky News correspondents.</desc>
@@ -23857,11 +23712,6 @@
     <desc lang="en">Happy New Year! See off 2026 in style with live coverage of London's spectacular fireworks.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6aa73307-1dfa-469d-9c2f-c9cd37fb9bcf/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261225160000 +0000" stop="20261225170000 +0000">
-    <title lang="en">Superbook</title>
-    <desc lang="en">Follow in the adventures of Chris, Joy and Gizmo as they are transported back in time to events in Bible.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7c715032-9801-44a8-859f-5e9310bd94e4/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261225170000 +0000" stop="20261225180000 +0000">
     <title lang="en">Inside and Out</title>
     <desc lang="en">A Christmas To Remember. Randy Altig, his wife Brita, and special guests Matt and Laurie Crouch and O.S. and Susie Hawkins celebrate Christmas with holiday inspiration, recipes, and family traditions</desc>
@@ -25116,20 +24966,6 @@
     <title lang="en">True North</title>
     <desc lang="en">A community that gathers to minister to the heart of God. Our desire is to create spontaneous moments of worship and teaching that invites His manifest presence into the homes of people.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b07dc3be-33f3-469e-8d97-e5f5fd9f194a/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261225162000 +0000" stop="20261225164500 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A woman says her ex-husband tried to rekindle their relationship by buying her appliances; she sues him for emotional distress. S19, Ep95</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a697903a-f1b8-41be-886b-0a5598324077/cover"/>
-    <episode-num system="xmltv_ns">18.93.0</episode-num>
-    <episode-num system="onscreen">S19E94</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261225164500 +0000" stop="20261225171000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A babysitter claims her boss's alleged inability to qualify for an aid program left her with no place to go for payment. S19, Ep94</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/22c05207-24f8-4fd9-a4cd-1433231c7fb5/cover"/>
-    <episode-num system="xmltv_ns">18.88.0</episode-num>
-    <episode-num system="onscreen">S19E89</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261225171000 +0000" stop="20261225173500 +0000">
     <title lang="en">Judge Judy</title>
