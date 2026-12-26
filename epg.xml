@@ -104,16 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261226160000 +0000" stop="20261226163000 +0000">
-    <title lang="en">Air Chall 's Air Lorg/Lost and Found</title>
-    <desc lang="en">One day a boy finds a penguin on his doorstep. Although at first unsure what to do, the boy becomes determined to help the penguin find his way back home.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/54f2eb5f-77ac-4b76-be0d-589c7e4a2350/cover"/>
-  </programme>
-<programme channel="BBCAlba.uk" start="20261226163000 +0000" stop="20261226170000 +0000">
-    <title lang="en">Na Rocairean/The Baddies</title>
-    <desc lang="en">Tha Na Ròcairean mu dhèidhinn na ròcairean as miosa san t-saoghal - frìde, bòcan agus bana-bhuidseach, 's chan eil dad as fhearr leotha na bhith dona, 's a' bòstadh mun dol a-mach aca.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ae53c1cd-3e8f-4539-8835-b7092e1e277c/cover"/>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261226170000 +0000" stop="20261226172500 +0000">
     <title lang="en">Tha Mamaidh fo Sgoth/Mum is Pouring Rain</title>
     <desc lang="en">Tha Sìne mì-thoilichte mu bhith fuireach còmhla ri Granaidh ach tha sin ag atharrachadh! Sìne is unhappy about staying with Granny, but that soon changes!</desc>
@@ -1089,16 +1079,6 @@
     <title lang="en">Weather Hits at the BBC</title>
     <desc lang="en">An unpredictable but joyous collection of weather-related chart hits, courtesy of two of the BBC's most formidable forecasters - Carol Kirkwood and Tomasz Schafernaker.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5d02a436-cd1c-36a5-90e0-a8f913f2accb/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261226160000 +0000" stop="20261226163000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a57ef993-9858-49ef-9540-2a964f086da3/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261226163000 +0000" stop="20261226170000 +0000">
-    <title lang="en">Talking Movies</title>
-    <desc lang="en">Talking Movies looks back at the year's cinematic trends and assesses how the industry has responded to the challenges of artificial intelligence and increased studio consolidation.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/25daff78-e01a-4065-9c5a-f976cbff510b/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261226170000 +0000" stop="20261226180000 +0000">
     <title lang="en">BBC News</title>
@@ -9007,14 +8987,6 @@
     <desc lang="en">28 days after a killer virus spreads through the UK, a group in London try to survive. Contains very strong language, sexual violence and disturbing scenes. [2002]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/95c74ff5-9d20-435d-a714-c81cd141c117/cover"/>
   </programme>
-<programme channel="Blaze.uk" start="20261226160500 +0000" stop="20261226170000 +0000">
-    <title lang="en">New: What On Earth?</title>
-    <desc lang="en">Discover Mummies, Romans and the Biblical Plagues of Egypt and The Female Super Soldiers of Voodoo Lake. (S7, ep 16)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/782c05e6-ec32-4b76-aad0-af19a13852d9/cover"/>
-    <premiere/>
-    <episode-num system="xmltv_ns">6.15.0</episode-num>
-    <episode-num system="onscreen">S7E16</episode-num>
-  </programme>
 <programme channel="Blaze.uk" start="20261226170000 +0000" stop="20261226180000 +0000">
     <title lang="en">New: What On Earth?</title>
     <desc lang="en">Booze, bombs and death-defying escapades in the New Jersey Pine Barrens murder dome and the hell cruise to King Solomon's island. (S7, ep 18)</desc>
@@ -10261,18 +10233,6 @@
     <episode-num system="xmltv_ns">2.1.0</episode-num>
     <episode-num system="onscreen">S3E2</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261226160000 +0000" stop="20261226163000 +0000">
-    <title lang="en">The Mishal Husain Show</title>
-    <desc lang="en">Mishal Husain, one of Britain's best interviewers, brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/11abcb7f-4f05-48ea-ae4c-8f337b686bde/cover"/>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261226163000 +0000" stop="20261226170000 +0000">
-    <title lang="en">The David Rubenstein Show</title>
-    <desc lang="en">Actor, writer, director and producer John Travolta reflects on his rise to stardom, his famous 1985 White House dance with Princess Diana and his lifelong passion for aviation. S12, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/13da0b9c-9baf-4a96-94ed-06d6b5b497df/cover"/>
-    <episode-num system="xmltv_ns">11.7.0</episode-num>
-    <episode-num system="onscreen">S12E8</episode-num>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261226170000 +0000" stop="20261226173000 +0000">
     <title lang="en">Bloomberg Next Africa</title>
     <desc lang="en">A monthly deep dive into Africa's biggest stories through a Bloomberg lens, discussing key steps taken to help deliver on Africa's quest of bridging the gap with global powers.</desc>
@@ -11298,13 +11258,6 @@
     <title lang="en">Bloomberg Wall Street Week</title>
     <desc lang="en">A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7d987b9c-8920-4530-84bd-723259b78030/cover"/>
-  </programme>
-<programme channel="CBBC.uk" start="20261226161500 +0000" stop="20261226162500 +0000">
-    <title lang="en">Teen Titans Go!</title>
-    <desc lang="en">Staring at the Future. Cyborg and Beast Boy have a staring contest for 30 years.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d0d6cda5-e84a-4dd9-9b45-a15cb979fad7/cover"/>
-    <episode-num system="xmltv_ns">0.31.0</episode-num>
-    <episode-num system="onscreen">S1E32</episode-num>
   </programme>
 <programme channel="CBBC.uk" start="20261226162500 +0000" stop="20261226172500 +0000">
     <title lang="en">Dexter Procter and the Case of the Disappearing Doctor</title>
@@ -13212,34 +13165,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20270101185800 +0000" stop="20270102005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261226161500 +0000" stop="20261226162500 +0000">
-    <title lang="en">Yukee</title>
-    <desc lang="en">The Beat in Your Feet. The garden gang compete in a three-legged race. Stripes struggles until he finds his three-legged rhythm.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/20b65d8f-5648-4899-8c6c-852586cb9fb0/cover"/>
-    <episode-num system="xmltv_ns">0.50.0</episode-num>
-    <episode-num system="onscreen">S1E51</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261226162500 +0000" stop="20261226163000 +0000">
-    <title lang="en">Tiny Tunes Christmas</title>
-    <desc lang="en">I Saw Three Ships. Lisa and the children sing and sign I Saw Three Ships. Learn some BSL signs including ships and day, and explore how to make cork boats with Christmas paper sails.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/05e5d4b2-58c0-4b40-88fb-5f41a14300da/cover"/>
-    <episode-num system="xmltv_ns">2.4.0</episode-num>
-    <episode-num system="onscreen">S3E5</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261226163000 +0000" stop="20261226164000 +0000">
-    <title lang="en">Zog</title>
-    <desc lang="en">Zog's Crash Landing. Zog is too scared to fly after a bad crash landing, so Boom helps the doctors as their ambulance. Zog must overcome his fear and get back to the team.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a53b3675-7f75-4800-b21b-ca86819fb2ec/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
-<programme channel="CBeebies.uk" start="20261226164000 +0000" stop="20261226165000 +0000">
-    <title lang="en">Bluey</title>
-    <desc lang="en">Christmas Swim. Bluey gets a new teddy for Christmas and introduces him to the whole family.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5a09c9df-6404-47c4-afdb-10a1493deefe/cover"/>
-    <episode-num system="xmltv_ns">1.50.0</episode-num>
-    <episode-num system="onscreen">S2E51</episode-num>
   </programme>
 <programme channel="CBeebies.uk" start="20261226165000 +0000" stop="20261226171500 +0000">
     <title lang="en">Octonauts Special: The Great Swamp Search</title>
@@ -16334,16 +16259,6 @@
 <programme channel="CBeebies.uk" start="20270101185800 +0000" stop="20270102005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261226161311 +0000" stop="20261226163919 +0000">
-    <title>Camp Lakebottom</title>
-    <desc>On the eve of Eekmas, McGee blames his toot on Squirt and is visited by three ghosts looking to save Camp Lakebottom. Then, the kids almost ruin the biggest monster holiday of the year!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_883955706_0_20250514T002225653Z_28_imageprocessorclient-tvplus-linear-6fb5b47f79-bpfqr.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261226163919 +0000" stop="20261226170526 +0000">
-    <title>Camp Lakebottom</title>
-    <desc>The campers try to reclaim their stolen Lakebottom items. Then, the campers convince Armand to protect his old spy nemesis, Abomina Lafur.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_883956765_0_20250514T002230626Z_130_imageprocessorclient-tvplus-linear-6fb5b47f79-bpfqr.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261226170526 +0000" stop="20261226173045 +0000">
     <title>Numb Chucks</title>
     <desc>The Chucks mistake Hooves for the real Santa Claus, and turn his life into a North Pole nightmare! Then, Buford refuses to go to the Chucks' holiday party (again!).</desc>
@@ -16534,6 +16449,16 @@
     <desc>The Dream World is under attack from the Nightmare King.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_0_20250901T060515342Z_81_imageprocessorclient-tvplus-linear-5db7c6bc99-xsvxn.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261227033240 +0000" stop="20261227035800 +0000">
+    <title>Lego DREAMZzz</title>
+    <desc>The Dream World is under attack from the Nightmare King.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_1_20250901T060515478Z_120_imageprocessorclient-tvplus-linear-5db7c6bc99-2fhcs.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261227035800 +0000" stop="20261227042320 +0000">
+    <title>Lego DREAMZzz</title>
+    <desc>The Dream World is under attack from the Nightmare King.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_1_20250901T060515477Z_69_imageprocessorclient-tvplus-linear-5db7c6bc99-2fhcs.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261226161404 +0000" stop="20261226180257 +0000">
     <title>Storm Chasers</title>
     <desc>(1998) Disaster drama starring Top Gun's Kelly McGillis. A woman teams up with a FEMA agent to investigate a series of deadly tornadoes, to prove that the twisters' patterns are predictable.</desc>
@@ -16572,10 +16497,10 @@
     <desc>(2021) Tense action with Bruce Willis. A troubled sheriff steps in when a group of small-town thugs take a local doctor hostage, demanding the truth behind a teenager's disappearance a decade earlier.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1524398946_1_20260106T134830128Z_49_imageprocessorclient-tvplus-linear-85d7d49859-m6g6v.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261226152806 +0000" stop="20261226170120 +0000">
-    <title>One Royal Holiday</title>
-    <desc>(2020) Regal romcom starring Laura Osnes and Aaron Tveit. Worlds collide when Anna offers shelter to royalty during a blizzard. As she shows them Christmas in her hometown, will love be in the air?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
+<programme channel="GBBC900007Q5" start="20261227034515 +0000" stop="20261227055008 +0000">
+    <title>Monte Walsh</title>
+    <desc>(2003) Western with Tom Selleck and Isabella Rossellini. Times are a-changing in the Wild West as the 20th century rushes in - but is it the end of the rope for quintessential cowboy Monte Walsh?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2443057153_0_20261210T193634425Z_30_imageprocessorclient-tvplus-linear-8768d9877-xszrx.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261226170120 +0000" stop="20261226183557 +0000">
     <title>The Royal Nanny</title>
@@ -16611,6 +16536,11 @@
     <title>The Christmas CEO</title>
     <desc>(2021) Yuletide romcom with Marisol Nichols. Play becomes serious business when a toy company CEO gets an offer to merge with a mega toy firm. But is her ex-business partner ready to seal the deal?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
+  </programme>
+<programme channel="GBBC900008L9" start="20261227035651 +0000" stop="20261227054639 +0000">
+    <title>12 Toys of Christmas</title>
+    <desc>Toy designer Olive travels to her grandma in Hungary and discovers the joy of handmade toys, festive markets and cherished traditions.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2423772978_2_20261203T133842196Z_1_imageprocessorclient-tvplus-linear-8768d9877-6f8ns.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261226150000 +0000" stop="20261226180000 +0000">
     <title lang="en">Nana Akua</title>
@@ -17026,21 +16956,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ea9f5895-31d8-421b-a120-aee090aea471/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261226161000 +0000" stop="20261226164000 +0000">
-    <title lang="en">Time and Tide</title>
-    <desc lang="en">Time and Tide transcends time to detail extraordinary historical events in Japan and the world. Join NHK World-Japan on a journey that reveals the truth behind some of the turning points of the past.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/143ef79b-6e87-451f-bd44-f5322b1fc36e/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261226164000 +0000" stop="20261226170000 +0000">
-    <title lang="en">My Street Piano</title>
-    <desc lang="en">In Sendai, Tohoku's largest city, a piano sits along a tree-lined avenue for a jazz festival, where passersby stop to play from the hear.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f77d6e3c-ff73-46ac-8c95-e28d05b384c7/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261226170000 +0000" stop="20261226171000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7eb2f72e-029d-4ba9-8f28-6a0ef07198c5/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261226171000 +0000" stop="20261226172500 +0000">
     <title lang="en">Bosai: Science That Can Save Your Life</title>
@@ -19987,11 +19902,6 @@
     <desc lang="en">Japan's convenience stores stock more than just food. Some sell clothes or provide administrative services. Others even use avatars and robots alongside human employees. We look at Japan's 'konbini.'</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9f21e2d3-392a-4402-a3b0-8510ea512bbb/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261226144500 +0000" stop="20261226170500 +0000">
-    <title lang="en">Clwb Rygbi URC: Dreigiau v Caerdydd</title>
-    <desc lang="en">Gêm fyw Pencampwriaeth Rygbi Unedig rhwng y Dreigiau a Chaerdydd. Rodney Parade, Casnewydd. C/G 15:00. Live United Rugby Championship game between the Dragons and Cardiff Rugby. K/O 15:00.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5176804e-18d9-4512-aeda-61ef910f47a9/cover"/>
-  </programme>
 <programme channel="S4C.uk" start="20261226170500 +0000" stop="20261226171500 +0000">
     <title lang="en">Newyddion S4C</title>
     <desc lang="en">Newyddion S4C a'r Tywydd. S4C News and Weather.</desc>
@@ -22745,16 +22655,6 @@
     <desc lang="en">Bradley Walsh presents a compilation of mistakes, outtakes and laughs from the quiz show, featuring regular experts Paul 'the Sinnerman' Sinha, Jenny 'the Vixen' Ryan, Anne 'the Governess' Hegerty, Shaun 'the Dark Destroyer' Wallace, Mark 'the Beast' Labbett and Darragh 'the Menace' Ennis</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/c64ef940-7916-515e-8f89-196ad34ce140.jpg"/>
   </programme>
-<programme channel="SkyNews.uk" start="20261226160000 +0000" stop="20261226163000 +0000">
-    <title lang="en">Sky News Today</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aafd7a2f-d10d-4aff-b452-d645eeeddf53/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261226163000 +0000" stop="20261226170000 +0000">
-    <title lang="en">Sky News Today</title>
-    <desc lang="en">Breaking news, developing stories and live events from Sky News correspondents in the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4b44c3b5-bb49-4dd2-bbca-ff2f13292603/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261226170000 +0000" stop="20261226173000 +0000">
     <title lang="en">The News Hour</title>
     <desc lang="en">A comprehensive round-up of the days biggest news stories, including analysis and insight from Sky News correspondents.</desc>
@@ -24055,11 +23955,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e064023d-596a-46fe-8ece-b0889b3843ad/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261226160000 +0000" stop="20261226170000 +0000">
-    <title lang="en">Gaither Gospel Hour</title>
-    <desc lang="en">Homecoming Friends join Bill and Gloria in this nostalgia-filled video journey.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7fce5a19-9f72-4dec-8ee9-20c5560480e7/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261226170000 +0000" stop="20261226180000 +0000">
     <title lang="en">A Celtic Christmas Special</title>
     <desc lang="en">Filmed in a cosy warm-lit corner of Glasgow, Celtic Worship share Scottish-inspired classic hymns and fresh new songs from their Christmas album.</desc>
@@ -25359,27 +25254,6 @@
     <title lang="en">Guy Stein Gospel Show</title>
     <desc lang="en">Join Guy Stein as he empowers viewers to live a life healed, sealed, saved, transformed, and empowered by encountering the power of the Gospel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d2d53503-e00f-4290-8d12-8501047e84bc/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261226155500 +0000" stop="20261226162000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A woman sues her former friend for loans for school clothes, rent, and car insurance; her ex-friend said she was supposedly helping her out. S17, Ep237</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/81994d40-6c22-4c68-8524-1670ac4b1c97/cover"/>
-    <episode-num system="xmltv_ns">16.229.0</episode-num>
-    <episode-num system="onscreen">S17E230</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261226162000 +0000" stop="20261226164500 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A man sues his grandfather's father for the cost of a saxophone he gave him as a gift; her father denies negligently leaving it outside. S17, Ep238</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/95b8231d-0deb-40cc-84c4-bf6c67139f30/cover"/>
-    <episode-num system="xmltv_ns">16.234.0</episode-num>
-    <episode-num system="onscreen">S17E235</episode-num>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261226164500 +0000" stop="20261226171000 +0000">
-    <title lang="en">Judge Judy</title>
-    <desc lang="en">A man is accused of lying to his landlord about his dog being a service animal; she says his pet destroyed her property. S24, Ep23</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6eccdc21-7c59-4db6-b22f-f97dfd8d644a/cover"/>
-    <episode-num system="xmltv_ns">23.22.0</episode-num>
-    <episode-num system="onscreen">S24E23</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261226171000 +0000" stop="20261226173500 +0000">
     <title lang="en">Judge Judy</title>
