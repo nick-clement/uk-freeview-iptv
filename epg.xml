@@ -104,13 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261225232500 +0000" stop="20261226000000 +0000">
-    <title lang="en">Belladrum 2026 - Torridon</title>
-    <desc lang="en">22/30. Belladrum legends Torridon delight a home crowd once again on the Hot House Stage. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3ca7740f-d65e-4794-9f3e-2a279200948b/cover"/>
-    <episode-num system="xmltv_ns">2025.4.0</episode-num>
-    <episode-num system="onscreen">S2026E5</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261226000000 +0000" stop="20261226060000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -703,11 +696,6 @@
     <episode-num system="xmltv_ns">2025.0.0</episode-num>
     <episode-num system="onscreen">S2026E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261225232500 +0000" stop="20261226002500 +0000">
-    <title lang="en">Nigel Kennedy at the BBC</title>
-    <desc lang="en">Performances and appearances by Nigel Kennedy from the BBC archive, demonstrating a versatility of styles from classical to experimental to a jazz duet with Stephane Grappelli.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/962de90b-ff93-401b-8c48-fc565632416e/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261226002500 +0000" stop="20261226012500 +0000">
     <title lang="en">Kiri Te Kanawa at Christmas</title>
     <desc lang="en">Dame Kiri Te Kanawa presents a special programme of seasonal music, both classical and contemporary, from the Barbican Hall in London. First broadcast in 1985.</desc>
@@ -1135,16 +1123,6 @@
     <title lang="en">Weather Hits at the BBC</title>
     <desc lang="en">An unpredictable but joyous collection of weather-related chart hits, courtesy of two of the BBC's most formidable forecasters - Carol Kirkwood and Tomasz Schafernaker.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5d02a436-cd1c-36a5-90e0-a8f913f2accb/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261225233000 +0000" stop="20261226000000 +0000">
-    <title lang="en">The President's Path</title>
-    <desc lang="en">Sumi, Caitriona and Bernd look back on the first half of 2026, with the capture of Nicolás Maduro, the war with Iran and protests on the streets of Minneapolis over ICE raids.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4e78e243-f9b8-4d26-84a2-75fb132d3621/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261226000000 +0000" stop="20261226003000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5e9b72ca-f195-483e-83ac-6ed7fc92fdcf/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261226003000 +0000" stop="20261226010000 +0000">
     <title lang="en">Tech Now</title>
@@ -6621,11 +6599,6 @@
     <desc lang="en">Global titans U2 perform at the Tate Modern in London for a truly unique live collaboration of music and art.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fc2f263f-a04b-4a3a-84d2-136e1a796083/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261225180000 +0000" stop="20261226000000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261226000000 +0000" stop="20261226060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
@@ -6765,11 +6738,6 @@
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261225233000 +0000" stop="20261226000000 +0000">
-    <title lang="en">Short Stuff Christmas Special</title>
-    <desc lang="en">Sanjeev Kohli hosts a special festive compilation of online comedy hits. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f2cef3e3-480c-4b86-bf68-12b8955ead9b/cover"/>
   </programme>
 <programme channel="BBCScotland.uk" start="20261226000000 +0000" stop="20261226060000 +0000">
     <title lang="en">This is BBC Scotland</title>
@@ -7234,20 +7202,6 @@
     <title lang="en">T in the Park: Best Bits</title>
     <desc lang="en">Edith Bowman delves deep into the BBC archive to revisit stellar performances from an array of artists, including Ed Sheeran, Black Eyed Peas and Paolo Nutini.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a4ba8b2d-cde9-392c-9d27-56eb8c0105a5/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261225234000 +0000" stop="20261226001000 +0000">
-    <title lang="en">Mrs Brown's Boys: Christmas Special 2025</title>
-    <desc lang="en">1/2. Agnes and Cathy gather everyone together to discuss Christmas presents and come up with a family-focused solution. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a8ca5556-68c2-4418-b5d5-04c54c145345/cover"/>
-    <episode-num system="xmltv_ns">2024.0.0</episode-num>
-    <episode-num system="onscreen">S2025E1</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261226001000 +0000" stop="20261226004000 +0000">
-    <title lang="en">Mrs Brown's Boys: Christmas Special 2017</title>
-    <desc lang="en">1/2. Comedy series. Agnes is worried about Rory's plastic surgery but is soon distracted by news that Cathy has an exciting internet date. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/abcb4027-61b7-4299-8a63-4755bf589026/cover"/>
-    <episode-num system="xmltv_ns">2016.0.0</episode-num>
-    <episode-num system="onscreen">S2017E1</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261226004000 +0000" stop="20261226012000 +0000">
     <title lang="en">Mrs Brown's Boys: Christmas Special 2019</title>
@@ -9778,13 +9732,6 @@
     <desc lang="en">28 days after a killer virus spreads through the UK, a group in London try to survive. Contains very strong language, sexual violence and disturbing scenes. [2002]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/95c74ff5-9d20-435d-a714-c81cd141c117/cover"/>
   </programme>
-<programme channel="Blaze.uk" start="20261225230000 +0000" stop="20261226000000 +0000">
-    <title lang="en">Junk &amp; Disorderly</title>
-    <desc lang="en">Henry, Allen and Guy finally get their Buick Roadmaster, cruise to a Newbury car show, and do some wheeling and dealing. (S2, ep 10)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a8d616c4-a4c6-4524-92c0-e1ca37575e4d/cover"/>
-    <episode-num system="xmltv_ns">1.9.0</episode-num>
-    <episode-num system="onscreen">S2E10</episode-num>
-  </programme>
 <programme channel="Blaze.uk" start="20261226000000 +0000" stop="20261226010000 +0000">
     <title lang="en">The UnBelievable With Dan Aykroyd</title>
     <desc lang="en">Outlandish Inventions: Dan Aykroyd delves into some of history's strangest inventions, from a full-body gas mask for babies to a robot powered by eating slugs. (S1, ep 5)</desc>
@@ -11183,16 +11130,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/20c97b75-4401-42ab-aff9-1079c2b9c77d/cover"/>
     <episode-num system="xmltv_ns">2.1.0</episode-num>
     <episode-num system="onscreen">S3E2</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261225230000 +0000" stop="20261226000000 +0000">
-    <title lang="en">Bloomberg Wall Street Week</title>
-    <desc lang="en">A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9aa733ca-1ddb-4214-9aff-1c5acc217ca9/cover"/>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261226000000 +0000" stop="20261226003000 +0000">
-    <title lang="en">Bloomberg Next Africa</title>
-    <desc lang="en">A monthly deep dive into Africa's biggest stories through a Bloomberg lens, discussing key steps taken to help deliver on Africa's quest of bridging the gap with global powers.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fbb18a55-7039-4d22-af60-9b1e4ece764c/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261226003000 +0000" stop="20261226010000 +0000">
     <title lang="en">The Mishal Husain Show</title>
@@ -17965,16 +17902,6 @@
 <programme channel="CBeebies.uk" start="20270101185800 +0000" stop="20270102005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261225233909 +0000" stop="20261225235128 +0000">
-    <title>Total Dramarama</title>
-    <desc>Owen and Gwen's cousins visit on International Cousins Day. Part 2</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485371699_1_20231018T143804715Z_105.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261225235128 +0000" stop="20261226001731 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2420563097_1_20261202T084707913Z_41_imageprocessorclient-tvplus-linear-8768d9877-jvxp4.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261226001731 +0000" stop="20261226004343 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -18210,11 +18137,6 @@
     <desc>Romance is on the rocks as wedding couples get turned to stone!</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382609570_0_20251127T085646749Z_29_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261225230000 +0000" stop="20261226003003 +0000">
-    <title>Beyond The Law</title>
-    <desc>A former police detective takes on the local mob to avenge his estranged son's death. Stars Steven Seagal, Johnny Messner, DMX (2019)</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2469265188_0_20261220T181038550Z_30_imageprocessorclient-tvplus-linear-7955546f8d-94mz9.jpeg"/>
-  </programme>
 <programme channel="GBBC900007Q5" start="20261226003003 +0000" stop="20261226020838 +0000">
     <title>Braven</title>
     <desc>Tense thriller about a logger who is forced to protect his family from dangerous drug runners.</desc>
@@ -18284,11 +18206,6 @@
     <title>The Royal Nanny</title>
     <desc>(2022) Festive spy capers with Rachel Skarsten and Greta Scacchi. To protect the royal family, an undercover agent poses as the nanny. But will it be mission impossible when romance comes into play?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261225210000 +0000" stop="20261226000000 +0000">
-    <title lang="en">GBN Christmas Night</title>
-    <desc lang="en">Round off your Christmas Day in the company of GB News. Join us for a special evening of festive conversation, reflection and celebration as we embrace the magic of Christmas.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/173c9cc8-6822-4287-9afb-291ef52cc628/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261226000000 +0000" stop="20261226010000 +0000">
     <title lang="en">Carols by Candlelight</title>
@@ -18749,16 +18666,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ea9f5895-31d8-421b-a120-aee090aea471/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261225233000 +0000" stop="20261226000000 +0000">
-    <title lang="en">Grand Sumo Review</title>
-    <desc lang="en">NHK World-Japan presents Grand Sumo Review, looking back at an action-packed 2026 season. Who was the year's most outstanding wrestler? And who will be at the centre of the championship race in 2027?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8afc9c3f-b8c0-42be-896f-caf7c77416c7/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261226000000 +0000" stop="20261226001000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/338772e4-e453-41d8-a969-0492a7b62610/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261226001000 +0000" stop="20261226010000 +0000">
     <title lang="en">Documentary 360</title>
@@ -21960,11 +21867,6 @@
     <desc lang="en">Japan's convenience stores stock more than just food. Some sell clothes or provide administrative services. Others even use avatars and robots alongside human employees. We look at Japan's 'konbini.'</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9f21e2d3-392a-4402-a3b0-8510ea512bbb/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261225230500 +0000" stop="20261226001000 +0000">
-    <title lang="en">Grito'r Hewl i Fethlehem MK2</title>
-    <desc lang="en">Ffilm. Wrth grito'r hewl liw nos, mae Les, Pete a Mince yn gweld golau disglair yn yr awyr! Whilst gritting the road at night, Les, Pete and Mince suddenly see a great light in the sky!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e19c8d99-a232-40ab-ba07-af886ba7ff68/cover"/>
-  </programme>
 <programme channel="S4C.uk" start="20261226001000 +0000" stop="20261226004500 +0000">
     <title lang="en">Teulu'r Mans</title>
     <desc lang="en">Noswyl Nadolig 1967. Heddwch ac ewyllys da i bob dyn. Wel, i bawb ond JS yng ngolwg Anti Elin. It's Christmas Eve 1967. Peace and good will to all men. Well all men except for JS!</desc>
@@ -24192,11 +24094,6 @@
     <desc lang="en">Cyfle i weld Bronwen yn llwyfannu ei thaith 'Yr Ystafell Fyw' ar lwyfan Canolfan y Celfyddydau Pontardawe. We see Bronwen staging her 'Living Room' tour onstage of Pontardawe Arts Centre.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d4ba13d3-e513-4d66-b1a5-e8c36b13f1e4/cover"/>
   </programme>
-<programme channel="STVCentral.uk" start="20261225230500 +0000" stop="20261226000500 +0000">
-    <title lang="en">Christmas with Delta Goodrem</title>
-    <desc lang="en">Australian singer Delta Goodrem brings her festive special to the UK for the first time! Craig David, Gary Barlow and others join her for epic performances to mark Christmas.</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/6e7758e4-d7ab-5200-a169-8b300a83e08b.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261226000500 +0000" stop="20261226021000 +0000">
     <title lang="en">Red One</title>
     <desc lang="en">Festive action comedy starring Dwayne Johnson and Chris Evans. After Santa Claus is kidnapped, his head of security Callum Drift is forced to team up with notorious hacker Jack O'Malley on a globe-spanning mission to rescue Christmas. While Santa's magic is slowly drained by his mysterious captor, a dark fate awaits anybody who has ever been on his Naughty List.</desc>
@@ -24922,11 +24819,6 @@
     <title lang="en">The Chase: The Bloopers</title>
     <desc lang="en">Bradley Walsh presents a compilation of mistakes, outtakes and laughs from the quiz show, featuring regular experts Paul 'the Sinnerman' Sinha, Jenny 'the Vixen' Ryan, Anne 'the Governess' Hegerty, Shaun 'the Dark Destroyer' Wallace, Mark 'the Beast' Labbett and Darragh 'the Menace' Ennis</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/c64ef940-7916-515e-8f89-196ad34ce140.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261225233000 +0000" stop="20261226000000 +0000">
-    <title lang="en">The Wrap</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bf1432ba-619f-49bb-a5c9-4e19239e3b87/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261226000000 +0000" stop="20261226010000 +0000">
     <title lang="en">Sky News</title>
@@ -26368,16 +26260,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e064023d-596a-46fe-8ece-b0889b3843ad/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261225233000 +0000" stop="20261226000000 +0000">
-    <title lang="en">Guy Stein Gospel Show</title>
-    <desc lang="en">Join Guy Stein as he empowers viewers to live a life healed, sealed, saved, transformed, and empowered by encountering the power of the Gospel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7b9529e6-3f0c-4d9d-9ad9-4555b9329c8c/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261226000000 +0000" stop="20261226003000 +0000">
-    <title lang="en">The Sacred Slow</title>
-    <desc lang="en">The Sacred Slow is an invitation to slow down and rediscover a consistent and more intimate relationship with God.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/911cf72d-ddb3-4834-8bbe-345afba52744/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261226003000 +0000" stop="20261226010000 +0000">
     <title lang="en">God Saw That It Was Good</title>
     <desc lang="en">Life - Travelling through the playful, epic, and tragic story of the emergence of life on Earth.</desc>
@@ -27797,13 +27679,6 @@
     <title lang="en">Guy Stein Gospel Show</title>
     <desc lang="en">Join Guy Stein as he empowers viewers to live a life healed, sealed, saved, transformed, and empowered by encountering the power of the Gospel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d2d53503-e00f-4290-8d12-8501047e84bc/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261225230000 +0000" stop="20261226000000 +0000">
-    <title lang="en">Murder UK</title>
-    <desc lang="en">Years after David Clarke's death, a confession tape reveals a betrayal between feuding neighbours in the UK. S1, Ep5</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c0cea9b2-5b66-4965-97a1-72c1d047436d/cover"/>
-    <episode-num system="xmltv_ns">0.4.0</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261226000000 +0000" stop="20261226010000 +0000">
     <title lang="en">Murder UK</title>
