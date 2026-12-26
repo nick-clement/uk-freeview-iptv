@@ -104,13 +104,6 @@
     <display-name>Great! Movies</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261225210000 +0000" stop="20261225220000 +0000">
-    <title lang="en">Ceum air Cheum | Phil's Final Fling!</title>
-    <desc lang="en">Tha Phil MacHugh a' tilleadh gu dannsa Gàidhealach. TV presenter Phil MacHugh's Highland dancing comeback.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/82afa1a7-00d8-4156-99c6-4cb9b5f71975/cover"/>
-    <episode-num system="xmltv_ns">17.2.0</episode-num>
-    <episode-num system="onscreen">S18E3</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261225220000 +0000" stop="20261225225500 +0000">
     <title lang="en">Gael Force/Gèile Ghlaschu</title>
     <desc lang="en">Filmed at the Barrowland Ballroom, let Scotland's ultimate ceilidh band get you on your feet. Hosted by Joy Dunlop.</desc>
@@ -720,13 +713,6 @@
     <episode-num system="xmltv_ns">2025.0.0</episode-num>
     <episode-num system="onscreen">S2026E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261225212500 +0000" stop="20261225222500 +0000">
-    <title lang="en">TOTP: Christmas 1978</title>
-    <desc lang="en">Noel Edmonds presents a special Top of the Pops from 1978, with Darts, ABBA, Boney M, Brotherhood of Man, Father Abraham, Bee Gees, Brian and Michael, Wings and Showaddywaddy.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/72368354-ef09-41c0-8894-161466f66062/cover"/>
-    <episode-num system="xmltv_ns">1977.8.0</episode-num>
-    <episode-num system="onscreen">S1978E9</episode-num>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261225222500 +0000" stop="20261225232500 +0000">
     <title lang="en">TOTP: Christmas 1992</title>
     <desc lang="en">The Top of the Pops Christmas Day special from 1992. Mark Franklin and Tony Dortie, together with their special guests, Sid Owen and Danniella Westbrook, review the year's chart hits.</desc>
@@ -1166,16 +1152,6 @@
     <title lang="en">Weather Hits at the BBC</title>
     <desc lang="en">An unpredictable but joyous collection of weather-related chart hits, courtesy of two of the BBC's most formidable forecasters - Carol Kirkwood and Tomasz Schafernaker.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5d02a436-cd1c-36a5-90e0-a8f913f2accb/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261225213000 +0000" stop="20261225220000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6342c2cf-2633-4429-a049-00d8c553a3c0/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261225220000 +0000" stop="20261225223000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fc9f3820-fc51-4227-87c8-4aaede936d18/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261225223000 +0000" stop="20261225230000 +0000">
     <title lang="en">Talking Movies</title>
@@ -2926,18 +2902,6 @@
     <desc lang="en">A look back on the second half of 2026. Including the death of Lindsey Graham, the UN General Assembly, the war with Iran and disastrous midterm election results for President Trump.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/60ae242d-3199-423f-b016-ca123539db94/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261225211000 +0000" stop="20261225221000 +0000">
-    <title lang="en">Amandaland: The Ghost of Christmas Past</title>
-    <desc lang="en">Amanda bumps into an old school friend and organises a Christmas Eve party to impress her. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/efce7804-1800-431e-a2f6-bb445cf1001d/cover"/>
-  </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261225221000 +0000" stop="20261225225000 +0000">
-    <title lang="en">EastEnders</title>
-    <desc lang="en">The day's events are soon derailed by shocking discoveries.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8a0e4c2d-86b6-4e79-9eb1-429d5a4247c6/cover"/>
-    <episode-num system="xmltv_ns">2025.206.0</episode-num>
-    <episode-num system="onscreen">S2026E207</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261225225000 +0000" stop="20261225230500 +0000">
     <title lang="en">BBC News and Weather</title>
     <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
@@ -3877,18 +3841,6 @@
     <desc lang="en">Global titans U2 perform at the Tate Modern in London for a truly unique live collaboration of music and art.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fc2f263f-a04b-4a3a-84d2-136e1a796083/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261225211000 +0000" stop="20261225221000 +0000">
-    <title lang="en">Amandaland: The Ghost of Christmas Past</title>
-    <desc lang="en">Amanda bumps into an old school friend and organises a Christmas Eve party to impress her. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/efce7804-1800-431e-a2f6-bb445cf1001d/cover"/>
-  </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261225221000 +0000" stop="20261225225000 +0000">
-    <title lang="en">EastEnders</title>
-    <desc lang="en">The day's events are soon derailed by shocking discoveries.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8a0e4c2d-86b6-4e79-9eb1-429d5a4247c6/cover"/>
-    <episode-num system="xmltv_ns">2025.206.0</episode-num>
-    <episode-num system="onscreen">S2026E207</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261225225000 +0000" stop="20261225230500 +0000">
     <title lang="en">BBC News and Weather</title>
     <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
@@ -4827,18 +4779,6 @@
     <title lang="en">U2: Live on the BBC at Tate Modern</title>
     <desc lang="en">Global titans U2 perform at the Tate Modern in London for a truly unique live collaboration of music and art.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fc2f263f-a04b-4a3a-84d2-136e1a796083/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261225211000 +0000" stop="20261225221000 +0000">
-    <title lang="en">Amandaland: The Ghost of Christmas Past</title>
-    <desc lang="en">Amanda bumps into an old school friend and organises a Christmas Eve party to impress her. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/efce7804-1800-431e-a2f6-bb445cf1001d/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261225221000 +0000" stop="20261225225000 +0000">
-    <title lang="en">EastEnders</title>
-    <desc lang="en">The day's events are soon derailed by shocking discoveries.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8a0e4c2d-86b6-4e79-9eb1-429d5a4247c6/cover"/>
-    <episode-num system="xmltv_ns">2025.206.0</episode-num>
-    <episode-num system="onscreen">S2026E207</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261225225000 +0000" stop="20261225230500 +0000">
     <title lang="en">BBC News and Weather</title>
@@ -5816,18 +5756,6 @@
     <title lang="en">U2: Live on the BBC at Tate Modern</title>
     <desc lang="en">Global titans U2 perform at the Tate Modern in London for a truly unique live collaboration of music and art.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fc2f263f-a04b-4a3a-84d2-136e1a796083/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261225211000 +0000" stop="20261225221000 +0000">
-    <title lang="en">Amandaland: The Ghost of Christmas Past</title>
-    <desc lang="en">Amanda bumps into an old school friend and organises a Christmas Eve party to impress her. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/efce7804-1800-431e-a2f6-bb445cf1001d/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261225221000 +0000" stop="20261225225000 +0000">
-    <title lang="en">EastEnders</title>
-    <desc lang="en">The day's events are soon derailed by shocking discoveries.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8a0e4c2d-86b6-4e79-9eb1-429d5a4247c6/cover"/>
-    <episode-num system="xmltv_ns">2025.206.0</episode-num>
-    <episode-num system="onscreen">S2026E207</episode-num>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261225225000 +0000" stop="20261225230500 +0000">
     <title lang="en">BBC News and Weather</title>
@@ -6913,16 +6841,6 @@
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/dcd34afd-526d-4e1d-badd-3be5c8c24de7/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261225210000 +0000" stop="20261225220000 +0000">
-    <title lang="en">City Lights: Pure Dead Brilliant</title>
-    <desc lang="en">Nostalgic look back at City Lights, the sitcom that captured the spirit of 1980s Scotland. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/39d91f38-3b94-4c95-9324-728f6a752d6f/cover"/>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261225220000 +0000" stop="20261225223000 +0000">
-    <title lang="en">Still Game Christmas Special</title>
-    <desc lang="en">It's Christmas in Craiglang, and Winston's stolen turkey is far from oven-ready. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5598f424-04b2-4390-be32-0467efe26b43/cover"/>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261225223000 +0000" stop="20261225230000 +0000">
     <title lang="en">Still Game</title>
     <desc lang="en">Sitcom. Once Isa finds out Jack and Victor have joined the community choir, everyone is laughing in Craiglang. Winston takes over from Charlie the lollipop man. Contains adult humour.</desc>
@@ -7403,11 +7321,6 @@
     <title lang="en">T in the Park: Best Bits</title>
     <desc lang="en">Edith Bowman delves deep into the BBC archive to revisit stellar performances from an array of artists, including Ed Sheeran, Black Eyed Peas and Paolo Nutini.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a4ba8b2d-cde9-392c-9d27-56eb8c0105a5/cover"/>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261225202500 +0000" stop="20261225221000 +0000">
-    <title lang="en">Paddington in Peru</title>
-    <desc lang="en">Paddington and the Brown family head to Peru to find his missing aunt Lucy. [2024]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/db6c9d66-81d3-3e4e-9b51-7ec72dbbc35f/cover"/>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261225221000 +0000" stop="20261225234000 +0000">
     <title lang="en">Death in Paradise: Christmas Special 2026</title>
@@ -8174,11 +8087,6 @@
     <title lang="en">Roald Dahl's Matilda the Musical</title>
     <desc lang="en">Musical based on Roald Dahl's classic book. Matilda Wormwood is a little girl with a sharp mind, a vivid imagination and the worst parents in the world. [2022]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/18d93bbf-5804-469d-bdc0-95a83cb2b12c/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261225211000 +0000" stop="20261225221000 +0000">
-    <title lang="en">The Music of Morecambe and Wise</title>
-    <desc lang="en">Eric and Ernie talk with Michael Parkinson and introduce some of the musical highlights of the Morecambe and Wise shows over the years.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/da81f901-af3f-38c0-ae0e-25d8249ee25f/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261225221000 +0000" stop="20261225234000 +0000">
     <title lang="en">The Great Escaper</title>
@@ -9076,11 +8984,6 @@
     <desc lang="en">28 days after a killer virus spreads through the UK, a group in London try to survive. Contains very strong language, sexual violence and disturbing scenes. [2002]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/95c74ff5-9d20-435d-a714-c81cd141c117/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261225211000 +0000" stop="20261225221000 +0000">
-    <title lang="en">The Music of Morecambe and Wise</title>
-    <desc lang="en">Eric and Ernie talk with Michael Parkinson and introduce some of the musical highlights of the Morecambe and Wise shows over the years.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/da81f901-af3f-38c0-ae0e-25d8249ee25f/cover"/>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261225221000 +0000" stop="20261225234000 +0000">
     <title lang="en">The Great Escaper</title>
     <desc lang="en">WWII veteran Bernard sneaks out of his care home to attend the 70th anniversary of D-Day. Contains some strong language. [2023]</desc>
@@ -9976,13 +9879,6 @@
     <title lang="en">28 Days Later</title>
     <desc lang="en">28 days after a killer virus spreads through the UK, a group in London try to survive. Contains very strong language, sexual violence and disturbing scenes. [2002]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/95c74ff5-9d20-435d-a714-c81cd141c117/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261225210000 +0000" stop="20261225220000 +0000">
-    <title lang="en">Junk &amp; Disorderly</title>
-    <desc lang="en">Henry Cole visits a farm sale and comes away with a vintage tractor. However, he comes to regret their decision. (S2, ep 8)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d9f9d1a0-27fd-4426-a3c1-9ffb081789f8/cover"/>
-    <episode-num system="xmltv_ns">1.7.0</episode-num>
-    <episode-num system="onscreen">S2E8</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261225220000 +0000" stop="20261225230000 +0000">
     <title lang="en">Junk &amp; Disorderly</title>
@@ -11396,13 +11292,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/20c97b75-4401-42ab-aff9-1079c2b9c77d/cover"/>
     <episode-num system="xmltv_ns">2.1.0</episode-num>
     <episode-num system="onscreen">S3E2</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261225213000 +0000" stop="20261225220000 +0000">
-    <title lang="en">Bloomberg Chief Future Officer</title>
-    <desc lang="en">CFO Mandy Fields has helped lead the cosmetics company e.l.f. Beauty to 30 consecutive quarters of net sales growth. S6, Ep2</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1688a129-1593-428b-a0d4-59bbfaf2abfb/cover"/>
-    <episode-num system="xmltv_ns">2025.1.0</episode-num>
-    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261225220000 +0000" stop="20261225230000 +0000">
     <title lang="en">Post Credits</title>
@@ -18192,26 +18081,6 @@
 <programme channel="CBeebies.uk" start="20270101185800 +0000" stop="20270102005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261225214919 +0000" stop="20261225220143 +0000">
-    <title>Total Dramarama</title>
-    <desc>Izzy and Beth eat all of Chef's fancy chocolates.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485373935_4_20231018T143809201Z_75.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261225220143 +0000" stop="20261225221359 +0000">
-    <title>Total Dramarama</title>
-    <desc>Owen fills in for Chef.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485374882_0_20231018T143810695Z_104.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261225221359 +0000" stop="20261225222618 +0000">
-    <title>Total Dramarama</title>
-    <desc>Beth finds herself in a parallel giant world.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485370257_3_20231018T143806791Z_55.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261225222618 +0000" stop="20261225223837 +0000">
-    <title>Total Dramarama</title>
-    <desc>Chicken pox sweeps through the school!</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485373999_2_20231018T143805682Z_24.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261225223837 +0000" stop="20261225225044 +0000">
     <title>Total Dramarama</title>
     <desc>A piñata comes to life on Cinco de Mayo.</desc>
@@ -18447,6 +18316,26 @@
     <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
+<programme channel="GBBC430000128" start="20261226092739 +0000" stop="20261226093711 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261226093711 +0000" stop="20261226094642 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261226094642 +0000" stop="20261226095621 +0000">
+    <title>Grizzy And The Lemmings</title>
+    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261226095621 +0000" stop="20261226102232 +0000">
+    <title>Totally Spies</title>
+    <desc>The Spies must stop a pungent horde of living durians on the rampage.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382657810_0_20251127T085636247Z_41_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
 <programme channel="GBBC900007Q5" start="20261225211903 +0000" stop="20261225230000 +0000">
     <title>CONTRACT TO KILL</title>
     <desc>A CIA agent has to stop Islamic terrorists from teaming up with Mexican cartels to smuggle weapons of mass destruction into the U.S.</desc>
@@ -18481,6 +18370,11 @@
     <title>Panhandle</title>
     <desc>(1948) Western starring Rod Cameron. A former Texas marshal is determined to prove a powerful casino owner is behind his brother's murder.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
+  </programme>
+<programme channel="GBBC900007Q5" start="20261226095237 +0000" stop="20261226112346 +0000">
+    <title>Lone Rider</title>
+    <desc>(2008) Gutsy western starring Lou Diamond Phillips. A decorated soldier returning home after the American Civil War finds that an evil land owner has taken over the town.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2421519054_0_20261202T163350534Z_115_imageprocessorclient-tvplus-linear-8768d9877-2shxm.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261225215456 +0000" stop="20261225233030 +0000">
     <title>The Christmas House 2: Deck Those Halls</title>
@@ -18986,26 +18880,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ea9f5895-31d8-421b-a120-aee090aea471/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261225213000 +0000" stop="20261225220000 +0000">
-    <title lang="en">Japan in Focus</title>
-    <desc lang="en">Yonaguni is a small Japanese island near Taiwan. Amid growing tensions with China, its only medical clinic struggles to survive. We follow the director's tireless fight to defend this bastion of life.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/01211ece-f4f7-474d-999d-034076b493cd/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261225220000 +0000" stop="20261225221000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a6c8e2fc-ccb4-44e1-96b9-6ded8f27fbc9/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261225221000 +0000" stop="20261225222300 +0000">
-    <title lang="en">Biz Stream Special Edition</title>
-    <desc lang="en">Visionary Eye Tech: This episode features technology that turns smartphones into professional-grade eye exam equipment and vision-enhancing glasses designed for people with visual impairments.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d5abef27-3cd1-43fa-a762-5b1fb0b640d7/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261225222300 +0000" stop="20261225223000 +0000">
-    <title lang="en">Hit the Road</title>
-    <desc lang="en">To truly enjoy Gunma, travel by car is key. We start from Takasaki, where the bullet train stops, and make our way to Kusatsu hot springs, with world Heritage sites and local food along the way.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c2b5211a-ec99-32f2-a65f-fe8a4841f7d8/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261225223000 +0000" stop="20261225230000 +0000">
     <title lang="en">Asia Insight</title>
@@ -22237,14 +22111,6 @@
     <desc lang="en">Japan's convenience stores stock more than just food. Some sell clothes or provide administrative services. Others even use avatars and robots alongside human employees. We look at Japan's 'konbini.'</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9f21e2d3-392a-4402-a3b0-8510ea512bbb/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261225210000 +0000" stop="20261225220000 +0000">
-    <title lang="en">New: Priodas Pum Mil Dolig</title>
-    <desc lang="en">Mae Llinos a Chris o Lanelli yn cael priodas aeafol a dirgelwch i'w ddatrys! Llinos and Chris from Llanelli get a winter wedding, as well as a mystery to solve!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fbaa0786-f829-4914-a784-6532378fd031/cover"/>
-    <premiere/>
-    <episode-num system="xmltv_ns">5.0.0</episode-num>
-    <episode-num system="onscreen">S6E1</episode-num>
-  </programme>
 <programme channel="S4C.uk" start="20261225220000 +0000" stop="20261225230500 +0000">
     <title lang="en">Dai ar y Piste</title>
     <desc lang="en">Cyfle arall i weld y diweddar Dai Jones yn mentro i ddysgu sgio gyda Wil Yr Hafod ar lethrau Courmayeur. The late Dai Jones and Wil yr Hafod visit the ski slopes of Courmayeur in Italy.</desc>
@@ -24482,11 +24348,6 @@
     <desc lang="en">Cyfle i weld Bronwen yn llwyfannu ei thaith 'Yr Ystafell Fyw' ar lwyfan Canolfan y Celfyddydau Pontardawe. We see Bronwen staging her 'Living Room' tour onstage of Pontardawe Arts Centre.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d4ba13d3-e513-4d66-b1a5-e8c36b13f1e4/cover"/>
   </programme>
-<programme channel="STVCentral.uk" start="20261225211000 +0000" stop="20261225221000 +0000">
-    <title lang="en">Romesh Ranganathan's Christmas Parents' Evening</title>
-    <desc lang="en">Romesh hosts a special where celebrity guests team up with their families for a festive round of embarrassing stories, unfair expectations and serious quizzing. Actor Joe Thomas is joined by his mum Katharine, broadcaster Zoe Ball teams up with her son Woody, and singer Jamelia is alongside her daughter Tiani. Plus, Romesh's mum Shanthi is on hand to keep him in check with a few brutal and inappropriate remarks</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/3211a174-ca30-5d3f-9a9e-ca65a5ed0133.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261225221000 +0000" stop="20261225230500 +0000">
     <title lang="en">It'll Be Alright on the Night</title>
     <desc lang="en">Tom Allen presents a compilation of clangers, featuring Ryan Gosling, Stephen Fry, Damian Lewis, Alison Hammond, Alan Titchmarsh, Amanda Holden and more. Unscripted moments include an alpaca using the This Morning studio floor as a toilet</desc>
@@ -25222,16 +25083,6 @@
     <title lang="en">The Chase: The Bloopers</title>
     <desc lang="en">Bradley Walsh presents a compilation of mistakes, outtakes and laughs from the quiz show, featuring regular experts Paul 'the Sinnerman' Sinha, Jenny 'the Vixen' Ryan, Anne 'the Governess' Hegerty, Shaun 'the Dark Destroyer' Wallace, Mark 'the Beast' Labbett and Darragh 'the Menace' Ennis</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/c64ef940-7916-515e-8f89-196ad34ce140.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261225210000 +0000" stop="20261225220000 +0000">
-    <title lang="en">The Com: Online, Sadistic And Deadly</title>
-    <desc lang="en">An urgent investigation into The Com, an online network targeting vulnerable children into shocking acts of self-harm and violence.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4a755cb4-f541-4ba1-9d05-902f87b97763/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261225220000 +0000" stop="20261225223000 +0000">
-    <title lang="en">The Wrap</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b4df2952-00f4-41ce-b8bf-d6c5966d01ec/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261225223000 +0000" stop="20261225230000 +0000">
     <title lang="en">The Wrap</title>
@@ -26688,16 +26539,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e064023d-596a-46fe-8ece-b0889b3843ad/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261225213000 +0000" stop="20261225220000 +0000">
-    <title lang="en">God Saw That It Was Good</title>
-    <desc lang="en">Life - Travelling through the playful, epic, and tragic story of the emergence of life on Earth.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/341b6165-5587-4f7f-ba58-51f3d6d1c609/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261225220000 +0000" stop="20261225223000 +0000">
-    <title lang="en">Joseph Prince</title>
-    <desc lang="en">Paster Joseph Prince from New Creation Church in Singapore. Join him as he teaches about pure unadulterated grace, desiring to see people blessed by the Lord.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4832a95c-ae29-4ea5-94aa-c33082fdd5d9/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261225223000 +0000" stop="20261225233000 +0000">
     <title lang="en">Gaithers: The Greatest Gift of All</title>
     <desc lang="en">Homecoming Friends join Bill and Gloria in this nostalgia-filled video journey.</desc>
@@ -28132,13 +27973,6 @@
     <title lang="en">Guy Stein Gospel Show</title>
     <desc lang="en">Join Guy Stein as he empowers viewers to live a life healed, sealed, saved, transformed, and empowered by encountering the power of the Gospel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d2d53503-e00f-4290-8d12-8501047e84bc/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261225210000 +0000" stop="20261225220000 +0000">
-    <title lang="en">Murder UK</title>
-    <desc lang="en">After 18 years with his childhood sweetheart, Wayne Coventry from the UK seeks love. But his toxic relationship blinds him to dangers until it's too late. S1, Ep1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/09b7c472-1f74-428c-a965-21e856dd8740/cover"/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261225220000 +0000" stop="20261225230000 +0000">
     <title lang="en">Murder UK</title>
