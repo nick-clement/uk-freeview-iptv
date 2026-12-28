@@ -1109,18 +1109,6 @@
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
-<programme channel="BBCNews.uk" start="20261228000000 +0000" stop="20261228003000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/77df1c9a-d4ac-4692-9b5d-7eedf9d4c2b3/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261228003000 +0000" stop="20261228010000 +0000">
-    <title lang="en">Review 2026: The Biggest Stories</title>
-    <desc lang="en">1/4. BBC News looks back at some of the biggest stories of the year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6a662d32-10f0-4db9-a8ae-75d0d7880117/cover"/>
-    <episode-num system="xmltv_ns">2025.0.0</episode-num>
-    <episode-num system="onscreen">S2026E1</episode-num>
-  </programme>
 <programme channel="BBCNews.uk" start="20261228010000 +0000" stop="20261228013000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
@@ -7221,20 +7209,6 @@
     <title lang="en">This is BBC Scotland</title>
     <desc lang="en">Highlights from the BBC Scotland channel.</desc>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261228000500 +0000" stop="20261228003500 +0000">
-    <title lang="en">Two Pints of Lager and a Packet of Crisps</title>
-    <desc lang="en">7/10. Janet and Donna compete for a job managing the pub. Louise buys a car with her mother's legacy. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/65748823-3e7d-4482-89aa-28b5cddee0b6/cover"/>
-    <episode-num system="xmltv_ns">5.6.0</episode-num>
-    <episode-num system="onscreen">S6E7</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261228003500 +0000" stop="20261228010500 +0000">
-    <title lang="en">Two Pints of Lager and a Packet of Crisps</title>
-    <desc lang="en">8/10. Janet starts her job as manager of The Archer and gives the pub a World War Two theme to appeal to the grey pound. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3b87b09e-c2e2-4b82-8fe4-0514a29bb54d/cover"/>
-    <episode-num system="xmltv_ns">5.7.0</episode-num>
-    <episode-num system="onscreen">S6E8</episode-num>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261228010500 +0000" stop="20261228013000 +0000">
     <title lang="en">Two Pints of Lager and a Packet of Crisps</title>
     <desc lang="en">9/10. Janet tries desperately to find a way of keeping the pub open. Louise is feeling unwell, and Kelly thinks she recognises the symptoms. Contains adult humour.</desc>
@@ -7941,11 +7915,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/e02b628c-d863-4aa9-965d-8a42082093b2/cover"/>
     <episode-num system="xmltv_ns">1.2.0</episode-num>
     <episode-num system="onscreen">S2E3</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261227233000 +0000" stop="20261228003000 +0000">
-    <title lang="en">Uncanny: The Christmas Casebook with Lenny Henry</title>
-    <desc lang="en">Danny Robins invites Sir Lenny Henry to explore some real-life paranormal encounters.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/da54ad51-245f-4486-8556-a7f77af7a6d7/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261228003000 +0000" stop="20261228023000 +0000">
     <title lang="en">The Elephant Man</title>
@@ -8823,11 +8792,6 @@
     <desc lang="en">Two unlikely partners in a bounty-hunting scam join forces in a new venture. Contains some violence and some upsetting scenes. [1968]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/265e34e7-2f1d-49af-a2ce-c9ee5e555644/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261227233000 +0000" stop="20261228003000 +0000">
-    <title lang="en">Uncanny: The Christmas Casebook with Lenny Henry</title>
-    <desc lang="en">Danny Robins invites Sir Lenny Henry to explore some real-life paranormal encounters.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/da54ad51-245f-4486-8556-a7f77af7a6d7/cover"/>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261228003000 +0000" stop="20261228023000 +0000">
     <title lang="en">The Elephant Man</title>
     <desc lang="en">An ambitious surgeon encounters a disfigured sideshow freak and takes him under his wing. Contains some scenes which some viewers may find upsetting. [1980]</desc>
@@ -9703,13 +9667,6 @@
     <title lang="en">The Good, the Bad and the Ugly</title>
     <desc lang="en">Two unlikely partners in a bounty-hunting scam join forces in a new venture. Contains some violence and some upsetting scenes. [1968]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/265e34e7-2f1d-49af-a2ce-c9ee5e555644/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261228000000 +0000" stop="20261228010000 +0000">
-    <title lang="en">The UnXplained:...</title>
-    <desc lang="en">...Mysteries of the Universe. Are We Alone?: Discover unidentified objects witnessed by military pilots and a potential alien home in the darkness of space. (S1, ep 1)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2a3d14e3-3873-35d6-9848-4d9fc0f8f3d1/cover"/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261228010000 +0000" stop="20261228020000 +0000">
     <title lang="en">The UnXplained: of the Universe</title>
@@ -11178,16 +11135,6 @@
     <desc lang="en">Under The Rock (San Francisco): Despite its reputation as a hippy haven, this city houses one of the biggest military defense installations in the US. Don Wildman investigates. (S3, ep 9)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b4174fbc-42e9-4544-b8d4-0a5365c78216/cover"/>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261228000000 +0000" stop="20261228003000 +0000">
-    <title lang="en">The Circuit</title>
-    <desc lang="en">Emily meets artificial intelligence pioneer Fei-Fei Li to discuss her innovations in the field, her $1 billion startup World Labs and why she thinks the future of AI lies beyond chatbots. S5, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/afb34825-dfc0-4fe9-a9b7-0ba77e9a0c04/cover"/>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261228003000 +0000" stop="20261228010000 +0000">
-    <title lang="en">Best of Bloomberg Women, Money &amp; Power Event 2026</title>
-    <desc lang="en">Bloomberg's Women, Money and Power returns to London for a third year, bringing together some of the most influential female leaders in business and finance.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4e116ccb-d77f-46d0-b633-1446aac08ba8/cover"/>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261228010000 +0000" stop="20261228013000 +0000">
     <title lang="en">The Mishal Husain Show</title>
     <desc lang="en">Mishal Husain, one of Britain's best interviewers, brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons.</desc>
@@ -12323,9 +12270,6 @@
     <title lang="en">Bloomberg The Asia Trade</title>
     <desc lang="en">Live from Tokyo and Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/520197ce-9a98-4672-a7ad-430cfb6a5cea/cover"/>
-  </programme>
-<programme channel="CBBC.uk" start="20261227185800 +0000" stop="20261228005800 +0000">
-    <title lang="en">.programmes start at 7.00am</title>
   </programme>
 <programme channel="CBBC.uk" start="20261228005800 +0000" stop="20261228052959 +0000">
     <title lang="en">.programmes start at 7.00am</title>
@@ -14572,9 +14516,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20270103185800 +0000" stop="20270104005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261227185800 +0000" stop="20261228005800 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
 <programme channel="CBeebies.uk" start="20261228005800 +0000" stop="20261228052959 +0000">
     <title lang="en">..programmes start at 6.00am</title>
@@ -18111,21 +18052,6 @@
 <programme channel="CBeebies.uk" start="20270103185800 +0000" stop="20270104005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261228000151 +0000" stop="20261228002751 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2422782730_1_20261203T065948403Z_69_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261228002751 +0000" stop="20261228005404 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426894506_2_20261204T152448676Z_24_imageprocessorclient-tvplus-linear-8768d9877-g6w9b.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261228005404 +0000" stop="20261228012017 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426864304_2_20261204T152448676Z_54_imageprocessorclient-tvplus-linear-8768d9877-g6w9b.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261228012017 +0000" stop="20261228014630 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -18361,10 +18287,15 @@
     <desc>Cute kittens threaten to destroy WOOHP World and Alex's heart.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382632084_0_20251127T085645746Z_78_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261227225803 +0000" stop="20261228005420 +0000">
-    <title>The Duel</title>
-    <desc>(2016) Contemporary western starring Woody Harrelson and Liam Hemsworth. A Texas Ranger investigates murders in a mysterious frontier town, only to clash with its sinister leader.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426077617_3_20261204T093156475Z_83_imageprocessorclient-tvplus-linear-8768d9877-pcz7t.jpeg"/>
+<programme channel="GBBC430000128" start="20261228113731 +0000" stop="20261228120342 +0000">
+    <title>Totally Spies</title>
+    <desc>Who's worse? Supervillains or their minions? The Spies soon find out.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382649936_0_20251127T085639262Z_88_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
+  </programme>
+<programme channel="GBBC430000128" start="20261228120342 +0000" stop="20261228122955 +0000">
+    <title>Totally Spies</title>
+    <desc>Clover wants to impress Zerlina but can't stop her training from going haywire!</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382566247_0_20251127T085646747Z_80_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
 <programme channel="GBBC900007Q5" start="20261228005420 +0000" stop="20261228023458 +0000">
     <title>Eliminators</title>
@@ -18396,10 +18327,10 @@
     <desc>(1946) Western with Randolph Scott, Edgar Buchanan and Lloyd Bridges. As tensions build between unruly cattlemen and determined homesteaders in post-Civil War Kansas, can one man keep the peace?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1013295154_0_20250627T181424671Z_83_imageprocessorclient-tvplus-linear-5db7c6bc99-lcsnd.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261227233044 +0000" stop="20261228010331 +0000">
-    <title>Christmas Sail</title>
-    <desc>(2021) Festive drama with Katee Sackhoff, Terry O'Quinn and Patrick Sabongui. Will it be smooth sailing for Liz as she tries to salvage family ties and rekindle the magic of a Portside Christmas?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
+<programme channel="GBBC900007Q5" start="20261228112320 +0000" stop="20261228125717 +0000">
+    <title>Killer Night Shift</title>
+    <desc>(2018) Thriller with Ashleigh Dorrell. Amy begins her first night shift at a hotel. But this is a place with a dark past, and sometimes history repeats itself... Will she survive the graveyard shift?</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2477050692_0_20261223T144734344Z_38_imageprocessorclient-tvplus-linear-7955546f8d-gsd49.jpeg"/>
   </programme>
 <programme channel="GBBC900008L9" start="20261228010331 +0000" stop="20261228023752 +0000">
     <title>Good Morning Christmas!</title>
@@ -18436,10 +18367,10 @@
     <desc>(2018) Heartwarming holiday romance with Kaitlyn Leeb. A celebrity chef and a restaurateur cook up a holiday dalliance, but will their love simmer to perfection or boil over before New Year's Eve?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2471474216_0_20261221T140137214Z_48_imageprocessorclient-tvplus-linear-7955546f8d-w244c.jpeg"/>
   </programme>
-<programme channel="GBNews.uk" start="20261228000000 +0000" stop="20261228010000 +0000">
-    <title lang="en">Farage Christmas Special</title>
-    <desc lang="en">Sit back and join Nigel and his special guests for a joyful and triumphant hour-long special.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/000085f7-3b36-414c-ab7e-f64b2fec534a/cover"/>
+<programme channel="GBBC900008L9" start="20261228120404 +0000" stop="20261228133826 +0000">
+    <title>A Joyous Christmas</title>
+    <desc>A successful motivational speaker learns the true meaning of Christmas when she returns to her hometown and is rescued from a near fatal accident by a handsome stranger. Stars Natalie Knepp. (2017)</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_509952577_0_20241031T002416297Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-7hdtf.jpeg"/>
   </programme>
 <programme channel="GBNews.uk" start="20261228010000 +0000" stop="20261228030000 +0000">
     <title lang="en">Free Speech Nation</title>
@@ -18905,26 +18836,6 @@
     <title lang="en">Alex Armstrong Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Alex Armstrong.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/89f9c07a-18ba-41b0-ad25-459ddaf3dd8e/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261228002500 +0000" stop="20261228003000 +0000">
-    <title lang="en">Design Museum Japan</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5ba5942d-60b7-3a24-86e7-016b7a76c875/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261228003000 +0000" stop="20261228010000 +0000">
-    <title lang="en">The Factory Wonders</title>
-    <desc lang="en">A selection of acclaimed programmes from NHK's domestic channels dubbed into English.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/01110465-d903-4d0c-a203-560e58a956b8/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261228010000 +0000" stop="20261228011000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/606ad16f-bed3-4b78-a0cb-d80186b1639b/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261228011000 +0000" stop="20261228011500 +0000">
-    <title lang="en">The Seasons of Yamato</title>
-    <desc lang="en">A series of poetic videos by Koichi Hozan, a videographer living in Nara, in collaboration with pianist Mine Kawakami - for which she plays exclusive pieces - helps you experience each season.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5e553c8d-07d6-31ab-a792-feb96db3e191/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261228011500 +0000" stop="20261228013000 +0000">
     <title lang="en">Bosai: Science That Can Save Your Life</title>
@@ -22051,10 +21962,6 @@
     <desc lang="en">A unique walking-eye view of cities around the globe! Chat to the locals and enjoy encounters that only strolling the streets can bring.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d40827e0-833f-4640-8a0e-48730c051a85/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261228000500 +0000" stop="20261228010500 +0000">
-    <title lang="en">Teleshopping</title>
-    <desc lang="en">Home Shopping.</desc>
-  </programme>
 <programme channel="S4C.uk" start="20261228010500 +0000" stop="20261228060000 +0000">
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
@@ -25061,11 +24968,6 @@
     <title lang="en">Unforgotten</title>
     <desc lang="en">When the remains of a teenager are discovered in a crawlspace in Ladbroke Grove, west London, DCI Jess James and DI Sunny Khan open a new case, though Sunny has a secret of his own to keep. Return of the crime drama, starring Sanjeev Bhaskar and Sinéad Keenan, with Sophie Rundle, Julian Rhind-Tutt and Susan Hampshire</desc>
   </programme>
-<programme channel="SkyNews.uk" start="20261228000000 +0000" stop="20261228010000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bb86dee5-5d25-4f35-8aaf-83f21ede2faf/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261228010000 +0000" stop="20261228020000 +0000">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
@@ -26506,11 +26408,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/33b219cb-9fc8-4cc8-8edc-52c5fc3e20d2/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261228000000 +0000" stop="20261228010000 +0000">
-    <title lang="en">Church Without Walls</title>
-    <desc lang="en">Arabic language teaching and worship.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/637860c3-cb52-4723-ad54-785ba44cb5e5/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261228010000 +0000" stop="20261228013000 +0000">
     <title lang="en">TBN UK Music</title>
     <desc lang="en">Enjoy Praise and Worship songs from around the world.</desc>
@@ -27930,13 +27827,6 @@
     <title lang="en">Voice of Healing</title>
     <desc lang="en">Gery Malanda invites us to open every part of our lives to God's transforming power.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/de14abbb-9d84-4f0a-bee8-244197831354/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261228000000 +0000" stop="20261228010000 +0000">
-    <title lang="en">Murder UK</title>
-    <desc lang="en">At 15, James Fairweather, obsessed with murder, turned fantasies into reality. He killed two random strangers in Colchester before police stopped his terrifying spree. S3, Ep6</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9b7d99d8-319c-4399-ac81-7aba96ddfd4d/cover"/>
-    <episode-num system="xmltv_ns">2.5.0</episode-num>
-    <episode-num system="onscreen">S3E6</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261228010000 +0000" stop="20261228020000 +0000">
     <title lang="en">Murder UK</title>
