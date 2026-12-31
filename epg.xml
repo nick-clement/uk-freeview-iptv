@@ -104,11 +104,6 @@
     <display-name>Great! Christmas</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900008L9_20260901T102329SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261230230000 +0000" stop="20261231000000 +0000">
-    <title lang="en">Rona: Dileab Chlann Eardsaidh Raghnaill</title>
-    <desc lang="en">Music documentary charting the life of one of Gaeldom's great characters - the revered singer, piper, storyteller and teacher Rona Lightfoot.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fa8fec7b-94c6-4ae1-a5bb-76f4a09b3ea8/cover"/>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261231000000 +0000" stop="20261231060000 +0000">
     <title lang="en">Alba Today</title>
     <desc lang="en">Sealladh ùr bho Alba. A new view from Scotland.</desc>
@@ -756,11 +751,6 @@
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261230230000 +0000" stop="20261230235000 +0000">
-    <title lang="en">Harold Macmillan - Reflections</title>
-    <desc lang="en">Harold Macmillan, UK prime minister from 1957 to 1963, talks to Ludovic Kennedy about his childhood and his life in publishing and politics. First broadcast in 1983.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/82001a35-986c-48b6-b67f-62696b47155a/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261230235000 +0000" stop="20261231012000 +0000">
     <title lang="en">Hattie</title>
     <desc lang="en">How actress Hattie Jacques's home life was blown apart by a secret sexual liaison. Contains some strong language and some scenes of a sexual nature.</desc>
@@ -1261,18 +1251,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/83c61a98-47a7-4815-8cbf-da90659a717c/cover"/>
     <episode-num system="xmltv_ns">6.0.0</episode-num>
     <episode-num system="onscreen">S7E1</episode-num>
-  </programme>
-<programme channel="BBCNews.uk" start="20261230230000 +0000" stop="20261230233000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d4507aee-5822-4aa8-83bc-5ce336a58823/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261230233000 +0000" stop="20261231000000 +0000">
-    <title lang="en">Review 2026: The Biggest Stories</title>
-    <desc lang="en">1/4. BBC News looks back at some of the biggest stories of the year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6a662d32-10f0-4db9-a8ae-75d0d7880117/cover"/>
-    <episode-num system="xmltv_ns">2025.0.0</episode-num>
-    <episode-num system="onscreen">S2026E1</episode-num>
   </programme>
 <programme channel="BBCNews.uk" start="20261231000000 +0000" stop="20261231003000 +0000">
     <title lang="en">BBC News</title>
@@ -6946,11 +6924,6 @@
     <desc lang="en">Highlights from nine midweek Premier League games, featuring three London derbies as Arsenal take on Brentford, Chelsea visit Crystal Palace, and Fulham face Spurs.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b8b5cd11-2041-401e-ab59-96ea5e767bfd/cover"/>
   </programme>
-<programme channel="BBCParliament.uk" start="20261230180000 +0000" stop="20261231000000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7021fa72-f0a9-4a5f-80f1-dabc23c3ed6f/cover"/>
-  </programme>
 <programme channel="BBCParliament.uk" start="20261231000000 +0000" stop="20261231060000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">BBC Parliament joins the BBC's rolling news channel.</desc>
@@ -7140,48 +7113,6 @@
     <title lang="en">House of Lords</title>
     <desc lang="en">Business in the House of Lords on Wednesday 6 January.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cb5996c7-0f35-45b1-be02-5922b86d2ea5/cover"/>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261230230000 +0000" stop="20261230231000 +0000">
-    <title lang="en">Loch nam Madadh/Wolf Bay</title>
-    <desc lang="en">1/6. Angus's return home to Uist becomes a nightmare as he encounters his ex. And a dead body. Contains very strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aa457ec8-0330-4273-8ec2-c0f292981318/cover"/>
-    <episode-num system="xmltv_ns">2025.0.0</episode-num>
-    <episode-num system="onscreen">S2026E1</episode-num>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261230231000 +0000" stop="20261230232000 +0000">
-    <title lang="en">Loch nam Madadh/Wolf Bay</title>
-    <desc lang="en">2/6. Angus and Màiri search the eerie car deck for the dog they believe killed Effie. Contains very strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c4b3db6-c3cc-4b81-8de9-13d0017de53c/cover"/>
-    <episode-num system="xmltv_ns">2025.1.0</episode-num>
-    <episode-num system="onscreen">S2026E2</episode-num>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261230232000 +0000" stop="20261230233000 +0000">
-    <title lang="en">Loch nam Madadh/Wolf Bay</title>
-    <desc lang="en">3/6. Trapped in a toilet cubicle together, Angus and Màiri have a terrifying encounter. Contains some strong language and some violent scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6652fdb2-c2a7-4375-ae8f-e31abb7ce617/cover"/>
-    <episode-num system="xmltv_ns">2025.2.0</episode-num>
-    <episode-num system="onscreen">S2026E3</episode-num>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261230233000 +0000" stop="20261230234000 +0000">
-    <title lang="en">Loch nam Madadh/Wolf Bay</title>
-    <desc lang="en">4/6. While the passengers stay safe, Angus's list of suspects gets alarmingly short. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f409592b-f52d-47f8-a63b-09c1772f2a40/cover"/>
-    <episode-num system="xmltv_ns">2025.3.0</episode-num>
-    <episode-num system="onscreen">S2026E4</episode-num>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261230234000 +0000" stop="20261230235000 +0000">
-    <title lang="en">Loch nam Madadh/Wolf Bay</title>
-    <desc lang="en">5/6. The beast's identity is revealed, forcing Angus to face his own family's legacy. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/78cb50a2-0353-407a-8e94-4602c53d876c/cover"/>
-    <episode-num system="xmltv_ns">2025.4.0</episode-num>
-    <episode-num system="onscreen">S2026E5</episode-num>
-  </programme>
-<programme channel="BBCScotland.uk" start="20261230235000 +0000" stop="20261231000000 +0000">
-    <title lang="en">Loch nam Madadh/Wolf Bay</title>
-    <desc lang="en">6/6. With one silver shot, Angus and Màiri must stop the beast and save the ferry. Contains some strong language and some violent scenes.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/096fe1b2-14f5-467b-8b76-ece2f35eaa61/cover"/>
-    <episode-num system="xmltv_ns">2025.5.0</episode-num>
-    <episode-num system="onscreen">S2026E6</episode-num>
   </programme>
 <programme channel="BBCScotland.uk" start="20261231000000 +0000" stop="20261231060000 +0000">
     <title lang="en">This is BBC Scotland</title>
@@ -7643,20 +7574,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/27f24175-0d3d-4100-9ebd-ab9d50f465f3/cover"/>
     <episode-num system="xmltv_ns">9.5.0</episode-num>
     <episode-num system="onscreen">S10E6</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261230224000 +0000" stop="20261230231000 +0000">
-    <title lang="en">Mrs Brown's Boys: New Year Special 2017</title>
-    <desc lang="en">2/2. Agnes and Winnie sign up to a neighbourhood watch scheme after a crime wave hits Finglas. Contains some strong language and adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ac2e4c6c-5b76-4b69-ae60-a90ad1374f99/cover"/>
-    <episode-num system="xmltv_ns">2016.1.0</episode-num>
-    <episode-num system="onscreen">S2017E2</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261230231000 +0000" stop="20261230234500 +0000">
-    <title lang="en">Mrs Brown's Boys: New Year Special 2019</title>
-    <desc lang="en">2/2. Winnie worries at the news that her old friend Peggy Piper is getting out of prison. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/78548b1b-42ab-4139-9cc6-cafa9ae98076/cover"/>
-    <episode-num system="xmltv_ns">2018.1.0</episode-num>
-    <episode-num system="onscreen">S2019E2</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261230234500 +0000" stop="20261231001500 +0000">
     <title lang="en">Mrs Brown's Boys: New Year Special 2020</title>
@@ -8303,11 +8220,6 @@
     <title lang="en">Robin Hood (2010)</title>
     <desc lang="en">Period film action adventure. A dying knight's request takes crusader Robin Longstride from France to the village of Nottingham, via the royal court, and fresh conflicts. [2010]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/73f9d521-3812-4913-907c-41e5f90fff0c/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261230220000 +0000" stop="20261230235500 +0000">
-    <title lang="en">Maria</title>
-    <desc lang="en">The tumultuous story of the life of the world's greatest opera diva, Maria Callas. Contains some strong language. [2024]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0ad1a341-2b6e-4d0b-b20a-16d7f2eb492d/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261230235500 +0000" stop="20261231021500 +0000">
     <title lang="en">Respect</title>
@@ -9316,11 +9228,6 @@
     <desc lang="en">A con in the sun. Victims of a £28 million fraud call on detectives to investigate. Contains some strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/09e89c16-38a8-43e5-86da-0769d497ee47/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261230220000 +0000" stop="20261230235500 +0000">
-    <title lang="en">Maria</title>
-    <desc lang="en">The tumultuous story of the life of the world's greatest opera diva, Maria Callas. Contains some strong language. [2024]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0ad1a341-2b6e-4d0b-b20a-16d7f2eb492d/cover"/>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261230235500 +0000" stop="20261231021500 +0000">
     <title lang="en">Respect</title>
     <desc lang="en">A biographical drama about the life and rise to fame of American soul singer Aretha Franklin. Contains some strong language and some upsetting scenes. [2021]</desc>
@@ -10327,13 +10234,6 @@
     <title lang="en">The Sunshine Swindler</title>
     <desc lang="en">A con in the sun. Victims of a £28 million fraud call on detectives to investigate. Contains some strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/09e89c16-38a8-43e5-86da-0769d497ee47/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261230230000 +0000" stop="20261231000000 +0000">
-    <title lang="en">Junk &amp; Disorderly:...</title>
-    <desc lang="en">...Henry's Wreck-trospective. The Oakley Wreck-Trospective: Dive headfirst into the archives to celebrate the very best bits from the hit series Junk &amp; Disorderly. (S1, ep 9)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bb604ce7-a166-4210-9bc2-4079b0b67d1c/cover"/>
-    <episode-num system="xmltv_ns">0.8.0</episode-num>
-    <episode-num system="onscreen">S1E9</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261231000000 +0000" stop="20261231010000 +0000">
     <title lang="en">The UnBelievable With Dan Aykroyd</title>
@@ -11863,16 +11763,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/aebd5bf5-da3e-35ad-b731-5108787d43e7/cover"/>
     <episode-num system="xmltv_ns">2.4.0</episode-num>
     <episode-num system="onscreen">S3E5</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261230230000 +0000" stop="20261230233000 +0000">
-    <title lang="en">How Larry Ellison Built His Empire</title>
-    <desc lang="en">Expanding from database software into AI and media, Larry Ellison is placing his biggest bets yet. Bloomberg Originals explores what drives the 82-year-old tech billionaire.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3c8ade07-2fd6-4a06-bcd2-7fb2654c139a/cover"/>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261230233000 +0000" stop="20261231000000 +0000">
-    <title lang="en">Bloomberg Screentime</title>
-    <desc lang="en">Bloomberg Screentime brings together Hollywood's biggest names to explore how streaming, creators, consolidation and AI are reshaping the entertainment industry.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aa051c25-9076-4e99-a186-84f8605c5ed2/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261231000000 +0000" stop="20261231003000 +0000">
     <title lang="en">Businessweek Convenes: A Frank...</title>
@@ -18633,30 +18523,6 @@
 <programme channel="CBeebies.uk" start="20270106185800 +0000" stop="20270107005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261230230707 +0000" stop="20261230231930 +0000">
-    <title>Total Dramarama</title>
-    <desc>Izzy believes that Chef wants her to "Rise to the Challenge" of destroying the daycare with art!</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255697369_0_20261005T073847038Z_138_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261230231930 +0000" stop="20261230233153 +0000">
-    <title>Total Dramarama</title>
-    <desc>After believing he's turned Chef to stone Duncan sets his sights on ultimate chaos!</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255703630_0_20261005T073847038Z_125_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261230233153 +0000" stop="20261230234416 +0000">
-    <title>Total Dramarama</title>
-    <desc>The kids accidentally destroy Chef's decorated Christmas tree!</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255733439_1_20261005T073847102Z_40_imageprocessorclient-tvplus-linear-b5879c6c6-5w9tj.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261230234416 +0000" stop="20261230235640 +0000">
-    <title>Total Dramarama</title>
-    <desc>The kids accidentally destroy Chef's decorated Christmas tree.</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255753816_0_20261005T073847038Z_92_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261230235640 +0000" stop="20261231002242 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -19839,12 +19705,6 @@
     <category>KIDS</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_846771695_0_20250430T233616442Z_116_imageprocessorclient-tvplus-linear-6fb5b47f79-chdnh.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261230211059 +0000" stop="20261230231302 +0000">
-    <title>Last Knights</title>
-    <desc>(2015) Action adventure with Clive Owen and Morgan Freeman. A medieval warrior emerges from exile to seek vengeance for his noble master, igniting a battle that will decide the fate of the kingdom.</desc>
-    <category>Action</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2418461591_1_20261201T141757120Z_104_imageprocessorclient-tvplus-linear-8768d9877-746x2.jpeg"/>
-  </programme>
 <programme channel="GBBC900007Q5" start="20261230231302 +0000" stop="20261231010901 +0000">
     <title>No Man's Land</title>
     <desc>(2020) Modern western with Jake Allyn and Andie MacDowell. After accidentally killing a Mexican boy close to the border, can a Texas rancher's son find redemption in the land he was taught to hate?</desc>
@@ -20035,12 +19895,6 @@
     <category>Action</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485348048_2_20231018T125756228Z_112.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261230212235 +0000" stop="20261230231950 +0000">
-    <title>Rekindling Christmas</title>
-    <desc>(2020) Feel-good romance with Ashley Atwood and Michael Patrick Lane. An NFL player returns to win back his college sweetheart. But he'll need more than a little festive magic to achieve his goal...</desc>
-    <category>Entertainment</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2477093996_1_20261223T144734594Z_38_imageprocessorclient-tvplus-linear-7955546f8d-lwfpg.jpeg"/>
-  </programme>
 <programme channel="GBBC900008L9" start="20261230231950 +0000" stop="20261231005307 +0000">
     <title>The Christmas Promise</title>
     <desc>(2021) Moving romance starring Torrey DeVitto, Dylan Bruce and Patrick Duffy. Heartbroken after losing her fiancé, can Nicole find a way to rebuild her life and take a second chance on love?</desc>
@@ -20217,11 +20071,6 @@
     <desc>(2020) Romance with Alvina August and Eion Bailey. Baker Molly is charmed by town newcomer Josh and a customer she's only met by phone. But do her suitors have more in common than she thinks?</desc>
     <category>Entertainment</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261230230000 +0000" stop="20261231000000 +0000">
-    <title lang="en">Patrick Christys Tonight Late Edition</title>
-    <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ce4b4b8d-6b7f-4494-bb47-3c402b70ab38/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261231000000 +0000" stop="20261231010000 +0000">
     <title lang="en">Dewbs &amp; Co</title>
@@ -20677,26 +20526,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c234bc61-bd63-4f2c-936f-f8d90d0362c0/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230230000 +0000" stop="20261230231000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/43adf3b0-136e-413d-908e-34a3da4c3399/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230231000 +0000" stop="20261230232500 +0000">
-    <title lang="en">The World Heritage Sites in Japan</title>
-    <desc lang="en">The brilliant white Himeji Castle is a rare example of a wood castle built without a single nail. With solid battle defences and beauty preserved by craftsmen, it's a masterpiece of function and form.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fe048c6e-f4ef-40a0-a840-723d9d006311/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230232500 +0000" stop="20261230233000 +0000">
-    <title lang="en">Japan From Above: Up Close</title>
-    <desc lang="en">This programme takes you on an aerial journey across 21st century Japan. Enjoy the bird's-eye view of unique landscapes as well as intimate portraits of the people who inhabit the archipelago.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b8d40a98-cecf-3ec6-be02-42c8e861fcf3/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230233000 +0000" stop="20261231000000 +0000">
-    <title lang="en">The Garden Way</title>
-    <desc lang="en">Set in a quiet Tokyo neighbourhood, Kyu-Furukawa Gardens pairs Western and Japanese designs, each the work of an expert: one British, the other Japanese.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5ad72834-193f-49cf-9ca7-2200a587c2f8/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261231000000 +0000" stop="20261231001000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -23448,15 +23277,6 @@
     <title lang="en">tiny desk concerts Japan</title>
     <desc lang="en">Kajiura Yuki's Anime Universe Comes to tiny desk. Kajiura Yuki, the composer whose music has captivated audiences around the world, arrives at tiny desk concerts JAPAN. The special guest is LiSA.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/89ced07d-a6c3-4fb8-aae0-a2a0a493f8cd/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261230224500 +0000" stop="20261230235000 +0000">
-    <title lang="en">Bryn Fôn: Yr Hogyn Go Iawn</title>
-    <desc lang="en">Rhaglen ddogfen yn archwilio gyrfa greadigol ac amrywiol y cerddor ac actor Bryn Fôn. A documentary exploring the diverse creative career of musician and actor Bryn Fôn.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2275b6e5-2b98-4745-aa94-7391aa0a0503/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261230235000 +0000" stop="20261231000000 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
-    <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
 <programme channel="S4C.uk" start="20261231000000 +0000" stop="20261231010000 +0000">
     <title lang="en">Teleshopping</title>
@@ -26565,16 +26385,6 @@
     <desc lang="en">Action from the ninth round of fixtures, featuring Gloucester Rugby v Bristol Bears at Kingsholm, Saracens v Bath Rugby at StoneX Stadium, Leicester Tigers v Exeter Chiefs at Mattioli Woods Welford Road, Newcastle Red Bulls v Harlequins at Kingston Park and Northampton Saints v Sale Sharks from DPD Stadium at Franklin's Gardens</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/ac6f7138-af21-5320-895e-f4d725143e01.jpg"/>
   </programme>
-<programme channel="SkyNews.uk" start="20261230230000 +0000" stop="20261230233000 +0000">
-    <title lang="en">The Wrap</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/559a0fcf-cb6a-440b-9f39-4ebef063887f/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261230233000 +0000" stop="20261231000000 +0000">
-    <title lang="en">The Wrap</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/79348dbd-0bd3-450e-8b5f-2f13d497569e/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261231000000 +0000" stop="20261231010000 +0000">
     <title lang="en">Sky News</title>
     <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
@@ -27989,16 +27799,6 @@
     <title lang="en">The Wrap With Anna Botting</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a3ae96c5-6341-41ed-a5e1-b111ba8dbf04/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261230223000 +0000" stop="20261230233000 +0000">
-    <title lang="en">Better Together</title>
-    <desc lang="en">Better Together is TBN's first daily original program made by women for women! We discuss faith, family, friends and so much more-no topic is off limits.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f3d3cabd-756a-4765-9725-f526cb12168a/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261230233000 +0000" stop="20261231000000 +0000">
-    <title lang="en">House on the Rock</title>
-    <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/318786e8-b041-4bbb-9a99-4ae564223247/cover"/>
   </programme>
 <programme channel="TBN.uk" start="20261231000000 +0000" stop="20261231010000 +0000">
     <title lang="en">Takeaways with Kirk Cameron</title>
@@ -29424,11 +29224,6 @@
     <title lang="en">House on the Rock</title>
     <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fec97ed5-6b7a-4ca4-a0b3-42a7ad09ba4a/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261230230000 +0000" stop="20261231000000 +0000">
-    <title lang="en">UK Crime Files: Body In The Cellar</title>
-    <desc lang="en">Defending herself against her husband Robert, Hazel Williams murdered him. The remains weren't discovered for 16 years when new owners moved into their house.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c7b6540-38be-4675-a6f9-976275610d87/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261231000000 +0000" stop="20261231010000 +0000">
     <title lang="en">UK Crime Files: Boarded Barn Murders</title>
