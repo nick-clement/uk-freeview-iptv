@@ -104,11 +104,6 @@
     <display-name>Great! Christmas</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900008L9_20260901T102329SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261230220000 +0000" stop="20261230230000 +0000">
-    <title lang="en">Ar Ceol 2026</title>
-    <desc lang="en">Megan NicGill-Fhaolain le ceòl bho na tachartasan-ciùil as fheàrr an Alba ann an 2026. Megan MacLellan presents highlights from some of Scotland's top music events in 2026.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/168a2fc5-faa4-4ed6-8b8c-f7e3cb25b59f/cover"/>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261230230000 +0000" stop="20261231000000 +0000">
     <title lang="en">Rona: Dileab Chlann Eardsaidh Raghnaill</title>
     <desc lang="en">Music documentary charting the life of one of Gaeldom's great characters - the revered singer, piper, storyteller and teacher Rona Lightfoot.</desc>
@@ -761,11 +756,6 @@
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261230220000 +0000" stop="20261230230000 +0000">
-    <title lang="en">Dad's Army at the BBC</title>
-    <desc lang="en">Toby Jones presents a set of must-see Dad's Army moments from the BBC's archives, including Mainwaring dancing and sparring with Morecambe and Wise and a special tribute to Noel Coward.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0286503a-3f7f-40c6-bf83-fb801dbc847f/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261230230000 +0000" stop="20261230235000 +0000">
     <title lang="en">Harold Macmillan - Reflections</title>
     <desc lang="en">Harold Macmillan, UK prime minister from 1957 to 1963, talks to Ludovic Kennedy about his childhood and his life in publishing and politics. First broadcast in 1983.</desc>
@@ -1271,16 +1261,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/83c61a98-47a7-4815-8cbf-da90659a717c/cover"/>
     <episode-num system="xmltv_ns">6.0.0</episode-num>
     <episode-num system="onscreen">S7E1</episode-num>
-  </programme>
-<programme channel="BBCNews.uk" start="20261230220000 +0000" stop="20261230223000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0a18ca4f-737d-44c3-8040-04c1c5298c69/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261230223000 +0000" stop="20261230230000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c411f390-add8-488b-b98e-1e5b8ee41236/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261230230000 +0000" stop="20261230233000 +0000">
     <title lang="en">BBC News</title>
@@ -3028,16 +3008,6 @@
     <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d74aa84e-ec76-448a-a916-ad19583ed8f5/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261230220000 +0000" stop="20261230222000 +0000">
-    <title lang="en">BBC News and Weather</title>
-    <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/db1b93ea-1a90-423f-ae22-d36d9ec72bf3/cover"/>
-  </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261230222000 +0000" stop="20261230223000 +0000">
-    <title lang="en">BBC London News</title>
-    <desc lang="en">The latest news, sport and weather from London.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/026eb3cb-cd20-46ce-ba9c-719ffd29cc96/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261230223000 +0000" stop="20261231000500 +0000">
     <title lang="en">Match of the Day</title>
     <desc lang="en">All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal's visit to Fulham and Manchester United at home to Sunderland.</desc>
@@ -4019,16 +3989,6 @@
     <desc lang="en">Highlights from nine midweek Premier League games, featuring three London derbies as Arsenal take on Brentford, Chelsea visit Crystal Palace, and Fulham face Spurs.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b8b5cd11-2041-401e-ab59-96ea5e767bfd/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261230220000 +0000" stop="20261230222000 +0000">
-    <title lang="en">BBC News and Weather</title>
-    <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/db1b93ea-1a90-423f-ae22-d36d9ec72bf3/cover"/>
-  </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261230222000 +0000" stop="20261230223000 +0000">
-    <title lang="en">Spotlight</title>
-    <desc lang="en">The latest news, sport, weather and features from the South West of England.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7e8efd6a-bb02-4161-ba80-bcd4144c29ad/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261230223000 +0000" stop="20261231000500 +0000">
     <title lang="en">Match of the Day</title>
     <desc lang="en">All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal's visit to Fulham and Manchester United at home to Sunderland.</desc>
@@ -5009,16 +4969,6 @@
     <title lang="en">Match of the Day</title>
     <desc lang="en">Highlights from nine midweek Premier League games, featuring three London derbies as Arsenal take on Brentford, Chelsea visit Crystal Palace, and Fulham face Spurs.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b8b5cd11-2041-401e-ab59-96ea5e767bfd/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261230220000 +0000" stop="20261230222000 +0000">
-    <title lang="en">BBC News and Weather</title>
-    <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/db1b93ea-1a90-423f-ae22-d36d9ec72bf3/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261230222000 +0000" stop="20261230223000 +0000">
-    <title lang="en">BBC Wales Today</title>
-    <desc lang="en">News and weather from BBC Wales.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a684c34b-44d7-4e7b-8859-31fa83817b53/cover"/>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261230223000 +0000" stop="20261231000500 +0000">
     <title lang="en">Match of the Day</title>
@@ -6014,16 +5964,6 @@
     <title lang="en">Match of the Day</title>
     <desc lang="en">Highlights from nine midweek Premier League games, featuring three London derbies as Arsenal take on Brentford, Chelsea visit Crystal Palace, and Fulham face Spurs.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b8b5cd11-2041-401e-ab59-96ea5e767bfd/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261230220000 +0000" stop="20261230222000 +0000">
-    <title lang="en">BBC News and Weather</title>
-    <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/db1b93ea-1a90-423f-ae22-d36d9ec72bf3/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261230222000 +0000" stop="20261230223000 +0000">
-    <title lang="en">Points West</title>
-    <desc lang="en">The latest news, sport, weather and features from the West of England.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cce8b785-57ef-44c0-822d-7ebf313bbec3/cover"/>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261230223000 +0000" stop="20261231000500 +0000">
     <title lang="en">Match of the Day</title>
@@ -7201,11 +7141,6 @@
     <desc lang="en">Business in the House of Lords on Wednesday 6 January.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cb5996c7-0f35-45b1-be02-5922b86d2ea5/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261230220000 +0000" stop="20261230230000 +0000">
-    <title lang="en">Stuart Mitchell: Live at the Lyceum</title>
-    <desc lang="en">Stuart Mitchell, the man behind millions of online laughs, performs live in Edinburgh. Contains strong language and adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/56760f93-1871-42d5-b604-eb7c3e21801b/cover"/>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261230230000 +0000" stop="20261230231000 +0000">
     <title lang="en">Loch nam Madadh/Wolf Bay</title>
     <desc lang="en">1/6. Angus's return home to Uist becomes a nightmare as he encounters his ex. And a dead body. Contains very strong language.</desc>
@@ -7708,11 +7643,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/27f24175-0d3d-4100-9ebd-ab9d50f465f3/cover"/>
     <episode-num system="xmltv_ns">9.5.0</episode-num>
     <episode-num system="onscreen">S10E6</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261230214000 +0000" stop="20261230224000 +0000">
-    <title lang="en">Top Gear: Polar Challenge</title>
-    <desc lang="en">7/8. The Top Gear team attempt to race from Northern Canada to the North Pole, 450 miles away. Contains language which some may find offensive.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8b3c9f99-470f-4abb-a4b2-80b7051ce6ab/cover"/>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261230224000 +0000" stop="20261230231000 +0000">
     <title lang="en">Mrs Brown's Boys: New Year Special 2017</title>
@@ -10398,13 +10328,6 @@
     <desc lang="en">A con in the sun. Victims of a £28 million fraud call on detectives to investigate. Contains some strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/09e89c16-38a8-43e5-86da-0769d497ee47/cover"/>
   </programme>
-<programme channel="Blaze.uk" start="20261230220000 +0000" stop="20261230230000 +0000">
-    <title lang="en">Junk &amp; Disorderly</title>
-    <desc lang="en">It's new leads and fresh bargains as Henry and Skid scout FM Hutchings, restore their haul and test their luck at Malvern Autojumble. (S4, ep 7)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c326cb8d-7802-4419-88c5-02461f2dcc94/cover"/>
-    <episode-num system="xmltv_ns">3.6.0</episode-num>
-    <episode-num system="onscreen">S4E7</episode-num>
-  </programme>
 <programme channel="Blaze.uk" start="20261230230000 +0000" stop="20261231000000 +0000">
     <title lang="en">Junk &amp; Disorderly:...</title>
     <desc lang="en">...Henry's Wreck-trospective. The Oakley Wreck-Trospective: Dive headfirst into the archives to celebrate the very best bits from the hit series Junk &amp; Disorderly. (S1, ep 9)</desc>
@@ -11940,16 +11863,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/aebd5bf5-da3e-35ad-b731-5108787d43e7/cover"/>
     <episode-num system="xmltv_ns">2.4.0</episode-num>
     <episode-num system="onscreen">S3E5</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261230220000 +0000" stop="20261230223000 +0000">
-    <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
-    <desc lang="en">Alex and Jason talk with entrepreneur and investor Alexis Ohanian at Bloomberg's Power Players conference about investing in women's sports. S4, Ep11</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8a178c92-6553-4da8-a446-a49dda9c18d2/cover"/>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261230223000 +0000" stop="20261230230000 +0000">
-    <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
-    <desc lang="en">Alex and Jason talk with WWE president Nick Khan at Bloomberg's Screentime conference about his deals with Netflix and ESPN. S4, Ep12</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/432fb217-c192-4786-b0e5-2d5aa3e7d1bd/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261230230000 +0000" stop="20261230233000 +0000">
     <title lang="en">How Larry Ellison Built His Empire</title>
@@ -18720,36 +18633,6 @@
 <programme channel="CBeebies.uk" start="20270106185800 +0000" stop="20270107005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261230220510 +0000" stop="20261230221733 +0000">
-    <title>Total Dramarama</title>
-    <desc>When Chef discovers his spooky Halloween pranks have never scared the kids he's devastated!</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255702786_1_20261005T073847102Z_76_imageprocessorclient-tvplus-linear-b5879c6c6-5w9tj.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261230221733 +0000" stop="20261230222957 +0000">
-    <title>Total Dramarama</title>
-    <desc>The Bad Guy Busters must reunite to save Izzy!</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255713307_0_20261005T073847038Z_129_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261230222957 +0000" stop="20261230224220 +0000">
-    <title>Total Dramarama</title>
-    <desc>Chef forgets the password for his computer!</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255747731_1_20261005T073847102Z_87_imageprocessorclient-tvplus-linear-b5879c6c6-5w9tj.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261230224220 +0000" stop="20261230225443 +0000">
-    <title>Total Dramarama</title>
-    <desc>Courtney refuses to share her taffy winnings from a calculus for candy competition!</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255714228_0_20261005T073847038Z_67_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261230225443 +0000" stop="20261230230707 +0000">
-    <title>Total Dramarama</title>
-    <desc>Owen eats the snacks meant for everyone and replaces them with disgusting low budget cookies!</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2255726919_0_20261005T073847044Z_69_imageprocessorclient-tvplus-linear-b5879c6c6-zdvq4.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261230230707 +0000" stop="20261230231930 +0000">
     <title>Total Dramarama</title>
     <desc>Izzy believes that Chef wants her to "Rise to the Challenge" of destroying the daycare with art!</desc>
@@ -20335,11 +20218,6 @@
     <category>Entertainment</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
   </programme>
-<programme channel="GBNews.uk" start="20261230210000 +0000" stop="20261230230000 +0000">
-    <title lang="en">Patrick Christys Tonight</title>
-    <desc lang="en">Join Patrick for two hours of spirited debate and news making interviews. Top guests tackle the issues that matter, with a sharp take on every story.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/18dff901-f368-4bde-b57b-529a0c9263bc/cover"/>
-  </programme>
 <programme channel="GBNews.uk" start="20261230230000 +0000" stop="20261231000000 +0000">
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
@@ -20799,26 +20677,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c234bc61-bd63-4f2c-936f-f8d90d0362c0/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230221000 +0000" stop="20261230222300 +0000">
-    <title lang="en">Biz Stream Special Edition</title>
-    <desc lang="en">Gaining the Edge with Materials: From solar-harvesting fabrics to ultra-light insulation, this episode features new advanced materials and the eye-opening impacts they will bring.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/40b0f96b-1b85-4202-a736-4650e28d0abd/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230222300 +0000" stop="20261230223000 +0000">
-    <title lang="en">1/27: People Without Smartphones</title>
-    <desc lang="en">1 in 27 people don't own a smartphone. We follow a man who chose not to own one, and his reason not to. What has he gained in life by giving up his smartphone, a modern-day necessity and obsession?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ba9d4bd9-b483-47f9-b3f5-a8489fe23c58/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230223000 +0000" stop="20261230224500 +0000">
-    <title lang="en">Direct Talk</title>
-    <desc lang="en">In May 2026, poet Yoshimasu Gozo won a new global contemporary art award. For over 60 years, he's shaken the limits of language with photos, voice, video, and performance. He speaks about creativity.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/11dc31e9-65d9-4702-8fee-e61f0b71cfd3/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230224500 +0000" stop="20261230230000 +0000">
-    <title lang="en">Japan's Top Inventions</title>
-    <desc lang="en">Discover the stories behind renowned Japanese products alongside our reporter. This time: concentrated laundry detergent.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7834cd79-23a0-478a-be82-16773fa13f27/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261230230000 +0000" stop="20261230231000 +0000">
     <title lang="en">NHK Newsline</title>
@@ -23591,11 +23449,6 @@
     <desc lang="en">Kajiura Yuki's Anime Universe Comes to tiny desk. Kajiura Yuki, the composer whose music has captivated audiences around the world, arrives at tiny desk concerts JAPAN. The special guest is LiSA.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/89ced07d-a6c3-4fb8-aae0-a2a0a493f8cd/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261230220000 +0000" stop="20261230224500 +0000">
-    <title lang="en">Elfyn Evans Pencampwr Byd</title>
-    <desc lang="en">Elfyn Evans: Pencampwr Rali'r Byd. Cawn glywed am yr uchafbwyntiau, yr heriau, yr aberth a'r dyfalbarhad ar hyd y ffordd. Elfyn Evans' journey to become the World Rally Champion.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1e7a1ad2-76a3-4853-8e17-547c1fd66776/cover"/>
-  </programme>
 <programme channel="S4C.uk" start="20261230224500 +0000" stop="20261230235000 +0000">
     <title lang="en">Bryn Fôn: Yr Hogyn Go Iawn</title>
     <desc lang="en">Rhaglen ddogfen yn archwilio gyrfa greadigol ac amrywiol y cerddor ac actor Bryn Fôn. A documentary exploring the diverse creative career of musician and actor Bryn Fôn.</desc>
@@ -25907,21 +25760,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261230210000 +0000" stop="20261230224500 +0000">
-    <title lang="en">Joyride</title>
-    <desc lang="en">Comedy drama starring Olivia Colman and Charlie Reid. Following the death of his mother, 12-year-old Mully steals some money from his feckless father and takes off. Hijacking a taxi, he's surprised to discover a woman, Joy, in the back with her new baby. Both wishing to run away, this odd couple end up taking a road trip across Ireland, with Mully's dad in pursuit.</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/07abc789-cef0-5699-87ba-f1680245a47f.jpg"/>
-    <category lang="en">Movie</category>
-  </programme>
-<programme channel="STVCentral.uk" start="20261230224500 +0000" stop="20261230225900 +0000">
-    <title lang="en">ITV News at Ten; Weather</title>
-    <desc lang="en">A fresh perspective on the major stories of the day, featuring national and international news, with reports and analysis from ITV's correspondents</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/6a368c06-3bc4-5ba7-bdfb-900bff17625e.jpg"/>
-  </programme>
-<programme channel="STVCentral.uk" start="20261230225900 +0000" stop="20261230230000 +0000">
-    <title lang="en">STV Weather Central</title>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/c9b1f194-3bf1-59cd-9508-c604a0ff3637.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261230230000 +0000" stop="20261231002000 +0000">
     <title lang="en">70 Up</title>
     <desc lang="en">The final part of the documentary series brings the participants together for one last reckoning with their extraordinary lives - and with the series that has followed them since childhood. Sue, Bruce, Jackie, Suzy, Peter, John and Andrew each revisit the hopes and expectations captured on film throughout their lives, with their stories having become a collective portrait of Britain across seven decades, and of the forces of class, education, wealth and opportunity that have shaped them</desc>
@@ -26726,16 +26564,6 @@
     <title lang="en">Gallagher PREM Unleashed</title>
     <desc lang="en">Action from the ninth round of fixtures, featuring Gloucester Rugby v Bristol Bears at Kingsholm, Saracens v Bath Rugby at StoneX Stadium, Leicester Tigers v Exeter Chiefs at Mattioli Woods Welford Road, Newcastle Red Bulls v Harlequins at Kingston Park and Northampton Saints v Sale Sharks from DPD Stadium at Franklin's Gardens</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/ac6f7138-af21-5320-895e-f4d725143e01.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261230220000 +0000" stop="20261230223000 +0000">
-    <title lang="en">The Wrap</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4d7f7ce6-41d6-46da-aa42-810a1df39a6a/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261230223000 +0000" stop="20261230230000 +0000">
-    <title lang="en">The Wrap</title>
-    <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5a43168d-8ed3-4e3a-b726-549fe45ff34f/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261230230000 +0000" stop="20261230233000 +0000">
     <title lang="en">The Wrap</title>
@@ -28161,11 +27989,6 @@
     <title lang="en">The Wrap With Anna Botting</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a3ae96c5-6341-41ed-a5e1-b111ba8dbf04/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261230220000 +0000" stop="20261230223000 +0000">
-    <title lang="en">Joseph Prince</title>
-    <desc lang="en">Paster Joseph Prince from New Creation Church in Singapore. Join him as he teaches about pure unadulterated grace, desiring to see people blessed by the Lord.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0a75ea21-4f77-4233-9d5e-57a57d03af2a/cover"/>
   </programme>
 <programme channel="TBN.uk" start="20261230223000 +0000" stop="20261230233000 +0000">
     <title lang="en">Better Together</title>
@@ -29601,11 +29424,6 @@
     <title lang="en">House on the Rock</title>
     <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fec97ed5-6b7a-4ca4-a0b3-42a7ad09ba4a/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261230220000 +0000" stop="20261230230000 +0000">
-    <title lang="en">UK Crime Files: The Gay Slayer</title>
-    <desc lang="en">After hearing the confessions of Colin Ireland, who murdered five men in two weeks, detectives have been haunted by his calculating detail.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ce69ce4b-f050-4bfe-830d-962e6b2f6925/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261230230000 +0000" stop="20261231000000 +0000">
     <title lang="en">UK Crime Files: Body In The Cellar</title>
