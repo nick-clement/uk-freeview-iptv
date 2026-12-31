@@ -104,11 +104,6 @@
     <display-name>Great! Christmas</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900008L9_20260901T102329SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Naomh Barr Iomhaigh an Eilein</title>
-    <desc lang="en">A lone statue on an island at Northbay stands as Barra's unofficial guardian. But now, the statue is crumbling.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1187c4c7-f7d9-4ac9-adb8-9590fa7a2f09/cover"/>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261230220000 +0000" stop="20261230230000 +0000">
     <title lang="en">Ar Ceol 2026</title>
     <desc lang="en">Megan NicGill-Fhaolain le ceòl bho na tachartasan-ciùil as fheàrr an Alba ann an 2026. Megan MacLellan presents highlights from some of Scotland's top music events in 2026.</desc>
@@ -766,11 +761,6 @@
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261230203000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Dad's Army</title>
-    <desc lang="en">Feature-length version of the classic sitcom. With an invasion looming, the fate of Walmington-on-Sea rests with Britain's least competent Home Guard unit. [1971]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d09e6957-1ae2-427d-9d6f-fd8599c723bc/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261230220000 +0000" stop="20261230230000 +0000">
     <title lang="en">Dad's Army at the BBC</title>
     <desc lang="en">Toby Jones presents a set of must-see Dad's Army moments from the BBC's archives, including Mainwaring dancing and sparring with Morecambe and Wise and a special tribute to Noel Coward.</desc>
@@ -1281,16 +1271,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/83c61a98-47a7-4815-8cbf-da90659a717c/cover"/>
     <episode-num system="xmltv_ns">6.0.0</episode-num>
     <episode-num system="onscreen">S7E1</episode-num>
-  </programme>
-<programme channel="BBCNews.uk" start="20261230210000 +0000" stop="20261230213000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a358c3e6-d68f-4fbe-87ff-55d5050168ea/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261230213000 +0000" stop="20261230220000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/452ff212-2ceb-4f54-a81b-527c7d37de26/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261230220000 +0000" stop="20261230223000 +0000">
     <title lang="en">BBC News</title>
@@ -3048,13 +3028,6 @@
     <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d74aa84e-ec76-448a-a916-ad19583ed8f5/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Have I Got an End-of-Year Quiz for You</title>
-    <desc lang="en">David Tennant is the host, with Ian Hislop, Paul Merton and guest panellists. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5f389320-6246-47c2-8aaa-e86a61539aab/cover"/>
-    <episode-num system="xmltv_ns">71.11.0</episode-num>
-    <episode-num system="onscreen">S72E12</episode-num>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261230220000 +0000" stop="20261230222000 +0000">
     <title lang="en">BBC News and Weather</title>
     <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
@@ -4046,13 +4019,6 @@
     <desc lang="en">Highlights from nine midweek Premier League games, featuring three London derbies as Arsenal take on Brentford, Chelsea visit Crystal Palace, and Fulham face Spurs.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b8b5cd11-2041-401e-ab59-96ea5e767bfd/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Have I Got an End-of-Year Quiz for You</title>
-    <desc lang="en">David Tennant is the host, with Ian Hislop, Paul Merton and guest panellists. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5f389320-6246-47c2-8aaa-e86a61539aab/cover"/>
-    <episode-num system="xmltv_ns">71.11.0</episode-num>
-    <episode-num system="onscreen">S72E12</episode-num>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261230220000 +0000" stop="20261230222000 +0000">
     <title lang="en">BBC News and Weather</title>
     <desc lang="en">The latest national and international news, with reports from BBC correspondents worldwide.</desc>
@@ -5043,13 +5009,6 @@
     <title lang="en">Match of the Day</title>
     <desc lang="en">Highlights from nine midweek Premier League games, featuring three London derbies as Arsenal take on Brentford, Chelsea visit Crystal Palace, and Fulham face Spurs.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b8b5cd11-2041-401e-ab59-96ea5e767bfd/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Have I Got an End-of-Year Quiz for You</title>
-    <desc lang="en">David Tennant is the host, with Ian Hislop, Paul Merton and guest panellists. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5f389320-6246-47c2-8aaa-e86a61539aab/cover"/>
-    <episode-num system="xmltv_ns">71.11.0</episode-num>
-    <episode-num system="onscreen">S72E12</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261230220000 +0000" stop="20261230222000 +0000">
     <title lang="en">BBC News and Weather</title>
@@ -6055,13 +6014,6 @@
     <title lang="en">Match of the Day</title>
     <desc lang="en">Highlights from nine midweek Premier League games, featuring three London derbies as Arsenal take on Brentford, Chelsea visit Crystal Palace, and Fulham face Spurs.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b8b5cd11-2041-401e-ab59-96ea5e767bfd/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Have I Got an End-of-Year Quiz for You</title>
-    <desc lang="en">David Tennant is the host, with Ian Hislop, Paul Merton and guest panellists. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5f389320-6246-47c2-8aaa-e86a61539aab/cover"/>
-    <episode-num system="xmltv_ns">71.11.0</episode-num>
-    <episode-num system="onscreen">S72E12</episode-num>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261230220000 +0000" stop="20261230222000 +0000">
     <title lang="en">BBC News and Weather</title>
@@ -7249,13 +7201,6 @@
     <desc lang="en">Business in the House of Lords on Wednesday 6 January.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cb5996c7-0f35-45b1-be02-5922b86d2ea5/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Selling Scotland</title>
-    <desc lang="en">Jack Docherty takes an entertaining look at Scotland's most memorable adverts. Joining him on this archive journey will be some of Scotland's funniest and best-known faces.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4d462445-d608-4992-9856-1cdde80b2037/cover"/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261230220000 +0000" stop="20261230230000 +0000">
     <title lang="en">Stuart Mitchell: Live at the Lyceum</title>
     <desc lang="en">Stuart Mitchell, the man behind millions of online laughs, performs live in Edinburgh. Contains strong language and adult humour.</desc>
@@ -7763,11 +7708,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/27f24175-0d3d-4100-9ebd-ab9d50f465f3/cover"/>
     <episode-num system="xmltv_ns">9.5.0</episode-num>
     <episode-num system="onscreen">S10E6</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261230211000 +0000" stop="20261230214000 +0000">
-    <title lang="en">Stick Man</title>
-    <desc lang="en">Animated film based on the much-loved children's picture book. Stick Man tells the tale of a happy-go-lucky father's epic journey to make it home in time for Christmas.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d13bc947-2d5d-484c-8240-82ccda6574e2/cover"/>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261230214000 +0000" stop="20261230224000 +0000">
     <title lang="en">Top Gear: Polar Challenge</title>
@@ -8433,13 +8373,6 @@
     <title lang="en">Robin Hood (2010)</title>
     <desc lang="en">Period film action adventure. A dying knight's request takes crusader Robin Longstride from France to the village of Nottingham, via the royal court, and fresh conflicts. [2010]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/73f9d521-3812-4913-907c-41e5f90fff0c/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">The Double Life of Charles Dickens</title>
-    <desc lang="en">2/3. A Christmas Carol is a runaway hit, and Charles Dickens becomes the voice of the poor and downtrodden. But then tragedy strikes, and his world starts to unravel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8fd59404-ccd8-4f62-92a9-b44a7b14899e/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261230220000 +0000" stop="20261230235500 +0000">
     <title lang="en">Maria</title>
@@ -9453,13 +9386,6 @@
     <desc lang="en">A con in the sun. Victims of a £28 million fraud call on detectives to investigate. Contains some strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/09e89c16-38a8-43e5-86da-0769d497ee47/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">The Double Life of Charles Dickens</title>
-    <desc lang="en">2/3. A Christmas Carol is a runaway hit, and Charles Dickens becomes the voice of the poor and downtrodden. But then tragedy strikes, and his world starts to unravel.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8fd59404-ccd8-4f62-92a9-b44a7b14899e/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261230220000 +0000" stop="20261230235500 +0000">
     <title lang="en">Maria</title>
     <desc lang="en">The tumultuous story of the life of the world's greatest opera diva, Maria Callas. Contains some strong language. [2024]</desc>
@@ -10471,13 +10397,6 @@
     <title lang="en">The Sunshine Swindler</title>
     <desc lang="en">A con in the sun. Victims of a £28 million fraud call on detectives to investigate. Contains some strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/09e89c16-38a8-43e5-86da-0769d497ee47/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Junk &amp; Disorderly</title>
-    <desc lang="en">From museum rummaging to auction deals, Henry and Skid load up on fresh finds and head to Newark Autojumble to keep the momentum going. (S4, ep 6)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9baa780a-19bf-45bb-a50f-1cfeb97bf8b6/cover"/>
-    <episode-num system="xmltv_ns">3.5.0</episode-num>
-    <episode-num system="onscreen">S4E6</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261230220000 +0000" stop="20261230230000 +0000">
     <title lang="en">Junk &amp; Disorderly</title>
@@ -12021,11 +11940,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/aebd5bf5-da3e-35ad-b731-5108787d43e7/cover"/>
     <episode-num system="xmltv_ns">2.4.0</episode-num>
     <episode-num system="onscreen">S3E5</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261230140000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Bloomberg Markets</title>
-    <desc lang="en">Bloomberg Markets is focused on bringing you the most important global business and breaking markets news and information as it happens.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8b693635-2271-4d22-a6ac-bd6e9846fbed/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261230220000 +0000" stop="20261230223000 +0000">
     <title lang="en">The Deal with Alex Rodriguez and Jason Kelly</title>
@@ -18806,30 +18720,6 @@
 <programme channel="CBeebies.uk" start="20270106185800 +0000" stop="20270107005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261230211546 +0000" stop="20261230212811 +0000">
-    <title>Total Dramarama</title>
-    <desc>The kids want to send a message back to Cody's home planet.</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_488324018_6_20240206T140322254Z_78.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261230212811 +0000" stop="20261230214036 +0000">
-    <title>Total Dramarama</title>
-    <desc>Owen rallies the kids to take down an evil conglomerate.</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_488432949_6_20240210T144444052Z_56.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261230214036 +0000" stop="20261230215301 +0000">
-    <title>Total Dramarama</title>
-    <desc>Chef brings a souvenir iceberg home.</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_488436522_3_20240210T144443911Z_28.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261230215301 +0000" stop="20261230220510 +0000">
-    <title>Total Dramarama</title>
-    <desc>When Chef discovers his spooky Halloween pranks have never scared the kids he's devastated!</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_488433882_1_20240210T144444196Z_76.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261230220510 +0000" stop="20261230221733 +0000">
     <title>Total Dramarama</title>
     <desc>When Chef discovers his spooky Halloween pranks have never scared the kids he's devastated!</desc>
@@ -20262,12 +20152,6 @@
     <category>Action</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485348048_2_20231018T125756228Z_112.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261230194819 +0000" stop="20261230212235 +0000">
-    <title>Welcome To Christmas</title>
-    <desc>(2018) Festive romance with Eric Mabius. Developer Madison visits Christmas, Colorado, for a ski resort development plan but finds community and holiday magic. Will progress threaten the town's charm?</desc>
-    <category>Comedy</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2458643274_0_20261216T182125943Z_58_imageprocessorclient-tvplus-linear-7955546f8d-6tmdq.jpeg"/>
-  </programme>
 <programme channel="GBBC900008L9" start="20261230212235 +0000" stop="20261230231950 +0000">
     <title>Rekindling Christmas</title>
     <desc>(2020) Feel-good romance with Ashley Atwood and Michael Patrick Lane. An NFL player returns to win back his college sweetheart. But he'll need more than a little festive magic to achieve his goal...</desc>
@@ -20915,26 +20799,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c234bc61-bd63-4f2c-936f-f8d90d0362c0/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230211000 +0000" stop="20261230212500 +0000">
-    <title lang="en">Cinematic Journey</title>
-    <desc lang="en">Kyle Card hikes along the 1000km trail following the Pacific Coast in northern Japan where he discovers local lifestyles, stunning nature, traces of the area's 2011 disaster, and resilient people.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ecbd74be-c56e-4c83-abdf-acd6de4cb0a3/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230212500 +0000" stop="20261230213000 +0000">
-    <title lang="en">Ramen Japan 5min.</title>
-    <desc lang="en">A bowl of resilience! The unique, garlic-powered tonkotsu ramen.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8002c1a8-1266-3d84-849d-1d6ab6537483/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230213000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Dive in Tokyo</title>
-    <desc lang="en">Tokyo: where both tradition and the latest trends coexist. Join us on a journey to historic old towns and encounter many fun surprises along the way.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/24f9aca9-1e13-44c3-bcdd-18876ca24c8e/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261230220000 +0000" stop="20261230221000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f4f9815d-63b0-4daa-bf20-362ab1b695db/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261230221000 +0000" stop="20261230222300 +0000">
     <title lang="en">Biz Stream Special Edition</title>
@@ -23726,12 +23590,6 @@
     <title lang="en">tiny desk concerts Japan</title>
     <desc lang="en">Kajiura Yuki's Anime Universe Comes to tiny desk. Kajiura Yuki, the composer whose music has captivated audiences around the world, arrives at tiny desk concerts JAPAN. The special guest is LiSA.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/89ced07d-a6c3-4fb8-aae0-a2a0a493f8cd/cover"/>
-  </programme>
-<programme channel="S4C.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">New: Glyn Wise: Ar ol Big Brother</title>
-    <desc lang="en">20 mlynedd ar ôl Big Brother, mae Glyn Wise yn cyfnewid bywyd seleb am fywyd yn y goler wen. 20 years after Big Brother, Glyn Wise swaps celebrity life for the pulpit.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b1944f01-7bb2-4aee-a492-8e2286c167f2/cover"/>
-    <premiere/>
   </programme>
 <programme channel="S4C.uk" start="20261230220000 +0000" stop="20261230224500 +0000">
     <title lang="en">Elfyn Evans Pencampwr Byd</title>
@@ -26869,11 +26727,6 @@
     <desc lang="en">Action from the ninth round of fixtures, featuring Gloucester Rugby v Bristol Bears at Kingsholm, Saracens v Bath Rugby at StoneX Stadium, Leicester Tigers v Exeter Chiefs at Mattioli Woods Welford Road, Newcastle Red Bulls v Harlequins at Kingston Park and Northampton Saints v Sale Sharks from DPD Stadium at Franklin's Gardens</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/ac6f7138-af21-5320-895e-f4d725143e01.jpg"/>
   </programme>
-<programme channel="SkyNews.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">The Com: Online, Sadistic And Deadly</title>
-    <desc lang="en">An urgent investigation into The Com, an online network targeting vulnerable children into shocking acts of self-harm and violence.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4a755cb4-f541-4ba1-9d05-902f87b97763/cover"/>
-  </programme>
 <programme channel="SkyNews.uk" start="20261230220000 +0000" stop="20261230223000 +0000">
     <title lang="en">The Wrap</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
@@ -28308,16 +28161,6 @@
     <title lang="en">The Wrap With Anna Botting</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a3ae96c5-6341-41ed-a5e1-b111ba8dbf04/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261230210000 +0000" stop="20261230213000 +0000">
-    <title lang="en">Enjoying Everyday Life</title>
-    <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b91a07fe-aa93-4c30-b62b-98dbb9f25c2d/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261230213000 +0000" stop="20261230220000 +0000">
-    <title lang="en">Turning Point</title>
-    <desc lang="en">Bible-based teaching is the foundation of Turning Point with Dr. David Jeremiah, with his goal of delivering the unchanging Word of God to an ever-changing world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ea22e163-7af0-475f-aaa4-1d88fed2c803/cover"/>
   </programme>
 <programme channel="TBN.uk" start="20261230220000 +0000" stop="20261230223000 +0000">
     <title lang="en">Joseph Prince</title>
@@ -29758,11 +29601,6 @@
     <title lang="en">House on the Rock</title>
     <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fec97ed5-6b7a-4ca4-a0b3-42a7ad09ba4a/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261230210000 +0000" stop="20261230220000 +0000">
-    <title lang="en">UK Crime Files: The Killer Colonel</title>
-    <desc lang="en">Colonel Russell Williams is one of the deadliest murderers from the UK. Yet, because he committed his crimes in Canada, few have heard of his chilling confession.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/230a4757-c5e9-431f-9ae3-306b1ecb51a5/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261230220000 +0000" stop="20261230230000 +0000">
     <title lang="en">UK Crime Files: The Gay Slayer</title>
