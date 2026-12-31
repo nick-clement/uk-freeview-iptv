@@ -1252,11 +1252,6 @@
     <episode-num system="xmltv_ns">6.0.0</episode-num>
     <episode-num system="onscreen">S7E1</episode-num>
   </programme>
-<programme channel="BBCNews.uk" start="20261231000000 +0000" stop="20261231003000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f55a2b12-c1fb-4bbf-ac3a-397574fb1650/cover"/>
-  </programme>
 <programme channel="BBCNews.uk" start="20261231003000 +0000" stop="20261231010000 +0000">
     <title lang="en">Review 2026: We Remember</title>
     <desc lang="en">4/4. BBC News remembers some of those who have left us this year.</desc>
@@ -2986,11 +2981,6 @@
     <desc lang="en">The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d74aa84e-ec76-448a-a916-ad19583ed8f5/cover"/>
   </programme>
-<programme channel="BBCOneLondonHD.uk" start="20261230223000 +0000" stop="20261231000500 +0000">
-    <title lang="en">Match of the Day</title>
-    <desc lang="en">All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal's visit to Fulham and Manchester United at home to Sunderland.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7fd35837-691c-4ad7-825c-85e7dd0f9884/cover"/>
-  </programme>
 <programme channel="BBCOneLondonHD.uk" start="20261231000500 +0000" stop="20261231013000 +0000">
     <title lang="en">The Royal Hotel</title>
     <desc lang="en">Work in a macho outback community's pub proves problematic for two female backpackers. Contains very strong language and some scenes of a sexual nature. [2023]</desc>
@@ -3967,11 +3957,6 @@
     <desc lang="en">Highlights from nine midweek Premier League games, featuring three London derbies as Arsenal take on Brentford, Chelsea visit Crystal Palace, and Fulham face Spurs.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b8b5cd11-2041-401e-ab59-96ea5e767bfd/cover"/>
   </programme>
-<programme channel="BBCOneSouthWest.uk" start="20261230223000 +0000" stop="20261231000500 +0000">
-    <title lang="en">Match of the Day</title>
-    <desc lang="en">All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal's visit to Fulham and Manchester United at home to Sunderland.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7fd35837-691c-4ad7-825c-85e7dd0f9884/cover"/>
-  </programme>
 <programme channel="BBCOneSouthWest.uk" start="20261231000500 +0000" stop="20261231013000 +0000">
     <title lang="en">The Royal Hotel</title>
     <desc lang="en">Work in a macho outback community's pub proves problematic for two female backpackers. Contains very strong language and some scenes of a sexual nature. [2023]</desc>
@@ -4947,18 +4932,6 @@
     <title lang="en">Match of the Day</title>
     <desc lang="en">Highlights from nine midweek Premier League games, featuring three London derbies as Arsenal take on Brentford, Chelsea visit Crystal Palace, and Fulham face Spurs.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b8b5cd11-2041-401e-ab59-96ea5e767bfd/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261230223000 +0000" stop="20261231000500 +0000">
-    <title lang="en">Match of the Day</title>
-    <desc lang="en">All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal's visit to Fulham and Manchester United at home to Sunderland.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7fd35837-691c-4ad7-825c-85e7dd0f9884/cover"/>
-  </programme>
-<programme channel="BBCOneWalesHD.uk" start="20261231000500 +0000" stop="20261231003500 +0000">
-    <title lang="en">Christmas Top 5: Elis James</title>
-    <desc lang="en">Comedian and entertainer Mike Bubbins welcomes his pal Elis James to his Christmas bar to find out what his top five favourite comedies are.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1eab274f-3e41-4873-98b9-8113e702af7d/cover"/>
-    <episode-num system="xmltv_ns">1.2.0</episode-num>
-    <episode-num system="onscreen">S2E3</episode-num>
   </programme>
 <programme channel="BBCOneWalesHD.uk" start="20261231003500 +0000" stop="20261231013500 +0000">
     <title lang="en">Michael McIntyre's Christmas Wheel</title>
@@ -5942,11 +5915,6 @@
     <title lang="en">Match of the Day</title>
     <desc lang="en">Highlights from nine midweek Premier League games, featuring three London derbies as Arsenal take on Brentford, Chelsea visit Crystal Palace, and Fulham face Spurs.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b8b5cd11-2041-401e-ab59-96ea5e767bfd/cover"/>
-  </programme>
-<programme channel="BBCOneWest.uk" start="20261230223000 +0000" stop="20261231000500 +0000">
-    <title lang="en">Match of the Day</title>
-    <desc lang="en">All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal's visit to Fulham and Manchester United at home to Sunderland.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7fd35837-691c-4ad7-825c-85e7dd0f9884/cover"/>
   </programme>
 <programme channel="BBCOneWest.uk" start="20261231000500 +0000" stop="20261231013000 +0000">
     <title lang="en">The Royal Hotel</title>
@@ -7574,20 +7542,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/27f24175-0d3d-4100-9ebd-ab9d50f465f3/cover"/>
     <episode-num system="xmltv_ns">9.5.0</episode-num>
     <episode-num system="onscreen">S10E6</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261230234500 +0000" stop="20261231001500 +0000">
-    <title lang="en">Mrs Brown's Boys: New Year Special 2020</title>
-    <desc lang="en">2/2. The year starts badly when Winnie's place is burgled and her mother's wedding ring taken. Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/23f3fec6-4971-4052-b2a5-da7aa1d1253d/cover"/>
-    <episode-num system="xmltv_ns">2019.1.0</episode-num>
-    <episode-num system="onscreen">S2020E2</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261231001500 +0000" stop="20261231004500 +0000">
-    <title lang="en">Mrs Brown's Boys: New Year Special 2023</title>
-    <desc lang="en">2/2. Mrs Brown starts the new year with a new fitness regime - but how long will she last? Contains some strong language.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b68f386f-1b16-3781-b2b9-a2ebb5a10aef/cover"/>
-    <episode-num system="xmltv_ns">2022.1.0</episode-num>
-    <episode-num system="onscreen">S2023E2</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261231004500 +0000" stop="20261231011500 +0000">
     <title lang="en">Mrs Brown's Boys: New Year Special 2024</title>
@@ -11764,11 +11718,6 @@
     <episode-num system="xmltv_ns">2.4.0</episode-num>
     <episode-num system="onscreen">S3E5</episode-num>
   </programme>
-<programme channel="BloombergTVEurope.uk" start="20261231000000 +0000" stop="20261231003000 +0000">
-    <title lang="en">Businessweek Convenes: A Frank...</title>
-    <desc lang="en">...Conversation on AI &amp; Hollywood. From Bloomberg Screentime, Hollywood leaders examine how AI is reshaping the business of entertainment, from creative work and jobs to economics and ownership.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9a87d429-f1b4-45a0-b4ee-b3ef84325fbe/cover"/>
-  </programme>
 <programme channel="BloombergTVEurope.uk" start="20261231003000 +0000" stop="20261231010000 +0000">
     <title lang="en">Bloomberg Tech: Decoding the Future</title>
     <desc lang="en">The content, capital and connectivity powering Tech's most groundbreaking ideas, from industrial robots and consumer electronics to the race to reach artificial general intelligence.</desc>
@@ -12685,9 +12634,6 @@
     <title lang="en">Bloomberg The Asia Trade</title>
     <desc lang="en">Live from Tokyo and Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping markets.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/329e99b1-1b08-4565-a340-5da09a32b644/cover"/>
-  </programme>
-<programme channel="CBBC.uk" start="20261230185800 +0000" stop="20261231005800 +0000">
-    <title lang="en">.programmes start at 7.00am</title>
   </programme>
 <programme channel="CBBC.uk" start="20261231005800 +0000" stop="20261231052959 +0000">
     <title lang="en">.programmes start at 7.00am</title>
@@ -14920,9 +14866,6 @@
   </programme>
 <programme channel="CBBC.uk" start="20270106185800 +0000" stop="20270107005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-<programme channel="CBeebies.uk" start="20261230185800 +0000" stop="20261231005800 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
 <programme channel="CBeebies.uk" start="20261231005800 +0000" stop="20261231052959 +0000">
     <title lang="en">..programmes start at 6.00am</title>
@@ -18523,18 +18466,6 @@
 <programme channel="CBeebies.uk" start="20270106185800 +0000" stop="20270107005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261230235640 +0000" stop="20261231002242 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2422894349_1_20261203T065948403Z_100_imageprocessorclient-tvplus-linear-8768d9877-fgmlm.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261231002242 +0000" stop="20261231004854 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2422844163_2_20261203T065948816Z_36_imageprocessorclient-tvplus-linear-8768d9877-9jw6f.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261231004854 +0000" stop="20261231011505 +0000">
     <title>Shasha and Milo</title>
     <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
@@ -19895,12 +19826,6 @@
     <category>Action</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485348048_2_20231018T125756228Z_112.jpeg"/>
   </programme>
-<programme channel="GBBC900008L9" start="20261230231950 +0000" stop="20261231005307 +0000">
-    <title>The Christmas Promise</title>
-    <desc>(2021) Moving romance starring Torrey DeVitto, Dylan Bruce and Patrick Duffy. Heartbroken after losing her fiancé, can Nicole find a way to rebuild her life and take a second chance on love?</desc>
-    <category>Entertainment</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
-  </programme>
 <programme channel="GBBC900008L9" start="20261231005307 +0000" stop="20261231022749 +0000">
     <title>Christmas at the Amish Bakery</title>
     <desc>(2023) Flavourful romance with Alexandra Harris. In dire need of a new cookbook to save her job, will a New York editor find more than just culinary inspiration when she reconnects with her roots?</desc>
@@ -20526,21 +20451,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c234bc61-bd63-4f2c-936f-f8d90d0362c0/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261231000000 +0000" stop="20261231001000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2d914d64-60b9-48d6-8e7e-e45c44bb04c2/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261231001000 +0000" stop="20261231002300 +0000">
-    <title lang="en">Biz Stream Special Edition</title>
-    <desc lang="en">Gaining the Edge with Materials: From solar-harvesting fabrics to ultra-light insulation, this episode features new advanced materials and the eye-opening impacts they will bring.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/020e856c-de63-46b2-8f0b-9ea62255913a/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261231002300 +0000" stop="20261231003000 +0000">
-    <title lang="en">Hit the Road 5min.</title>
-    <desc lang="en">Take a drive in Fukushima! 13 years since the disaster, see its rejuvenated community and daily life. Visit the rest stop emblematic of this resilience and sense the locals' unyielding spirit.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d5dd6746-0a9f-321f-80e2-d9a4c9d60c2f/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261231003000 +0000" stop="20261231010000 +0000">
     <title lang="en">The Imperial Palace</title>
@@ -25579,11 +25489,6 @@
 <programme channel="S4C.uk" start="20270106235500 +0000" stop="20270107000000 +0000">
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
-  </programme>
-<programme channel="STVCentral.uk" start="20261230230000 +0000" stop="20261231002000 +0000">
-    <title lang="en">70 Up</title>
-    <desc lang="en">The final part of the documentary series brings the participants together for one last reckoning with their extraordinary lives - and with the series that has followed them since childhood. Sue, Bruce, Jackie, Suzy, Peter, John and Andrew each revisit the hopes and expectations captured on film throughout their lives, with their stories having become a collective portrait of Britain across seven decades, and of the forces of class, education, wealth and opportunity that have shaped them</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/9a3ec06f-14dd-53ad-af37-52a895ae0aa8.jpg"/>
   </programme>
 <programme channel="STVCentral.uk" start="20261231002000 +0000" stop="20261231030000 +0000">
     <title lang="en">Shop on TV</title>
