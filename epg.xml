@@ -751,11 +751,6 @@
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261231024500 +0000" stop="20261231034500 +0000">
-    <title lang="en">Royal Institution Christmas...</title>
-    <desc lang="en">...Lectures 2026 - Jim Al-Khalili: About Time. 2/3. Jim Al-Khalili asks if time's flow is an illusion and uncovers a hidden arrow of time.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/717ecce4-e9fa-4612-8c4a-7d75b1393658/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261231034500 +0000" stop="20261231053000 +0000">
     <title lang="en">This is BBC Four</title>
     <desc lang="en">Programmes start at 7.00pm.</desc>
@@ -1241,16 +1236,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/83c61a98-47a7-4815-8cbf-da90659a717c/cover"/>
     <episode-num system="xmltv_ns">6.0.0</episode-num>
     <episode-num system="onscreen">S7E1</episode-num>
-  </programme>
-<programme channel="BBCNews.uk" start="20261231023000 +0000" stop="20261231030000 +0000">
-    <title lang="en">Discovering the World's Table</title>
-    <desc lang="en">Chef Julie Lin visits Warsaw and Gdansk, exploring Poland's vibrant capital and port hub.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f3fe0f37-6849-4b5d-b23b-db8ba6b48f4f/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261231030000 +0000" stop="20261231033000 +0000">
-    <title lang="en">Newsday</title>
-    <desc lang="en">Live from Singapore, the latest international news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7ec2e76d-0aa6-453e-ae2a-601e348787c2/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20261231033000 +0000" stop="20261231040000 +0000">
     <title lang="en">Clive Myrie's African Adventure</title>
@@ -7474,20 +7459,6 @@
     <episode-num system="xmltv_ns">9.5.0</episode-num>
     <episode-num system="onscreen">S10E6</episode-num>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20261231024500 +0000" stop="20261231031500 +0000">
-    <title lang="en">Two Pints of Lager and a Packet of Crisps</title>
-    <desc lang="en">2/6. Gaz struggles to get used to metrosexual Billy. Tim gives his sister Cassie a makeover. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9c931359-4327-44c3-821e-bbd8dfdfa5b7/cover"/>
-    <episode-num system="xmltv_ns">8.1.0</episode-num>
-    <episode-num system="onscreen">S9E2</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261231031500 +0000" stop="20261231034500 +0000">
-    <title lang="en">Two Pints of Lager and a Packet of Crisps</title>
-    <desc lang="en">3/6. Gaz tries to help Billy get a trial for Runcorn Rovers, while Donna re-examines her life. Contains adult humour.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d8b96782-f733-4de0-8a12-79adbae49b3b/cover"/>
-    <episode-num system="xmltv_ns">8.2.0</episode-num>
-    <episode-num system="onscreen">S9E3</episode-num>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20261231034500 +0000" stop="20261231041500 +0000">
     <title lang="en">Two Pints of Lager and a Packet of Crisps</title>
     <desc lang="en">4/6. Donna helps Gaz in his ambition to become a Paralympian. Billy goes on a date with Cassie. Contains adult humour.</desc>
@@ -8077,11 +8048,6 @@
     <title lang="en">Robin Hood (2010)</title>
     <desc lang="en">Period film action adventure. A dying knight's request takes crusader Robin Longstride from France to the village of Nottingham, via the royal court, and fresh conflicts. [2010]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/73f9d521-3812-4913-907c-41e5f90fff0c/cover"/>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261231021500 +0000" stop="20261231031500 +0000">
-    <title lang="en">Wham!: Last Christmas Unwrapped</title>
-    <desc lang="en">This Christmas special tells the story of how George Michael and Andrew Ridgeley's Wham! turned one song into a cultural phenomenon.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/89e0ead1-721c-48cf-962d-8205aff601e7/cover"/>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261231031500 +0000" stop="20261231041500 +0000">
     <title lang="en">A Merry Tudor Christmas with Lucy Worsley</title>
@@ -9080,11 +9046,6 @@
     <desc lang="en">A con in the sun. Victims of a £28 million fraud call on detectives to investigate. Contains some strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/09e89c16-38a8-43e5-86da-0769d497ee47/cover"/>
   </programme>
-<programme channel="BBCTwoWales.uk" start="20261231021500 +0000" stop="20261231031500 +0000">
-    <title lang="en">Wham!: Last Christmas Unwrapped</title>
-    <desc lang="en">This Christmas special tells the story of how George Michael and Andrew Ridgeley's Wham! turned one song into a cultural phenomenon.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/89e0ead1-721c-48cf-962d-8205aff601e7/cover"/>
-  </programme>
 <programme channel="BBCTwoWales.uk" start="20261231031500 +0000" stop="20261231041500 +0000">
     <title lang="en">A Merry Tudor Christmas with Lucy Worsley</title>
     <desc lang="en">Lucy recreates festivities from Henry VIII's era: costumes, customs, food and festive fun.</desc>
@@ -10081,20 +10042,6 @@
     <title lang="en">The Sunshine Swindler</title>
     <desc lang="en">A con in the sun. Victims of a £28 million fraud call on detectives to investigate. Contains some strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/09e89c16-38a8-43e5-86da-0769d497ee47/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20261231023000 +0000" stop="20261231030000 +0000">
-    <title lang="en">Court Cam</title>
-    <desc lang="en">Judges, witnesses and victims recount their stories of the most dramatic moments to take place inside America's courtrooms. Dan Abrams hosts. (S4, ep 2)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7fa81d0a-59fc-4ff6-a7d7-5795f83bf2be/cover"/>
-    <episode-num system="xmltv_ns">3.1.0</episode-num>
-    <episode-num system="onscreen">S4E2</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261231030000 +0000" stop="20261231034500 +0000">
-    <title lang="en">American Pickers</title>
-    <desc lang="en">Dial F for Fritz: Mike and Robbie uncover a 1915 Harley and a bear trap that could be worth thousands. Later, Mike falls victim to one of Frank and Danielle's pranks. (S5, ep 18)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/51201aab-b4c2-4cb1-807a-c1af48ecf344/cover"/>
-    <episode-num system="xmltv_ns">6.10.0</episode-num>
-    <episode-num system="onscreen">S7E11</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261231034500 +0000" stop="20261231041000 +0000">
     <title lang="en">Hardcore Pawn</title>
@@ -11589,16 +11536,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/aebd5bf5-da3e-35ad-b731-5108787d43e7/cover"/>
     <episode-num system="xmltv_ns">2.4.0</episode-num>
     <episode-num system="onscreen">S3E5</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261231023000 +0000" stop="20261231030000 +0000">
-    <title lang="en">Bloomberg Investigates</title>
-    <desc lang="en">Airplane Thief. The story of Chinese spy Ji Chaoqun, who was a promising young engineer from Beijing heading to the US to study, until China's spy agency came calling with bags of cash. S6, Ep2</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f749229c-ad25-432b-baa9-4ba78d31c95d/cover"/>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20261231030000 +0000" stop="20261231033000 +0000">
-    <title lang="en">Bloomberg Investigates</title>
-    <desc lang="en">Since 2021, Myanmar has been mired in civil war, with groups fighting for control, resources and money.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d414b07e-3cf2-4a10-86c4-13ec9f3f9c43/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20261231033000 +0000" stop="20261231040000 +0000">
     <title lang="en">Bloomberg Investigates</title>
@@ -18318,18 +18255,6 @@
 <programme channel="CBeebies.uk" start="20270106185800 +0000" stop="20270107005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261231023326 +0000" stop="20261231025940 +0000">
-    <title>Shasha and Milo</title>
-    <desc>Shasha the cat and Milo the boy discover their heroic shapeshifting destiny.</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2426864304_2_20261204T152448676Z_54_imageprocessorclient-tvplus-linear-8768d9877-g6w9b.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261231025940 +0000" stop="20261231032500 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_485855835_0_20231108T135615060Z_37.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261231032500 +0000" stop="20261231035018 +0000">
     <title>Lego DREAMZzz</title>
     <desc>The Dream World is under attack from the Nightmare King.</desc>
@@ -19584,11 +19509,6 @@
     <category>KIDS</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20261231021749 +0000" stop="20261231032302 +0000">
-    <title>Total War - Light Panzers</title>
-    <category>Entertainment</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
-  </programme>
 <programme channel="GBBC900007Q5" start="20261231032302 +0000" stop="20261231035029 +0000">
     <title>Air Rescue</title>
     <desc>Fly with the pilots and intensive care paramedics of The Westpac Lifesaver Rescue Helicopter Service who provide emergency medical treatment and assistance to those in life-threatening situations.</desc>
@@ -19968,11 +19888,6 @@
     <desc>(2021) Romance starring Brittany Bristow and Olivier Renaud. 'Christmas Queen' Ashley meets her match when festive fan Ben arrives in town. But can they team up to both get their Christmas wishes?</desc>
     <category>Entertainment</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2442610113_1_20261210T144239688Z_31_imageprocessorclient-tvplus-linear-8768d9877-px84m.jpeg"/>
-  </programme>
-<programme channel="GBNews.uk" start="20261231020000 +0000" stop="20261231030000 +0000">
-    <title lang="en">Jacob Rees-Mogg's State Of The Nation Replay</title>
-    <desc lang="en">Join Jacob for his unique and unmissable take on the day's news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/af908d33-233e-432f-a443-2815f531bf12/cover"/>
   </programme>
 <programme channel="GBNews.uk" start="20261231030000 +0000" stop="20261231050000 +0000">
     <title lang="en">Patrick Christys Tonight</title>
@@ -20413,26 +20328,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c234bc61-bd63-4f2c-936f-f8d90d0362c0/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261231023000 +0000" stop="20261231030000 +0000">
-    <title lang="en">Japanology Plus</title>
-    <desc lang="en">Japan's convenience stores stock more than just food. Some sell clothes or provide administrative services. Others even use avatars and robots alongside human employees. We look at Japan's 'konbini.'</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9f21e2d3-392a-4402-a3b0-8510ea512bbb/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261231030000 +0000" stop="20261231031000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/79e6cda6-bf30-459a-bbd3-d33dd57e9856/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261231031000 +0000" stop="20261231032300 +0000">
-    <title lang="en">Biz Stream Special Edition</title>
-    <desc lang="en">Gaining the Edge with Materials: From solar-harvesting fabrics to ultra-light insulation, this episode features new advanced materials and the eye-opening impacts they will bring.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/159a7e6a-32dc-4744-b0cd-c1b388604fec/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261231032300 +0000" stop="20261231033000 +0000">
-    <title lang="en">1/2500: New Farmers</title>
-    <desc lang="en">1 in 2500 people started farming in 2022. As we talk to new farmers who've come from totally different industries, we examine the values they have found in this labour-intense yet rewarding field.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/69954be1-0d6a-4ffd-b79f-e4d59bac2b39/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261231033000 +0000" stop="20261231040000 +0000">
     <title lang="en">Trails to Oishii Tokyo</title>
@@ -25413,10 +25308,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261231002000 +0000" stop="20261231030000 +0000">
-    <title lang="en">Shop on TV</title>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/aac68f56-48b3-5869-a5fd-7e0462b7c6d7.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261231030000 +0000" stop="20261231035000 +0000">
     <title lang="en">Bullseye Christmas Special</title>
     <desc lang="en">Freddie Flintoff hosts as three pairs of contestants compete against each other in this festive edition, combining their skills at throwing darts at different game boards while answering questions correctly for points and prizes under the watchful eye of official scorer Richard Ashdown. Freddie is also joined by professional darts player Jonny Clayton, who takes on the charity challenge</desc>
@@ -26212,11 +26103,6 @@
     <title lang="en">Gallagher PREM Unleashed</title>
     <desc lang="en">Action from the ninth round of fixtures, featuring Gloucester Rugby v Bristol Bears at Kingsholm, Saracens v Bath Rugby at StoneX Stadium, Leicester Tigers v Exeter Chiefs at Mattioli Woods Welford Road, Newcastle Red Bulls v Harlequins at Kingston Park and Northampton Saints v Sale Sharks from DPD Stadium at Franklin's Gardens</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/ac6f7138-af21-5320-895e-f4d725143e01.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261231020000 +0000" stop="20261231030000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e4c02c75-15d9-41ac-b698-95b261f38f42/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261231030000 +0000" stop="20261231040000 +0000">
     <title lang="en">Sky News</title>
@@ -27618,16 +27504,6 @@
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a3ae96c5-6341-41ed-a5e1-b111ba8dbf04/cover"/>
   </programme>
-<programme channel="TBN.uk" start="20261231023000 +0000" stop="20261231030000 +0000">
-    <title lang="en">Faith Possibilities</title>
-    <desc lang="en">Join Niyi Olujobi, Lead Pastor of Church of His Presence, UK. Bringing the Bible to life as he shares teaching on how to walk in victory everyday.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/557e3033-3ca7-44c3-9d03-e078aaa60bca/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261231030000 +0000" stop="20261231033000 +0000">
-    <title lang="en">Enjoying Everyday Life</title>
-    <desc lang="en">Join Joyce Meyer daily as she brings the truth of the bible to life and how to apply it to your everyday life. Her subject matter covers family life, temptation, marriage and much more.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8763737b-edea-4152-90c3-de245717bf87/cover"/>
-  </programme>
 <programme channel="TBN.uk" start="20261231033000 +0000" stop="20261231043000 +0000">
     <title lang="en">Better Together</title>
     <desc lang="en">Better Together is TBN's first daily original program made by women for women! We discuss faith, family, friends and so much more-no topic is off limits.</desc>
@@ -29022,10 +28898,6 @@
     <title lang="en">House on the Rock</title>
     <desc lang="en">Welcome to House on the Rock, Pastor Paul Adefarasin teaches with his clear message of hope, healing and empowerment.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fec97ed5-6b7a-4ca4-a0b3-42a7ad09ba4a/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261231020000 +0000" stop="20261231030000 +0000">
-    <title lang="en">UK Crime Files: Murder - Body In The Beauty Spot</title>
-    <icon src="https://images.metadata.sky.com/pd-image/2d9503aa-51da-4859-8e7b-26f31f38ddb5/cover"/>
   </programme>
 <programme channel="TrueCrime.uk" start="20261231030000 +0000" stop="20261231040000 +0000">
     <title lang="en">UK Crime Files: Uncovering The Date Rape Killer</title>
