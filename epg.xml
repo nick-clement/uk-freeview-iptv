@@ -104,13 +104,6 @@
     <display-name>Great! Romance</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900008L9_20260901T102329SQUARE.png"/>
   </channel>
-<programme channel="BBCAlba.uk" start="20261231193000 +0000" stop="20261231210000 +0000">
-    <title lang="en">Mòd Ghlaschu | An Drochaid</title>
-    <desc lang="en">1/2. Celebrating musicians during the An Drochaid event at Glasgow Royal Concert Hall.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e17dccae-47e4-4a78-a335-e021da4fb805/cover"/>
-    <episode-num system="xmltv_ns">0.0.0</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
 <programme channel="BBCAlba.uk" start="20261231210000 +0000" stop="20261231213000 +0000">
     <title lang="en">Mas Fhior - New Year's Special!</title>
     <desc lang="en">3/4. Ian Smith and Rachel Walker take on Ewen Henderson and Claire Frances MacNeil in a special edition of the quiz.</desc>
@@ -832,11 +825,6 @@
     <episode-num system="xmltv_ns">4.0.0</episode-num>
     <episode-num system="onscreen">S5E1</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20261231200000 +0000" stop="20261231211000 +0000">
-    <title lang="en">TOTP2: New Year Special</title>
-    <desc lang="en">Steve Wright with the perfect new year playlist, featuring performances by The Three Degrees, Elton John, Blondie, Lionel Richie, The Bee Gees, Madonna and Kylie Minogue.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/15788a56-2a53-48bb-8895-e692317e6a73/cover"/>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20261231211000 +0000" stop="20261231224000 +0000">
     <title lang="en">Hits That Missed at the BBC</title>
     <desc lang="en">A look into the BBC's music archives to examine the all-time classic tracks that seem to have been around forever, and get everywhere - apart from the UK Top 40.</desc>
@@ -1355,18 +1343,6 @@
     <title lang="en">Oliver!</title>
     <desc lang="en">Orphan Oliver escapes a harsh workhouse, only to fall in with a gang of child pickpockets. [1968]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3a562d80-3ec2-4a91-8afe-5c5c08becc81/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261231200000 +0000" stop="20261231203000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0293cabe-94cf-410d-bd08-c415949662c3/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20261231203000 +0000" stop="20261231210000 +0000">
-    <title lang="en">The Immigration Fraudsters</title>
-    <desc lang="en">An investigation exposes legal advisers cheating the immigration system.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ca6e225b-dbda-49c2-bd95-ab94677825f3/cover"/>
-    <episode-num system="xmltv_ns">0.19.0</episode-num>
-    <episode-num system="onscreen">S1E20</episode-num>
   </programme>
 <programme channel="BBCNews.uk" start="20261231210000 +0000" stop="20261231213000 +0000">
     <title lang="en">BBC News</title>
@@ -7470,11 +7446,6 @@
     <desc lang="en">Business in the House of Lords on Thursday 7 January.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3bc05ccb-5fbe-4630-9ce3-35cba6e0d47c/cover"/>
   </programme>
-<programme channel="BBCScotland.uk" start="20261231201500 +0000" stop="20261231210000 +0000">
-    <title lang="en">Billy Connolly: A Scot in the Arctic</title>
-    <desc lang="en">Billy Connolly ventures from stage to ice - a frozen Arctic Ocean inhabited by ten-foot polar bears. He must cope for a week.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/51611439-47fb-42e6-ba4d-2985fbd1fb19/cover"/>
-  </programme>
 <programme channel="BBCScotland.uk" start="20261231210000 +0000" stop="20261231213000 +0000">
     <title lang="en">Still Game: Hogmanay Special</title>
     <desc lang="en">Festive special of the sitcom. Jack and Victor are holed up in the Osprey Heights Hoist at Hogmanay. Trapped in a lift, Winston recalls the daddy of all New Years. Contains adult humour.</desc>
@@ -7980,13 +7951,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/3acfba03-17ca-3c28-9316-bd8c94a259be/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
-<programme channel="BBCThreeHD.uk" start="20261231200000 +0000" stop="20261231210000 +0000">
-    <title lang="en">Call the Midwife: Sisters in Arms</title>
-    <desc lang="en">2/3. When Dr Kit is called to a difficult delivery, Marianne is forced into an impossible situation. The midwives are thrilled to be invited to a dance.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/28492bc1-8866-4b24-b0f2-9d29a294e5d9/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
   </programme>
 <programme channel="BBCThreeHD.uk" start="20261231210000 +0000" stop="20261231220000 +0000">
     <title lang="en">Call the Midwife: Sisters in Arms</title>
@@ -8664,20 +8628,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/7b4b3659-9186-4aaf-8468-209055899781/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261231200000 +0000" stop="20261231203000 +0000">
-    <title lang="en">Only Connect Pub Quiz Special</title>
-    <desc lang="en">1/4. Charge your glasses, it's the Only Connect Pub Quiz! 4: Revolver, 3: Swept Away, 2: Snatch... what comes next?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8a2cc07c-27c5-4b34-b108-4e024a248f37/cover"/>
-    <episode-num system="xmltv_ns">2024.0.0</episode-num>
-    <episode-num system="onscreen">S2025E1</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20261231203000 +0000" stop="20261231210000 +0000">
-    <title lang="en">Christmas University Challenge</title>
-    <desc lang="en">9/10. Two more alumni teams return for the second of the semi-finals, looking to take one step closer to being crowned champions. Amol Rajan asks the questions.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7253013b-4cfd-4b0e-b6b1-f85bdaf58a95/cover"/>
-    <episode-num system="xmltv_ns">2025.8.0</episode-num>
-    <episode-num system="onscreen">S2026E9</episode-num>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20261231210000 +0000" stop="20261231220000 +0000">
     <title lang="en">The Double Life of Charles Dickens</title>
@@ -9732,20 +9682,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/49c68c12-47b2-4bba-a0f9-6036394df874/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261231200000 +0000" stop="20261231203000 +0000">
-    <title lang="en">Only Connect Pub Quiz Special</title>
-    <desc lang="en">1/4. Charge your glasses, it's the Only Connect Pub Quiz! 4: Revolver, 3: Swept Away, 2: Snatch... what comes next?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8a2cc07c-27c5-4b34-b108-4e024a248f37/cover"/>
-    <episode-num system="xmltv_ns">2024.0.0</episode-num>
-    <episode-num system="onscreen">S2025E1</episode-num>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20261231203000 +0000" stop="20261231210000 +0000">
-    <title lang="en">Christmas University Challenge</title>
-    <desc lang="en">9/10. Two more alumni teams return for the second of the semi-finals, looking to take one step closer to being crowned champions. Amol Rajan asks the questions.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7253013b-4cfd-4b0e-b6b1-f85bdaf58a95/cover"/>
-    <episode-num system="xmltv_ns">2025.8.0</episode-num>
-    <episode-num system="onscreen">S2026E9</episode-num>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20261231210000 +0000" stop="20261231220000 +0000">
     <title lang="en">The Double Life of Charles Dickens</title>
@@ -10805,13 +10741,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/49c68c12-47b2-4bba-a0f9-6036394df874/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20261231200000 +0000" stop="20261231210000 +0000">
-    <title lang="en">Junk &amp; Disorderly</title>
-    <desc lang="en">Episode 8: Henry and Skid visit moped fan Dave, scoop up fresh treasures, brave bad weather and chase more finds at FM Hutchings before selling for profit. (S4, ep 8)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f82e8e61-1da6-4987-8504-aac06e172bd3/cover"/>
-    <episode-num system="xmltv_ns">3.7.0</episode-num>
-    <episode-num system="onscreen">S4E8</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20261231210000 +0000" stop="20261231220000 +0000">
     <title lang="en">Junk &amp; Disorderly</title>
@@ -19132,42 +19061,6 @@
 <programme channel="CBeebies.uk" start="20270107185800 +0000" stop="20270108005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20261231201051 +0000" stop="20261231202023 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261231202023 +0000" stop="20261231202955 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261231202955 +0000" stop="20261231203934 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261231203934 +0000" stop="20261231204843 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261231204843 +0000" stop="20261231205752 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20261231205752 +0000" stop="20261231210701 +0000">
-    <title>Grizzy And The Lemmings</title>
-    <desc>A grizzly bear contends with a group of troublesome lemmings</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_487247843_5_20231227T144345219Z_79.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20261231210701 +0000" stop="20261231211924 +0000">
     <title>Total Dramarama</title>
     <desc>MacArthur has a bad fall in the school!</desc>
@@ -20550,11 +20443,6 @@
     <category>Entertainment</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2434922530_0_20261207T182055924Z_71_imageprocessorclient-tvplus-linear-8768d9877-fp9kr.jpeg"/>
   </programme>
-<programme channel="GBNews.uk" start="20261231200000 +0000" stop="20261231210000 +0000">
-    <title lang="en">Jacob Rees-Mogg's State Of The Nation</title>
-    <desc lang="en">Join Jacob for his unique and unmissable take on the day's news.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9132f672-ba19-4680-9262-bdb89e7fefe2/cover"/>
-  </programme>
 <programme channel="GBNews.uk" start="20261231210000 +0000" stop="20270101010000 +0000">
     <title lang="en">New Year's Eve Live</title>
     <desc lang="en">Join the GB News family to welcome 2027 in style with a celebratory New Year's special.</desc>
@@ -21009,26 +20897,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d33ad582-2777-4ddb-a943-cdebf566ae7b/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261231201000 +0000" stop="20261231202000 +0000">
-    <title lang="en">Matsuri: The Heartbeat of Japan</title>
-    <desc lang="en">At Hirosaki Neputa Matsuri, enormous floats called neputa are paraded through the streets. They're decorated with vibrant images, and some feature wire-frame 3D figures.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fbdf64e0-f5d2-3ccd-a45c-ace31315e5e9/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261231202000 +0000" stop="20261231203000 +0000">
-    <title lang="en">Nun's Seasonal Calendar</title>
-    <desc lang="en">In this episode, we learn about the winter dates of Taisetsu and Toji. The nuns enjoy yuzu pepper, pumpkin soup and kagami-mochi rice cakes made specially for the end of the year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c6a6e63e-e6b7-4947-8c39-63a1d9d70465/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261231203000 +0000" stop="20261231210000 +0000">
-    <title lang="en">Japan Railway Journal</title>
-    <desc lang="en">Go behind the scenes of Japan's amazing railways! Interesting facts, new technologies, expert tips plus where to go, how to get there and more!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/257b2c29-714d-4467-86c2-682fbc58fc5f/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20261231210000 +0000" stop="20261231211000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e2dcf007-6ffd-4b78-b5fe-9b656c5b9034/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20261231211000 +0000" stop="20261231212500 +0000">
     <title lang="en">Cinematic Journey</title>
@@ -23661,14 +23529,6 @@
     <desc lang="en">Go behind the scenes at Japan's most popular and intriguing places. Discover world-class expertise and advanced technology, driven by imagination, dedication, and attention to detail.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/95a0ff49-6075-4ca8-a532-19b0de7d4b2f/cover"/>
   </programme>
-<programme channel="S4C.uk" start="20261231201500 +0000" stop="20261231204500 +0000">
-    <title lang="en">New: Rownd a Rownd</title>
-    <desc lang="en">Wrth i'r cloc daro deuddeg, mae Jason a Dani'n edrych ymlaen at bennod newydd, gyffrous. As the clock strikes twelve, Jason and Dani look forward to an exciting new chapter.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/21640c8a-ba6c-4e5e-a053-205f7fe7d8f5/cover"/>
-    <premiere/>
-    <episode-num system="xmltv_ns">31.1.0</episode-num>
-    <episode-num system="onscreen">S32E2</episode-num>
-  </programme>
 <programme channel="S4C.uk" start="20261231204500 +0000" stop="20261231214500 +0000">
     <title lang="en">New: Heno Nos Galan</title>
     <desc lang="en">Ymunwch a chriw Heno Nos Galan i edrych nôl dros flwyddyn wych arall i ni yng Nghymru. Join the crew as they look back over another great year in Wales.</desc>
@@ -26059,11 +25919,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20261231200000 +0000" stop="20261231210000 +0000">
-    <title lang="en">Coronation Street</title>
-    <desc lang="en">Alya uncovers Idris's deception, Debbie makes her presence felt, Ross targets an oblivious Fiz, and Eva leads the midnight countdown</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/3be789b7-e2a1-5ca1-a6e2-e6736e486aa1.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20261231210000 +0000" stop="20261231224500 +0000">
     <title lang="en">The Full Monty</title>
     <desc lang="en">Comedy drama starring Robert Carlyle, Tom Wilkinson and Mark Addy. Unemployed Sheffield steelworkers Gaz and Dave come up with a bold plan to restore their fortunes and capitalise on their assets - taking their clothes off for money. But just how far should they go to please the audience?</desc>
@@ -26921,16 +26776,6 @@
     <title lang="en">TikTok: Murder Gone Viral</title>
     <desc lang="en">When a bloodied body was found by two dog walkers in the leafy woodland of a Cheshire park in February 2023, paramedics could not save 16-year-old Brianna Ghey, who had been stabbed 28 times. With access to Brianna's father Peter Spooner, this episode follows the investigation that led to the convictions of two 15-year-olds for her murder</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/bba8bbd9-6e2b-524f-803d-ef44c64edd24.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261231200000 +0000" stop="20261231203000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d52fa007-eb17-4a25-aee7-72e669f37fb2/cover"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20261231203000 +0000" stop="20261231210000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A comprehensive round-up of the main news stories of the day from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bac6025a-de7b-450c-88d0-50ef922a6df2/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20261231210000 +0000" stop="20261231220000 +0000">
     <title lang="en">Firing Point</title>
@@ -28361,11 +28206,6 @@
     <title lang="en">The Wrap With Anna Botting</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/828728af-fdec-4433-9d34-a9a8a87e9898/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20261231200000 +0000" stop="20261231210000 +0000">
-    <title lang="en">Takeaways with Kirk Cameron</title>
-    <desc lang="en">Join Kirk Cameron to discuss pressing issues Christians are facing with compassionate, well-informed guests, and together, find actionable takeaways that we can use to bring more of Heaven to Earth.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dba76978-e637-459c-8f45-a56e0f46d9e0/cover"/>
   </programme>
 <programme channel="TBN.uk" start="20261231210000 +0000" stop="20261231213000 +0000">
     <title lang="en">Enjoying Everyday Life</title>
@@ -29831,13 +29671,6 @@
     <title lang="en">True North</title>
     <desc lang="en">A community that gathers to minister to the heart of God. Our desire is to create spontaneous moments of worship and teaching that invites His manifest presence into the homes of people.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e37b14c6-db79-4d31-b0d0-5addf01abbc6/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20261231200000 +0000" stop="20261231210000 +0000">
-    <title lang="en">Britain's Almost Perfect Murders</title>
-    <desc lang="en">For years Carol Wray was seen as a fire survivor, until investigators uncovered a hidden pattern of arson that ended with her family dead. S1, Ep2</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9082550d-f1cc-47d5-8987-8ee22394a558/cover"/>
-    <episode-num system="xmltv_ns">0.1.0</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20261231210000 +0000" stop="20261231220000 +0000">
     <title lang="en">Britain's Almost Perfect Murders</title>
