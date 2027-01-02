@@ -890,13 +890,6 @@
     <episode-num system="xmltv_ns">2025.1.0</episode-num>
     <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
-<programme channel="BBCFourHD.uk" start="20270102032000 +0000" stop="20270102035000 +0000">
-    <title lang="en">TOTP: 1990</title>
-    <desc lang="en">Gary Davies presents the pop chart programme, first broadcast on 4 January 1990 and featuring The Quireboys, Sonia and Latino Rave.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/24971ba3-174b-4d85-9e06-1a9439aef06b/cover"/>
-    <episode-num system="xmltv_ns">1989.26.0</episode-num>
-    <episode-num system="onscreen">S1990E27</episode-num>
-  </programme>
 <programme channel="BBCFourHD.uk" start="20270102035000 +0000" stop="20270102053000 +0000">
     <title lang="en">This is BBC Four</title>
     <desc lang="en">Programmes start at 7.00pm.</desc>
@@ -1370,16 +1363,6 @@
     <title lang="en">David Bowie: Finding Fame</title>
     <desc lang="en">The story of how David Jones became David Bowie and how Bowie became Ziggy Stardust. Contains some strong language.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7d993ea4-8f69-47dd-ac48-ea6233ceeeeb/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20270102030000 +0000" stop="20270102033000 +0000">
-    <title lang="en">BBC News</title>
-    <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a9a9e1ce-b63d-4705-9c81-e0166751c183/cover"/>
-  </programme>
-<programme channel="BBCNews.uk" start="20270102033000 +0000" stop="20270102040000 +0000">
-    <title lang="en">Fighting For Freedom: Bilal Fawaz</title>
-    <desc lang="en">The extraordinary story of the British champion boxer who remains without a British passport after living in the country for more than two decades.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8e8236f0-4e75-4ecb-81fd-2587893e4a48/cover"/>
   </programme>
 <programme channel="BBCNews.uk" start="20270102040000 +0000" stop="20270102043000 +0000">
     <title lang="en">BBC News</title>
@@ -7854,11 +7837,6 @@
     <episode-num system="xmltv_ns">1.1.0</episode-num>
     <episode-num system="onscreen">S2E2</episode-num>
   </programme>
-<programme channel="BBCThreeHD.uk" start="20270102025500 +0000" stop="20270102035500 +0000">
-    <title lang="en">Doctor Who: The Church on Ruby Road</title>
-    <desc lang="en">1/8. Long ago, on Christmas Eve, a baby was abandoned in the snow. Today, Ruby Sunday meets the Doctor, goblins, stolen babies and, perhaps, the secret of her birth.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dfcafb7c-a440-30da-a436-25e7b82c6c84/cover"/>
-  </programme>
 <programme channel="BBCThreeHD.uk" start="20270102035500 +0000" stop="20270102053000 +0000">
     <title lang="en">This is BBC Three</title>
     <desc lang="en">Programmes start at 7.00pm.</desc>
@@ -8543,13 +8521,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/d6bfb798-cb99-4bd1-9a8e-1f8f1c9121bf/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
     <episode-num system="onscreen">S1E2</episode-num>
-  </programme>
-<programme channel="BBCTwoHD.uk" start="20270102031000 +0000" stop="20270102041000 +0000">
-    <title lang="en">Call the Midwife: Sisters in Arms</title>
-    <desc lang="en">3/3. Poplar comes together after a night of bombardment. As his father's condition worsens, Jonjo Moffat is determined to play a part in the war effort. Patrick calls in on Marianne.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/caba7e81-6c5d-4bf7-9001-17d5dd00fd0a/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
   </programme>
 <programme channel="BBCTwoHD.uk" start="20270102041000 +0000" stop="20270102062500 +0000">
     <title lang="en">This is BBC Two</title>
@@ -9595,13 +9566,6 @@
     <title lang="en">The Wolf of Wall Street</title>
     <desc lang="en">Epic black comedy charting the rise and fall of a high-flying, corrupt stockbroker. Contains very strong language, explicit sexual content, some violence... [2013]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/41f3a880-172b-4346-956e-ff308bd7dac9/cover"/>
-  </programme>
-<programme channel="BBCTwoWales.uk" start="20270102031000 +0000" stop="20270102041000 +0000">
-    <title lang="en">Call the Midwife: Sisters in Arms</title>
-    <desc lang="en">3/3. Poplar comes together after a night of bombardment. As his father's condition worsens, Jonjo Moffat is determined to play a part in the war effort. Patrick calls in on Marianne.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/caba7e81-6c5d-4bf7-9001-17d5dd00fd0a/cover"/>
-    <episode-num system="xmltv_ns">0.2.0</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
   </programme>
 <programme channel="BBCTwoWales.uk" start="20270102041000 +0000" stop="20270102062500 +0000">
     <title lang="en">This is BBC Two</title>
@@ -10652,20 +10616,6 @@
     <title lang="en">The Wolf of Wall Street</title>
     <desc lang="en">Epic black comedy charting the rise and fall of a high-flying, corrupt stockbroker. Contains very strong language, explicit sexual content, some violence... [2013]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/41f3a880-172b-4346-956e-ff308bd7dac9/cover"/>
-  </programme>
-<programme channel="Blaze.uk" start="20270102030000 +0000" stop="20270102034500 +0000">
-    <title lang="en">American Pickers</title>
-    <desc lang="en">The Doctor Is In: The pickers find vintage treats in a general store that has been closed for 60 years. They also find a scrap-metal fortress designed for space travel. (S5, ep 20)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0544f23f-4543-4989-87e6-cefa1962f634/cover"/>
-    <episode-num system="xmltv_ns">7.0.0</episode-num>
-    <episode-num system="onscreen">S8E1</episode-num>
-  </programme>
-<programme channel="Blaze.uk" start="20270102034500 +0000" stop="20270102041000 +0000">
-    <title lang="en">Hardcore Pawn</title>
-    <desc lang="en">Final Decision: Les reveals to Seth and Ashley whether he'll buy the new pawn shop, but his decision has bigger consequences than anyone could imagine. (S5, ep 2)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cb2a8226-c2bd-4a0d-9a1f-af29a6ae3359/cover"/>
-    <episode-num system="xmltv_ns">4.1.0</episode-num>
-    <episode-num system="onscreen">S5E2</episode-num>
   </programme>
 <programme channel="Blaze.uk" start="20270102041000 +0000" stop="20270102043500 +0000">
     <title lang="en">Hardcore Pawn</title>
@@ -12196,11 +12146,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/a9f39b15-f587-4248-b2fc-e7816fd90df1/cover"/>
     <episode-num system="xmltv_ns">2.4.0</episode-num>
     <episode-num system="onscreen">S3E5</episode-num>
-  </programme>
-<programme channel="BloombergTVEurope.uk" start="20270102030000 +0000" stop="20270102040000 +0000">
-    <title lang="en">Bloomberg Wall Street Week</title>
-    <desc lang="en">A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/22610ffc-205d-4949-9084-2d9b2aaddc90/cover"/>
   </programme>
 <programme channel="BloombergTVEurope.uk" start="20270102040000 +0000" stop="20270102043000 +0000">
     <title lang="en">The Circuit</title>
@@ -18834,24 +18779,6 @@
 <programme channel="CBeebies.uk" start="20270108185800 +0000" stop="20270109005800 +0000">
     <title lang="en">..programmes start at 6.00am</title>
   </programme>
-<programme channel="GBBC430000128" start="20270102030625 +0000" stop="20270102033146 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1096623732_0_20250730T054148331Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-kqq7k.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20270102033146 +0000" stop="20270102035706 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_0_20250901T060515342Z_60_imageprocessorclient-tvplus-linear-5db7c6bc99-xsvxn.jpeg"/>
-  </programme>
-<programme channel="GBBC430000128" start="20270102035706 +0000" stop="20270102042225 +0000">
-    <title>Lego DREAMZzz</title>
-    <desc>The Dream World is under attack from the Nightmare King.</desc>
-    <category>KIDS</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_IMAGE_1_20250901T060515477Z_155_imageprocessorclient-tvplus-linear-5db7c6bc99-2fhcs.jpeg"/>
-  </programme>
 <programme channel="GBBC430000128" start="20270102042225 +0000" stop="20270102044745 +0000">
     <title>Lego DREAMZzz</title>
     <desc>The Dream World is under attack from the Nightmare King.</desc>
@@ -20044,12 +19971,6 @@
     <category>KIDS</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_1382600048_0_20251127T085646747Z_68_imageprocessorclient-tvplus-linear-85d7d49859-rnzm5.jpeg"/>
   </programme>
-<programme channel="GBBC900007Q5" start="20270102021802 +0000" stop="20270102035812 +0000">
-    <title>The Commando</title>
-    <desc>When a DEA agent returns home from a botched mission to recover, he has to save his family from a violent criminal and his gang who has invaded his home. Starring Michael Jai White (2022)</desc>
-    <category>Action</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_561799361_0_20250107T155138665Z_1_imageprocessorclient-tvplus-linear-7cd5d896cc-x6dc5.png"/>
-  </programme>
 <programme channel="GBBC900007Q5" start="20270102035812 +0000" stop="20270102060119 +0000">
     <title>Death Rides a Horse</title>
     <desc>(1967) Brutal western with Lee Van Cleef and John Phillip Law. Fifteen years after his family were massacred by bandits, a young boy is now a skilled gunslinger - and he's hell-bent on revenge...</desc>
@@ -20221,12 +20142,6 @@
     <desc>(2008) Gutsy western starring Lou Diamond Phillips. A decorated soldier returning home after the American Civil War finds that an evil land owner has taken over the town.</desc>
     <category>Entertainment</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2421519054_0_20261202T163350534Z_115_imageprocessorclient-tvplus-linear-8768d9877-2shxm.jpeg"/>
-  </programme>
-<programme channel="GBBC900008L9" start="20270102021335 +0000" stop="20270102034632 +0000">
-    <title>A Very Merry Bridesmaid</title>
-    <desc>2021) Festive romcom starring Emily Osment. It may be Christmas Eve and her brother's wedding too, but can Leah's childhood crush give our overshadowed bridesmaid a 30th birthday to remember?</desc>
-    <category>Entertainment</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/GB_USQO570425A_2138104239_0_20260826T044123102Z_20_imageprocessorclient-tvplus-linear-b5879c6c6-t9tkk.png"/>
   </programme>
 <programme channel="GBBC900008L9" start="20270102034632 +0000" stop="20270102052503 +0000">
     <title>Christmas On The River</title>
@@ -20844,26 +20759,6 @@
     <title lang="en">Patrick Christys Tonight Late Edition</title>
     <desc lang="en">Tomorrow's news, tonight. All the major stories making the front pages and full coverage of all the breaking news at home and abroad with Patrick Christys.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1f0198a0-4440-45b0-9573-a553bafbe02f/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20270102031000 +0000" stop="20270102034000 +0000">
-    <title lang="en">Design X Stories</title>
-    <desc lang="en">Crafts, fashion, products, buildings, and food: explore a diverse range of Japanese designs and the ideas and values of their creators. Our presenters visit designers at work to reveal new stories.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/05b47a1f-0f11-4f94-893d-ade618f59bf9/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20270102034000 +0000" stop="20270102035000 +0000">
-    <title lang="en">Story Land in Classical Japanese</title>
-    <desc lang="en">This programme presents masterpieces of classical Japanese literature in both their original forms and modern translations, with easy-to-understand imagery that conveys the worldview of ancient Japan.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/83d82068-9ff1-3dd8-ba7e-80c43f590586/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20270102035000 +0000" stop="20270102040000 +0000">
-    <title lang="en">Mitateru-phose</title>
-    <desc lang="en">This programme employs 'mitateru,' a Japanese technique, to inspire children's imagination by encouraging them to view objects differently and develop their unique perspectives and creativity. (#10)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a303ae61-669b-44f1-af07-6af3272380f2/cover"/>
-  </programme>
-<programme channel="NHKWorldJapan.jp" start="20270102040000 +0000" stop="20270102041000 +0000">
-    <title lang="en">NHK Newsline</title>
-    <desc lang="en">NHK Newsline brings you up to date with the latest from Japan, Asia and around the world. Our team covers breaking news and major developments, with trusted anchors to tie it all together.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ac5fbe01-0bed-4d9b-aa57-8d5c42ad4efc/cover"/>
   </programme>
 <programme channel="NHKWorldJapan.jp" start="20270102041000 +0000" stop="20270102044000 +0000">
     <title lang="en">Samurai Wisdom</title>
@@ -25597,11 +25492,6 @@
     <title lang="en">..programmes start at 6.00am</title>
     <desc lang="en">..programmes start at 6.00am</desc>
   </programme>
-<programme channel="STVCentral.uk" start="20270102030000 +0000" stop="20270102042000 +0000">
-    <title lang="en">70 Up</title>
-    <desc lang="en">The final part of the documentary series brings the participants together for one last reckoning with their extraordinary lives - and with the series that has followed them since childhood. Sue, Bruce, Jackie, Suzy, Peter, John and Andrew each revisit the hopes and expectations captured on film throughout their lives, with their stories having become a collective portrait of Britain across seven decades, and of the forces of class, education, wealth and opportunity that have shaped them</desc>
-    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/9a3ec06f-14dd-53ad-af37-52a895ae0aa8.jpg"/>
-  </programme>
 <programme channel="STVCentral.uk" start="20270102042000 +0000" stop="20270102050500 +0000">
     <title lang="en">Unwind with STV</title>
     <desc lang="en">Daily escape designed to calm the mind and encourage relaxation and reflection</desc>
@@ -26438,11 +26328,6 @@
     <title lang="en">Romesh Ranganathan's Parents' Evening</title>
     <desc lang="en">Alastair Campbell and his comedian daughter Grace, Lucy Beaumont and her mum Gill Adams, and Ainsley Harriott and his daughter Maddie face off in the comedy game show. Romesh's mum Shanthi tries to get a vibe going with Ainsley Harriott, much to the embarrassment of her son and Maddie, while Alastair shows how unbelievably competitive he is, and Lucy and Gill treat Romesh to some of the strangest anecdotes that have ever hit Parents' Evening.</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/68dec3df-ae5f-5052-98ce-9dc2a83755cc.jpg"/>
-  </programme>
-<programme channel="SkyNews.uk" start="20270102030000 +0000" stop="20270102040000 +0000">
-    <title lang="en">Sky News</title>
-    <desc lang="en">A round up of all the latest news from the UK and around the world.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/148816bb-0904-4096-8166-de31049648a7/cover"/>
   </programme>
 <programme channel="SkyNews.uk" start="20270102040000 +0000" stop="20270102050000 +0000">
     <title lang="en">Sky News</title>
@@ -27828,11 +27713,6 @@
     <title lang="en">The Wrap With Gillian Joseph</title>
     <desc lang="en">Debate, analysis and insight on the biggest news stories of the day from the UK and around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/81c0482f-5cca-468c-bef0-0e05d0358d05/cover"/>
-  </programme>
-<programme channel="TBN.uk" start="20270102023000 +0000" stop="20270102033000 +0000">
-    <title lang="en">Praise</title>
-    <desc lang="en">TBN's Flagship program features in-depth interviews with leading pastors; authors; musicians; athletes; and politicians.TBN's Flagship program features in-depth interviews with leading pastors; author</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ea84906a-25ca-428a-8629-4b143a2759d4/cover"/>
   </programme>
 <programme channel="TBN.uk" start="20270102033000 +0000" stop="20270102043000 +0000">
     <title lang="en">Takeaways with Kirk Cameron</title>
@@ -29248,13 +29128,6 @@
     <title lang="en">Guy Stein Gospel Show</title>
     <desc lang="en">Join Guy Stein as he empowers viewers to live a life healed, sealed, saved, transformed, and empowered by encountering the power of the Gospel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c8b2aab8-3cf9-4c99-860d-5b022a084405/cover"/>
-  </programme>
-<programme channel="TrueCrime.uk" start="20270102030000 +0000" stop="20270102040000 +0000">
-    <title lang="en">Britain's Countryside Killers</title>
-    <desc lang="en">We examine the tragic case of Georgia Williams, a 17-year-old from Shropshire, who was murdered by Jamie Reynolds, a disturbed individual who meticulously planned her death. S1, Ep9</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/53fc1b0b-5b72-4234-bbef-41a4bac64b56/cover"/>
-    <episode-num system="xmltv_ns">0.8.0</episode-num>
-    <episode-num system="onscreen">S1E9</episode-num>
   </programme>
 <programme channel="TrueCrime.uk" start="20270102040000 +0000" stop="20270102045000 +0000">
     <title lang="en">Britain's Countryside Killers</title>
